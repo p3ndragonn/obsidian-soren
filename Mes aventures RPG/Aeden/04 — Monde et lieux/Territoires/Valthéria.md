@@ -66,3 +66,8 @@ Les massifs et territoires sauvages séparent le royaume des principaux centres 
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Silverfang|Maison Silverfang]] — Port-Azur
 Domaine d'Astrée : couronne ; Plateaux de Nova, Vallée des Rivières et Plateaux d'Éther : gouverneurs civils nommés.
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Noblesse et familles influentes|Noblesse et familles influentes]] · [[Mes aventures RPG/Aeden/04 — Monde et lieux/Réseaux de transport|Réseaux de transport]] · [[Mes aventures RPG/Aeden/15 — Économie et commerces/Commerce entre les royaumes|Commerce entre les royaumes]]
+
+## Carte documentaire — atlas
+![Valthéria — Carte du royaume](../../08%20%E2%80%94%20Illustrations/Cartes/Valth%C3%A9ria%20%E2%80%94%20Carte%20du%20royaume.png)
+
+[[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Valthéria — Carte du royaume|Fiche cartographique et sources]]. Les éléments géographiques non établis restent indicatifs.

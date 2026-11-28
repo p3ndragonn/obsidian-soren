@@ -35,3 +35,8 @@ sources:
 
 ## Panorama
 ![[Mes aventures RPG/Aeden/08 — Illustrations/Lieux/Les Portes d’Orion — Panorama officiel.webp]]
+
+## Carte documentaire — atlas
+![Les Portes d’Orion — Plan urbain](../../08%20%E2%80%94%20Illustrations/Cartes/Les%20Portes%20d%E2%80%99Orion%20%E2%80%94%20Plan%20urbain.png)
+
+[[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain|Fiche cartographique et sources]]. Les éléments géographiques non établis restent indicatifs.

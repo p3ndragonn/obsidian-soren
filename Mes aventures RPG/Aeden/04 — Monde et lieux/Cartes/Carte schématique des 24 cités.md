@@ -44,3 +44,9 @@ Localisation relative validée des 24 grandes cités, d'après le schéma de cr�
 | Valthéria | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Les Portes d'Orion|Les Portes d'Orion]] | Frontière montagneuse septentrionale | 185 | 271 |
 
 Eldoria à l'ouest, Nexaris à l'est, Valthéria au sud, à l'écart derrière les massifs et territoires sauvages ; nord largement inexploré. Les capitales sont Auréval, Néopolis et Astréval. Les emplacements relatifs priment sur les proportions visuelles du schéma ; aucune frontière précise ni échelle métrique n'est déduite.
+
+## Atlas géographique — 28 novembre 2026
+- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte continentale]] — carte documentaire, détails non établis indicatifs.
+- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Valthéria — Carte du royaume]] — carte documentaire, détails non établis indicatifs.
+- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain]] — carte documentaire, détails non établis indicatifs.
+- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante à vérifier)]] — variante à vérifier, non validée.

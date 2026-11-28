@@ -47,3 +47,10 @@ Trois royaumes, voies de développement médiévale magique, magitech et hybride
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]
 - [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/Explorations et droits sur les découvertes|Explorations et droits sur les découvertes]]
 - [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/Donjons et gestion des accès|Donjons et gestion des accès]]
+
+## Carte documentaire — atlas
+![Aethranea — Carte continentale](../08%20%E2%80%94%20Illustrations/Cartes/Aethranea%20%E2%80%94%20Carte%20continentale.png)
+
+[[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte continentale|Fiche cartographique et sources]]. Les éléments géographiques non établis restent indicatifs.
+
+Variante supplémentaire archivée séparément : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante à vérifier)|carte artistique à vérifier]]. Elle ne remplace pas la carte schématique.
