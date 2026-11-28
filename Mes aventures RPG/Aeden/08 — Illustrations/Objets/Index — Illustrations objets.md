@@ -29,13 +29,22 @@ Conserver ici les fichiers d'images associés, les réutiliser lorsque leur iden
 Fiche : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familiers/ORION]]. Empreintes Git vérifiées contre les fichiers WebP locaux avant intégration.
 
 
-## Résidence Nomade — trois illustrations en attente de transfert
-Intégration demandée par le joueur le 28 novembre 2026. Générations originales ChatGPT, version 1, WebP préparés localement. Fichiers binaires non encore présents dans le dépôt ; ne pas les afficher par lien brut avant vérification.
+## Résidence Nomade — références officielles archivées
+Générations originales ChatGPT, 28 novembre 2026, version 1, intégration demandée par le joueur. Fichiers WebP originaux déplacés sans réencodage.
 
-| Fichier prévu dans ce dossier | Dimensions | Description |
-| --- | --- | --- |
-| Résidence Nomade - Extérieur.webp | 1672 × 941 | Habitation déployée, bois sombre, métal, runes bleues |
-| Résidence Nomade - Plan intérieur.webp | 1448 × 1086 | Plan illustratif des 100 m², non métrique |
-| Résidence Nomade - Intérieur.webp | 1448 × 1086 | Séjour et cuisine |
+| Fichier | Dimensions | Taille (octets) |
+| --- | --- | ---: |
+| [Résidence Nomade - Extérieur.webp](R%C3%A9sidence%20Nomade%20-%20Ext%C3%A9rieur.webp) | 1672 × 941 | 577032 |
+| [Résidence Nomade - Plan intérieur.webp](R%C3%A9sidence%20Nomade%20-%20Plan%20int%C3%A9rieur.webp) | 1448 × 1086 | 654520 |
+| [Résidence Nomade - Intérieur.webp](R%C3%A9sidence%20Nomade%20-%20Int%C3%A9rieur.webp) | 1448 × 1086 | 637864 |
 
-Fiche : [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Résidence Nomade]]. Les faits textuels priment ; accessoires représentés non assimilés à des achats. À réception des fichiers, vérifier leur existence, ajouter les liens relatifs dans la fiche et le présent index, puis marquer le transfert comme terminé.
+Fiche : [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Résidence Nomade]]. Les faits textuels priment ; plan non métrique ; accessoires représentés non assimilés à des achats.
+
+### Extérieur
+![Résidence Nomade — Extérieur](R%C3%A9sidence%20Nomade%20-%20Ext%C3%A9rieur.webp)
+
+### Plan intérieur
+![Résidence Nomade — Plan intérieur](R%C3%A9sidence%20Nomade%20-%20Plan%20int%C3%A9rieur.webp)
+
+### Intérieur
+![Résidence Nomade — Intérieur](R%C3%A9sidence%20Nomade%20-%20Int%C3%A9rieur.webp)

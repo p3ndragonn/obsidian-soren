@@ -27,14 +27,22 @@ date_univers: "1842 TC — 23 Doréal"
 ## Situation jouée — J9, 07:51
 Déployée provisoirement sur la terrasse de Kharvoss. Aucun équipement domestique ni provision installé. Aquaeris non installé. Déplacement au KN2 envisagé le lendemain après sécurisation nocturne et vérification de l'emplacement ; non effectué.
 
-## Illustrations — transfert en attente
-Trois illustrations originales générées par ChatGPT le 28 novembre 2026, intégration demandée par le joueur. Version 1. Les fichiers WebP ont été préparés localement, mais les octets binaires n'ont pas pu être transmis au dépôt dans cette session. Ne pas présenter les images comme archivées tant que leur existence n'a pas été vérifiée.
+## Illustrations officielles — version 1
+Trois illustrations originales générées par ChatGPT le 28 novembre 2026 et archivées à la demande du joueur. Fichiers WebP d'origine, déplacés sans réencodage. Les surfaces et caractéristiques textuelles priment ; plan illustratif non métrique, éléments décoratifs non assimilés à des achats.
 
-Emplacement prévu : `Mes aventures RPG/Aeden/08 — Illustrations/Objets/`.
-- `Résidence Nomade - Extérieur.webp` — 1672 × 941, cabine de bois et métal renforcé, runes bleues.
-- `Résidence Nomade - Plan intérieur.webp` — 1448 × 1086, distribution des huit espaces, plan illustratif non métrique.
-- `Résidence Nomade - Intérieur.webp` — 1448 × 1086, séjour-cuisine, bois sombre et métal, éclairage chaud.
+### Extérieur
+![Résidence Nomade — Extérieur](../../08%20%E2%80%94%20Illustrations/Objets/R%C3%A9sidence%20Nomade%20-%20Ext%C3%A9rieur.webp)
 
-Les éléments décoratifs et accessoires illustrés ne constituent pas un inventaire acquis. Les surfaces et les caractéristiques textuelles priment. Après transfert vérifié, ajouter les liens Markdown relatifs depuis cette fiche et mettre à jour le registre des illustrations.
+WebP, 1672 × 941 px.
+
+### Plan intérieur
+![Résidence Nomade — Plan intérieur](../../08%20%E2%80%94%20Illustrations/Objets/R%C3%A9sidence%20Nomade%20-%20Plan%20int%C3%A9rieur.webp)
+
+WebP, 1448 × 1086 px.
+
+### Intérieur
+![Résidence Nomade — Intérieur](../../08%20%E2%80%94%20Illustrations/Objets/R%C3%A9sidence%20Nomade%20-%20Int%C3%A9rieur.webp)
+
+WebP, 1448 × 1086 px.
 
 Sources : [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]] ; [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Campement de Kharvoss.md]] ; scène jouée J9.
