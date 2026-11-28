@@ -4,11 +4,12 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
-version: 2
+version: 3
 id: BST-AED-037
 date_univers: null
 derniere_validation: null
 sources:
+  - "Validation visuelle explicite du joueur, 28 novembre 2026 ; profil encyclopédique et visibilité inchangés"
   - "Création encyclopédique demandée par le joueur ; géographie Aethranea et règlement universel"
 ---
 
@@ -18,7 +19,7 @@ sources:
 
 ![Anguille lumineuse](../../08%20%E2%80%94%20Illustrations/Cr%C3%A9atures/Animaux/Anguille%20lumineuse.webp)
 
-*Illustration proposée ; non validée comme apparence canonique.*
+*Illustration approuvée par le joueur le 28 novembre 2026 ; description morphologique prioritaire.*
 
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 15 (adultes 8–23). Variation individuelle possible.
@@ -42,5 +43,5 @@ Ressources maximales de base selon règlement ; aucune réserve actuelle, Classe
 
 ## Suivi
 - Rencontres : aucune documentée.
-- Illustration : proposition de référence, générée avec ChatGPT, version 2 ; à valider. La description morphologique reste prioritaire.
+- Illustration : référence graphique approuvée le 28 novembre 2026 ; description morphologique prioritaire.
 - Rang indépendant du joueur ; arbitrage contextuel, sans formule universelle de dégâts. Coûts locaux proposés, non lois universelles.
