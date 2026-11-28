@@ -16,9 +16,8 @@ sources:
 
 ![Aethranea — Carte artistique (variante à vérifier)](../../08%20%E2%80%94%20Illustrations/Cartes/Aethranea%20%E2%80%94%20Carte%20artistique%20(variante%20%C3%A0%20v%C3%A9rifier).png)
 
-Fichier supplémentaire fourni par le joueur sur GitHub. Contenu visuel non contrôlé dans cette session ; ne pas déduire de nouveaux lieux, blasons, frontières, distances ou faits. Variante conservée distinctement, non validée et ne remplaçant pas la carte schématique.
 
-**Statut :** Variante graphique en attente de vérification visuelle et de validation. Aucune modification du canon ni de la chronologie. PNG original, version 1, 3537400 octets.
+**Statut :** Variante graphique. PNG original, version 1, 3537400 octets.
 
 ## Sources
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea]]
