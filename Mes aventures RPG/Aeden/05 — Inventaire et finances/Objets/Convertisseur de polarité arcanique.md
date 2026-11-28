@@ -23,3 +23,8 @@ Prêt reçu10:46 et transporté campement. Aucune nouvelle activation. Restituti
 ## J6
 Dossier KH-S-01 constitué, protégé séparément au camp, transfert pour analyses de base demandé, non réalisé. KH-TR-001 : adaptation polarité avant liaison commune, distinction affinité hypothétique. Aucun nouvel essai.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 6 — Bilan.md]]
+
+## Illustration officielle — version 1
+![Convertisseur de polarité arcanique](../../08%20%E2%80%94%20Illustrations/Objets/Convertisseur%20de%20polarit%C3%A9%20arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les données canoniques textuelles priment. La représentation stylisée ne reproduit pas exactement la forme hexagonale de 32 cm ni les trois anneaux et le cristal opalescent ; ces caractéristiques textuelles restent prioritaires. Aucun changement de propriété, de capacités, de rareté ou d'inventaire.

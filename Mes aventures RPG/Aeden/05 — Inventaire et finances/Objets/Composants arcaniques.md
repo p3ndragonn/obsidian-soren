@@ -20,3 +20,8 @@ Propriétaire : Aedan Blackwell. Quantité initiale : 1 lot. Valeur estimée par
 ## J8 22:26–48
 Lot personnel intégral déplacé de réserve atelier au bracelet, destination KN3, composition et quantités à inventorier. Ni achat, ni consommation, ni apport Arche.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+## Illustration officielle — version 1
+![Composants arcaniques](../../08%20%E2%80%94%20Illustrations/Objets/Composants%20arcaniques%20%E2%80%94%20Illustration%20officielle.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les données canoniques textuelles priment. Planche générique : les pièces et quantités figurées ne définissent pas la composition réelle du lot personnel. Aucun changement de propriété, de capacités, de rareté ou d'inventaire.

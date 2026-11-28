@@ -23,3 +23,8 @@ Prêt reçu10:46 et transporté campement. Noyau S trouvé ; compatibilité non 
 ## J6
 Dossier KH-S-02 constitué, protégé séparément, transfert demandé non réalisé. KH-TR-001 : reconnaissance individuelle, signatures mémorisées, fréquence commune ; procédure enregistrement inconnue. Toujours partiellement endommagé, aucune interconnexion.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 6 — Bilan.md]]
+
+## Illustration officielle — version 1
+![Module de synchronisation arcanique](../../08%20%E2%80%94%20Illustrations/Objets/Module%20de%20synchronisation%20arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les données canoniques textuelles priment. Le visuel circulaire est une interprétation graphique, non un plan technique : les dimensions canoniques de 14 × 8 × 4 cm, les interfaces et l'état partiellement endommagé restent inchangés. Aucun changement de propriété, de capacités, de rareté ou d'inventaire.

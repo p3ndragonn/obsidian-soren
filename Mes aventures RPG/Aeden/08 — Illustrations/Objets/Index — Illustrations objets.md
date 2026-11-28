@@ -70,3 +70,63 @@ Générations originales ChatGPT, 28 novembre 2026, version 1. WebP déplacés s
 
 ### Terminal arcanotech personnel
 ![Terminal arcanotech personnel](Terminal%20arcanotech%20personnel%20%E2%80%94%20Illustration%20officielle.webp)
+
+## Technologie et ressources arcaniques — illustrations archivées
+Générations originales ChatGPT, 28 novembre 2026. WebP d'origine déplacés sans réencodage. Huit nouvelles références et une variante complémentaire du terminal ; la version 1 du terminal demeure la référence principale. Les textes canoniques priment, notamment pour la géométrie des appareils et la composition des lots.
+
+| ID illustration | Fichier | Fiche | Taille (octets) |
+| --- | --- | --- | ---: |
+| IMG-AED-ARC-01 | [Convertisseur de polarité arcanique — Illustration officielle.webp](Convertisseur%20de%20polarit%C3%A9%20arcanique%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Convertisseur de polarité arcanique|Convertisseur de polarité arcanique]] | 270490 |
+| IMG-AED-ARC-02 | [Module de synchronisation arcanique — Illustration officielle.webp](Module%20de%20synchronisation%20arcanique%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Module de synchronisation arcanique|Module de synchronisation arcanique]] | 209100 |
+| IMG-AED-ARC-03 | [Dispositif de mise à la terre arcanique — Illustration officielle.webp](Dispositif%20de%20mise%20%C3%A0%20la%20terre%20arcanique%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Dispositif de mise à la terre arcanique|Dispositif de mise à la terre arcanique]] | 175996 |
+| IMG-AED-ARC-04 | [Trousse d’ingénierie runo-arcanique — Illustration officielle.webp](Trousse%20d%E2%80%99ing%C3%A9nierie%20runo-arcanique%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Trousse d’ingénierie runo-arcanique|Trousse d’ingénierie runo-arcanique]] | 292060 |
+| IMG-AED-ARC-05 | [Terminal arcanotech personnel — Variante 2.webp](Terminal%20arcanotech%20personnel%20%E2%80%94%20Variante%202.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Terminal arcanotech personnel|Terminal arcanotech personnel]] | 191360 |
+| IMG-AED-ARC-06 | [Lampe arcanotech — Illustration officielle.webp](Lampe%20arcanotech%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Lampe arcanotech|Lampe arcanotech]] | 140542 |
+| IMG-AED-ARC-07 | [Cristaux et ressources runiques — Illustration officielle.webp](Cristaux%20et%20ressources%20runiques%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Cristaux et ressources runiques|Cristaux et ressources runiques]] | 218958 |
+| IMG-AED-ARC-08 | [Composants arcaniques — Illustration officielle.webp](Composants%20arcaniques%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Composants arcaniques|Composants arcaniques]] | 200906 |
+| IMG-AED-ARC-09 | [Métaux et supports de gravure — Illustration officielle.webp](M%C3%A9taux%20et%20supports%20de%20gravure%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Métaux et supports de gravure|Métaux et supports de gravure]] | 241250 |
+
+### Convertisseur de polarité arcanique
+![Convertisseur de polarité arcanique](Convertisseur%20de%20polarit%C3%A9%20arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+La représentation stylisée ne reproduit pas exactement la forme hexagonale de 32 cm ni les trois anneaux et le cristal opalescent ; ces caractéristiques textuelles restent prioritaires.
+
+### Module de synchronisation arcanique
+![Module de synchronisation arcanique](Module%20de%20synchronisation%20arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+Le visuel circulaire est une interprétation graphique, non un plan technique : les dimensions canoniques de 14 × 8 × 4 cm, les interfaces et l'état partiellement endommagé restent inchangés.
+
+### Dispositif de mise à la terre arcanique
+![Dispositif de mise à la terre arcanique](Dispositif%20de%20mise%20%C3%A0%20la%20terre%20arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+Les arcs lumineux et la silhouette sont illustratifs ; le kit de 24 × 18 × 12 cm, ses quatre sondes, câbles et cristaux ainsi que ses limites restent définis par le texte.
+
+### Trousse d’ingénierie runo-arcanique
+![Trousse d’ingénierie runo-arcanique](Trousse%20d%E2%80%99ing%C3%A9nierie%20runo-arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+Les accessoires représentés ne constituent pas un inventaire détaillé ; les consommables restent distincts.
+
+### Terminal arcanotech personnel — variante 2
+![Terminal arcanotech personnel](Terminal%20arcanotech%20personnel%20%E2%80%94%20Variante%202.webp)
+
+Variante visuelle complémentaire, sans remplacement de la référence officielle version 1. L'interface illustrée ne confère aucun accès ni cartographie automatique.
+
+### Lampe arcanotech
+![Lampe arcanotech](Lampe%20arcanotech%20%E2%80%94%20Illustration%20officielle.webp)
+
+Le mode d'alimentation et la rareté restent indéterminés.
+
+### Cristaux et ressources runiques
+![Cristaux et ressources runiques](Cristaux%20et%20ressources%20runiques%20%E2%80%94%20Illustration%20officielle.webp)
+
+Planche générique : les formes, types et quantités figurés ne définissent pas la composition réelle du lot personnel.
+
+### Composants arcaniques
+![Composants arcaniques](Composants%20arcaniques%20%E2%80%94%20Illustration%20officielle.webp)
+
+Planche générique : les pièces et quantités figurées ne définissent pas la composition réelle du lot personnel.
+
+### Métaux et supports de gravure
+![Métaux et supports de gravure](M%C3%A9taux%20et%20supports%20de%20gravure%20%E2%80%94%20Illustration%20officielle.webp)
+
+Planche générique : les alliages, supports et quantités figurés ne définissent pas la composition réelle du lot personnel.

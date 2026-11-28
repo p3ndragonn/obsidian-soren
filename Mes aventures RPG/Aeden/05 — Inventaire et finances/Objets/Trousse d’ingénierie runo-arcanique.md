@@ -20,3 +20,8 @@ sources:
 **Propriétés et limites validées :** mallette d’instruments de gravure, test de flux, démontage, calibration et réparation ; outils réels, consommables distincts, pas de création de matière.
 
 **Bonus validés :** aucun permanent. Aucun bonus si objet non porté/non fonctionnel ; épée tenue en main seulement. Aucune transaction jouée.
+
+## Illustration officielle — version 1
+![Trousse d’ingénierie runo-arcanique](../../08%20%E2%80%94%20Illustrations/Objets/Trousse%20d%E2%80%99ing%C3%A9nierie%20runo-arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les données canoniques textuelles priment. Les accessoires représentés ne constituent pas un inventaire détaillé ; les consommables restent distincts. Aucun changement de propriété, de capacités, de rareté ou d'inventaire.

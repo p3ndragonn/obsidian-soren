@@ -25,3 +25,8 @@ sources:
 ![Terminal arcanotech personnel](../../08%20%E2%80%94%20Illustrations/Objets/Terminal%20arcanotech%20personnel%20%E2%80%94%20Illustration%20officielle.webp)
 
 Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les propriétés, dimensions, couleurs établies et limites textuelles priment sur les détails graphiques. Aucun effet ou équipement supplémentaire attribué. Les symboles de l'interface sont illustratifs et ne prouvent ni cartographie automatique ni accès à des données secrètes.
+
+## Illustration complémentaire — variante 2
+![Terminal arcanotech personnel — variante 2](../../08%20%E2%80%94%20Illustrations/Objets/Terminal%20arcanotech%20personnel%20%E2%80%94%20Variante%202.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les données canoniques textuelles priment. Variante visuelle complémentaire, sans remplacement de la référence officielle version 1. L'interface illustrée ne confère aucun accès ni cartographie automatique. Aucun changement de propriété, de capacités, de rareté ou d'inventaire.
