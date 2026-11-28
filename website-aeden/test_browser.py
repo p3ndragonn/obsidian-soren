@@ -14,7 +14,10 @@ try:
         page.goto("http://127.0.0.1:8765/")
         page.get_by_role("heading",name="Aedan Blackwell",exact=True).wait_for()
         page.locator(".systempanel .meterbox").first.wait_for()
-        assert page.locator(".modulecard").count()==6
+        assert page.locator(".modulecard").count()==7
+        assert page.locator("#nav details").count()==0
+        assert "ENCYCLOPÉDIE" not in page.locator("#nav").inner_text()
+        assert page.locator(".latest-banner").count()==1
         for route,heading in [("characters","Personnages et relations"),("inventory","Inventaire et finances"),("arche","Arche Industries"),("beasts","Bestiaire d’Elyndra"),("journal","Journal des aventures"),("world","Atlas d’Elyndra"),("gallery","Galerie des illustrations"),("favorites","Mes favoris")]:
             page.locator(f'#nav a[href="#{route}"]').click()
             page.get_by_role("heading",name=heading,exact=True).first.wait_for()
@@ -26,12 +29,16 @@ try:
         page.locator("article h1").wait_for()
         page.get_by_role("button",name="Ajouter aux favoris",exact=False).click()
         page.locator('#nav a[href="#favorites"]').click()
+        page.get_by_role("heading",name="Mes favoris",exact=True).wait_for()
+        page.locator("#content .tile").first.wait_for()
         assert page.locator("#content .tile").count()>=1
         page.locator("#search").fill("Kharvoss")
         page.get_by_role("heading",name="Recherche",exact=True).wait_for()
+        page.locator("#content .tile").first.wait_for()
         assert page.locator("#content .tile").count()>0
         page.locator("#search").fill("")
         page.locator('#nav a[href="#gallery"]').click()
+        page.get_by_role("heading",name="Galerie des illustrations",exact=True).wait_for()
         page.locator(".gallery button").first.click()
         assert page.locator("#zoom").is_visible()
         page.keyboard.press("Escape")
