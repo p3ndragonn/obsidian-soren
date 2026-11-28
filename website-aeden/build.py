@@ -142,4 +142,18 @@ payload={"docs":list(docs.values()),"gallery":gallery,"status":status,"accounts"
          "portrait":next((i["url"] for i in gallery if "Aedan Blackwell" in i["title"] and "Portrait officiel" in i["title"]),""),
          "home":next((d["id"] for p,d in docs.items() if p.endswith("État de reprise actuel.md")),"")}
 (OUT/"index.json").write_text(json.dumps(payload,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+# Atomic application shell: inline its data, and give changed resources immutable names.
+serialized=json.dumps(payload,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
+version=hashlib.sha256(serialized.encode()).hexdigest()[:12]
+page=(ROOT/"index.html").read_text(encoding="utf-8")
+for name in ("style.css","app.js"):
+    content=(ROOT/name).read_bytes()
+    tag=hashlib.sha256(content).hexdigest()[:12]
+    stem,ext=name.rsplit(".",1)
+    hashed=f"{stem}.{tag}.{ext}"
+    (OUT/hashed).write_bytes(content)
+    page=page.replace(f'"{name}"',f'"{hashed}"')
+page=page.replace("<!-- AEDEN_DATA -->", '<script type="application/json" id="site-data">'+serialized+'</script>')
+page=page.replace("<!-- AEDEN_BUILD -->", '<meta name="aeden-build" content="'+version+'">')
+(OUT/"index.html").write_text(page,encoding="utf-8")
 print(f"Generated {len(docs)} documents, {len(assets)} images.")

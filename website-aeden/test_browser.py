@@ -1,0 +1,54 @@
+"""Exercise the actual generated site in Chromium before deployment."""
+import subprocess, sys, time, re
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parent/"dist"
+server=subprocess.Popen([sys.executable,"-m","http.server","8765","--bind","127.0.0.1","--directory",str(root)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+try:
+    time.sleep(0.7)
+    with sync_playwright() as p:
+        browser=p.chromium.launch()
+        page=browser.new_page(viewport={"width":1440,"height":950})
+        errors=[]
+        page.on("pageerror",lambda e:errors.append(str(e)))
+        page.goto("http://127.0.0.1:8765/")
+        page.get_by_role("heading",name="Aedan Blackwell",exact=True).wait_for()
+        page.locator(".systempanel .meterbox").first.wait_for()
+        assert page.locator(".modulecard").count()==6
+        for route,heading in [("characters","Personnages et relations"),("inventory","Inventaire et finances"),("arche","Arche Industries"),("beasts","Bestiaire d’Elyndra"),("journal","Journal des aventures"),("world","Atlas d’Elyndra"),("gallery","Galerie des illustrations"),("favorites","Mes favoris")]:
+            page.locator(f'#nav a[href="#{route}"]').click()
+            page.get_by_role("heading",name=heading,exact=True).first.wait_for()
+            assert page.locator("#content").inner_text().strip()
+        page.locator('#nav a[href="#characters"]').click()
+        page.locator(".toolbar input").fill("Eryan")
+        page.locator(".grid.cards .tile").first.wait_for()
+        page.locator(".grid.cards .tile").first.click()
+        page.locator("article h1").wait_for()
+        page.get_by_role("button",name="Ajouter aux favoris",exact=False).click()
+        page.locator('#nav a[href="#favorites"]').click()
+        assert page.locator("#content .tile").count()>=1
+        page.locator("#search").fill("Kharvoss")
+        page.get_by_role("heading",name="Recherche",exact=True).wait_for()
+        assert page.locator("#content .tile").count()>0
+        page.locator("#search").fill("")
+        page.locator('#nav a[href="#gallery"]').click()
+        page.locator(".gallery button").first.click()
+        assert page.locator("#zoom").is_visible()
+        page.keyboard.press("Escape")
+        assert not page.locator("#zoom").is_visible()
+        page.locator('#nav a[href="#home"]').click()
+        page.get_by_role("heading",name="Aedan Blackwell",exact=True).wait_for()
+        page.screenshot(path="website-aeden/dashboard-v2.png",full_page=True)
+        mobile=browser.new_page(viewport={"width":390,"height":844},is_mobile=True,has_touch=True)
+        mobile.on("pageerror",lambda e:errors.append(str(e)))
+        mobile.goto("http://127.0.0.1:8765/")
+        mobile.get_by_role("heading",name="Aedan Blackwell",exact=True).wait_for()
+        mobile.locator("#menu").click()
+        mobile.locator('#nav a[href="#inventory"]').click()
+        mobile.get_by_role("heading",name="Inventaire et finances",exact=True).wait_for()
+        assert not errors,errors
+        browser.close()
+    print("Desktop/mobile browser navigation, search, filters, favorites and zoom passed")
+finally:
+    server.terminate()
+    server.wait(timeout=10)

@@ -1,15 +1,7 @@
-# Aeden — Site V1.1
+# Aeden V2.0
 
-Interface RPG en lecture seule. Les fichiers canoniques restent dans `Mes aventures RPG/Aeden`. Les vues Système, personnages, inventaire, Arche Industries, bestiaire et journal sont construites depuis les documents et les JSON de référence. Les profils réservés au Fondateur ne sont pas publiés par le générateur ; le dépôt lui-même reste public. Les images déjà disponibles restent visibles. Les cartes d'inventaire sont un catalogue, pas un relevé quantitatif : consulter le registre actualisé pour les possessions et le port réel.
+Portail RPG illustré, tableau de bord, atlas, fiches, inventaire, Arche, bestiaire, journal, recherche et favoris locaux. Données canoniques non modifiées. Le site est construit depuis le vault. L'index JSON est intégré au document HTML, les ressources JS et CSS sont nommées par empreinte, ce qui évite les incompatibilités de cache. Les erreurs sont visibles au lieu d'une page vide. Les tests Chromium sur ordinateur et mobile bloquent la publication si la navigation échoue.
 
-## Test local
+Les fiches réservées au Fondateur restent hors du site ; le dépôt GitHub est public. Les objets sont un catalogue ; les registres restent la référence pour les quantités. Les favoris sont locaux au navigateur.
 
-```sh
-python -m pip install markdown-it-py==3.0.0
-python website-aeden/build.py
-python website-aeden/test_build.py
-node --check website-aeden/app.js
-python -m http.server 8000 --directory website-aeden/dist
-```
-
-Ouvrir http://localhost:8000. Ne pas éditer dist. GitHub Actions reconstruit, vérifie et publie le site sur main à chaque modification d'Aeden ou du site.
+Pour développer : pip install markdown-it-py==3.0.0 playwright==1.56.0 ; python -m playwright install chromium ; python website-aeden/build.py ; python website-aeden/test_build.py ; python website-aeden/test_browser.py ; python -m http.server 8000 --directory website-aeden/dist.
