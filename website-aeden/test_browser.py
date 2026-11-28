@@ -53,9 +53,15 @@ try:
         page.locator("#zoom").wait_for(state="hidden")
         page.locator('#nav a[href="#inventory"]').click()
         page.get_by_role("heading",name="Inventaire et finances",exact=True).wait_for()
+        page.get_by_role("button",name="⚔  Équipement",exact=False).click()
         assert page.locator(".equipment-slot").count()>=4
+        page.get_by_role("button",name="Bracelet & stocks",exact=False).click()
+        assert page.locator(".storage-card").count()==2
+        page.get_by_role("button",name="Catalogue",exact=False).first.click()
         page.get_by_role("button",name="Consommables",exact=True).click()
         assert page.locator(".kind-item .tile").count()>0
+        page.get_by_role("button",name="Biens d’Arche",exact=False).first.click()
+        assert page.locator(".inventory-row").count()>0
         page.locator('#nav a[href="#beasts"]').click()
         page.get_by_role("heading",name="Bestiaire d’Elyndra",exact=True).wait_for()
         page.get_by_role("button",name="Monstres",exact=True).last.click()

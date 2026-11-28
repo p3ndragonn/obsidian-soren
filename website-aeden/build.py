@@ -195,7 +195,67 @@ for voie in ("classe","profession"):
     if isinstance(v,dict) and isinstance(v.get("niveau"),int) and 1<=v["niveau"]<100:
         n=v["niveau"]
         v["exp_requise"]=100+20*(n-1)+2*(n-1)**2
-payload={"docs":list(docs.values()),"gallery":gallery,"status":status,"accounts":accounts,"transactions":transactions,"enterprise":enterprise,
+# Inventory presentation: preserve historical rows, and extract only explicit latest confirmations.
+inv_prefix="05 — Inventaire et finances/"
+def body_for(name):
+    return bodies.get(inv_prefix+name,"")
+def latest_section(body):
+    headings=list(re.finditer(r"(?m)^##\s+(.+)$",body))
+    if not headings: return "", ""
+    h=headings[-1]
+    content=body[h.end():].strip()
+    content=re.sub(r"\[\[([^\]]+)\]\]",lambda m:m.group(1).split("|")[-1].rsplit("/",1)[-1].removesuffix(".md"),content)
+    return h.group(1), clean(content.replace("**",""))
+def parse_table(body):
+    out=[]
+    for line in body.splitlines():
+        if not line.startswith("|"): continue
+        # Protect pipes in Obsidian aliases.
+        raw=re.sub(r"\[\[([^\]]+)\]\]",lambda m:m.group(0).replace("|","\x1f"),line)
+        cells=[x.strip().replace("\x1f","|") for x in raw.strip().strip("|").split("|")]
+        out.append(cells)
+    return out
+def linked_name(cell):
+    m=re.search(r"\[\[([^\]]+)\]\]",cell)
+    if not m: return cell,None
+    target=m.group(1).split("|",1)
+    return target[-1].rsplit("/",1)[-1].removesuffix(".md"),doc_id(target[0])
+def inv_category(name):
+    t=name.casefold()
+    if re.search(r"potion|ration|premiers soins",t): return "Consommables"
+    if re.search(r"cristaux|métaux|composants",t): return "Ressources"
+    if re.search(r"installations|mobilier|moto",t): return "Biens et installations"
+    if re.search(r"terminal|trousse|gourde|lampe",t): return "Outils"
+    return "Équipement"
+inv_body=body_for("Inventaire actuel.md")
+eq_body=body_for("Équipement porté.md")
+initial=[]
+for row in parse_table(inv_body):
+    if len(row)!=7 or not row[0].startswith("OBJ-"): continue
+    name,id_=linked_name(row[1])
+    initial.append({"id":row[0],"name":name,"doc":id_,"quantity":row[2],"owner":row[3],"location":row[4],"note":"État initial : "+row[5],"category":inv_category(name)})
+equipment=[]
+for row in parse_table(eq_body):
+    if len(row)!=5 or "[[" not in row[1]: continue
+    name,id_=linked_name(row[1])
+    slot=next((label for pattern,label in [("vesperyx","Arme"),("tenue","Torse"),("ceinture","Ceinture"),("brassards","Bras"),("bottes","Pieds"),("bracelet","Poignet")] if pattern in name.casefold()),row[0])
+    equipment.append({"slot":slot,"name":name,"doc":id_,"bonus":row[2],"reference_state":row[3]})
+latest_heading,latest_text=latest_section(inv_body)
+eq_heading,eq_text=latest_section(eq_body)
+confirmed=[]
+match=re.search(r"(\d+)\s*HP\s*/\s*(\d+)\s*MP\s*/\s*(\d+)\s*EP\s*,\s*(\d+)\s*soins\s*,\s*(\d+)\s*rations\s+inchang",latest_text,re.I)
+if match:
+    for objid,qty in zip(["OBJ-AED-010","OBJ-AED-011","OBJ-AED-012","OBJ-AED-013","OBJ-AED-014"],match.groups()):
+        item=next((x for x in initial if x["id"]==objid),None)
+        if item: confirmed.append({**item,"quantity":qty,"location":None,"note":"Confirmé par le dernier bilan : "+latest_heading})
+logistics=read_data(inv_prefix+"Données/etat-logistique-kharvoss.json")
+snapkeys=sorted((k for k in logistics if re.fullmatch(r"etat_j\d+",k)),key=lambda k:int(k[6:]))
+snapshot=logistics.get(snapkeys[-1],{}) if snapkeys else {}
+bracelet=body_for("Objets/Bracelet dimensionnel.md")
+cap=re.search(r"Capacité\s+(\d+(?:[,.]\d+)?)\s*m³",bracelet,re.I)
+inventory={"register":doc_id(inv_prefix+"Inventaire actuel.md"),"equipment_doc":doc_id(inv_prefix+"Équipement porté.md"),"heritage_doc":doc_id(inv_prefix+"Possessions/Patrimoine personnel d’Aedan.md"),"recovery_doc":doc_id(inv_prefix+"Registre des récupérations de Kharvoss.md"),"bracelet_doc":doc_id(inv_prefix+"Objets/Bracelet dimensionnel.md"),"bracelet_capacity":float(cap.group(1).replace(",",".")) if cap else None,"initial":initial,"equipment":equipment,"latest_heading":latest_heading,"latest_text":latest_text,"equipment_latest":eq_text,"confirmed_consumables":confirmed,"logistics":{"snapshot":snapshot,"module":logistics.get("module",{}),"previous":logistics.get("etat_j7",{})}}
+
+payload={"inventory":inventory,"docs":list(docs.values()),"gallery":gallery,"status":status,"accounts":accounts,"transactions":transactions,"enterprise":enterprise,
          "portrait":next((i["url"] for i in gallery if "Aedan Blackwell" in i["title"] and "Portrait officiel" in i["title"]),""),
          "home":next((d["id"] for p,d in docs.items() if p.endswith("État de reprise actuel.md")),"")}
 (OUT/"index.json").write_text(json.dumps(payload,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
