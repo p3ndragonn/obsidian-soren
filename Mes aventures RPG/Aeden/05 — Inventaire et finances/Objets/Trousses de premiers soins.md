@@ -15,3 +15,8 @@ sources:
 # Trousses de premiers soins
 
 Propriétaire : Aedan Blackwell. Quantité initiale : 2. Valeur estimée par unité/lot : 200 P ; total initial 400 P. Emplacement : Bracelet. Soins matériels, pas de restauration automatique. Rareté individuelle non définie. Aucun usage ni achat joué.
+
+## Illustration officielle — version 1
+![Trousse de premiers soins](../../08%20%E2%80%94%20Illustrations/Objets/Trousse%20de%20premiers%20soins%20%E2%80%94%20Illustration%20officielle.png)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les données canoniques textuelles priment. Le contenu illustré est indicatif ; soins matériels uniquement, aucune restauration automatique ni inventaire détaillé déduit du visuel. Aucune modification des quantités, valeurs, propriétés ou transactions.

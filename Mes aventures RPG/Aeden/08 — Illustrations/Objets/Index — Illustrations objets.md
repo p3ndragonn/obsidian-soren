@@ -130,3 +130,39 @@ Planche générique : les pièces et quantités figurées ne définissent pas la
 ![Métaux et supports de gravure](M%C3%A9taux%20et%20supports%20de%20gravure%20%E2%80%94%20Illustration%20officielle.webp)
 
 Planche générique : les alliages, supports et quantités figurés ne définissent pas la composition réelle du lot personnel.
+
+## Consommables et soins — références officielles archivées
+Générations originales ChatGPT, 28 novembre 2026, version 1. PNG d'origine déplacés sans réencodage ; noms corrigés en UTF-8. Les descriptions textuelles priment, notamment pour les effets, les quantités et la composition des lots.
+
+| ID illustration | Fichier | Fiche | Taille (octets) |
+| --- | --- | --- | ---: |
+| IMG-AED-CONS-01 | [Potion de mana — Illustration officielle.png](Potion%20de%20mana%20%E2%80%94%20Illustration%20officielle.png) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Potions de mana|Potions de mana]] | 1862342 |
+| IMG-AED-CONS-02 | [Potion de vitalité — Illustration officielle.png](Potion%20de%20vitalit%C3%A9%20%E2%80%94%20Illustration%20officielle.png) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Potions de vitalité|Potions de vitalité]] | 1861222 |
+| IMG-AED-CONS-03 | [Potion d’endurance — Illustration officielle.png](Potion%20d%E2%80%99endurance%20%E2%80%94%20Illustration%20officielle.png) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Potions d’endurance|Potions d’endurance]] | 1906857 |
+| IMG-AED-CONS-04 | [Trousse de premiers soins — Illustration officielle.png](Trousse%20de%20premiers%20soins%20%E2%80%94%20Illustration%20officielle.png) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Trousses de premiers soins|Trousses de premiers soins]] | 2282122 |
+| IMG-AED-CONS-05 | [Rations alimentaires — Illustration officielle.png](Rations%20alimentaires%20%E2%80%94%20Illustration%20officielle.png) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Rations alimentaires|Rations alimentaires]] | 2343305 |
+
+### Potion de mana
+![Potion de mana](Potion%20de%20mana%20%E2%80%94%20Illustration%20officielle.png)
+
+La couleur bleue est une référence visuelle ; l'effet exact en MP et la rareté restent à définir.
+
+### Potion de vitalité
+![Potion de vitalité](Potion%20de%20vitalit%C3%A9%20%E2%80%94%20Illustration%20officielle.png)
+
+La couleur rouge est une référence visuelle ; l'effet exact en HP et la rareté restent à définir.
+
+### Potion d’endurance
+![Potion d’endurance](Potion%20d%E2%80%99endurance%20%E2%80%94%20Illustration%20officielle.png)
+
+La couleur dorée est une référence visuelle ; l'effet exact en EP et la rareté restent à définir.
+
+### Trousse de premiers soins
+![Trousse de premiers soins](Trousse%20de%20premiers%20soins%20%E2%80%94%20Illustration%20officielle.png)
+
+Le contenu illustré est indicatif ; soins matériels uniquement, aucune restauration automatique ni inventaire détaillé déduit du visuel.
+
+### Rations alimentaires
+![Rations alimentaires](Rations%20alimentaires%20%E2%80%94%20Illustration%20officielle.png)
+
+Assortiment illustratif ; aucune composition, quantité, propriété magique ou durée de conservation supplémentaire n'est attribuée.

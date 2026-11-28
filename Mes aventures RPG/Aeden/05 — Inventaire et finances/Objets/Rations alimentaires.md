@@ -15,3 +15,8 @@ sources:
 # Rations alimentaires
 
 Propriétaire : Aedan Blackwell. Quantité initiale : 4. Valeur estimée par unité/lot : 25 P ; total initial 100 P. Emplacement : Bracelet. Rations. Rareté individuelle non définie. Aucun usage ni achat joué.
+
+## Illustration officielle — version 1
+![Rations alimentaires](../../08%20%E2%80%94%20Illustrations/Objets/Rations%20alimentaires%20%E2%80%94%20Illustration%20officielle.png)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les données canoniques textuelles priment. Assortiment illustratif ; aucune composition, quantité, propriété magique ou durée de conservation supplémentaire n'est attribuée. Aucune modification des quantités, valeurs, propriétés ou transactions.

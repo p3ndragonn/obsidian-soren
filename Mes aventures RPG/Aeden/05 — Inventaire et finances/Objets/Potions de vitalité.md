@@ -15,3 +15,8 @@ sources:
 # Potions de vitalité
 
 Propriétaire : Aedan Blackwell. Quantité initiale : 6. Valeur estimée par unité/lot : 300 P ; total initial 1800 P. Emplacement : Bracelet. Consommable HP ; effet exact à définir avant usage. Rareté individuelle non définie. Aucun usage ni achat joué.
+
+## Illustration officielle — version 1
+![Potion de vitalité](../../08%20%E2%80%94%20Illustrations/Objets/Potion%20de%20vitalit%C3%A9%20%E2%80%94%20Illustration%20officielle.png)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les données canoniques textuelles priment. La couleur rouge est une référence visuelle ; l'effet exact en HP et la rareté restent à définir. Aucune modification des quantités, valeurs, propriétés ou transactions.
