@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
-version: 4
+version: 5
 id: MONDE-CITE-024
 date_univers: null
-derniere_validation: "2026-11-24"
+derniere_validation: "2026-11-28"
 sources:
   - "Illustrations générées dans la conversation et intégration explicitement demandée par le joueur — 24 novembre 2026 ; WebP pleine résolution, référence visuelle sans modification des faits textuels"
   - "Validation explicite du joueur — peuples et cités, 24 novembre 2026"
@@ -40,3 +40,6 @@ sources:
 ![Les Portes d’Orion — Plan urbain](../../08%20%E2%80%94%20Illustrations/Cartes/Les%20Portes%20d%E2%80%99Orion%20%E2%80%94%20Plan%20urbain.png)
 
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain|Fiche cartographique et sources]]. Les éléments géographiques non établis restent indicatifs.
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.

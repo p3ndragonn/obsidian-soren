@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
-version: 4
+version: 5
 id: MONDE-ROY-003
 date_univers: null
-derniere_validation: "2026-11-24"
+derniere_validation: "2026-11-28"
 sources:
   - "Validation explicite du joueur — création des fondations, 24 novembre 2026"
 ---
@@ -71,3 +71,6 @@ Domaine d'Astrée : couronne ; Plateaux de Nova, Vallée des Rivières et Platea
 ![Valthéria — Carte du royaume](../../08%20%E2%80%94%20Illustrations/Cartes/Valth%C3%A9ria%20%E2%80%94%20Carte%20du%20royaume.png)
 
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Valthéria — Carte du royaume|Fiche cartographique et sources]]. Les éléments géographiques non établis restent indicatifs.
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.

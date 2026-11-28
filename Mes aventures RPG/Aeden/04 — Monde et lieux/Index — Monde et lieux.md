@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: index
 visibilite: joueur
-version: 7
+version: 8
 id: null
 date_univers: null
-derniere_validation: "2026-11-24"
+derniere_validation: "2026-11-28"
 sources: []
 ---
 
@@ -127,7 +127,10 @@ Retour : [[Mes aventures RPG/Aeden/00 — Accueil et reprise/Tableau de bord —
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte continentale]] — carte documentaire, détails non établis indicatifs.
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Valthéria — Carte du royaume]] — carte documentaire, détails non établis indicatifs.
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain]] — carte documentaire, détails non établis indicatifs.
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante à vérifier)]] — variante à vérifier, non validée.
+- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante approuvée)]] — variante graphique approuvée.
 
 ## KN3 — Laboratoire de Kharvoss
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss]] — galerie documentaire, illustrations provisoires, plan existant préservé.
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.

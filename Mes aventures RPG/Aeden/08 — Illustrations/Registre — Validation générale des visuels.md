@@ -3,7 +3,7 @@ type: index_illustrations
 campagne: Aeden
 statut_documentaire: valide
 visibilite: fondateur
-version: 1
+version: 2
 derniere_validation: "2026-11-28"
 ---
 
@@ -25,7 +25,7 @@ Périmètre : 131 fichiers existants au moment de la décision. Les fichiers fut
 
 | Fichier | Empreinte Git | Statut |
 | --- | --- | --- |
-| [Cartes/Aethranea — Carte artistique (variante à vérifier).png](Cartes/Aethranea%20%E2%80%94%20Carte%20artistique%20(variante%20%C3%A0%20v%C3%A9rifier).png) | `1887d505f4c40906cb547a18bc39fe7a0e239885` | Approuvé |
+| [Cartes/Aethranea — Carte artistique (variante approuvée).png](Cartes/Aethranea%20%E2%80%94%20Carte%20artistique%20(variante%20approuv%C3%A9e).png) | `1887d505f4c40906cb547a18bc39fe7a0e239885` | Approuvé |
 | [Cartes/Aethranea — Carte continentale.png](Cartes/Aethranea%20%E2%80%94%20Carte%20continentale.png) | `264593d249e38d6c4c355f2160430e63fa60cda5` | Approuvé |
 | [Cartes/Les Portes d’Orion — Plan urbain.png](Cartes/Les%20Portes%20d%E2%80%99Orion%20%E2%80%94%20Plan%20urbain.png) | `77e0493d4924804c5bd82c0c9a9c066afda0e1d8` | Approuvé |
 | [Cartes/Valthéria — Carte du royaume.png](Cartes/Valth%C3%A9ria%20%E2%80%94%20Carte%20du%20royaume.png) | `38ebb2211c7a173f086465ba1525ed4d5f006f1e` | Approuvé |

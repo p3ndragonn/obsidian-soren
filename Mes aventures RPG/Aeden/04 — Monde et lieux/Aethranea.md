@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
-version: 5
+version: 6
 id: MONDE-CONT-001
 date_univers: null
-derniere_validation: "2026-11-24"
+derniere_validation: "2026-11-28"
 sources:
   - "Validation explicite du joueur — création des fondations, 24 novembre 2026"
 ---
@@ -53,4 +53,7 @@ Trois royaumes, voies de développement médiévale magique, magitech et hybride
 
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte continentale|Fiche cartographique et sources]]. Les éléments géographiques non établis restent indicatifs.
 
-Variante supplémentaire archivée séparément : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante à vérifier)|carte artistique à vérifier]]. Elle ne remplace pas la carte schématique.
+Variante supplémentaire archivée séparément : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante approuvée)|carte artistique approuvée]]. Elle ne remplace pas la carte schématique.
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.

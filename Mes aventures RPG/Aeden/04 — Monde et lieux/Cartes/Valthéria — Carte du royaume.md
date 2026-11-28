@@ -2,12 +2,12 @@
 type: carte
 campagne: Aeden
 branche_narrative: null
-statut_documentaire: proposition
+statut_documentaire: valide
 visibilite: joueur
-version: 1
+version: 2
 id: MONDE-CARTE-003
 date_univers: "1842 TC"
-derniere_validation: null
+derniere_validation: "2026-11-28"
 sources:
   - "Documents géographiques du dossier 04 ; archivage demandé par le joueur, 28 novembre 2026"
 ---
@@ -24,3 +24,6 @@ Zoom cohérent du sud continental : huit provinces et leurs chefs-lieux, Astrév
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria]]
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Carte schématique des 24 cités]]
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Réseaux de transport]]
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.

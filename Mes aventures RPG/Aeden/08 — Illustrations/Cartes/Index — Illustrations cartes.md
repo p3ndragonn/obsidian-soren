@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: index
 visibilite: joueur
-version: 1
+version: 2
 id: null
 date_univers: null
-derniere_validation: null
+derniere_validation: "2026-11-28"
 sources: []
 ---
 
@@ -22,10 +22,10 @@ Conserver ici les fichiers d'images associés, les réutiliser lorsque leur iden
 
 | ID illustration | Fichier | Fiche cartographique | Statut | Origine |
 | --- | --- | --- | --- | --- |
-| IMG-AED-CARTE-01 | [Aethranea — Carte continentale.png](Aethranea%20%E2%80%94%20Carte%20continentale.png) | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte continentale]] | Schéma documentaire, détails proposés | Atlas créé dans la conversation, 28 novembre 2026 |
-| IMG-AED-CARTE-02 | [Valthéria — Carte du royaume.png](Valth%C3%A9ria%20%E2%80%94%20Carte%20du%20royaume.png) | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Valthéria — Carte du royaume]] | Schéma documentaire, détails proposés | Atlas créé dans la conversation, 28 novembre 2026 |
-| IMG-AED-CARTE-03 | [Les Portes d’Orion — Plan urbain.png](Les%20Portes%20d%E2%80%99Orion%20%E2%80%94%20Plan%20urbain.png) | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain]] | Schéma documentaire, détails proposés | Atlas créé dans la conversation, 28 novembre 2026 |
-| IMG-AED-CARTE-04 | [Aethranea — Carte artistique (variante à vérifier).png](Aethranea%20%E2%80%94%20Carte%20artistique%20(variante%20%C3%A0%20v%C3%A9rifier).png) | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante à vérifier)]] | Variante à vérifier | Fichier fourni par le joueur, 28 novembre 2026 |
+| IMG-AED-CARTE-01 | [Aethranea — Carte continentale.png](Aethranea%20%E2%80%94%20Carte%20continentale.png) | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte continentale]] | Schéma approuvé, détails géographiques indicatifs | Atlas créé dans la conversation, 28 novembre 2026 |
+| IMG-AED-CARTE-02 | [Valthéria — Carte du royaume.png](Valth%C3%A9ria%20%E2%80%94%20Carte%20du%20royaume.png) | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Valthéria — Carte du royaume]] | Schéma approuvé, détails géographiques indicatifs | Atlas créé dans la conversation, 28 novembre 2026 |
+| IMG-AED-CARTE-03 | [Les Portes d’Orion — Plan urbain.png](Les%20Portes%20d%E2%80%99Orion%20%E2%80%94%20Plan%20urbain.png) | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain]] | Schéma approuvé, détails géographiques indicatifs | Atlas créé dans la conversation, 28 novembre 2026 |
+| IMG-AED-CARTE-04 | [Aethranea — Carte artistique (variante approuvée).png](Aethranea%20%E2%80%94%20Carte%20artistique%20(variante%20approuv%C3%A9e).png) | [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante approuvée)]] | Variante approuvée | Fichier fourni par le joueur, 28 novembre 2026 |
 
 ### Aethranea — Carte continentale
 ![Aethranea — Carte continentale](Aethranea%20%E2%80%94%20Carte%20continentale.png)
@@ -42,7 +42,10 @@ Zoom cohérent du sud continental : huit provinces et leurs chefs-lieux, Astrév
 
 Cité fortifiée hybride de 780 000 habitants, chef-lieu de la Marche d’Orion. Quartiers et établissements connus, encart Kharvoss (11,8 km NNE, entrée à 1 460 m). Position précise des bâtiments, limites de quartiers et rues proposées, non validées. Les lieux privés ne sont pas une carte publique en jeu. PNG original, 333746 octets.
 
-### Aethranea — Carte artistique (variante à vérifier)
-![Aethranea — Carte artistique (variante à vérifier)](Aethranea%20%E2%80%94%20Carte%20artistique%20(variante%20%C3%A0%20v%C3%A9rifier).png)
+### Aethranea — Carte artistique (variante approuvée)
+![Aethranea — Carte artistique (variante approuvée)](Aethranea%20%E2%80%94%20Carte%20artistique%20(variante%20approuv%C3%A9e).png)
 
-Fichier supplémentaire fourni par le joueur sur GitHub. Contenu visuel non contrôlé dans cette session ; ne pas déduire de nouveaux lieux, blasons, frontières, distances ou faits. Variante conservée distinctement, non validée et ne remplaçant pas la carte schématique. PNG original, 3537400 octets.
+Fichier supplémentaire fourni par le joueur sur GitHub. Contenu visuel non contrôlé dans cette session ; ne pas déduire de nouveaux lieux, blasons, frontières, distances ou faits. Variante conservée distinctement et approuvée et ne remplaçant pas la carte schématique. PNG original, 3537400 octets.
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.
