@@ -1,4 +1,4 @@
-# Aeden V2.6
+# Aeden V3.0
 
 Portail RPG illustré, tableau de bord, atlas, fiches, inventaire, Arche, bestiaire, journal, recherche et favoris locaux. Données canoniques non modifiées. Le site est construit depuis le vault. L'index JSON est intégré au document HTML, les ressources JS et CSS sont nommées par empreinte, ce qui évite les incompatibilités de cache. Les erreurs sont visibles au lieu d'une page vide. Les tests Chromium sur ordinateur et mobile bloquent la publication si la navigation échoue.
 
@@ -17,3 +17,5 @@ V2.4 : inventaire à onglets ; équipement de référence et état porté distin
 V2.5 : terminal d’inventaire à sélection unique, catégories et recherche, fiche intégrale et illustration ; thème bleu nuit et or commun avec le bestiaire. Les données initiales restent explicitement historiques.
 
 V2.6 : moteur de fiches commun à toutes les pages et panneaux. Les nœuds HTML d'origine sont conservés dans l'ordre, les extraits graphiques sont séparés et datés, les illustrations ne sont plus supprimées dans les fiches intégrées. Le mode Fondateur affiche le texte intégral des profils d'espèces de son périmètre déjà public ; aucune autre section réservée n'est ajoutée. Le test Chromium audite toutes les fiches publiées pour vérifier l'identité du texte et la conservation des liens, images, tableaux et titres.
+
+V3.0 : affichage essentiel par défaut, fiche intégrale dépliable et audit de conservation. Atlas interactif utilisant la table canonique 360 × 420 des 24 cités, filtres par royaume et capitales, sélection, zoom/déplacement et cartes originales indépendantes. Pas de géoréférencement supposé. Inspirations : World Anvil (cartes et articles), Guild Wars 2 (points d'intérêt), The Witcher 3 (codex modulaire).

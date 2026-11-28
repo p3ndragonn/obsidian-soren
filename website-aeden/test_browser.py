@@ -32,6 +32,7 @@ try:
         page.get_by_role("button",name="Tous",exact=True).click()
         page.get_by_role("searchbox",name="Rechercher un personnage").fill("Eryan")
         page.locator(".codex-entry").filter(has_text="Eryan Valeris").click()
+        page.locator(".codex-article .record-full-toggle").click()
         page.locator(".codex-detail .codex-article h1").wait_for()
         assert "Eryan Valeris" in page.locator(".codex-detail .codex-article h1").inner_text()
         assert page.locator(".codex-article .record-section").count()>=5
@@ -60,6 +61,7 @@ try:
         page.get_by_role("button",name="Équipement",exact=True).click()
         page.get_by_role("searchbox",name="Rechercher un objet").fill("Vesperyx")
         page.locator(".inventory-terminal .codex-entry").filter(has_text="Vesperyx").click()
+        page.locator(".inventory-terminal-article .record-full-toggle").click()
         page.locator(".inventory-terminal-article h1").wait_for()
         assert page.locator(".inventory-terminal-article .record-bonus").count()==1
         assert page.locator(".inventory-terminal-article .record-source img").count()>=1
@@ -82,16 +84,31 @@ try:
         page.get_by_role("searchbox",name="Rechercher une espèce").fill("Loup des brumes")
         page.locator(".terminal-shell .codex-entry").filter(has_text="Loup des brumes").click()
         assert page.locator(".terminal-stats .stat").count()>=6
+        page.locator(".founder-full-record .record-full-toggle").click()
         page.locator(".founder-full-record .record-source h1").wait_for()
         page.locator('#nav a[href="#arche"]').click()
         page.get_by_role("heading",name="Arche Industries",exact=True).wait_for()
         page.get_by_role("button",name="Contrat de création",exact=True).click()
+        page.locator(".official-record .record-full-toggle").first.click()
         page.locator(".official-record .enterprise-article h1").first.wait_for()
         assert page.locator(".ownership-bar").count()==1
         page.get_by_role("button",name="Finances",exact=True).click()
         assert page.locator(".transaction-list").count()==1
         page.get_by_role("button",name="Divisions",exact=True).click()
         assert page.locator(".division-card").count()>=5
+        page.locator('#nav a[href="#world"]').click()
+        page.get_by_role("heading",name="Atlas d’Elyndra",exact=True).wait_for()
+        assert page.locator(".atlas-marker").count()==24
+        page.locator('.atlas-marker[aria-label="Novaréa"]').click()
+        page.locator(".atlas-detail").get_by_role("heading",name="Novaréa",exact=True).wait_for()
+        page.get_by_role("button",name="Zoomer",exact=True).click()
+        assert page.locator(".atlas-zoom-label").inner_text()=="125 %"
+        page.locator(".atlas-sidebar").get_by_role("button",name="Valthéria",exact=True).click()
+        assert page.locator(".atlas-marker").count()==8
+        page.get_by_role("checkbox",name="Capitales uniquement").check()
+        assert page.locator(".atlas-marker").count()==1
+        page.locator(".atlas-modes").get_by_role("button",name="Artistique",exact=True).click()
+        page.locator(".atlas-map-image").wait_for()
         page.locator('#nav a[href="#home"]').click()
         page.get_by_role("heading",name="Aedan Blackwell",exact=True).wait_for()
         # Audit every published article using the same renderer as all site modules.
@@ -114,7 +131,8 @@ try:
                         const content=target.querySelector('.record-source');
                         if(!content||content.textContent!==text)throw Error('source text changed');
                         for(const [k,n] of counts)if(content.querySelectorAll(k).length!==n)throw Error(k+' count changed');
-                        if(!target.querySelector('.record-meta'))throw Error('missing record presentation');
+                        if(!target.querySelector('.record-meta')||!target.querySelector('.record-essential'))throw Error('missing record presentation');
+                        if(target.querySelector('.record-full').open)throw Error('full text expanded by default');
                     }catch(e){failures.push({id:d.id,title:d.title||d.name,error:String(e)});}
                 }));
             }

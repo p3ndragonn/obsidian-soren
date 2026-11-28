@@ -266,7 +266,19 @@ bracelet=body_for("Objets/Bracelet dimensionnel.md")
 cap=re.search(r"Capacité\s+(\d+(?:[,.]\d+)?)\s*m³",bracelet,re.I)
 inventory={"register":doc_id(inv_prefix+"Inventaire actuel.md"),"equipment_doc":doc_id(inv_prefix+"Équipement porté.md"),"heritage_doc":doc_id(inv_prefix+"Possessions/Patrimoine personnel d’Aedan.md"),"recovery_doc":doc_id(inv_prefix+"Registre des récupérations de Kharvoss.md"),"bracelet_doc":doc_id(inv_prefix+"Objets/Bracelet dimensionnel.md"),"bracelet_capacity":float(cap.group(1).replace(",",".")) if cap else None,"initial":initial,"equipment":equipment,"latest_heading":latest_heading,"latest_text":latest_text,"equipment_latest":eq_text,"confirmed_consumables":confirmed,"logistics":{"snapshot":snapshot,"module":logistics.get("module",{}),"previous":logistics.get("etat_j7",{})}}
 
-payload={"inventory":inventory,"docs":list(docs.values()),"gallery":gallery,"status":status,"accounts":accounts,"transactions":transactions,"enterprise":enterprise,
+# Atlas coordinates use the explicitly validated 360 x 420 schematic frame.
+atlas_path="04 — Monde et lieux/Cartes/Carte schématique des 24 cités.md"
+atlas_points=[]
+for row in parse_table(bodies.get(atlas_path,"")):
+    if len(row)!=5 or not row[3].isdigit() or not row[4].isdigit(): continue
+    name, id_=linked_name(row[1])
+    if not id_: continue
+    x,y=int(row[3]),int(row[4])
+    if not (0<=x<=360 and 0<=y<=420): continue
+    atlas_points.append({"name":name,"kingdom":row[0],"location":row[2],"x":x,"y":y,"doc":id_,"capital":name in ("Auréval","Néopolis","Astréval")})
+atlas={"points":atlas_points,"width":360,"height":420,"source":doc_id(atlas_path)}
+
+payload={"atlas":atlas,"inventory":inventory,"docs":list(docs.values()),"gallery":gallery,"status":status,"accounts":accounts,"transactions":transactions,"enterprise":enterprise,
          "portrait":next((i["url"] for i in gallery if "Aedan Blackwell" in i["title"] and "Portrait officiel" in i["title"]),""),
          "home":next((d["id"] for p,d in docs.items() if p.endswith("État de reprise actuel.md")),"")}
 (OUT/"index.json").write_text(json.dumps(payload,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
