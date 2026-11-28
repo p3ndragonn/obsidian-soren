@@ -20,3 +20,8 @@ sources:
 **Propriétés et limites validées :** veste ajustée, pantalon souple renforcé, textile noir et nuances bordeaux, maille fine ; runes défensives répartissant les impacts et limitant déchirures, ventilation et ouverture pour queue ; pas d'armure absolue ni protection thermique totale.
 
 **Bonus validés :** VIT +18, END +12, AGI +10 portée. Aucun bonus si objet non porté/non fonctionnel ; épée tenue en main seulement. Aucune transaction jouée.
+
+## Illustration officielle — version 1
+![Tenue légère runo-arcanique](../../08%20%E2%80%94%20Illustrations/Objets/Tenue%20l%C3%A9g%C3%A8re%20runo-arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les propriétés, dimensions, couleurs établies et limites textuelles priment sur les détails graphiques. Aucun effet ou équipement supplémentaire attribué. Les bottes, brassards et ceinture visibles sont des équipements distincts ; les nuances bordeaux et l'ouverture pour la queue restent canoniques.

@@ -22,3 +22,8 @@ sources:
 **Bonus validés :** aucun. Aucun bonus si objet non porté/non fonctionnel ; épée tenue en main seulement. Aucune transaction jouée.
 
 Capacité 20 m³ ; contenu et suivi dans [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Inventaire actuel|Inventaire actuel]].
+
+## Illustration officielle — version 1
+![Bracelet dimensionnel](../../08%20%E2%80%94%20Illustrations/Objets/Bracelet%20dimensionnel%20%E2%80%94%20Illustration%20officielle.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les propriétés, dimensions, couleurs établies et limites textuelles priment sur les détails graphiques. Aucun effet ou équipement supplémentaire attribué.

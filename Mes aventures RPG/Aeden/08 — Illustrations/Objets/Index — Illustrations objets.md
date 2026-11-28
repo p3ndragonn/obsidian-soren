@@ -48,3 +48,25 @@ Fiche : [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Résidenc
 
 ### Intérieur
 ![Résidence Nomade — Intérieur](R%C3%A9sidence%20Nomade%20-%20Int%C3%A9rieur.webp)
+
+## Équipement personnel d'Aedan — références officielles archivées
+Générations originales ChatGPT, 28 novembre 2026, version 1. WebP déplacés sans réencodage ; les descriptions textuelles restent prioritaires.
+
+| ID illustration | Fichier | Fiche | Taille (octets) |
+| --- | --- | --- | ---: |
+| IMG-AED-EQUIP-01 | [Vesperyx — Illustration officielle.webp](Vesperyx%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Épée runo-arcanique|Vesperyx]] | 135000 |
+| IMG-AED-EQUIP-02 | [Tenue légère runo-arcanique — Illustration officielle.webp](Tenue%20l%C3%A9g%C3%A8re%20runo-arcanique%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Tenue légère runo-arcanique|Tenue légère runo-arcanique]] | 169498 |
+| IMG-AED-EQUIP-03 | [Bracelet dimensionnel — Illustration officielle.webp](Bracelet%20dimensionnel%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Bracelet dimensionnel|Bracelet dimensionnel]] | 177034 |
+| IMG-AED-EQUIP-04 | [Terminal arcanotech personnel — Illustration officielle.webp](Terminal%20arcanotech%20personnel%20%E2%80%94%20Illustration%20officielle.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Terminal arcanotech personnel|Terminal arcanotech personnel]] | 200928 |
+
+### Vesperyx
+![Vesperyx](Vesperyx%20%E2%80%94%20Illustration%20officielle.webp)
+
+### Tenue légère runo-arcanique
+![Tenue légère runo-arcanique](Tenue%20l%C3%A9g%C3%A8re%20runo-arcanique%20%E2%80%94%20Illustration%20officielle.webp)
+
+### Bracelet dimensionnel
+![Bracelet dimensionnel](Bracelet%20dimensionnel%20%E2%80%94%20Illustration%20officielle.webp)
+
+### Terminal arcanotech personnel
+![Terminal arcanotech personnel](Terminal%20arcanotech%20personnel%20%E2%80%94%20Illustration%20officielle.webp)

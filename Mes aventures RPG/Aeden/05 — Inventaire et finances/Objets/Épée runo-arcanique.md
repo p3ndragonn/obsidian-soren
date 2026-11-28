@@ -22,3 +22,8 @@ sources:
 **Propriétés et limites validées :** lame noire 105 cm au total, garde arcanotech et cristal remplaçable ; inscriptions de conduction du mana, renforcement structurel ; ne produit pas de sort gratuit ; Imprégnation de lame reste payante.
 
 **Bonus validés :** FOR +16, AGI +8, SAG +12 uniquement tenue en main. Aucun bonus si objet non porté/non fonctionnel ; épée tenue en main seulement. Aucune transaction jouée.
+
+## Illustration officielle — version 1
+![Vesperyx](../../08%20%E2%80%94%20Illustrations/Objets/Vesperyx%20%E2%80%94%20Illustration%20officielle.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les propriétés, dimensions, couleurs établies et limites textuelles priment sur les détails graphiques. Aucun effet ou équipement supplémentaire attribué.

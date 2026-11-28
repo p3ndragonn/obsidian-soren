@@ -20,3 +20,8 @@ sources:
 **Propriétés et limites validées :** tablette renforcée à cristal rechargeable ; documents locaux, plans, relevés, calculs, connexion aux réseaux accessibles ; ni carte ni accès automatique aux secrets du SYSTÈME.
 
 **Bonus validés :** aucun. Aucun bonus si objet non porté/non fonctionnel ; épée tenue en main seulement. Aucune transaction jouée.
+
+## Illustration officielle — version 1
+![Terminal arcanotech personnel](../../08%20%E2%80%94%20Illustrations/Objets/Terminal%20arcanotech%20personnel%20%E2%80%94%20Illustration%20officielle.webp)
+
+Génération originale ChatGPT du 28 novembre 2026, archivée à la demande du joueur. Référence visuelle ; les propriétés, dimensions, couleurs établies et limites textuelles priment sur les détails graphiques. Aucun effet ou équipement supplémentaire attribué. Les symboles de l'interface sont illustratifs et ne prouvent ni cartographie automatique ni accès à des données secrètes.
