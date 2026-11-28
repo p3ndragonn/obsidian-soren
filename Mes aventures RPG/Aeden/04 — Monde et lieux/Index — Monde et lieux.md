@@ -128,3 +128,6 @@ Retour : [[Mes aventures RPG/Aeden/00 — Accueil et reprise/Tableau de bord —
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Valthéria — Carte du royaume]] — carte documentaire, détails non établis indicatifs.
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain]] — carte documentaire, détails non établis indicatifs.
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Aethranea — Carte artistique (variante à vérifier)]] — variante à vérifier, non validée.
+
+## KN3 — Laboratoire de Kharvoss
+- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss]] — galerie documentaire, illustrations provisoires, plan existant préservé.

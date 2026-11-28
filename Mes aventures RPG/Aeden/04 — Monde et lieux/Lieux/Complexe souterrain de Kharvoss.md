@@ -72,3 +72,8 @@ Propriété Aedan maintenue, société Arche bénéficie usage gratuit, finance 
 ## Fin J8
 Nom officiel interne laboratoire du N3 : KN3. Pas d'ouverture nouvelle. Dorgan et3 techniciens confirmés23 09h, mission spectres19h–24 07h. Visite familiale semaine prochaine date à fixer, exclue du délai partenariat Alyssa. Invitation Mira conditionnelle après analyses ; aucun transfert/activation. Arvand devis en attente.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+## KN3 — Galerie des salles
+[[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss|Galerie des 14 salles, planche et vue isométrique]], archivage du 28 novembre 2026. Les illustrations sont des références artistiques provisoires, pas des plans techniques. Les descriptions canoniques et le plan fonctionnel priment. KN3-01 et KN3-04 sont des images individuelles (1672 × 941 px selon la notice) ; les douze autres sont des recadrages de la planche, de résolution inférieure. Les machines, lumières, objets et détails dessinés ne prouvent aucune activation, découverte ou acquisition. Les salles KN3-10 et KN3-11 n’ont pas été visitées ; les six cellules KN3-12 restent scellées.
+
+![KN3 - Vue d’ensemble isométrique](../../08%20%E2%80%94%20Illustrations/Lieux/KN3/KN3%20-%20Vue%20d%E2%80%99ensemble%20isom%C3%A9trique.webp)
