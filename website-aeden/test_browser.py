@@ -53,15 +53,20 @@ try:
         page.locator("#zoom").wait_for(state="hidden")
         page.locator('#nav a[href="#inventory"]').click()
         page.get_by_role("heading",name="Inventaire et finances",exact=True).wait_for()
-        page.locator(".inventory-tabs").get_by_role("button",name=re.compile("Équipement$")).click()
-        assert page.locator(".equipment-slot").count()>=4
-        page.locator(".inventory-tabs").get_by_role("button",name=re.compile("Bracelet & stocks$")).click()
-        assert page.locator(".storage-card").count()==2
-        page.locator(".inventory-tabs").get_by_role("button",name=re.compile("Catalogue$")).click()
+        page.locator(".inventory-terminal .codex-entry").first.wait_for()
+        page.get_by_role("button",name="Équipement",exact=True).click()
+        page.get_by_role("searchbox",name="Rechercher un objet").fill("Vesperyx")
+        page.locator(".inventory-terminal .codex-entry").filter(has_text="Vesperyx").click()
+        page.locator(".inventory-terminal-article h1").wait_for()
+        page.get_by_role("searchbox",name="Rechercher un objet").fill("")
+        page.get_by_role("button",name="Stockage",exact=True).click()
+        page.locator(".inventory-terminal .codex-entry").filter(has_text="Bracelet dimensionnel").click()
+        assert page.locator(".inventory-terminal .meter.unknown").count()==1
         page.get_by_role("button",name="Consommables",exact=True).click()
-        assert page.locator(".kind-item .tile").count()>0
-        page.locator(".inventory-tabs").get_by_role("button",name=re.compile("Biens d’Arche$")).click()
-        assert page.locator(".inventory-row").count()>0
+        assert page.locator(".inventory-terminal .codex-entry").count()>0
+        page.get_by_role("button",name="Biens d’Arche",exact=True).click()
+        page.locator(".inventory-terminal .codex-entry").filter(has_text="Résidence Nomade").click()
+        assert "Arche Industries" in page.locator(".inventory-terminal .terminal-info").inner_text()
         page.locator('#nav a[href="#beasts"]').click()
         page.get_by_role("heading",name="Bestiaire d’Elyndra",exact=True).wait_for()
         page.get_by_role("button",name="Monstres",exact=True).last.click()
