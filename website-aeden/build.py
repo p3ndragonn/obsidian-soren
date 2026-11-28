@@ -51,6 +51,11 @@ for f in sorted(VAULT.rglob("*")):
                      "path":key,"section":section,"group":"/".join(p.parts[1:-1])}
         bodies[key] = body
         docs[key]["type"] = (re.search(r"(?mi)^type:\s*(\S+)",front) or ["",""])[1]
+        for field,outkey in (("date_univers","date_univers"),("statut_documentaire","doc_status"),("version","doc_version"),("id","canonical_id")):
+            val=re.search(r"(?mi)^"+field+r":\s*([^\n]+)",front)
+            if val:
+                value=val.group(1).strip().strip('"').strip("'")
+                if value and value.lower()!="null": docs[key][outkey]=value
 allpaths = list(docs)+list(assets)
 def resolve(raw, current):
     raw=unquote(raw.strip().strip("<>")).replace("\\","/")
@@ -187,7 +192,13 @@ for f in sorted((VAULT/"09 — Bestiaire").rglob("*.md")):
     rankval=rankmatch.group(1).upper() if rankmatch else None
     im=next((url(v) for k,v in assets.items() if "/Créatures/" in k and "/Variantes approuvées/" not in k and Path(k).stem==f.stem),None)
     note=re.search(r"(?m)^>\s*(.+)$",body)
-    species.append({"key":"species-"+ident(p),"name":name,"category":"Animal" if typ.group(1)=="animal" else "Monstre","rank":rankval,"image":im,"visibility":visibility,"fields":fields,"stats":stats,"note":plain_text(note.group(1)) if note else None,"source":"https://github.com/p3ndragonn/obsidian-soren/blob/main/"+url(PREFIX+p)})
+    article_id="species-"+ident(p)
+    # Same already-exposed species scope; no additional reserved document classes.
+    if visibility.casefold() not in ("fondateur","joueur",""): continue
+    full=md.render(prepare(body,p))
+    (OUT/"articles"/(article_id+".html")).write_text(full,encoding="utf-8")
+    document_status=re.search(r"(?mi)^statut_documentaire:\s*([^\n]+)",front)
+    species.append({"article_id":article_id,"doc_status":document_status.group(1).strip() if document_status else None,"key":"species-"+ident(p),"name":name,"category":"Animal" if typ.group(1)=="animal" else "Monstre","rank":rankval,"image":im,"visibility":visibility,"fields":fields,"stats":stats,"note":plain_text(note.group(1)) if note else None,"source":"https://github.com/p3ndragonn/obsidian-soren/blob/main/"+url(PREFIX+p)})
 (OUT/"founder-bestiary.json").write_text(json.dumps(species,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 # Progression rule explicitly documented in Classe et Profession.md; do not estimate missing XP.
 for voie in ("classe","profession"):
@@ -261,7 +272,7 @@ payload={"inventory":inventory,"docs":list(docs.values()),"gallery":gallery,"sta
 (OUT/"index.json").write_text(json.dumps(payload,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 # Atomic application shell: inline its data, and give changed resources immutable names.
 serialized=json.dumps(payload,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
-version=hashlib.sha256(serialized.encode()).hexdigest()[:12]
+version=hashlib.sha256(serialized.encode()+(OUT/"founder-bestiary.json").read_bytes()+b"".join(hashlib.sha256(p.read_bytes()).digest() for p in sorted((OUT/"articles").glob("*.html")))).hexdigest()[:12]
 page=(ROOT/"index.html").read_text(encoding="utf-8")
 for name in ("style.css","app.js"):
     content=(ROOT/name).read_bytes()

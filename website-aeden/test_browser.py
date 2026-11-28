@@ -34,6 +34,9 @@ try:
         page.locator(".codex-entry").filter(has_text="Eryan Valeris").click()
         page.locator(".codex-detail .codex-article h1").wait_for()
         assert "Eryan Valeris" in page.locator(".codex-detail .codex-article h1").inner_text()
+        assert page.locator(".codex-article .record-section").count()>=5
+        assert page.locator(".codex-article .record-table-visual").count()>=1
+        page.locator(".codex-article .record-jump").first.click()
         page.get_by_role("button",name="Ajouter aux favoris",exact=False).click()
         page.locator('#nav a[href="#favorites"]').click()
         page.get_by_role("heading",name="Mes favoris",exact=True).wait_for()
@@ -58,6 +61,8 @@ try:
         page.get_by_role("searchbox",name="Rechercher un objet").fill("Vesperyx")
         page.locator(".inventory-terminal .codex-entry").filter(has_text="Vesperyx").click()
         page.locator(".inventory-terminal-article h1").wait_for()
+        assert page.locator(".inventory-terminal-article .record-bonus").count()==1
+        assert page.locator(".inventory-terminal-article .record-source img").count()>=1
         page.get_by_role("searchbox",name="Rechercher un objet").fill("")
         page.get_by_role("button",name="Stockage",exact=True).click()
         page.locator(".inventory-terminal .codex-entry").filter(has_text="Bracelet dimensionnel").click()
@@ -77,6 +82,7 @@ try:
         page.get_by_role("searchbox",name="Rechercher une espèce").fill("Loup des brumes")
         page.locator(".terminal-shell .codex-entry").filter(has_text="Loup des brumes").click()
         assert page.locator(".terminal-stats .stat").count()>=6
+        page.locator(".founder-full-record .record-source h1").wait_for()
         page.locator('#nav a[href="#arche"]').click()
         page.get_by_role("heading",name="Arche Industries",exact=True).wait_for()
         page.get_by_role("button",name="Contrat de création",exact=True).click()
@@ -88,6 +94,35 @@ try:
         assert page.locator(".division-card").count()>=5
         page.locator('#nav a[href="#home"]').click()
         page.get_by_role("heading",name="Aedan Blackwell",exact=True).wait_for()
+        # Audit every published article using the same renderer as all site modules.
+        audit=page.evaluate("""async () => {
+            const x=JSON.parse(document.querySelector('#site-data').textContent);
+            const founder=await fetch('founder-bestiary.json').then(r=>r.json());
+            const docs=[...x.docs,...founder.filter(d=>d.article_id).map(d=>({...d,id:d.article_id,type:d.category==='Animal'?'animal':'monstre'}))];
+            const failures=[];
+            for(let start=0;start<docs.length;start+=12){
+                await Promise.all(docs.slice(start,start+12).map(async d=>{
+                    try{
+                        const r=await fetch('articles/'+d.id+'.html');
+                        if(!r.ok)throw Error('HTTP '+r.status);
+                        const raw=await r.text(), t=document.createElement('template');
+                        t.innerHTML=raw;
+                        const target=document.createElement('article');
+                        const text=t.content.textContent;
+                        const counts=['img','a','table','h1','h2','h3','li','blockquote'].map(k=>[k,t.content.querySelectorAll(k).length]);
+                        decorateRecord(target,raw,d);
+                        const content=target.querySelector('.record-source');
+                        if(!content||content.textContent!==text)throw Error('source text changed');
+                        for(const [k,n] of counts)if(content.querySelectorAll(k).length!==n)throw Error(k+' count changed');
+                        if(!target.querySelector('.record-meta'))throw Error('missing record presentation');
+                    }catch(e){failures.push({id:d.id,title:d.title||d.name,error:String(e)});}
+                }));
+            }
+            return {count:docs.length,failures};
+        }""")
+        assert audit["count"]>0
+        assert not audit["failures"],audit["failures"]
+        print("Full dossier audit:",audit["count"],"articles preserved")
         page.screenshot(path="website-aeden/dashboard-v2.png",full_page=True)
         mobile=browser.new_page(viewport={"width":390,"height":844},is_mobile=True,has_touch=True)
         mobile.on("pageerror",lambda e:errors.append(str(e)))
