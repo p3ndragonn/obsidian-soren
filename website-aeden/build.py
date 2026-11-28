@@ -1,5 +1,5 @@
 """Generate the Aeden site from the canonical Obsidian vault."""
-import html, json, re, shutil, hashlib, posixpath
+import html, json, re, shutil, hashlib, posixpath, unicodedata
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 from markdown_it import MarkdownIt
@@ -26,7 +26,8 @@ assert VAULT.is_dir(), "Aeden vault missing"
 if OUT.exists(): shutil.rmtree(OUT)
 OUT.mkdir()
 (OUT/"articles").mkdir()
-shutil.copyfile(ROOT/"index.html", OUT/"index.html")
+for name in ("index.html", "style.css", "app.js"):
+    shutil.copyfile(ROOT/name, OUT/name)
 (OUT/".nojekyll").touch()
 docs, assets, bodies = {}, {}, {}
 for f in sorted(VAULT.rglob("*")):
@@ -45,10 +46,11 @@ for f in sorted(VAULT.rglob("*")):
         visibility = re.search(r"(?mi)^visibilite:\s*(.*?)\s*$",front)
         if visibility and re.search(r"fondateur|secret|priv[eé]|mj|r[eé]serv", visibility.group(1), re.I): continue
         title = re.search(r"(?m)^#\s+(.+)$",body)
-        section = p.parts[0] if len(p.parts)>1 else "Accueil"
+        section = p.parts[0] if len(p.parts)>1 else "00 — Accueil et reprise"
         docs[key] = {"id":ident(key),"title":title.group(1).strip() if title else f.stem,
                      "path":key,"section":section,"group":"/".join(p.parts[1:-1])}
         bodies[key] = body
+        docs[key]["type"] = (re.search(r"(?mi)^type:\s*(\S+)",front) or ["",""])[1]
 allpaths = list(docs)+list(assets)
 def resolve(raw, current):
     raw=unquote(raw.strip().strip("<>")).replace("\\","/")
@@ -89,13 +91,54 @@ for p,d in docs.items():
     body=re.sub(r"(?m)^>\s*\[![^\]]+\]\s*","> ",body)
     rendered=md.render(body)
     (OUT/"articles"/(d["id"]+".html")).write_text(rendered,encoding="utf-8")
-    d["search"]=clean(re.sub(r"<[^>]+>"," ",rendered))
-    d["excerpt"]=d["search"][:200]
+    d["search"]=html.unescape(clean(re.sub(r"<[^>]+>"," ",rendered)))
+    d["excerpt"]=d["search"][:180]
+    plain = bodies[p].replace("**","").replace("__","")
+    rank = re.search(r"(?i)\brang personnel(?: indicatif)?\s*:?\s*(SSS|SS|S|A|B|C|D|E|F)\b",plain)
+    rarity = re.search(r"(?i)\brareté\s*:\s*(SSS|SS|S|A|B|C|D|E|F)\b",plain)
+    d["rank"] = rank.group(1).upper() if rank else None
+    d["rarity"] = rarity.group(1).upper() if rarity else None
+    identity = re.search(r"(?ims)^##\s+(?:\d+\s*[—–-]\s*)?Identité générale\s*\n(.*?)(?=^##\s|\Z)",plain)
+    if identity:
+        d["summary"] = clean(re.sub(r"\[\[([^\]]+)\]\]",lambda m:m.group(1).split("|")[-1],identity.group(1)))[:220]
+    else: d["summary"] = d["excerpt"]
+    # Prefer explicit images from the document; only use the official matching portrait as fallback.
+    refs = re.findall(r'<img[^>]+src="([^"]+)"',rendered)
+    d["image"] = next((html.unescape(x) for x in refs if x.startswith("assets/")),None)
+    if not d["image"]:
+        stem=Path(p).stem
+        exact=next((v for k,v in assets.items() if Path(k).stem==stem or Path(k).stem==stem+" — Portrait officiel" or Path(k).stem==stem+" — Illustration officielle"),None)
+        if exact: d["image"]=url(exact)
+    d["day"] = int(re.match(r"Jour (\d+)",Path(p).stem).group(1)) if re.match(r"Jour (\d+)",Path(p).stem) else None
 statusfile=VAULT/"01 — Personnage principal"/"Données"/"statut.json"
 status=json.loads(statusfile.read_text(encoding="utf-8")) if statusfile.exists() else {}
 status={k:status.get(k) for k in ("rang_personnel","classe","profession","permanentes","ressources","etat_date")}
 gallery=[{"title":Path(k).stem,"path":k,"url":url(v)} for k,v in assets.items()]
-payload={"docs":list(docs.values()),"gallery":gallery,"status":status,
+def read_data(path):
+    p=VAULT/path
+    return json.loads(p.read_text(encoding="utf-8-sig")) if p.is_file() else {}
+def doc_id(raw):
+    p=resolve(raw,"README.md")
+    return docs[p]["id"] if p in docs else None
+def asset_url(raw):
+    p=resolve(raw,"README.md")
+    return url(assets[p]) if p in assets else None
+finance=read_data("05 — Inventaire et finances/Données/finances.json")
+accounts=[{k:a.get(k) for k in ("id","titulaire","nature","devise","solde_actuel","date_univers")} for a in finance.get("comptes",[])]
+transactions=[{k:t.get(k) for k in ("id","heure","montant","libelle","date_univers","compte_id","statut","ordre")} for t in finance.get("transactions",[]) if t.get("branche")=="principale" and t.get("statut")=="effectue"]
+company=read_data("06 — Quêtes et projets/Entreprise/Arche Industries/Données/entreprise.json")
+enterprise={k:company.get(k) for k in ("nom","statut","forme","president","capital_P","tresorerie_P","dette_P","chiffre_affaires_P","associes_confirmes","salaries_confirmes","participation_fondateur_pct")}
+enterprise["logo"]=asset_url(company.get("logo_original") or company.get("logo") or "")
+enterprise["links"]={k:doc_id(v) for k,v in company.get("liens",{}).items() if doc_id(v)}
+enterprise["divisions"]=[{"nom":d.get("nom"),"activite":d.get("activite"),"budget":d.get("budget_affecte_P"),"personnel":d.get("personnel_affecte"),"logo":asset_url(d.get("logo") or ""),"doc":doc_id(d.get("fiche") or "")} for d in company.get("divisions",[])]
+enterprise["partenariats"]=[{k:p.get(k) for k in ("partenaire","statut","duree_j","expertises_dues","expertises_realisees")} for p in company.get("partenariats",[])]
+# Progression rule explicitly documented in Classe et Profession.md; do not estimate missing XP.
+for voie in ("classe","profession"):
+    v=status.get(voie)
+    if isinstance(v,dict) and isinstance(v.get("niveau"),int) and 1<=v["niveau"]<100:
+        n=v["niveau"]
+        v["exp_requise"]=100+20*(n-1)+2*(n-1)**2
+payload={"docs":list(docs.values()),"gallery":gallery,"status":status,"accounts":accounts,"transactions":transactions,"enterprise":enterprise,
          "portrait":next((i["url"] for i in gallery if "Aedan Blackwell" in i["title"] and "Portrait officiel" in i["title"]),""),
          "home":next((d["id"] for p,d in docs.items() if p.endswith("État de reprise actuel.md")),"")}
 (OUT/"index.json").write_text(json.dumps(payload,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
