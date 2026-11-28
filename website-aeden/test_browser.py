@@ -27,13 +27,13 @@ try:
             assert page.locator("#content").inner_text().strip()
         page.locator('#nav a[href="#characters"]').click()
         page.get_by_role("heading",name="Personnages et relations",exact=True).wait_for()
-        page.get_by_role("button",name="Famille Blackwell",exact=True).click()
-        assert page.locator(".grid.cards .tile").count()>=1
+        page.get_by_role("button",name="Famille",exact=True).click()
+        assert page.locator(".codex-entry").count()>=1
         page.get_by_role("button",name="Tous",exact=True).click()
-        page.get_by_role("searchbox",name="Filtrer par nom").fill("Eryan")
-        page.locator(".grid.cards .tile").first.wait_for()
-        page.locator(".grid.cards .tile").filter(has=page.get_by_role("heading",name="Eryan Valeris",exact=True)).click()
-        page.locator("article h1").wait_for()
+        page.get_by_role("searchbox",name="Rechercher un personnage").fill("Eryan")
+        page.locator(".codex-entry").filter(has_text="Eryan Valeris").click()
+        page.locator(".codex-detail .codex-article h1").wait_for()
+        assert "Eryan Valeris" in page.locator(".codex-detail .codex-article h1").inner_text()
         page.get_by_role("button",name="Ajouter aux favoris",exact=False).click()
         page.locator('#nav a[href="#favorites"]').click()
         page.get_by_role("heading",name="Mes favoris",exact=True).wait_for()
@@ -59,8 +59,22 @@ try:
         page.locator('#nav a[href="#beasts"]').click()
         page.get_by_role("heading",name="Bestiaire d’Elyndra",exact=True).wait_for()
         page.get_by_role("button",name="Monstres",exact=True).last.click()
-        assert page.locator(".creature-card").count()>0
-        assert "Monstre" in page.locator(".creature-card").first.inner_text()
+        page.locator(".terminal-shell .codex-entry").first.wait_for()
+        assert "Monstre" in page.locator(".terminal-shell .codex-entry").first.inner_text()
+        page.get_by_role("button",name="Référentiel Fondateur · spoilers").click()
+        page.locator(".terminal-shell .codex-entry").first.wait_for()
+        page.get_by_role("searchbox",name="Rechercher une espèce").fill("Loup des brumes")
+        page.locator(".terminal-shell .codex-entry").filter(has_text="Loup des brumes").click()
+        assert page.locator(".terminal-stats .stat").count()>=6
+        page.locator('#nav a[href="#arche"]').click()
+        page.get_by_role("heading",name="Arche Industries",exact=True).wait_for()
+        page.get_by_role("button",name="Contrat de création",exact=True).click()
+        page.locator(".official-record .enterprise-article h1").first.wait_for()
+        assert page.locator(".ownership-bar").count()==1
+        page.get_by_role("button",name="Finances",exact=True).click()
+        assert page.locator(".transaction-list").count()==1
+        page.get_by_role("button",name="Divisions",exact=True).click()
+        assert page.locator(".division-card").count()>=5
         page.locator('#nav a[href="#home"]').click()
         page.get_by_role("heading",name="Aedan Blackwell",exact=True).wait_for()
         page.screenshot(path="website-aeden/dashboard-v2.png",full_page=True)

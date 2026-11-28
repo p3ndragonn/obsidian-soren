@@ -150,11 +150,45 @@ finance=read_data("05 — Inventaire et finances/Données/finances.json")
 accounts=[{k:a.get(k) for k in ("id","titulaire","nature","devise","solde_actuel","date_univers")} for a in finance.get("comptes",[])]
 transactions=[{k:t.get(k) for k in ("id","heure","montant","libelle","date_univers","compte_id","statut","ordre")} for t in finance.get("transactions",[]) if t.get("branche")=="principale" and t.get("statut")=="effectue"]
 company=read_data("06 — Quêtes et projets/Entreprise/Arche Industries/Données/entreprise.json")
-enterprise={k:company.get(k) for k in ("nom","statut","forme","president","capital_P","tresorerie_P","dette_P","chiffre_affaires_P","associes_confirmes","salaries_confirmes","participation_fondateur_pct")}
+enterprise={k:company.get(k) for k in ("id","nom","statut","forme","president","date_creation","heure_immatriculation","capital_P","capital_libere_P","tresorerie_P","dette_P","chiffre_affaires_P","associes_confirmes","salaries_confirmes","participation_fondateur_pct","actions","compte_id","domicile","siege_futur","proprietaire_kharvoss","loyer_P","banque","activites","installations","actifs_achetes")}
 enterprise["logo"]=asset_url(company.get("logo_original") or company.get("logo") or "")
 enterprise["links"]={k:doc_id(v) for k,v in company.get("liens",{}).items() if doc_id(v)}
 enterprise["divisions"]=[{"nom":d.get("nom"),"activite":d.get("activite"),"budget":d.get("budget_affecte_P"),"personnel":d.get("personnel_affecte"),"logo":asset_url(d.get("logo") or ""),"doc":doc_id(d.get("fiche") or "")} for d in company.get("divisions",[])]
-enterprise["partenariats"]=[{k:p.get(k) for k in ("partenaire","statut","duree_j","expertises_dues","expertises_realisees")} for p in company.get("partenariats",[])]
+enterprise["partenariats"]=[{k:p.get(k) for k in ("partenaire","statut","duree_j","expertises_dues","expertises_realisees","remuneration_P")} for p in company.get("partenariats",[])]
+# Separate author-reference dataset: only species profiles, never other reserved sections.
+# The source repository is public; this mode is explicitly marked as containing spoilers.
+species=[]
+for f in sorted((VAULT/"09 — Bestiaire").rglob("*.md")):
+    front,body=split_front(f.read_text(encoding="utf-8-sig"))
+    typ=re.search(r"(?mi)^type:\s*(animal|monstre)\s*$",front)
+    if not typ: continue
+    p=f.relative_to(VAULT).as_posix()
+    vis=re.search(r"(?mi)^visibilite:\s*(.*?)\s*$",front)
+    visibility=vis.group(1).strip() if vis else ""
+    title=re.search(r"(?m)^#\s+(.+)$",body)
+    name=title.group(1).strip() if title else f.stem
+    def plain_text(s):
+        s=re.sub(r"\[\[([^\]]+)\]\]",lambda m:m.group(1).split("|")[-1].rsplit("/",1)[-1].removesuffix(".md"),s)
+        return clean(s.replace("**","").replace("__",""))
+    fields={}
+    for line in body.splitlines():
+        for label,value in re.findall(r"\*\*([^*\n]+?)\s*:\*\*\s*(.*?)(?=;\s*\*\*|$)",line):
+            fields[clean(label)]=plain_text(value).rstrip("; ")
+    stats={}
+    rows=[x for x in body.splitlines() if x.strip().startswith("|")]
+    for i,line in enumerate(rows[:-2]):
+        headers=[x.strip() for x in line.strip().strip("|").split("|")]
+        if headers[:6]==["FOR","VIT","END","AGI","SAG","PER"]:
+            vals=[x.strip() for x in rows[i+2].strip().strip("|").split("|")]
+            if len(vals)==len(headers):
+                stats=dict(zip(headers,[int(x) if x.isdigit() else x for x in vals]))
+            break
+    rankmatch=re.search(r"(?i)\brang(?: personnel)?(?: indicatif)?\s*:?\s*(SSS|SS|S|A|B|C|D|E|F)\b",plain_text(body))
+    rankval=rankmatch.group(1).upper() if rankmatch else None
+    im=next((url(v) for k,v in assets.items() if "/Créatures/" in k and "/Variantes approuvées/" not in k and Path(k).stem==f.stem),None)
+    note=re.search(r"(?m)^>\s*(.+)$",body)
+    species.append({"key":"species-"+ident(p),"name":name,"category":"Animal" if typ.group(1)=="animal" else "Monstre","rank":rankval,"image":im,"visibility":visibility,"fields":fields,"stats":stats,"note":plain_text(note.group(1)) if note else None,"source":"https://github.com/p3ndragonn/obsidian-soren/blob/main/"+url(PREFIX+p)})
+(OUT/"founder-bestiary.json").write_text(json.dumps(species,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 # Progression rule explicitly documented in Classe et Profession.md; do not estimate missing XP.
 for voie in ("classe","profession"):
     v=status.get(voie)

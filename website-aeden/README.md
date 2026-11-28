@@ -1,4 +1,4 @@
-# Aeden V2.2
+# Aeden V2.3
 
 Portail RPG illustré, tableau de bord, atlas, fiches, inventaire, Arche, bestiaire, journal, recherche et favoris locaux. Données canoniques non modifiées. Le site est construit depuis le vault. L'index JSON est intégré au document HTML, les ressources JS et CSS sont nommées par empreinte, ce qui évite les incompatibilités de cache. Les erreurs sont visibles au lieu d'une page vide. Les tests Chromium sur ordinateur et mobile bloquent la publication si la navigation échoue.
 
@@ -9,3 +9,5 @@ Pour développer : pip install markdown-it-py==3.0.0 playwright==1.56.0 ; python
 Navigation V2.1 : menu SYSTÈME unique, tuiles illustrées sur l'accueil, accès aux rubriques documentaires dans les modules concernés et par la recherche. Le test des favoris attend désormais la fin de la navigation asynchrone.
 
 V2.2 : jauge EP non mesurée, cartes condensées, filtres visibles, emplacements d’équipement de référence, codex visuel et chronologie. Les portraits manquants utilisent des monogrammes, sans générer de nouveaux visuels. Les rangs du bestiaire réservés ne sont pas publiés.
+
+V2.3 : codex à sélection unique, dossier juridique et financier Arche, terminal du bestiaire. Le référentiel séparé du Fondateur contient uniquement les profils d’espèces du bestiaire déjà présents dans le dépôt public ; il est signalé comme contenant des spoilers, sans authentification. Les autres dossiers réservés restent exclus. Les documents canoniques ne sont pas modifiés.
