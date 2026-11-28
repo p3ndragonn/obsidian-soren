@@ -18,13 +18,20 @@ try:
         assert page.locator("#nav details").count()==0
         assert "ENCYCLOPÉDIE" not in page.locator("#nav").inner_text()
         assert page.locator(".latest-banner").count()==1
+        assert page.locator(".systempanel .meter.EP").count()==1
+        assert page.locator(".meter.EP.unknown").count()==1
         for route,heading in [("characters","Personnages et relations"),("inventory","Inventaire et finances"),("arche","Arche Industries"),("beasts","Bestiaire d’Elyndra"),("journal","Journal des aventures"),("world","Atlas d’Elyndra"),("gallery","Galerie des illustrations"),("favorites","Mes favoris")]:
             page.locator(f'#nav a[href="#{route}"]').click()
             page.get_by_role("heading",name=heading,exact=True).first.wait_for()
             assert page.locator("#content").inner_text().strip()
         page.locator('#nav a[href="#characters"]').click()
-        page.locator(".toolbar input").fill("Eryan")
+        page.get_by_role("heading",name="Personnages et relations",exact=True).wait_for()
+        page.get_by_role("button",name="Famille Blackwell",exact=True).click()
+        assert page.locator(".grid.cards .tile").count()>=1
+        page.get_by_role("button",name="Tous",exact=True).click()
+        page.get_by_role("searchbox",name="Filtrer par nom").fill("Eryan")
         page.locator(".grid.cards .tile").first.wait_for()
+        assert "Eryan" in page.locator(".grid.cards .tile").first.inner_text()
         page.locator(".grid.cards .tile").first.click()
         page.locator("article h1").wait_for()
         page.get_by_role("button",name="Ajouter aux favoris",exact=False).click()
@@ -40,9 +47,20 @@ try:
         page.locator('#nav a[href="#gallery"]').click()
         page.get_by_role("heading",name="Galerie des illustrations",exact=True).wait_for()
         page.locator(".gallery button").first.click()
+        page.locator("#zoom").wait_for(state="visible")
         assert page.locator("#zoom").is_visible()
         page.keyboard.press("Escape")
-        assert not page.locator("#zoom").is_visible()
+        page.locator("#zoom").wait_for(state="hidden")
+        page.locator('#nav a[href="#inventory"]').click()
+        page.get_by_role("heading",name="Inventaire et finances",exact=True).wait_for()
+        assert page.locator(".equipment-slot").count()>=4
+        page.get_by_role("button",name="Consommables",exact=True).click()
+        assert page.locator(".kind-item .tile").count()>0
+        page.locator('#nav a[href="#beasts"]').click()
+        page.get_by_role("heading",name="Bestiaire d’Elyndra",exact=True).wait_for()
+        page.get_by_role("button",name="Monstres",exact=True).click()
+        assert page.locator(".creature-card").count()>0
+        assert "Monstre" in page.locator(".creature-card").first.inner_text()
         page.locator('#nav a[href="#home"]').click()
         page.get_by_role("heading",name="Aedan Blackwell",exact=True).wait_for()
         page.screenshot(path="website-aeden/dashboard-v2.png",full_page=True)

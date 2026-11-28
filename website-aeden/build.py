@@ -109,6 +109,29 @@ for p,d in docs.items():
         stem=Path(p).stem
         exact=next((v for k,v in assets.items() if Path(k).stem==stem or Path(k).stem==stem+" — Portrait officiel" or Path(k).stem==stem+" — Illustration officielle"),None)
         if exact: d["image"]=url(exact)
+    # UI metadata uses explicit document labels; never infer unknown ranks or portraits.
+    d["name"] = Path(p).stem if d["type"] in ("personnage","familier") or d["group"] in ("Personnages","Familiers") else d["title"]
+    if d["group"] == "Familiers" and d["name"] == "ORION": d["name"]="ORION"
+    d["race"] = None
+    d["role"] = None
+    d["family"] = d["group"]=="Personnages" and d["name"] in ("Victor Blackwell","Elena Blackwell","Alyssa Blackwell")
+    d["card_summary"] = None
+    if d["group"] in ("Personnages","Familiers"):
+        source=identity.group(1) if identity else plain
+        race=re.search(r"(?im)\bRace(?: et sous-race)?\s*:\s*([^;\n.]+)",source)
+        role=re.search(r"(?im)\b(?:Titre social|Fonction|Rôle)\s*:\s*([^;\n.]+)",source)
+        if race: d["race"]=clean(race.group(1))[:70]
+        if role: d["role"]=clean(role.group(1))[:90]
+        if not d["rank"]:
+            rr=re.search(r"(?i)\brang\s*:?\s*(SSS|SS|S|A|B|C|D|E|F)\b",plain)
+            if rr and d["group"]=="Personnages": d["rank"]=rr.group(1).upper()
+        if d["group"]=="Familiers": d["card_summary"]="Compagnon — consulter la fiche pour les détails."
+        elif not (d["race"] or d["role"]):
+            lines=[clean(x.strip("- ")) for x in source.splitlines() if x.strip() and not x.startswith("#") and not x.startswith(">") and not x.startswith("!")]
+            d["card_summary"]=next((x[:105] for x in lines if not x.startswith(("Nom :", "Portrait","|"))),None)
+    elif d["group"] in ("Objets","Artefacts","Possessions"):
+        prop=re.search(r"(?im)^(?:Propriétés et limites validées|Propriétés|Description|Effets)\s*:\s*([^\n]+)",plain)
+        if prop: d["card_summary"]=clean(prop.group(1))[:140]
     d["day"] = int(re.match(r"Jour (\d+)",Path(p).stem).group(1)) if re.match(r"Jour (\d+)",Path(p).stem) else None
 statusfile=VAULT/"01 — Personnage principal"/"Données"/"statut.json"
 status=json.loads(statusfile.read_text(encoding="utf-8")) if statusfile.exists() else {}
