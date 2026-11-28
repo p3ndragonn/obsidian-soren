@@ -1,5 +1,5 @@
 """Exercise the actual generated site in Chromium before deployment."""
-import subprocess, sys, time, re
+import subprocess, sys, time, re, json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parent/"dist"
@@ -19,7 +19,8 @@ try:
         assert "ENCYCLOPÉDIE" not in page.locator("#nav").inner_text()
         assert page.locator(".latest-banner").count()==1
         assert page.locator(".systempanel .meter.EP").count()==1
-        assert page.locator(".meter.EP.unknown").count()==1
+        ep=json.loads((root/"index.json").read_text(encoding="utf-8"))["status"]["ressources"]["EP"]
+        assert page.locator(".meter.EP.unknown").count()==int(ep["actuelle"] is None)
         for route,heading in [("characters","Personnages et relations"),("inventory","Inventaire et finances"),("arche","Arche Industries"),("beasts","Bestiaire d’Elyndra"),("journal","Journal des aventures"),("world","Atlas d’Elyndra"),("gallery","Galerie des illustrations"),("favorites","Mes favoris")]:
             page.locator(f'#nav a[href="#{route}"]').click()
             page.get_by_role("heading",name=heading,exact=True).first.wait_for()
@@ -31,8 +32,7 @@ try:
         page.get_by_role("button",name="Tous",exact=True).click()
         page.get_by_role("searchbox",name="Filtrer par nom").fill("Eryan")
         page.locator(".grid.cards .tile").first.wait_for()
-        assert "Eryan" in page.locator(".grid.cards .tile").first.inner_text()
-        page.locator(".grid.cards .tile").first.click()
+        page.locator(".grid.cards .tile").filter(has=page.get_by_role("heading",name="Eryan Valeris",exact=True)).click()
         page.locator("article h1").wait_for()
         page.get_by_role("button",name="Ajouter aux favoris",exact=False).click()
         page.locator('#nav a[href="#favorites"]').click()
@@ -58,7 +58,7 @@ try:
         assert page.locator(".kind-item .tile").count()>0
         page.locator('#nav a[href="#beasts"]').click()
         page.get_by_role("heading",name="Bestiaire d’Elyndra",exact=True).wait_for()
-        page.get_by_role("button",name="Monstres",exact=True).click()
+        page.get_by_role("button",name="Monstres",exact=True).last.click()
         assert page.locator(".creature-card").count()>0
         assert "Monstre" in page.locator(".creature-card").first.inner_text()
         page.locator('#nav a[href="#home"]').click()
