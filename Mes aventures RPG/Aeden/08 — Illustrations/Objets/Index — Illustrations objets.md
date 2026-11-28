@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: index
 visibilite: joueur
-version: 4
+version: 5
 id: null
 date_univers: null
-derniere_validation: "2026-11-24"
+derniere_validation: "2026-11-28"
 sources:
   - "Illustrations générées dans la conversation et intégration explicitement demandée par le joueur — 24 novembre 2026 ; WebP pleine résolution, référence visuelle sans modification des faits textuels"
 ---
@@ -166,3 +166,8 @@ Le contenu illustré est indicatif ; soins matériels uniquement, aucune restaur
 ![Rations alimentaires](Rations%20alimentaires%20%E2%80%94%20Illustration%20officielle.png)
 
 Assortiment illustratif ; aucune composition, quantité, propriété magique ou durée de conservation supplémentaire n'est attribuée.
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illustrations existantes de cette collection sont approuvées comme références graphiques ou variantes. Les descriptions et données canoniques priment ; aucune découverte, rencontre, activation ou modification mécanique n’en découle.
+
+[[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].

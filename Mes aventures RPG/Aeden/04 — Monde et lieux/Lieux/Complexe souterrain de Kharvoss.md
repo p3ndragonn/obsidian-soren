@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
-version: 4
+version: 5
 id: LIEU-AED-KHARVOSS
 date_univers: "1842 TC — 15 Doréal"
-derniere_validation: null
+derniere_validation: "2026-11-28"
 sources:
   - "Scènes jouées du jour 1 ; bilan AED-J1-002"
 ---
@@ -74,6 +74,11 @@ Nom officiel interne laboratoire du N3 : KN3. Pas d'ouverture nouvelle. Dorgan e
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
 
 ## KN3 — Galerie des salles
-[[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss|Galerie des 14 salles, planche et vue isométrique]], archivage du 28 novembre 2026. Les illustrations sont des références artistiques provisoires, pas des plans techniques. Les descriptions canoniques et le plan fonctionnel priment. KN3-01 et KN3-04 sont des images individuelles (1672 × 941 px selon la notice) ; les douze autres sont des recadrages de la planche, de résolution inférieure. Les machines, lumières, objets et détails dessinés ne prouvent aucune activation, découverte ou acquisition. Les salles KN3-10 et KN3-11 n’ont pas été visitées ; les six cellules KN3-12 restent scellées.
+[[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss|Galerie des 14 salles, planche et vue isométrique]], archivage du 28 novembre 2026. Les illustrations sont des références artistiques approuvées, pas des plans techniques. Les descriptions canoniques et le plan fonctionnel priment. KN3-01 et KN3-04 sont des images individuelles (1672 × 941 px selon la notice) ; les douze autres sont des recadrages de la planche, de résolution inférieure. Les machines, lumières, objets et détails dessinés ne prouvent aucune activation, découverte ou acquisition. Les salles KN3-10 et KN3-11 n’ont pas été visitées ; les six cellules KN3-12 restent scellées.
 
 ![KN3 - Vue d’ensemble isométrique](../../08%20%E2%80%94%20Illustrations/Lieux/KN3/KN3%20-%20Vue%20d%E2%80%99ensemble%20isom%C3%A9trique.webp)
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illustrations existantes de cette collection sont approuvées comme références graphiques ou variantes. Les descriptions et données canoniques priment ; aucune découverte, rencontre, activation ou modification mécanique n’en découle.
+
+[[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].

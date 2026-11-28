@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: index
 visibilite: joueur
-version: 4
+version: 5
 id: null
 date_univers: null
-derniere_validation: "2026-11-24"
+derniere_validation: "2026-11-28"
 sources:
   - "Illustrations générées dans la conversation et intégration explicitement demandée par le joueur — 24 novembre 2026 ; WebP pleine résolution, référence visuelle sans modification des faits textuels"
 ---
@@ -27,3 +27,8 @@ Conserver ici les fichiers d'images associés, les réutiliser lorsque leur iden
 
 ## Eryan Valeris — portrait officiel
 - ID : IMG-AED-ERYAN-01 ; [[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Eryan Valeris — Portrait officiel.webp|Portrait officiel]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Eryan Valeris]] ; v1, WebP 1024 × 1536, 353 348 octets ; génération originale ChatGPT, 25 novembre 2026. Haut-Elfe blond argenté, yeux verts, tenue bleu sombre, cuir renforcé et bâton court, devant la Guilde. Référence officielle archivée. Description textuelle prioritaire.
+
+## Approbation visuelle — 28 novembre 2026
+Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illustrations existantes de cette collection sont approuvées comme références graphiques ou variantes. Les descriptions et données canoniques priment ; aucune découverte, rencontre, activation ou modification mécanique n’en découle.
+
+[[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].
