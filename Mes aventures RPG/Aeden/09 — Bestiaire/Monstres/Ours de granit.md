@@ -4,11 +4,12 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
-version: 2
+version: 3
 id: BST-AED-019
 date_univers: null
 derniere_validation: null
 sources:
+  - "Validation visuelle explicite du joueur, 28 novembre 2026 ; profil encyclopédique et visibilité inchangés"
   - "Création encyclopédique demandée par le joueur ; géographie Aethranea et règlement universel"
 ---
 
@@ -18,7 +19,7 @@ sources:
 
 ![Ours de granit](../../08%20%E2%80%94%20Illustrations/Cr%C3%A9atures/Monstres/Ours%20de%20granit.webp)
 
-*Illustration proposée ; non validée comme apparence canonique.*
+*Illustration approuvée par le joueur le 28 novembre 2026 ; description morphologique prioritaire.*
 
 ## Identification et répartition
 - **Rang personnel indicatif :** B ; **niveau de combat de référence :** 63 (adultes typiques 48–79). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
@@ -42,5 +43,5 @@ Ressources maximales de base selon le règlement ; aucune réserve actuelle, Cla
 
 ## Suivi
 - Rencontres réellement jouées : aucune documentée.
-- Illustration : proposition de référence, générée avec ChatGPT, version 1 ; à valider. La description morphologique reste prioritaire.
+- Illustration : référence graphique approuvée le 28 novembre 2026 ; description morphologique prioritaire.
 - Ne pas adapter le rang au joueur ; résoudre opposition, dégâts, fatigue et effets selon les règles officielles, sans formule universelle de dégâts. Les techniques chiffrées sont des profils locaux proposés, pas des lois du SYSTÈME.
