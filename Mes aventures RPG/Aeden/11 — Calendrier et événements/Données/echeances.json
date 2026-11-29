@@ -668,10 +668,12 @@
       "heure": "01:47",
       "titre": "Appel Alaric avant KN3, en attente de réponse",
       "engagement": "Appel Alaric avant KN3, en attente de réponse",
-      "statut": "en_cours",
+      "statut": "realise",
       "branche": "principale",
       "ordre_creation": 11,
-      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md",
+      "source_actualisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md",
+      "note": "Appel répondu01:47, rapport01:51, entrée KN3 autorisée et réalisée02:28."
     },
     {
       "id": "AED-AG-52",
@@ -744,6 +746,30 @@
       "branche": "principale",
       "ordre_creation": 11,
       "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
+    },
+    {
+      "id": "AED-AG-58",
+      "date": "24 Doréal 1842 TC",
+      "date_univers": "24 Doréal 1842 TC",
+      "heure": "02:28",
+      "titre": "Entrée des Veilleurs d'Argent au KN3",
+      "engagement": "Entrée des Veilleurs d'Argent au KN3",
+      "statut": "realise",
+      "branche": "principale",
+      "ordre_creation": 12,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md"
+    },
+    {
+      "id": "AED-AG-59",
+      "date": "à convenir",
+      "date_univers": "à convenir",
+      "heure": "lors de la venue",
+      "titre": "Remise et authentification cristal personnel III Alyssa",
+      "engagement": "Remise et authentification cristal personnel III Alyssa",
+      "statut": "conditionnel",
+      "branche": "principale",
+      "ordre_creation": 12,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md"
     }
   ]
 }

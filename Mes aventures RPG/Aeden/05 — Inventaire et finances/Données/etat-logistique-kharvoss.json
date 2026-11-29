@@ -121,5 +121,41 @@
     "aquaeris": "non installé",
     "ancien_abri": "repris techniciens",
     "stocks_KN3": "Mes aventures RPG/Aeden/05 — Inventaire et finances/Registre — Stocks stratégiques KN3.md"
+  },
+  "etat_j10": {
+    "date": "24 Doréal 1842 TC 03:39",
+    "repas_total": 198,
+    "malle": {
+      "proprietaire": "Aedan",
+      "localisation": "bracelet",
+      "petits_dejeuners": 63,
+      "plats_prepares": 62,
+      "portions_ingredients": 61,
+      "total": 186,
+      "eau_L": 118,
+      "jus_L": 17.5,
+      "fruits_kg": 12,
+      "charcuterie_fromage_kg": 6,
+      "biscuits_patisserie_kg": 5,
+      "cafe_kg": 1.5,
+      "the_kg": 0.5,
+      "hydromel_bouteilles_75cl": 3,
+      "biere_L": 10,
+      "condiments": "présents"
+    },
+    "residence": {
+      "proprietaire": "ARCHE",
+      "localisation": "terrasse Kharvoss",
+      "installee": true,
+      "verrouillee": true
+    },
+    "aquaeris": "non installé",
+    "stocks_KN3": "Mes aventures RPG/Aeden/05 — Inventaire et finances/Registre — Stocks stratégiques KN3.md",
+    "registre": "KH-INV-002",
+    "references": 64,
+    "solides_kg": 3381,
+    "fluides_L": 538.6,
+    "conducteurs_m": 1230,
+    "unites": 5241
   }
 }

@@ -188,3 +188,7 @@ Appel vidéo14:34–15:24, dossier Arche reçu, propositions apports/IP à prép
 
 ## J9
 Accompagne Aedan à Kharvoss, accréditation III08:21 puis IV15:29 ; documentation micrograveuses S reçue, apprentissage nécessaire. Déjeuner préparé ensemble. Accord de principe association progressive :1 B à signature3 Bruméal, jusqu'à50% convenu après mission indépendante, solde après7j camp donjon C avancé minimum sans Aedan/Maël, sortie libre1h minimum ; première action comprise, pourcentage final non arrêté, aucune action transférée. Val-Cendre envisagé non réservé. Domicile16:46 ; repos/courses24, bracelet dimensionnel argent envisagé, non acheté ; solde49526 P. Rapport stocks18:14 ; réseau ARCHE connecté19:39, programme15j préparé. Rendez-vous25 08:00 domicile. Classe et métier inchangés, EXP technique J9 non arbitrée. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+
+
+## J10 — Accréditation
+IV maintenue ; révision KH-ADM-002 à02:18 interdit accès physique aux confinements d'artefacts, documentation et autres droits maintenus. Aucun nouvel événement personnel ni notification attestée. Domicile, repos/courses24, rendez-vous25 08:00 inchangé.

@@ -86,3 +86,7 @@ Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illust
 
 ## J9 — état courant prioritaire
 Structure déclarée excellente par Fondateur, tous espaces exploitables sans gros renforcement. Dorgan plans KN1 logistique, KN2 logements et communs, extérieur parking, KN3 préservé, devis24 avant10:00. Relais modernes extérieur11:02 et KN3-02 12:14 indépendants réseau ancien. Défense20000 P non payée ni installée. [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Kharvoss — Accréditations et protocoles.md]], [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Registre — Stocks stratégiques KN3.md]], [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/Réseau privé ARCHE.md]]. Restauration en cours, quatre Veilleurs I intervention depuis19:00 ; à01:47 appel Alaric KN2 avant KN3, rapport pas encore lu. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+
+
+## J10 — état prioritaire 03:39
+KN1/2 éclairage100%, KN3 nocturne5/3/30%. Extérieur/KN1/KN2 inspectés,13 spectres neutralisés, aucun résidu détecté au contrôle, pas de garantie absolue. Veilleurs entrés KN3 02:28, inspection en cours, NDA signé. Restauration six étapes100%, contrôles finaux96% dernier relevé. 64 stocks réconciliés KH-INV-002. Accréditation IV exclut confinement artefacts ; Alyssa III profil validé, physique en attente. Voir [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Kharvoss — Maintenance KH-REST-001.md]] et [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md]].

@@ -125,3 +125,7 @@ Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illust
 
 ## État J9 prioritaire (24 Doréal 01:47)
 Aedan V liaison100%, Eryan IV15:29, ORION III, Maël IV documentaire distant20:19 (physique non activé). Quatre visiteurs I jusqu'à07:00 attendent autorisation KN3. Nexum retiré cellule03, autres cinq scellées. Restauration KH-REST-001 lancée15:45, dernier relevé19:28 : diagnostic100%, énergie100%, circuits94%, auxiliaires87%, calibration62%, initialisation68%; G1 80%,G2 65%,G3 35%,8 accumulateurs opérationnels. Relais moderne KN3-02 indépendant du réseau ancien. Stocks KH-INV-001 : [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Registre — Stocks stratégiques KN3.md]]. Aucun essai ni prélèvement. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+
+
+## J10 — état prioritaire 03:39
+G1–G3 KN3 nominaux100% capacité (pas puissance mesurée),8 accum opérationnels,0 fuite ; six étapes restauration100%, contrôles finaux96% (02:04), aucun essai. Cinq cellules scellées,03 vide. IV interdit de confinement artefacts et cellules KN3-12 ; KN3-10 utilisable sans artefact protégé. 4 Veilleurs I présents depuis02:28, restrictions archives/commandes/cellules maintenues. Alyssa III administrative, activation physique en attente ; Maël IV documentaire. KH-INV-002 réconcilié, voir registre. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md]].

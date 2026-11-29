@@ -2,16 +2,16 @@
   "schema_version": 1,
   "campagne": "Aeden",
   "branche": "principale",
-  "sauvegarde_id": "AED-J9-011",
-  "ordre": 11,
+  "sauvegarde_id": "AED-J10-012",
+  "ordre": 12,
   "date_univers": "1842 TC — 24 Doréal",
-  "heure": "01:47",
+  "heure": "03:39",
   "lieu": "Résidence Nomade — chambre, terrasse Kharvoss",
-  "source_scene": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md",
-  "point_majeur": "Fin J9 / appel entrant J10",
+  "source_scene": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md",
+  "point_majeur": "Sauvegarde intermédiaire J10 — archives Seravhen",
   "reprise_prevue": {
     "date_univers": "1842 TC — 24 Doréal",
-    "heure": "01:47",
+    "heure": "03:39",
     "lieu": "Résidence Nomade — chambre, terrasse Kharvoss"
   },
   "regularisation": {
@@ -80,5 +80,26 @@
     "eryan_solde": 49526,
     "commande_defense_non_payee_P": 20000,
     "etat_complet": "AED-J9-011, ordre11. Jour10 Astralis24 Doréal1842 TC 01:47, chambre Résidence Nomade B sur terrasse Kharvoss. Aedan nu au lit, réveillé par appel prioritaire entrant d'Alaric Voss depuis KN2, pas décroché, ORION déployé intact près de lui. Portail Nexum fermé, refuge verrouillé, malle alimentaire au bracelet. Reprendre exactement par appel, aucun rapport KN1/KN2 lu, aucune entrée KN3 par Veilleurs. Aedan B classe A32 2031/2642, profession S28 1568/2098 (arbitrages J7/J9 en attente), FOR250 VIT265 END300 AGI282 SAG395 PER331, zéro point libre, HP max2650 MP max3950 EP max3000, régénération mana95/min ; aucune blessure ni nouvelle mesure au réveil. Identification base A, pénétration S grâce rang B, complète ≤S, partielle SS, faible SSS. Quatre titres actifs : Pionnier des deux disciplines, Protecteur des profondeurs, Vétéran des labyrinthes, Maître de Kharvoss. Aedan200500 P, ARCHE73197 P capital100000 P dette0 CA0 Aedan100%, commande défense20000 P acceptée non payée, projection53197 P. Eryan B C22 680/1402 B46 3980/5050, dernier solde49526 P, domicile. Maël B A28 750/2098 A29 850/2228, retour ville24 prévu. Aucun associé ni transfert d'actions. Kharvoss personnel, accès gratuit ARCHE. Aedan V et liaison SYSTÈME complète100%, Eryan IV, ORION III, quatre visiteurs I jusqu'à07:00, Maël IV documentaire distant actif, physique préconfiguré sans cristal ;70 cristaux vierges. Nexum SS personnel lié100%, capacité1000000m³ stable, NX-01 115m² ×3m=345m³ alloués,999655m³ non alloués, vide, portail NX-P01 fermé,0 occupant. KN3 cinq prototypes scellés, cellule03 vide. Restauration KH-REST-001 dernier relevé19:28 diagnostic100 énergie100 circuits94 auxiliaires87 calibration62 initialisation68%, G1 80 G2 65 G3 35%,8 accumulateurs opérationnels ; état01:47 non mesuré. AI-NET-001 opérationnel, distant,3 utilisateurs,5 divisions+4 espaces communs+3 privés,69 rubriques. Repas malle186+12 anciens=198, eau118L, jus17,5L. Prochains : rapport Veilleurs avant KN3, fin prévue07:00 ; Dorgan devis/plans avant10:00 ; Maël retour24, Eryan repos/courses24 ;25 08:00 récupérer Eryan domicile,09:00 Maël Kharvoss/cristal IV ; mission25–9 Bruméal ; réunion3 Bruméal12–18 en ville maintenue malgré intention de rester sur site15j, à résoudre. Défense, don BDA, devis Arvand, Alyssa/Mira et déplacement refuge KN2 en attente. Aucun nouveau paiement, EXP ni résultat spectral inventé."
+  },
+  "etat_j10": {
+    "solde_personnel": 200500,
+    "tresorerie_arche": 73197,
+    "dette_arche": 0,
+    "eryan_solde": 49526,
+    "commande_defense_non_payee_P": 20000,
+    "stocks": "KH-INV-002",
+    "accreditations": {
+      "Aedan": "V",
+      "Eryan": "IV restreint",
+      "ORION": "III",
+      "Mael": "IV documentaire, physique en attente",
+      "Alyssa": "III administrative, physique en attente",
+      "Veilleurs": "4 I jusqu'à 07:00"
+    },
+    "cristaux_vierges": 70,
+    "restauration_controles_finaux_pct": 96,
+    "spectres_neutralises_avant_KN3": 13,
+    "entree_veilleur_KN3": "02:28",
+    "etat_complet": "AED-J10-012, ordre12, branche principale. Jour10 Astralis 24 Doréal 1842 TC, 03:39, chambre Résidence Nomade B (ARCHE) sur terrasse Kharvoss. Aedan éveillé nu au lit sous couverture, ORION déployé intact contre flanc, ronronnement mécanique. Refuge verrouillé, Nexum portail fermé, malle bracelet. Reprendre exactement à 03:39 après consultation des 15 modules Felis, sans ellipse ni action automatique.\nAedan B, classe A32 2031/2642, profession S28 1568/2098 (arbitrages J7/J9 en attente), FOR250 VIT265 END300 AGI282 SAG395 PER331,0 point libre, HP max2650 MP max3950 EP max3000, regen95 MP/min ; aucune nouvelle mesure, blessure ou EXP J10. Identification base A effective S, complète≤S, partielle SS, faible SSS. Titres actifs Pionnier des deux disciplines, Protecteur des profondeurs, Vétéran des labyrinthes, Maître de Kharvoss.\nAedan200500 P, ARCHE73197 P, capital100000, dette0, CA0, Aedan100%, défense20000 P acceptée non payée (projection53197), frais Dorgan non définis. Aucun nouveau paiement. Eryan domicile B C22 680/1402 B46 3980/5050 solde49526 P ; Maël B A28 750/2098 A29 850/2228 retour ville24 prévu, pas encore constaté ; Alyssa C classe D25 430/1732 profession C34 1800/2938, 185000P dernière référence. Aucun associé/transfert.\nKharvoss personnel, usage gratuit ARCHE. Aedan V liaison100%, Eryan IV, ORION III, quatre Veilleurs I jusqu'à07:00 (7 physiques actifs) ; Maël IV documentaire actif, physique préconfiguré, Alyssa III permanente profil administratif validé02:29, physique en attente cristal/authentification, aucun cristal débité,70 vierges. Révision KH-ADM-002 : IV pas accès physique aux confinements d'artefacts, KN3-12 réservé V, KN3-10 utilisable si aucun artefact protégé ; autres droits maintenus. KH-SUC-001 signé02:28 confidentiel V dans le jeu, codirection égale Maël/Alyssa après décès confirmé Aedan, consentement différé et admission à vérifier, aucun transfert patrimonial ni notification.\nVeilleurs : 13 spectres neutralisés extérieur0 KN1 4 KN2 9, trois objets contaminés détruits, énergie/structure intactes, aucun résidu détecté mais non garantie. NDA KH-NDA-001 5/5 signé, entrée autonome KN3 02:28 autorisée avec cristaux, archives/commandes/cellules interdites, préservation et contact si danger. Inspection KN3 en cours, aucun nouveau résultat après message02:28 ; fin prévue07:00. KN1/2 éclairage100%, KN3 nocturne couloirs5/salles3/escaliers30%. KH-REST-001 six étapes100%, contrôles finaux96% dernier relevé02:04 ; 3 générateurs KN3 nominaux100% capacité,8 accum fonctionnels,0 fuite,4 anomalies mineures,0 critique. Pas d'essais ni réactivation prototypes. KH-INV-002 réconcilié64 réf,26 modifiées,38 inchangées,3391→3381kg solides,549→538,6L,1260→1230m,5287→5241 unités, aucun S/SS consommé. Pas de nouvelle sortie après02:12 constatée. \nNexum SS personnel lié100%,1 000 000m³, NX-01 115m²×3m=345m³ alloués,999655 libres, vide, portail NX-P01 fermé,0 occupant. Cinq prototypes KN3 scellés, cellule03 vide. AI-NET-001 opérationnel,3 utilisateurs,5 divisions+4 espaces communs+3 privés,69 rubriques. Repas186+12 anciens=198, eau118L, jus17,5L, autres stocks J9 inchangés. Aquaeris non installé.\nArchives Seravhen : Vaerith/Naëlys anciens V, programmes et affectations, KH-PC-08 et KH-DIR-087/091/096, SER-PLAN-001 8 secteurs+2 annexes inconnues, SER-DOC-001 marquages, SER-REG-001 6 familles, SER-AUT-06 symbiotiques, 8 axes SER-SYM, 4 félins Felis A/Lynxis S/Pantheris S/Aeltheris SS, 15 modules catalogués. ORION Felis F01 forte hypothèse documentaire, créateur/numéro/marquages individuels inconnus, conversion infernale et statut familier non documentés historiquement ; aucune installation, acquisition, démontage, capacité ou rareté nouvelle. Aedan seul connaît nouvelles découvertes. Seravhen exclusivité C07-SER-1842-001, pas de propriété ni visite.\nProchaines échéances : Veilleurs fin prévue07:00 ; Dorgan plans/devis/rapport avant10:00 ; Maël retour24 ; Eryan repos/courses24 ; 25 08:00 domicile Eryan,09:00 Maël Kharvoss/cristal IV ; 25 Doréal–9 Bruméal mission Eryan ; 3 Bruméal12–18 réunion en ville à concilier avec souhait 15j sur site. Alyssa cristal III à sa venue, date non fixée, partenariat30j non déclenché, 5 expertises dues0 réalisées. Défense/don BDA/devis Arvand/Mira/déplacement refuge KN2 en attente. KH-AV-001 signature Aedan non jouée. Aucune nouvelle décision prise par la sauvegarde."
   }
 }
