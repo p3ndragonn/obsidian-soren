@@ -82,3 +82,7 @@ Nom officiel interne laboratoire du N3 : KN3. Pas d'ouverture nouvelle. Dorgan e
 Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illustrations existantes de cette collection sont approuvées comme références graphiques ou variantes. Les descriptions et données canoniques priment ; aucune découverte, rencontre, activation ou modification mécanique n’en découle.
 
 [[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].
+
+
+## J9 — état courant prioritaire
+Structure déclarée excellente par Fondateur, tous espaces exploitables sans gros renforcement. Dorgan plans KN1 logistique, KN2 logements et communs, extérieur parking, KN3 préservé, devis24 avant10:00. Relais modernes extérieur11:02 et KN3-02 12:14 indépendants réseau ancien. Défense20000 P non payée ni installée. [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Kharvoss — Accréditations et protocoles.md]], [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Registre — Stocks stratégiques KN3.md]], [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/Réseau privé ARCHE.md]]. Restauration en cours, quatre Veilleurs I intervention depuis19:00 ; à01:47 appel Alaric KN2 avant KN3, rapport pas encore lu. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]

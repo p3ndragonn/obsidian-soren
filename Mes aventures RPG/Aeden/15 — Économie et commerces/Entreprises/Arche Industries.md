@@ -49,3 +49,7 @@ Domicile provisoire atelier personnel Aedan ; transfert futur à Kharvoss après
 ## Fin J8 — 22:57
 Trésorerie73197 P, capital100000 P inchangé, dette0, CA0. Achats Résidence Nomade B25000 P, Aquaeris B1803 P (société), au bracelet Aedan, non installés. Dossier complet transmis Eryan/Maël, discussion profits après association, aucun associé ni pacte. Propositions apports et IP à préparer3 Bruméal. KN3 nom officiel interne. [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Contrats/AI-PART-1842-001 — Alyssa Blackwell.md|Partenariat Alyssa]] signé, délai non déclenché, cinq rapports dus, 0 P. Mira collaboration envisagée. Don BDA matériel ancien promis non livré. Aucune charge nouvelle hors achats, pas de transfert des stocks personnels.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+
+## J9 — état courant
+Trésorerie73197 P, capital100000 P, dette0, CA0, Aedan100%. Défense sur mesure20000 P acceptée non payée, projection53197 P ; Dorgan devis attendu24 avant10:00, expert et honoraires non fixés. Résidence déployée terrasse, Aquaeris non installé. Réseau [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/Réseau privé ARCHE.md]] opérationnel. KN3 restauration active, droits Eryan IV et Maël documentaire IV. Conditions progressives de participation Eryan/Maël en discussion, aucune action transférée. Projet siège Kharvoss avant vente atelier personnel en Bruméal. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]

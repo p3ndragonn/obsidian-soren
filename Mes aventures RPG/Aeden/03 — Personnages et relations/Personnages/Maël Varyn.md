@@ -57,3 +57,7 @@ J7 05:08 réservation demandée3 Bruméal midi–18h, non confirmée. 17:17 mess
 ## Fin J8 — 22 Doréal 1842 TC
 Dossier Arche reçu, discussion apports financiers/matériels/IP, propositions3 Bruméal, localisation privée Kharvoss reçue, visite25 matin avec diagnostics, boissons envisagées. Retour24 maintenu. Aucun engagement capital ou salaire.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+
+## J9
+Dossier EIDOLON reçu17:48, confirme25 Doréal09:00 Kharvoss avec instruments de diagnostic,2 bouteilles et snacks ; retour ville24. Rapport stocks18:14, intéressé matrices S. ARCHE distant19:41, espace privé et brouillon automates.20:19 IV documentaire actif, physique préconfiguré, cristal à attribuer25. Aucun accès ORION personnel. Association1+2 conditions distinctes à préciser, aucune action transférée. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]

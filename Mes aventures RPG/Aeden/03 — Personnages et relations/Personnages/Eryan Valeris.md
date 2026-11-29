@@ -184,3 +184,7 @@ Repos22–24, convention tripartite signée08:40, mission25 Doréal–9 Bruméal
 ## Fin J8 — 22 Doréal 1842 TC
 Appel vidéo14:34–15:24, dossier Arche reçu, propositions apports/IP à préparer3 Bruméal ; pas associé ni démission. Val-Cendre/Merath intéressants mais aucun choix. Accompagne Aedan volontairement23, rendez-vous06:20 café, départ06:30, retour fin après-midi, repos24. KH-006 reçu, confirme22:46, vêtements empruntés lavés à rendre, solitude inhabituelle après semaine ensemble. Aucun gain EXP ni dépense.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+
+## J9
+Accompagne Aedan à Kharvoss, accréditation III08:21 puis IV15:29 ; documentation micrograveuses S reçue, apprentissage nécessaire. Déjeuner préparé ensemble. Accord de principe association progressive :1 B à signature3 Bruméal, jusqu'à50% convenu après mission indépendante, solde après7j camp donjon C avancé minimum sans Aedan/Maël, sortie libre1h minimum ; première action comprise, pourcentage final non arrêté, aucune action transférée. Val-Cendre envisagé non réservé. Domicile16:46 ; repos/courses24, bracelet dimensionnel argent envisagé, non acheté ; solde49526 P. Rapport stocks18:14 ; réseau ARCHE connecté19:39, programme15j préparé. Rendez-vous25 08:00 domicile. Classe et métier inchangés, EXP technique J9 non arbitrée. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]

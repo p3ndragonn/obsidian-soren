@@ -46,3 +46,7 @@ WebP, 1448 × 1086 px.
 WebP, 1448 × 1086 px.
 
 Sources : [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]] ; [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Campement de Kharvoss.md]] ; scène jouée J9.
+
+
+## J9 — situation prioritaire au 24 Doréal01:47
+Déployée sur terrasse, verrouillée, Aedan nu au lit, ORION auprès de lui, malle alimentaire retirée20:29 au bracelet. Douche jouée20:38–58. Déplacement KN2 conditionnel après sécurisation. Transfert dans Nexum évoqué mais ni repli ni essai de compatibilité. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]

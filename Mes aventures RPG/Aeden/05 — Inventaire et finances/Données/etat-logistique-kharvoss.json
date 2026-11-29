@@ -89,5 +89,37 @@
     "ancien_abri": "à vider Aedan/Eryan puis reprise techniciens23",
     "don_materiel": "promis non livré",
     "KN3": "fermé, conservation active"
+  },
+  "etat_j9": {
+    "date": "24 Doréal 1842 TC 01:47",
+    "repas_anciens": 12,
+    "malle": {
+      "proprietaire": "Aedan",
+      "localisation": "bracelet",
+      "petits_dejeuners": 63,
+      "plats_prepares": 62,
+      "portions_ingredients": 61,
+      "total": 186,
+      "eau_L": 118,
+      "jus_L": 17.5,
+      "fruits_kg": 12,
+      "charcuterie_fromage_kg": 6,
+      "biscuits_patisserie_kg": 5,
+      "cafe_kg": 1.5,
+      "the_kg": 0.5,
+      "hydromel_bouteilles_75cl": 3,
+      "biere_L": 10,
+      "condiments": "présents"
+    },
+    "repas_total": 198,
+    "residence": {
+      "proprietaire": "ARCHE",
+      "localisation": "terrasse Kharvoss",
+      "installee": true,
+      "verrouillee": true
+    },
+    "aquaeris": "non installé",
+    "ancien_abri": "repris techniciens",
+    "stocks_KN3": "Mes aventures RPG/Aeden/05 — Inventaire et finances/Registre — Stocks stratégiques KN3.md"
   }
 }
