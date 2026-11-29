@@ -4,7 +4,7 @@ campagne: Aeden
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
-version: 2
+version: 3
 id: LIEU-AED-KN3-GALERIE
 date_univers: "1842 TC — 23 Doréal"
 derniere_validation: "2026-11-28"
@@ -15,7 +15,7 @@ sources:
 
 # KN3 — Laboratoire de Kharvoss
 
-Galerie documentaire de [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Complexe souterrain de Kharvoss|Kharvoss]], non constitutive de nouveaux événements. Propriété personnelle d’Aedan ; accès d’usage d’ARCHE Industries selon convention. KN3 refermé hermétiquement depuis J7, 13:22 ; énergie de conservation et surveillance. Accréditation IV temporaire liée à Aedan ; niveau V inaccessible. Aucun essai ni prélèvement.
+Galerie documentaire de [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Complexe souterrain de Kharvoss|Kharvoss]], non constitutive de nouveaux événements. Propriété personnelle d’Aedan ; accès d’usage d’ARCHE Industries selon convention. KN3 rouvert au J9 ; énergie de conservation et surveillance. Accréditation V locale d’Aedan active à 14:11 ; Eryan et ORION accrédités III. Diagnostic passif terminé à 09:28, rapport conforme lu à 14:02–14:09. Aucun essai expérimental ni prélèvement.
 
 Les illustrations sont des références artistiques approuvées, pas des plans techniques. Les descriptions canoniques et le plan fonctionnel priment. KN3-01 et KN3-04 sont des images individuelles (1672 × 941 px selon la notice) ; les douze autres sont des recadrages de la planche, de résolution inférieure. Les machines, lumières, objets et détails dessinés ne prouvent aucune activation, découverte ou acquisition. Les salles KN3-10 et KN3-11 n’ont pas été visitées ; les six cellules KN3-12 restent scellées.
 
@@ -88,7 +88,18 @@ Accès restreint ; salle non visitée, reconstitution hypothétique. Aucun conte
 ### KN3-12 — Prototypes (420 m²)
 ![KN3-12 - Prototypes - Cellules scellées](../../08%20%E2%80%94%20Illustrations/Lieux/KN3/KN3-12%20-%20Prototypes%20-%20Cellules%20scell%C3%A9es.webp)
 
-Six cellules scellées ; contenu inconnu, aucune ouverture ni identification. Recadrage de la planche.
+Six cellules scellées ; contenus répertoriés dans les archives à 14:29, dossiers détaillés consultés jusqu’à 15:08. Aucune ouverture ni Identification. Recadrage de la planche.
+
+| Référence | Artefact | Rareté documentaire | Cellule | État actuel |
+| --- | --- | --- | --- | --- |
+| KH-PEX-001 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-001 — Noyau énergétique Helion.md|Noyau énergétique Helion]] | S | 01 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-002 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-002 — Matrice adaptative Aetheris.md|Matrice adaptative Aetheris]] | SS | 02 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-003 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-003 — Ancre dimensionnelle Nexum.md|Ancre dimensionnelle Nexum]] | SS | 03 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-004 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-004 — Synthétiseur de matériaux Alchemion.md|Synthétiseur de matériaux Alchemion]] | S | 04 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-005 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-005 — Unité autonome EIDOLON.md|Unité autonome EIDOLON]] | S | 05 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-006 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-006 — Prisme de convergence Primordia.md|Prisme de convergence Primordia]] | SS | 06 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+
+[[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/Registre — Prototypes expérimentaux du KN3.md|Registre des prototypes expérimentaux du KN3]].
 
 ### KN3-13 — Maintenance (180 m²)
 ![KN3-13 - Maintenance](../../08%20%E2%80%94%20Illustrations/Lieux/KN3/KN3-13%20-%20Maintenance.webp)

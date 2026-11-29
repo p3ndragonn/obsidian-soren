@@ -171,3 +171,16 @@ Assortiment illustratif ; aucune composition, quantité, propriété magique ou 
 Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illustrations existantes de cette collection sont approuvées comme références graphiques ou variantes. Les descriptions et données canoniques priment ; aucune découverte, rencontre, activation ou modification mécanique n’en découle.
 
 [[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].
+
+
+## Prototypes KN3-12 — 29 novembre 2026
+Six images originales intégrées à la demande du joueur ; WebP déplacés sans réencodage. La validation générale du 28 novembre ne couvre pas automatiquement ces nouveaux visuels.
+
+| Fichier | Fiche | Empreinte Git | Octets |
+| --- | --- | --- | ---: |
+| [KH-PEX-001 - Helion.webp](KH-PEX-001%20-%20Helion.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-001 — Noyau énergétique Helion.md|Noyau énergétique Helion]] | `96415ae91650580447af9ef96ee92018b0050f18` | 418654 |
+| [KH-PEX-002 - Aetheris.webp](KH-PEX-002%20-%20Aetheris.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-002 — Matrice adaptative Aetheris.md|Matrice adaptative Aetheris]] | `021477decb0024dfe67d176f30a9973a774e768a` | 458114 |
+| [KH-PEX-003 - Nexum.webp](KH-PEX-003%20-%20Nexum.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-003 — Ancre dimensionnelle Nexum.md|Ancre dimensionnelle Nexum]] | `5188945d048a133ecdd8c56217f0ea61eef58973` | 442854 |
+| [KH-PEX-004 - Alchemion.webp](KH-PEX-004%20-%20Alchemion.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-004 — Synthétiseur de matériaux Alchemion.md|Synthétiseur de matériaux Alchemion]] | `3be2cc6840a78d92331baaec72956e53f8aae62c` | 411882 |
+| [KH-PEX-005 - EIDOLON.webp](KH-PEX-005%20-%20EIDOLON.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-005 — Unité autonome EIDOLON.md|Unité autonome EIDOLON]] | `2071e5a3a40a9f949a3ce242074483c5da276d02` | 262044 |
+| [KH-PEX-006 - Primordia.webp](KH-PEX-006%20-%20Primordia.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-006 — Prisme de convergence Primordia.md|Prisme de convergence Primordia]] | `e9b01645188d0a121eda2d389355d1e8e656b3a3` | 356920 |

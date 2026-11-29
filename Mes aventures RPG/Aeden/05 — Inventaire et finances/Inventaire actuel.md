@@ -48,6 +48,19 @@ Les objets équipés sont recensés ici une seule fois et référencés dans [[M
 
 Consommables, matériaux et mobilier validés ; valeurs dans fiches maîtresses. Effets exacts des potions non définis. Consommables initiaux non utilisés. Équipement de référence rangé au coucher, tenue de nuit.
 
+## Patrimoine in situ — KN3, J9 15:08
+
+| Référence | Artefact | Rareté documentaire | Cellule | État actuel |
+| --- | --- | --- | --- | --- |
+| KH-PEX-001 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-001 — Noyau énergétique Helion.md|Noyau énergétique Helion]] | S | 01 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-002 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-002 — Matrice adaptative Aetheris.md|Matrice adaptative Aetheris]] | SS | 02 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-003 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-003 — Ancre dimensionnelle Nexum.md|Ancre dimensionnelle Nexum]] | SS | 03 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-004 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-004 — Synthétiseur de matériaux Alchemion.md|Synthétiseur de matériaux Alchemion]] | S | 04 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-005 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-005 — Unité autonome EIDOLON.md|Unité autonome EIDOLON]] | S | 05 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+| KH-PEX-006 | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-006 — Prisme de convergence Primordia.md|Prisme de convergence Primordia]] | SS | 06 | Scellée, intégrité conforme ; fonctionnement non vérifié |
+
+[[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/Registre — Prototypes expérimentaux du KN3.md|Registre des prototypes expérimentaux du KN3]]. Ces biens sont compris dans Kharvoss, propriété personnelle d’Aedan ; aucun transfert au bracelet, aucune récupération physique, aucun apport à ARCHE, aucune valorisation ou transaction. Distincts du stock d’objets portés et des récupérations N1/N2 livrées à Blackwell Défense Arcanotech.
+
 ## Ajouts du jour 1
 - Automate félin symbiotique [A], mallette, bracelet ; propriété Aedan, liaison absente, recharge défectueuse, matrice réactivée temporairement. Achat 32 000 P incluant deux plaques gravées (originaux à récupérer chez Valmont).
 - Terminal : rapport Seravhen, 18 photos, photos plaques, historique et acte de cession, dossier Kharvoss et annotations hors connexion.
