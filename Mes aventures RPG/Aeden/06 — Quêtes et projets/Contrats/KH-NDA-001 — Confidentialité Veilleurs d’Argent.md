@@ -1,0 +1,4 @@
+# KH-NDA-001 — Confidentialité des Veilleurs d’Argent
+
+Signé J10 24 Doréal 1842 TC : Aedan01:55, Alaric Voss01:57, Sylena Aelwyn01:59, Brom Feracier02:00, Kaëlan Thorne02:01. 5/5 signatures personnelles authentifiées. Confidentialité intégrale du site, accès, installations, découvertes, données, sans divulgation sans accord écrit ; aucune copie/photo/collecte hors mission, aucun déplacement/démontage/activation sans autorisation. Durée indéfinie sous réserve loi impérative ; révocation droits et recours/dommages selon droit applicable en cas de violation. Mission spectrale KH-SP-1842-001 reste en vigueur ; entrée autonome KN3 autorisée par Aedan aux quatre cristaux I jusqu'à07:00, archives/commandes/cellules interdites. Aucun coût nouveau.
+[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md]]
