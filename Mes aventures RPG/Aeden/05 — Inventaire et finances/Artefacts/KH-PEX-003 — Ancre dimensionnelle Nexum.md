@@ -70,3 +70,8 @@ Sortie de conservation selon le dossier et les procédures applicables. Aucune a
 Illustration originale générée le 29 novembre 2026, fournie par le joueur et intégrée sans réencodage. Référence graphique ; les données textuelles priment. Les effets lumineux figurés ne prouvent aucune activation.
 
 [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/Registre — Prototypes expérimentaux du KN3.md|Registre des prototypes expérimentaux du KN3]] · [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss.md|KN3]] · [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Inventaire actuel.md|Inventaire actuel]]
+
+
+## J9 — état courant prioritaire
+Retiré cellule03 15:14–15:21, Identification partielle SS15:23 ; Fondateur liaison personnelle100% et connaissance intégrale15:26. Capacité1000000m³, stabilité parfaite, atmosphère respirable, gravité normale. Premier portail NX-P01 20:29,2,5×2m terrasse Kharvoss↔séjour. Aedan seul visite20:30–34, ORION reste dehors ;21°C éclairage diffus. NX-01 reconfiguré20:37 : salon-cuisine34m²,3 chambres15m² et3 salles d'eau5m², dégagement10m²,buanderie6m²,rangement technique5m²,total115m² hauteur3m,345m³ alloués,999655m³ non alloués, aucun meuble ni installation réelle. Décors dimensionnels actifs bois/pierre et lumière chaude, porte coulissante, cuisine visuelle. 20:38 sortie, portail fermé,0 occupant,0 contenu. Compatibilité imbriquée Résidence Nomade inconnue. Ancre personnelle, pas transférée à ARCHE ; emplacement physique précis après retrait non explicité. Énergie portail fournie par ancre, coûts/réserve inconnus.
+[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]

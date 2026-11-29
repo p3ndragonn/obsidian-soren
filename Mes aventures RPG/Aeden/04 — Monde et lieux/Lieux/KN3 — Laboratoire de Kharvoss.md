@@ -121,3 +121,7 @@ Trois générateurs, huit accumulateurs, quatre consoles, un distributeur, six a
 Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illustrations existantes de cette collection sont approuvées comme références graphiques ou variantes. Les descriptions et données canoniques priment ; aucune découverte, rencontre, activation ou modification mécanique n’en découle.
 
 [[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].
+
+
+## État J9 prioritaire (24 Doréal 01:47)
+Aedan V liaison100%, Eryan IV15:29, ORION III, Maël IV documentaire distant20:19 (physique non activé). Quatre visiteurs I jusqu'à07:00 attendent autorisation KN3. Nexum retiré cellule03, autres cinq scellées. Restauration KH-REST-001 lancée15:45, dernier relevé19:28 : diagnostic100%, énergie100%, circuits94%, auxiliaires87%, calibration62%, initialisation68%; G1 80%,G2 65%,G3 35%,8 accumulateurs opérationnels. Relais moderne KN3-02 indépendant du réseau ancien. Stocks KH-INV-001 : [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Registre — Stocks stratégiques KN3.md]]. Aucun essai ni prélèvement. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]

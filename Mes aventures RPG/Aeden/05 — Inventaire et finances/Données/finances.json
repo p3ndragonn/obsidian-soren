@@ -8,8 +8,8 @@
       "devise": "P",
       "solde_initial": "350000",
       "solde_actuel": "200500",
-      "date_univers": "1842 TC — 22 Doréal 22:57",
-      "source": "Validation explicite du joueur ; solde initial, pas transaction",
+      "date_univers": "1842 TC — 24 Doréal 01:47",
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md",
       "branche": "principale"
     },
     {
@@ -19,9 +19,9 @@
       "devise": "P",
       "solde_initial": "0",
       "solde_actuel": "73197",
-      "date_univers": "1842 TC — 22 Doréal 22:57",
+      "date_univers": "1842 TC — 24 Doréal 01:47",
       "branche": "principale",
-      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md"
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
     }
   ],
   "transactions": [
@@ -240,5 +240,6 @@
   "note_j6": "Aucun flux ; Aedan342932 P, Eryan49586 P, entreprise990000 P hors dépenses non confirmées ; engagements27000 P non attestés payés. Hydromel, caisses, second module et salon demandés ou envisagés, pas de paiement. Butin non vendu.",
   "note_j7": "Eryan−60 P pâtisseries,49526 P ; entreprise +9600 P avance encaissée, référence999600 P hors frais non chiffrés ; engagements27000 P anciens non attestés réglés. Aucun prix acquisition ni revenu butin.",
   "note_j8": "Apport capital non charge, société distincte, frais 60 P/mois non débités ; aucune dette. Anciennes finances Victor/Eryan inchangées.",
-  "note_fin_j8": "Personnel200500, Arche73197 ; capital100000, dette0, aucun revenu ni apport supplémentaire."
+  "note_fin_j8": "Personnel200500, Arche73197 ; capital100000, dette0, aucun revenu ni apport supplémentaire.",
+  "note_j9": "Aucun flux nouveau attesté. Personnel200500 P, ARCHE73197 P, Eryan49526 P dernier solde. Défense20000 P acceptée, non débitée, projection53197 P ; honoraires Dorgan/expert non fixés. Réseau0 P."
 }

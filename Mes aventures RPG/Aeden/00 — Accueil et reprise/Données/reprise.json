@@ -2,17 +2,17 @@
   "schema_version": 1,
   "campagne": "Aeden",
   "branche": "principale",
-  "sauvegarde_id": "AED-J8-010",
-  "ordre": 10,
-  "date_univers": "1842 TC — 22 Doréal",
-  "heure": "22:57",
-  "lieu": "Appartement personnel Aedan — chambre",
-  "source_scene": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md",
-  "point_majeur": "Fin J8",
+  "sauvegarde_id": "AED-J9-011",
+  "ordre": 11,
+  "date_univers": "1842 TC — 24 Doréal",
+  "heure": "01:47",
+  "lieu": "Résidence Nomade — chambre, terrasse Kharvoss",
+  "source_scene": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md",
+  "point_majeur": "Fin J9 / appel entrant J10",
   "reprise_prevue": {
-    "date_univers": "1842 TC — 23 Doréal",
-    "heure": "05:45",
-    "lieu": "Appartement personnel Aedan — chambre"
+    "date_univers": "1842 TC — 24 Doréal",
+    "heure": "01:47",
+    "lieu": "Résidence Nomade — chambre, terrasse Kharvoss"
   },
   "regularisation": {
     "id": "AED-REG-J5-001",
@@ -72,5 +72,13 @@
     "entreprise": "Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Arche Industries.md",
     "partenariat": "AI-PART-1842-001 signé, délai non déclenché",
     "etat_complet": "AED-J8-010 ordre10, fin Ignis 22 Doréal 1842 TC, 22:57, appartement personnel, Aedan au lit en short noir léger, ORION déployé contre flanc, intact. Réveil programmé 23 Doréal Aéris 05:45, arrivée Eryan06:20 café, départ moto06:30, arrivée estimée07:15–30. Moto garage, équipement combat préparé non porté. Rang B, classe A32 2031/2642, profession S28 1568/2098 (J7 à arbitrer), FOR250 VIT265 END300 AGI282 SAG395 PER331, 0 point libre, HP2650 MP3950 au repos, EP non mesuré, régénération95/min. Aucun gain J8 arbitré. Eryan B C22 680/1402 B46 3980/5050, solde49526 P, domicile, vêtements empruntés lavés à rapporter. Aedan200500 P, Arche73197 P, capital100000 P, dette0, CA0, Aedan100%. KH-006 transmis22:08 Victor/Mira/Eryan, réponse Eryan22:46, aucune autre réponse reçue à22:50. Kharvoss personnel, usage gratuit Arche, N3 nommé KN3, fermé conservation active, IV Aedan, cristal bracelet ; aucun nouvel essai. Camp ancien abri verrouillé,12 repas,2 cristaux terre et outils. Nouvel abri B Arche, malle B personnelle pleine189 portions et extras, eau120L, Aquaeris B Arche, articles domestiques personnels, vêtements et stocks personnels transférés au bracelet, volume exact non mesuré. 23 09:00 Dorgan et3 techniciens confirmés, récupération ancien abri après vidage par Aedan/Eryan, communication/relay à vérifier, don matériel labo promis non livré. 23 19h–24 07h mission spectrale payée9680 P personnel, Aedan présent. Eryan retour tard après-midi23, repos24, mise à disposition25–9 Bruméal. Maël retour24, visite25 matin, réunion3 Bruméal12h. Devis Arvand en attente. AI-PART-1842-001 signé, 30 jours à première entrée professionnelle Alyssa au KN3, visite familiale semaine prochaine expressément exclue, date non fixée ; 5 expertises dues,0 faites,0 P. Mira invitation conditionnelle après analyses, aucune activation ni transfert. KH-AV-001 signature Aedan non jouée. Aucun prêt, associé, salaire nouveau, ni mission Eryan choisie."
+  },
+  "etat_j9": {
+    "solde_personnel": 200500,
+    "tresorerie_arche": 73197,
+    "dette_arche": 0,
+    "eryan_solde": 49526,
+    "commande_defense_non_payee_P": 20000,
+    "etat_complet": "AED-J9-011, ordre11. Jour10 Astralis24 Doréal1842 TC 01:47, chambre Résidence Nomade B sur terrasse Kharvoss. Aedan nu au lit, réveillé par appel prioritaire entrant d'Alaric Voss depuis KN2, pas décroché, ORION déployé intact près de lui. Portail Nexum fermé, refuge verrouillé, malle alimentaire au bracelet. Reprendre exactement par appel, aucun rapport KN1/KN2 lu, aucune entrée KN3 par Veilleurs. Aedan B classe A32 2031/2642, profession S28 1568/2098 (arbitrages J7/J9 en attente), FOR250 VIT265 END300 AGI282 SAG395 PER331, zéro point libre, HP max2650 MP max3950 EP max3000, régénération mana95/min ; aucune blessure ni nouvelle mesure au réveil. Identification base A, pénétration S grâce rang B, complète ≤S, partielle SS, faible SSS. Quatre titres actifs : Pionnier des deux disciplines, Protecteur des profondeurs, Vétéran des labyrinthes, Maître de Kharvoss. Aedan200500 P, ARCHE73197 P capital100000 P dette0 CA0 Aedan100%, commande défense20000 P acceptée non payée, projection53197 P. Eryan B C22 680/1402 B46 3980/5050, dernier solde49526 P, domicile. Maël B A28 750/2098 A29 850/2228, retour ville24 prévu. Aucun associé ni transfert d'actions. Kharvoss personnel, accès gratuit ARCHE. Aedan V et liaison SYSTÈME complète100%, Eryan IV, ORION III, quatre visiteurs I jusqu'à07:00, Maël IV documentaire distant actif, physique préconfiguré sans cristal ;70 cristaux vierges. Nexum SS personnel lié100%, capacité1000000m³ stable, NX-01 115m² ×3m=345m³ alloués,999655m³ non alloués, vide, portail NX-P01 fermé,0 occupant. KN3 cinq prototypes scellés, cellule03 vide. Restauration KH-REST-001 dernier relevé19:28 diagnostic100 énergie100 circuits94 auxiliaires87 calibration62 initialisation68%, G1 80 G2 65 G3 35%,8 accumulateurs opérationnels ; état01:47 non mesuré. AI-NET-001 opérationnel, distant,3 utilisateurs,5 divisions+4 espaces communs+3 privés,69 rubriques. Repas malle186+12 anciens=198, eau118L, jus17,5L. Prochains : rapport Veilleurs avant KN3, fin prévue07:00 ; Dorgan devis/plans avant10:00 ; Maël retour24, Eryan repos/courses24 ;25 08:00 récupérer Eryan domicile,09:00 Maël Kharvoss/cristal IV ; mission25–9 Bruméal ; réunion3 Bruméal12–18 en ville maintenue malgré intention de rester sur site15j, à résoudre. Défense, don BDA, devis Arvand, Alyssa/Mira et déplacement refuge KN2 en attente. Aucun nouveau paiement, EXP ni résultat spectral inventé."
   }
 }

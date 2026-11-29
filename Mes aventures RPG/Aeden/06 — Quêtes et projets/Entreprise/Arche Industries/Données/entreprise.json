@@ -104,7 +104,13 @@
   ],
   "installations": {
     "nom_interne": "KN3",
-    "statut": "préservation, essais non autorisés"
+    "statut": "restauration en cours, essais non lancés",
+    "accreditations": {
+      "Aedan": "V",
+      "Eryan": "IV",
+      "ORION": "III",
+      "Mael": "IV documentaire; physique préconfiguré"
+    }
   },
   "actifs_achetes": [
     {
@@ -126,6 +132,26 @@
       "expertises_realisees": 0,
       "remuneration_P": 0,
       "visite_familiale_exclue": true
+    }
+  ],
+  "reseau": {
+    "id": "AI-NET-001",
+    "actif": true,
+    "distant": true,
+    "utilisateurs": [
+      "Aedan Blackwell",
+      "Eryan Valeris",
+      "Maël Varyn"
+    ],
+    "espaces": 12,
+    "rubriques": 69,
+    "cout_P": 0
+  },
+  "engagements_non_payes": [
+    {
+      "objet": "Défense Kharvoss",
+      "montant_P": 20000,
+      "statut": "accepté, paiement différé à Victor"
     }
   ]
 }

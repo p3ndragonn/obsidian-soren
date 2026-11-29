@@ -25,3 +25,7 @@ Six prototypes documentés, trois S et trois SS (raretés documentaires). Propri
 Nexum : **1 000 000 m³, stabilité parfaite, espace personnalisable**, décision du Fondateur. Les données d’archives ne valent pas vérification physique des artefacts. Les six cellules restent scellées ; aucun prix ou valeur marchande établi.
 
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss.md|KN3]]
+
+
+## État J9 prioritaire
+Cellule03 vide depuis15:21 : Nexum retiré et lié Aedan100%, SS confirmé partiellement. Les cinq autres cellules demeurent scellées ; aucune activation ni transfert. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]

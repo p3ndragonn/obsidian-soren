@@ -453,11 +453,13 @@
       "heure": "09:00",
       "titre": "Dorgan disponible ; équipe sécurité et horaire à confirmer",
       "engagement": "Dorgan disponible ; équipe sécurité et horaire à confirmer",
-      "statut": "confirme",
+      "statut": "realise",
       "branche": "principale",
       "ordre_creation": 8,
       "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md",
-      "source_actualisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md"
+      "source_actualisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md",
+      "ordre_realisation": 11,
+      "source_realisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
     },
     {
       "id": "AED-AG-35",
@@ -466,23 +468,24 @@
       "heure": "19:00",
       "titre": "Veilleurs d'Argent, 23 19h–24 7h, payé",
       "engagement": "Veilleurs d'Argent, 23 19h–24 7h, payé",
-      "statut": "confirme",
+      "statut": "en_cours",
       "branche": "principale",
       "ordre_creation": 8,
       "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md",
-      "source_actualisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md"
+      "source_actualisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
     },
     {
       "id": "AED-AG-36",
       "date": "25 Doréal 1842 TC",
       "date_univers": "25 Doréal 1842 TC",
-      "heure": "à convenir",
+      "heure": "08:00",
       "titre": "Début mission Eryan 15j",
       "engagement": "Début mission Eryan 15j",
       "statut": "prevu",
       "branche": "principale",
       "ordre_creation": 8,
-      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md"
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md",
+      "source_actualisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
     },
     {
       "id": "AED-AG-37",
@@ -588,10 +591,12 @@
       "heure": "09:00",
       "titre": "Dorgan et trois techniciens, inspection et reprise ancien abri",
       "engagement": "Dorgan et trois techniciens, inspection et reprise ancien abri",
-      "statut": "confirme",
+      "statut": "realise",
       "branche": "principale",
       "ordre_creation": 10,
-      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md"
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md",
+      "ordre_realisation": 11,
+      "source_realisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
     },
     {
       "id": "AED-AG-46",
@@ -600,22 +605,25 @@
       "heure": "fin après-midi",
       "titre": "Retour Eryan",
       "engagement": "Retour Eryan",
-      "statut": "prevu",
+      "statut": "realise",
       "branche": "principale",
       "ordre_creation": 10,
-      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md"
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md",
+      "ordre_realisation": 11,
+      "source_realisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
     },
     {
       "id": "AED-AG-47",
       "date": "25 Doréal 1842 TC",
       "date_univers": "25 Doréal 1842 TC",
-      "heure": "matin",
+      "heure": "09:00",
       "titre": "Visite Maël avec diagnostics",
       "engagement": "Visite Maël avec diagnostics",
-      "statut": "prevu",
+      "statut": "confirme",
       "branche": "principale",
       "ordre_creation": 10,
-      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md"
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md",
+      "source_actualisation": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
     },
     {
       "id": "AED-AG-48",
@@ -652,6 +660,90 @@
       "branche": "principale",
       "ordre_creation": 10,
       "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md"
+    },
+    {
+      "id": "AED-AG-51",
+      "date": "24 Doréal 1842 TC",
+      "date_univers": "24 Doréal 1842 TC",
+      "heure": "01:47",
+      "titre": "Appel Alaric avant KN3, en attente de réponse",
+      "engagement": "Appel Alaric avant KN3, en attente de réponse",
+      "statut": "en_cours",
+      "branche": "principale",
+      "ordre_creation": 11,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
+    },
+    {
+      "id": "AED-AG-52",
+      "date": "24 Doréal 1842 TC",
+      "date_univers": "24 Doréal 1842 TC",
+      "heure": "avant 10:00",
+      "titre": "Dorgan : plans, devis, rapport, phasage",
+      "engagement": "Dorgan : plans, devis, rapport, phasage",
+      "statut": "confirme",
+      "branche": "principale",
+      "ordre_creation": 11,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
+    },
+    {
+      "id": "AED-AG-53",
+      "date": "25 Doréal 1842 TC",
+      "date_univers": "25 Doréal 1842 TC",
+      "heure": "08:00",
+      "titre": "Récupérer Eryan à son domicile",
+      "engagement": "Récupérer Eryan à son domicile",
+      "statut": "confirme",
+      "branche": "principale",
+      "ordre_creation": 11,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
+    },
+    {
+      "id": "AED-AG-54",
+      "date": "25 Doréal 1842 TC",
+      "date_univers": "25 Doréal 1842 TC",
+      "heure": "09:00",
+      "titre": "Cristal Maël IV physique à attribuer lors de visite",
+      "engagement": "Cristal Maël IV physique à attribuer lors de visite",
+      "statut": "prevu",
+      "branche": "principale",
+      "ordre_creation": 11,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
+    },
+    {
+      "id": "AED-AG-55",
+      "date": "24 Doréal 1842 TC",
+      "date_univers": "24 Doréal 1842 TC",
+      "heure": "journée",
+      "titre": "Eryan repos et achats préparatoires",
+      "engagement": "Eryan repos et achats préparatoires",
+      "statut": "prevu",
+      "branche": "principale",
+      "ordre_creation": 11,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
+    },
+    {
+      "id": "AED-AG-56",
+      "date": "Bruméal 1842 TC",
+      "date_univers": "Bruméal 1842 TC",
+      "heure": "à définir",
+      "titre": "Projet vente appartement/atelier, transfert siège avant vente",
+      "engagement": "Projet vente appartement/atelier, transfert siège avant vente",
+      "statut": "conditionnel",
+      "branche": "principale",
+      "ordre_creation": 11,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
+    },
+    {
+      "id": "AED-AG-57",
+      "date": "24 Doréal 1842 TC",
+      "date_univers": "24 Doréal 1842 TC",
+      "heure": "après sécurisation",
+      "titre": "Déplacer refuge KN2 si emplacement vérifié",
+      "engagement": "Déplacer refuge KN2 si emplacement vérifié",
+      "statut": "conditionnel",
+      "branche": "principale",
+      "ordre_creation": 11,
+      "source": "Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md"
     }
   ]
 }
