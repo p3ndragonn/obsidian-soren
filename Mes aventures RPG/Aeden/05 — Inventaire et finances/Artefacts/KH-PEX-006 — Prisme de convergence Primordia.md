@@ -67,3 +67,6 @@ Sortie de conservation selon le dossier et les procédures applicables. Aucune a
 Illustration originale générée le 29 novembre 2026, fournie par le joueur et intégrée sans réencodage. Référence graphique ; les données textuelles priment. Les effets lumineux figurés ne prouvent aucune activation.
 
 [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/Registre — Prototypes expérimentaux du KN3.md|Registre des prototypes expérimentaux du KN3]] · [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss.md|KN3]] · [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Inventaire actuel.md|Inventaire actuel]]
+
+## État prioritaire J11 22:48
+Identifié partiellement SS J10. Intégrité100%, hors tension sur banc KN3-04, dernière configuration vitalité, cellule06 vide refermée. KH-SEC-004 accès Aedan,ORION,Maël,Eryan uniquement ; manipulation IV non autorisée. Études complètes [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/PRI-EXP-011 — Matrice des spécialisations.md]]. Aucun lien personnel établi.

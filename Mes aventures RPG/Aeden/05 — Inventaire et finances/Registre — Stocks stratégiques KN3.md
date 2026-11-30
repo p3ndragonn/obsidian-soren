@@ -212,3 +212,6 @@ Bilan : 26 références consommées, 38 inchangées. 0 P débité. Aucune ressou
 
 ## EID-INV-001 — 25 Doréal 06:55 (état courant prioritaire)
 [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Rapport EID-INV-001 — Inventaire et maintenance KN3.md]]. 64 références physiques confirmées, corrections R01/PRI-MNT-001 : connecteurs822, conducteurs1229,5m, fluide transfert117,80L, encre éthérique11,98L. Aucun prélèvement nocturne supplémentaire. Totaux recalculés 3381kg,526,38L,1229,5m,5236u. Valeur indicative 28 515 542 P sur47 références,17 S/SS non valorisées. Maintenance90j 565682 P valeur de stock, achats0 P. Propriété Aedan inchangée. Aucun transfert, réservation ni achat.
+
+## Rectification J11 — agrégats EID-INV-001
+Les lignes individuelles du registre et du rapport font foi : refroidissement B 234 L (non 222), roulements B 83 (non 82), articulations B 63 (non 61). Totaux 3 381 kg, 538,38 L, 1 229,5 m, 5 239 unités, valorisation indicative partielle 28 527 842 P (47 références, 17 S/SS non valorisées). Correction documentaire +12 300 P, sans transaction, prélèvement ni acquisition. Prévision 90j inchangée 565 682 P, achats nécessaires 0 P.

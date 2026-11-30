@@ -192,3 +192,6 @@ Accompagne Aedan à Kharvoss, accréditation III08:21 puis IV15:29 ; documentati
 
 ## J10 — Accréditation
 IV maintenue ; révision KH-ADM-002 à02:18 interdit accès physique aux confinements d'artefacts, documentation et autres droits maintenus. Aucun nouvel événement personnel ni notification attestée. Domicile, repos/courses24, rendez-vous25 08:00 inchangé.
+
+## J11
+08:04–17 petit déjeuner avec Aedan, bracelet argent souhaité2–3m³, Elena recherche références <5m³. Arrivée Kharvoss09:09, rencontre Maël, droits résidence/malle authentifiés. Étude microgravure KN3-06 avec Maël à partir16:47, aucune fabrication ni prélèvement attesté. Cuisine déjeuner et dîner. Accès KN3-04 autorisé22:48, pas manipulation Primordia. EXP non arbitré, solde dernier49526 P, dépenses courses non chiffrées. Mission jusqu'au9 Bruméal.

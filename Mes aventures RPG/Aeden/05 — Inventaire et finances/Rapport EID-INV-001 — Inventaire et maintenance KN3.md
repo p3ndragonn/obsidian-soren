@@ -149,3 +149,6 @@ Deux stations microgravure S documentaires, four, trois assemblages et quatre es
 
 ## Garantie alternative
 Seuil indicatif métaux 73 680 P : bronze 123kg =73 800 P ; argent éthérique 8,2kg =73 800 P ; mithril 6,2kg =74 400 P ; adamantite 4,1kg =73 800 P. Acceptation bancaire non obtenue. Aucune affectation. Recommandations : préserver S/SS, expertiser excédents avant vente, entretien courant sans achat, budgets spécifiques. Dépenses et commandes 0. Recharge EIDOLON et autocontrôle début06:55, fin et réserve non mesurées.
+
+## Rectification J11 — agrégats EID-INV-001
+Les lignes individuelles du registre et du rapport font foi : refroidissement B 234 L (non 222), roulements B 83 (non 82), articulations B 63 (non 61). Totaux 3 381 kg, 538,38 L, 1 229,5 m, 5 239 unités, valorisation indicative partielle 28 527 842 P (47 références, 17 S/SS non valorisées). Correction documentaire +12 300 P, sans transaction, prélèvement ni acquisition. Prévision 90j inchangée 565 682 P, achats nécessaires 0 P.

@@ -65,3 +65,6 @@ Dossier EIDOLON reçu17:48, confirme25 Doréal09:00 Kharvoss avec instruments de
 
 ## J10 — Accréditation
 IV documentaire maintenu ; physique préconfiguré, cristal toujours à remettre 25 Doréal. Révision KH-ADM-002 à02:18 : accès physique aux confinements d'artefacts interdit, documentation scientifique et autres droits maintenus. Aucun nouvel accès à ORION. Aucune notification attestée.
+
+## J11
+09:09 rencontre physique Eryan, visite Kharvoss, chambre/refuge/malle autorisés, IV physique authentifié, 10:15–12:03 tour KN3. Assistance mesures Primordia 13:05–16:47, puis familiarisation microgravure avec Eryan, aucun prélèvement/fabrication. EID autorité3 non signée. Accès KN3-04 autorisé22:48, pas manipulation Primordia. Seconde unité étude à discuter demain, pas commande. EXP non arbitré.
