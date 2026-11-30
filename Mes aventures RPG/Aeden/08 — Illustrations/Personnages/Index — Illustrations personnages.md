@@ -32,3 +32,6 @@ Conserver ici les fichiers d'images associés, les réutiliser lorsque leur iden
 Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illustrations existantes de cette collection sont approuvées comme références graphiques ou variantes. Les descriptions et données canoniques priment ; aucune découverte, rencontre, activation ou modification mécanique n’en découle.
 
 [[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].
+
+## Dorgan Pierrevoûte — portrait
+- ID : IMG-AED-DORGAN-01 ; [Portrait](Dorgan%20Pierrevo%C3%BBte%20%E2%80%94%20Portrait.webp) ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Dorgan Pierrevoûte]] ; v1, WebP, 3 016 111 octets, fichier fourni par le joueur, archivé le 30 novembre 2026, date de création non confirmée. Architecte nain des structures souterraines ; contrôle visuel détaillé en attente. Aucun fait narratif modifié.

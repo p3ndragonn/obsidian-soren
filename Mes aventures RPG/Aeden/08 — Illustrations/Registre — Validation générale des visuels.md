@@ -156,3 +156,11 @@ Périmètre : 131 fichiers existants au moment de la décision. Les fichiers fut
 | [Personnages/Eryan Valeris — Portrait officiel.webp](Personnages/Eryan%20Valeris%20%E2%80%94%20Portrait%20officiel.webp) | `31b05757e1d0d33476d6457eaf94f59ae1b060b6` | Approuvé |
 | [Personnages/Maël Varyn — Portrait officiel.webp](Personnages/Ma%C3%ABl%20Varyn%20%E2%80%94%20Portrait%20officiel.webp) | `d4fc1c0d9d6c5845bfb8f1e3d742eafb0cb10a7e` | Approuvé |
 | [Personnages/Victor Blackwell — Portrait officiel.webp](Personnages/Victor%20Blackwell%20%E2%80%94%20Portrait%20officiel.webp) | `d901b0cbc5f8a5255f25f1d95729cbcc2ea5a08a` | Approuvé |
+
+## Ajouts du 30 novembre 2026 — classement sans réencodage
+Ces deux fichiers postérieurs à l'approbation générale du 28 novembre ne sont pas déclarés automatiquement approuvés. Fichiers fournis par le joueur, déplacés avec leurs blobs Git d'origine ; aperçu direct des fichiers volumineux indisponible via le connecteur.
+
+| Fichier | Empreinte Git | Statut |
+| --- | --- | --- |
+| [Personnages/Dorgan Pierrevoûte — Portrait.webp](Personnages/Dorgan%20Pierrevo%C3%BBte%20%E2%80%94%20Portrait.webp) | `23a3f00afe5fbe86243896ef6bbd9022835fcadb` | Archivé, validation visuelle à confirmer |
+| [Scènes/Jour 12 — Petit-déjeuner à la Résidence Nomade.png](Sc%C3%A8nes/Jour%2012%20%E2%80%94%20Petit-d%C3%A9jeuner%20%C3%A0%20la%20R%C3%A9sidence%20Nomade.png) | `42ae76308e4244c65a6ff6dc3518daa6cf305741` | Scène archivée, validation visuelle à confirmer |

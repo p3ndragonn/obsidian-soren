@@ -50,3 +50,7 @@ Sources : [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8
 
 ## J9 — situation prioritaire au 24 Doréal01:47
 Déployée sur terrasse, verrouillée, Aedan nu au lit, ORION auprès de lui, malle alimentaire retirée20:29 au bracelet. Douche jouée20:38–58. Déplacement KN2 conditionnel après sécurisation. Transfert dans Nexum évoqué mais ni repli ni essai de compatibilité. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+
+## Scène du jour 12 — Petit-déjeuner
+![Petit-déjeuner à la Résidence Nomade](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Jour%2012%20%E2%80%94%20Petit-d%C3%A9jeuner%20%C3%A0%20la%20R%C3%A9sidence%20Nomade.png)
+26 Doréal 1842 TC, Aedan, Maël, Eryan et ORION. Illustration narrative archivée, distincte du visuel intérieur officiel et du plan.
