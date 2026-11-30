@@ -18,3 +18,7 @@ Offres indicatives non souscrites : équipement 3–7 ans 3,2–4,5 % ; aménage
 ## Fin J8
 AED-T012 −25000 P résidence B ; AED-T013 −1803 P Aquaeris B. Trésorerie73197 P, dette0, CA0 ; frais mensuels60 P non débités, capital100000 P inchangé.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+
+## J11 — proposition de garantie mobilière
+25 Doréal J11 : Gabriel 06:36 propose garantie mobilière avec seuils indicatifs métaux 73 680 P, équipement courant 92 100 P, ancien/expérimental 122 800 P ; expertise, provenance, libre cessibilité, acceptation direction. AI-CON-1842-002 convention Aedan/ARCHE présignée 06:51, transmise à Victor 06:52 : matrice mémorielle 031-C A, 12×7 cm, intégrité99%, mémoire73%, libre, valeur matérielle estimée 95 000 P, BDA propriétaire ; prêt 61 400 P, restitution avant huit mois à compter de l'immobilisation, remboursement anticipé intégral ou substitution acceptée ; une semaine d'expertise d'Aedan sans rémunération supplémentaire, calendrier et travaux à convenir ; dépôt direct par Victor avec rapport expertise/provenance/état. Victor 06:54 favorable sous réserve avis Mira, expertise, signature et accord bancaire. Aucune garantie constituée, aucun dépôt, aucun prêt décaissé, aucune dette nouvelle, aucun engagement de prestation entré en vigueur.

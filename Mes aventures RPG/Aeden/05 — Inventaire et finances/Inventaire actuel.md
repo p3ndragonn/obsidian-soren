@@ -112,3 +112,7 @@ Nexum SS personnel retiré KN3 cellule03, liaison100%, NX-01 345m³ alloués sur
 
 ## KH-INV-002 — 24 Doréal 02:12 (stocks KN3 actualisés)
 Inventaire complet réconcilié : [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Registre — Stocks stratégiques KN3.md#KH-INV-002 — Inventaire réconcilié, état courant prioritaire]]. 64 références, 26 consommées,38 inchangées. Sorties après relevé précédent : 10 kg de métaux,10,4 L de fluides/encres,30 m de conducteurs,7 cristaux,39 composants/pièces. Consommations antérieures déjà intégrées, ne pas déduire une seconde fois. Aucune ressource S/SS consommée, aucun flux monétaire. Propriété Aedan inchangée. Relevé instrumental, pas de visite physique. Ce complément ne déplace pas le point de reprise général AED-J9-011.
+
+
+## J11 08:04 — état courant
+[[Mes aventures RPG/Aeden/05 — Inventaire et finances/Rapport EID-INV-001 — Inventaire et maintenance KN3.md]] : stocks KN3 confirmés, valeur partielle28 515 542 P, 64 références. Aucun mouvement physique supplémentaire. KH-OPS-001 14/14. Aedan café consommé quantité non mesurée, terminal bracelet, ORION compact, moto au domicile Eryan ; refuge verrouillé. Aucun achat. [[Mes aventures RPG/Aeden/99 — Archives/États de reprise/AED-J11-014.md]].

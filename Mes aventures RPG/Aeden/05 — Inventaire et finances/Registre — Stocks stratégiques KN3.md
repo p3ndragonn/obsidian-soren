@@ -208,3 +208,7 @@
 | Noyaux secondaires générateur | A | 3 | 0 | 0 | 0 | 3 | u |
 
 Bilan : 26 références consommées, 38 inchangées. 0 P débité. Aucune ressource S/SS consommée. Stocks personnels Aedan, usage ARCHE selon convention. Le relevé ne clôt pas à lui seul le programme technique ni la mission spectrale.
+
+
+## EID-INV-001 — 25 Doréal 06:55 (état courant prioritaire)
+[[Mes aventures RPG/Aeden/05 — Inventaire et finances/Rapport EID-INV-001 — Inventaire et maintenance KN3.md]]. 64 références physiques confirmées, corrections R01/PRI-MNT-001 : connecteurs822, conducteurs1229,5m, fluide transfert117,80L, encre éthérique11,98L. Aucun prélèvement nocturne supplémentaire. Totaux recalculés 3381kg,526,38L,1229,5m,5236u. Valeur indicative 28 515 542 P sur47 références,17 S/SS non valorisées. Maintenance90j 565682 P valeur de stock, achats0 P. Propriété Aedan inchangée. Aucun transfert, réservation ni achat.

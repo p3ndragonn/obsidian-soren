@@ -29,3 +29,7 @@ Mise à disposition Eryan 15 jours 9600 P intégralement payés AED-T005, reste0
 ## J8 — 14:26
 BDA-MAD-1842-027 signée,9600 P payés J7, reste0. KH-SP-1842-001 9680 P payés AED-T009, reste0, prestation23–24 Doréal à réaliser. Arche tenue bancaire60 P/mois non prélevée, date inconnue ; aucun emprunt ni travaux commandés. Devis Dorgan, sécurité, Arvand en attente.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+
+
+## J11 — garantie mobilière conditionnelle
+25 Doréal J11 : Gabriel 06:36 propose garantie mobilière avec seuils indicatifs métaux 73 680 P, équipement courant 92 100 P, ancien/expérimental 122 800 P ; expertise, provenance, libre cessibilité, acceptation direction. AI-CON-1842-002 convention Aedan/ARCHE présignée 06:51, transmise à Victor 06:52 : matrice mémorielle 031-C A, 12×7 cm, intégrité99%, mémoire73%, libre, valeur matérielle estimée 95 000 P, BDA propriétaire ; prêt 61 400 P, restitution avant huit mois à compter de l'immobilisation, remboursement anticipé intégral ou substitution acceptée ; une semaine d'expertise d'Aedan sans rémunération supplémentaire, calendrier et travaux à convenir ; dépôt direct par Victor avec rapport expertise/provenance/état. Victor 06:54 favorable sous réserve avis Mira, expertise, signature et accord bancaire. Aucune garantie constituée, aucun dépôt, aucun prêt décaissé, aucune dette nouvelle, aucun engagement de prestation entré en vigueur.
