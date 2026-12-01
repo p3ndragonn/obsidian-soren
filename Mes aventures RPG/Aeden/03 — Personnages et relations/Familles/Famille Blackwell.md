@@ -24,3 +24,10 @@ En 1842 TC, âges approximatifs : Victor 265 ans (rang A), Elena 255 ans (rang B
 ## J6
 Aedan affirme que ses parents connaissent l'ensemble de son cursus. Victor sollicité pour logistique J7, confirmation non lue ; Elena a reçu une réponse d'Aedan05:27 (envoi joué, réception non attestée). Information privée sur capacité logistique entreprise dans registre réservé.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 6 — Bilan.md]]
+
+
+## J12 — Règles familiales révélées par Aedan
+1. Le business en famille reste en famille.
+2. On peut parler de tout, rien n'est tabou.
+3. Ne jamais jouer aux cartes en présence d'Elena ni même en parler.
+4. 48h après retour d'expédition Aedan, vérifier qu'il mange et se lave correctement. Maël/Eryan informés. Réduction à12/24h plaisanterie refusée.

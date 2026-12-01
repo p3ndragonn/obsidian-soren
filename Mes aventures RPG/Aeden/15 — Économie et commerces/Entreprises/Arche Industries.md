@@ -53,3 +53,7 @@ Trésorerie73197 P, capital100000 P inchangé, dette0, CA0. Achats Résidence No
 
 ## J9 — état courant
 Trésorerie73197 P, capital100000 P, dette0, CA0, Aedan100%. Défense sur mesure20000 P acceptée non payée, projection53197 P ; Dorgan devis attendu24 avant10:00, expert et honoraires non fixés. Résidence déployée terrasse, Aquaeris non installé. Réseau [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/Réseau privé ARCHE.md]] opérationnel. KN3 restauration active, droits Eryan IV et Maël documentaire IV. Conditions progressives de participation Eryan/Maël en discussion, aucune action transférée. Projet siège Kharvoss avant vente atelier personnel en Bruméal. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+
+
+## J12 — Financement et association
+Prêt61400 P signé18:13,4,1%60mois,0 tirage, garantie031-C BDA déposée, trésorerie73197 P inchangée. Conditions/apports/rémunérations accord verbal, voir [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/AI-PREP-001 — Dossier préparatoire à l’association.md]]. Aucun versement, transfert ni contrat d'association signé.
