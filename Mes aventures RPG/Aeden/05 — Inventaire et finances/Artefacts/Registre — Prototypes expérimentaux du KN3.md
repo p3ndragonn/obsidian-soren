@@ -29,3 +29,7 @@ Nexum : **1 000 000 m³, stabilité parfaite, espace personnalisable**, décisio
 
 ## État J9 prioritaire
 Cellule03 vide depuis15:21 : Nexum retiré et lié Aedan100%, SS confirmé partiellement. Les cinq autres cellules demeurent scellées ; aucune activation ni transfert. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+
+
+## J13 — ordre 18:12
+Helion cellule01 vide, hors tension au KN3-09 station02, retour en cours. Primordia cellule06 vide, hors tension KN3-04, retour en cours. Nexum cellule03 réinstallé J10, EIDOLON actif cellule05 vide, Aetheris02/Alchemion04 scellés. HEL-PRI-PREP-001 : retour conservation puis couplage J14 07h demandé, non réalisé.

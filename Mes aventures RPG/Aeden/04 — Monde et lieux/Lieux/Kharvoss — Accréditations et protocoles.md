@@ -20,3 +20,7 @@ KH-ADM-001 à005 consultés, textes intégraux historiques non retrouvés : V di
 
 ## J11 — état prioritaire 22:48
 Maël IV physique authentifié 10:15–10:27, EID III, Eryan IV, ORION III, Aedan V : 5 actifs. 68 cristaux vierges (30 personnels,20 temporaires,12 visiteurs,6 automates). Alyssa III physique en attente. Liaison V personnelle SYSTÈME100%, accès distant mondial, 12 onglets, surveillance en direct des installations instrumentées. RN-ACC-001 et MA-ACC-001 Eryan/Maël authentifiés. EID autorité3 pour eux toujours en attente. KH-AUT-PRI-002 extraction temporaire 12:08–12:30 expirée. KH-SEC-004 appliqué22:48 : KN3-04 accès uniquement Aedan, ORION, Maël, Eryan ; EIDOLON exclu après sortie, surveillance distante maintenue ; aucune autorisation de manipulation de Primordia accordée aux IV. Restriction jusqu'à révocation Aedan. Primordia hors tension sur banc, intégrité100%, dernière configuration vitalité. Autres restrictions et KH-SUC-001 inchangés.
+
+
+## J13 — 18:12
+KH-AUT-EID-001 : accès permanent EIDOLON KN3-12, sans ouverture par défaut. KH-AUT-HEL-001 expirée après extraction J13. KH-AUT-PRI-004 expirée après arrêt12:16. HEL-PRI-PREP-001 autorisé par Aedan : accès temporaire KN3-04 et ouverture/manipulation des seules cellules01/06, remise en conservation puis extraction, raccordement et activation pour J14 07h. Cible Helion30000/60000 MP. Dérogation KH-SEC-004 limitée à cette tâche, révocation à la fin ; aucun droit supplémentaire à d'autres personnes, aucune modification durable des restrictions.

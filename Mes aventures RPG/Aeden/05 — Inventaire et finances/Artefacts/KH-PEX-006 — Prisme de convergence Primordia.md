@@ -70,3 +70,7 @@ Illustration originale générée le 29 novembre 2026, fournie par le joueur et 
 
 ## État prioritaire J11 22:48
 Identifié partiellement SS J10. Intégrité100%, hors tension sur banc KN3-04, dernière configuration vitalité, cellule06 vide refermée. KH-SEC-004 accès Aedan,ORION,Maël,Eryan uniquement ; manipulation IV non autorisée. Études complètes [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/PRI-EXP-011 — Matrice des spécialisations.md]]. Aucun lien personnel établi.
+
+
+## J13 — état prioritaire 18:12
+Liaison personnelle Aedan100% depuis J12, maîtrise intégrale permanente validée Fondateur. Hors tension depuis12:16 J13 sur banc KN3-04, intégrité100%, réserve actuelle non mesurée. Retour cellule06 ordonné, en cours ; demain J14 couplage Helion sur banc KN3-04 opérationnel demandé pour07h, non réalisé. Dérogation EIDOLON spécifique HEL-PRI-PREP-001.

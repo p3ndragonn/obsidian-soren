@@ -88,3 +88,7 @@ Accompagne courses et famille, forme compacte en bracelet durant trajets, déplo
 
 ## J10 — 03:39
 Intact déployé, au lit contre Aedan dans Résidence Nomade. Caresse02:29, comportement habituel, ronronnement mécanique. Archives Seravhen : programme SER-AUT-06-F01 Felis A (20–35cm), forte correspondance documentaire avec ORION (26cm), non identification individuelle. Fabricant/numéro/slots/modules inconnus. SER-DOC-001 marquages, concordance plaque II déjà attestée ; catalogue 15 modules, Transmutis et Nexus analogies conversion/sensoriel sans preuve d'installation ; aucune nouvelle capacité, conscience ni rareté modifiée, aucun démontage. Aedan seul possède ces découvertes à ce stade. [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/Archives scientifiques — Seravhen.md]]
+
+
+## J13 — transfert volontaire 18:02–06
+ORION répond positivement par contact patte/main à demande capacité environ4000 MP. Injection progressive 4000 MP infernaux en4min (1000/min), consentement affirmatif, aucune saturation/fuite/échauffement détectés, redistribution active, intact apparent, rareté A inchangée. Cumul quantifié historique5750 MP (hors injections non chiffrées), ni réserve actuelle ni capacité maximale établies. Aedan3950 initial −4000 +380 régénération =330 MP. Dossier personnel, pas de publication de données ORION dans Codex Helion.
