@@ -4,7 +4,7 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
-version: 4
+version: 5
 id: DOC-AED-EC003FBFD6FC
 date_univers: null
 derniere_validation: "2026-11-24"
@@ -28,5 +28,5 @@ Situation initiale : trois Titres possédés, actifs par défaut (choix du joueu
 ## J14 — Acquisition
 | Titre | Conditions satisfaites | Effet passif | Actif | Date/source | Visibilité |
 | --- | --- | --- | --- | --- | --- |
-| Créateur d'Automate | Éveil d'ORION, décision Fondateur | À définir | Non | J14 07:55:53 | Joueur |
+| Créateur d'Automate | Éveil d'ORION, décision Fondateur | Facilite l'éveil racial d'Automates conscients à partir de constructs non raciaux, en aidant Aedan à identifier et favoriser les conditions propices à l'émergence d'une conscience autonome. Ne garantit pas la réussite, ne confère ni contrôle sur l'individu ni recette universelle ; aucun bonus chiffré fixé. | Non | J14 07:55:53 | Joueur |
 Quatre titres possédés (trois actifs), aucun bonus chiffré. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 14 — Éveil d’ORION.md]]

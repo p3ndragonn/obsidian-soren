@@ -140,3 +140,6 @@ J14, 28 Doréal 1842 TC, KN3-04, 07:55:53. Décision explicite du Fondateur dans
 ORION prononce « Merci, Aedan », Maël/Eryan entendent directement. Aucun nouveau test engagé. Prochaine échéance08:30 Alyssa confirmée ; Dorgan rapport détaillé ce soir. Finances et agenda J13 hors changements ci-dessus inchangés. Relevés personnels séparés des archives ARCHE.
 
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 14 — Éveil d’ORION.md]]
+
+## J14 — Précision du Fondateur, 07:56
+Titre Créateur d'Automate : Facilite l'éveil racial d'Automates conscients à partir de constructs non raciaux, en aidant Aedan à identifier et favoriser les conditions propices à l'émergence d'une conscience autonome. Ne garantit pas la réussite, ne confère ni contrôle sur l'individu ni recette universelle ; aucun bonus chiffré fixé. Effet passif conditionné à l'activation du titre ; demeure possédé non activé (trois titres actifs sur cinq). Aedan décrit à Maël et Eryan les notifications de son évolution, la rune et la reconnaissance raciale d'ORION. Aucun nouvel essai ni activation de compétence.
