@@ -4,7 +4,7 @@ campagne: Aeden
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
-version: 1
+version: 2
 id: PNJ-AED-MAEL
 date_univers: "1842 TC — 15 Doréal"
 derniere_validation: "2026-11-24"
@@ -68,3 +68,6 @@ IV documentaire maintenu ; physique préconfiguré, cristal toujours à remettre
 
 ## J11
 09:09 rencontre physique Eryan, visite Kharvoss, chambre/refuge/malle autorisés, IV physique authentifié, 10:15–12:03 tour KN3. Assistance mesures Primordia 13:05–16:47, puis familiarisation microgravure avec Eryan, aucun prélèvement/fabrication. EID autorité3 non signée. Accès KN3-04 autorisé22:48, pas manipulation Primordia. Seconde unité étude à discuter demain, pas commande. EXP non arbitré.
+
+## J14 — 08:04, titre Scientifiques de Kharvoss
+Décision explicite du Fondateur : Maël Varyn et Eryan Valeris acquièrent chacun le titre « Scientifiques de Kharvoss ». Effets : meilleure compréhension des outils disponibles dans le complexe, vue SYSTÈME des stocks et des lieux ; aucune possibilité de localisation des personnes. Aucun droit administratif, physique ou de prélèvement supplémentaire, aucun gain de stats, rang, EXP ou finances. Les deux bénéficiaires activent volontairement leur titre après lecture des notifications et en communiquent la teneur à Aedan. Pas de nouveau titre attribué à Aedan. 

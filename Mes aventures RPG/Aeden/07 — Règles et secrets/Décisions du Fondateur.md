@@ -62,3 +62,10 @@ J14, 28 Doréal 1842 TC, KN3-04, 07:55:53. Décision explicite du Fondateur dans
 
 ## J14 — Précision du Fondateur, 07:56
 Titre Créateur d'Automate : Facilite l'éveil racial d'Automates conscients à partir de constructs non raciaux, en aidant Aedan à identifier et favoriser les conditions propices à l'émergence d'une conscience autonome. Ne garantit pas la réussite, ne confère ni contrôle sur l'individu ni recette universelle ; aucun bonus chiffré fixé. Effet passif conditionné à l'activation du titre ; demeure possédé non activé (trois titres actifs sur cinq). Aedan décrit à Maël et Eryan les notifications de son évolution, la rune et la reconnaissance raciale d'ORION. Aucun nouvel essai ni activation de compétence.
+
+## J14 — 08:00–08:04, projet de reproduction runique
+Fondateur approuve le principe d'acquisition d'une rune par circulation prolongée du mana : Helion alimente Primordia, conversion vers affinité du sujet, assimilation par le sujet, retransmission vers un récepteur. Maël (infernal) et Eryan (lumière) consentent à tester après appel Alyssa08:30. Seuils et paramètres individuels non définis, aucun essai ni acquisition encore. Récepteur à choisir, ORION volontaire pour infernal uniquement, accumulateur envisagé pour lumière. 
+
+
+## J14 — 08:04, titre Scientifiques de Kharvoss
+Décision explicite du Fondateur : Maël Varyn et Eryan Valeris acquièrent chacun le titre « Scientifiques de Kharvoss ». Effets : meilleure compréhension des outils disponibles dans le complexe, vue SYSTÈME des stocks et des lieux ; aucune possibilité de localisation des personnes. Aucun droit administratif, physique ou de prélèvement supplémentaire, aucun gain de stats, rang, EXP ou finances. Les deux bénéficiaires activent volontairement leur titre après lecture des notifications et en communiquent la teneur à Aedan. Pas de nouveau titre attribué à Aedan. 
