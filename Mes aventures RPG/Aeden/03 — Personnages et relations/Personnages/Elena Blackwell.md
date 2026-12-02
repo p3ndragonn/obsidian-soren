@@ -72,3 +72,6 @@ Petit-déjeuner Aedan/Eryan/Alyssa, informée familier ORION.11:31–38 facilite
 ## Fin J8 — 22 Doréal 1842 TC
 Dîner familial, fière de création Arche, évoque canal vente Écrin d'Éther sans accord ; apprécie Eryan, invite à sortie commune. Visite famille Kharvoss semaine suivante à convenir.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+## J14 — appel familial après déjeuner
+Apprend éveil racial ORION et titre Créateur d'Automate (pas détails confidentiels). ORION l'appelle mamie ; promet collier dimensionnel léger pierre violette pour3 Bruméal, cadeau personnel non acquis, prix/capacité inconnus.

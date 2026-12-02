@@ -72,3 +72,6 @@ KH-AV-001 signe personnel/entreprise15:24 renonciation Kharvoss, Aedan signature
 ## Fin J8 — 22 Doréal 1842 TC
 Confirme Dorgan et3 techniciens23 09h ; reprise ancien abri après vidage Aedan/Eryan ; anciens équipements communication/relais à vérifier, don labo promis sous cession écrite après contrôle par Mira, pas livré. Invitation Mira KN3 conditionnelle pour essais4 S, collaboration résultats à négocier. Visite famille semaine prochaine. KH-006 reçu en transmission22:08, pas de réponse attestée.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+## J14 — 13:12
+Informé éveil racial ORION, titre Créateur d'Automate et principe général, pas protocole ni artefacts. ORION l'appelle papi. Signature personnelle de [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Contrats/AI-NDA-1842-002 — Victor Blackwell.md]], interdiction usage BDA/commercial/concurrentiel, sans modifier contrats existants. Appel en cours.

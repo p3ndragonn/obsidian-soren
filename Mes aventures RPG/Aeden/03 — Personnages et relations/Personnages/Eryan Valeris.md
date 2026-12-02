@@ -212,3 +212,6 @@ Demande explicite du joueur. Règlement p.5–6 et Annexe C art.C.2–4. Même a
 | Eryan | 22 680/1402 → 22 870/1402 | 190 | 46 3980/5050 → 46 4800/5050 | 820 | 0 |
 
 Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressources maximales inchangés. Tous gains de ce registre liquidés, ne pas recréditer. Voir [[Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md]].
+
+## J14 — déjeuner
+Envisage départ BDA après association, entretien privé Victor à solliciter après signature3 Bruméal ; veut terminer expertise Mira si accord. Aedan ne souhaite pas interférer. Date départ et prolongation non confirmées. Seravhen mi-Bruméal envisagé.

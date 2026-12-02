@@ -70,3 +70,6 @@ Création réalisée12:36, convention Eryan signée08:40, mission spectrale comm
 
 ## J14 — fin appel Alyssa 08:35–09:00
 Sous NDA, Aedan communique oralement recherches Helion/Primordia, 144 combinaisons, transfert50000 à ORION, éveil, titre, rune et premier résultat311 MP/min. Alyssa propose examen visuel/énergétique sans prélèvement le3 Bruméal matin, Aedan accepte, rendez-vous BDA sans heure exacte. Autorise Alyssa à informer Victor uniquement de sa venue pour voir Aedan ; message prévu après appel, pas encore attesté. Alyssa rapporte notices de maintenance, emblèmes secondaires non identifiés, recherche archives ordinaires : essaimage conscient par germe volontaire sur matrice vierge compatible, références à Ilyr, demande fonds spécialisés en cours, pas de vérification de son récit ni de genèse matricielle. Aedan envisage Seravhen mois prochain (Bruméal), Alyssa propose participer selon disponibilité ; dates/équipe/modalités non fixées, Aedan lui redira. Appel terminé09:00. Aucun frais ni publication.
+
+## J14 — nouvelles intentions
+3 Bruméal : Elena promet collier dimensionnel violet ORION, non acquis ; entretien Eryan/Victor après signature association à organiser. Mi-Bruméal (~15 envisagé) Seravhen, date et équipe non fixées. 28 Doréal après-midi essais runes Eryan puis Maël, puis enseignement ORION. NDA Victor signé13:12.
