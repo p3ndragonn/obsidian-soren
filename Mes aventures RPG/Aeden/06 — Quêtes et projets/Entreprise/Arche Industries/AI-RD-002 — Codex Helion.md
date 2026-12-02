@@ -50,3 +50,6 @@ Fin des essais. EIDOLON mandaté pour arrêt et retour d'Helion et Primordia dan
 
 ## J13 — clôture
 18:26 EIDOLON confirme remise en conservation Helion cellule01 et Primordia cellule06 KN3-12, scellés vérifiés, inactifs. Préparation couplage prévue J14 07h, pas encore réalisée. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 13 — Bilan.md]]
+
+## J14 — Premier couplage en charge
+J14 HEL-PRI-EXP-001, 07:10–07:55:53, alimentation neutre continue Helion→Primordia, spécialisation infernale. Premier relevé et régime moyen retenu : Helion captation1276,6/min, stabilisés1200, interne48, sortie1176, réserve−24/min ; Primordia conversion1120/min, auxiliaires56, sortie infernale1000, résidu neutre isolé22,4, pertes97,6 ; rendement89,29%. Durée45,876 min environ, émission45875,6 MP, réserve Helion environ28899/60000 (départ30000). Émission externe interrompue en fin d'essai, Helion et auxiliaires actifs ; aucune anomalie détectée, aucun remplacement ni dépense. Surveillance intégrale des deux matrices, flux, températures, régulations, résidus et pertes. Mesures fictionnelles du régime moyen, pas de preuve de seuil ultime. Données du destinataire et du familier strictement séparées.

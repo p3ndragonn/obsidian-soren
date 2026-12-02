@@ -55,3 +55,7 @@ Le Fondateur délègue explicitement la création d'une histoire locale et de tr
 ## J8 — décision 14:07
 Aucune directive ou mission imposée par Couronne/Guilde durant Bruméal1842 TC. Obligations préexistantes inchangées.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+
+## J14 — Éveil d’ORION et rune d’Aedan
+J14, 28 Doréal 1842 TC, KN3-04, 07:55:53. Décision explicite du Fondateur dans l'action : à 50 000 MP reçus pendant cette opération (1500 préliminaires inclus, 48500 continus), ORION acquiert la communication verbale directe et la race Automate (conscience individuelle reconnue ; socle officiel Constitution artificielle, Noyau énergétique, Reconfiguration structurelle ; sous-race, rang personnel, stats, ressources non établis). Lien familier et télépathie privée conservés, châssis historique rareté A, pas de nouveau rang automatique, pas de transfert de propriété ou statut juridique tranché. Aedan acquiert Captation du mana ambiant et Conversion infernale augmentée, rune sous poignet droit, titre Créateur d'Automate possédé non activé, effet à définir ; débit/rendement/limites des nouvelles capacités non mesurés. Pas de changement automatique de rang, niveau, stats, EXP ou finances. Exception individuelle, pas une loi générale d'éveil.
+[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 14 — Éveil d’ORION.md]]

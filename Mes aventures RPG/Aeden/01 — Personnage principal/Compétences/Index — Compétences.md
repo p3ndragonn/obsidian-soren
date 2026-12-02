@@ -45,3 +45,8 @@ Référencer uniquement les compétences réellement acquises, dans les catégor
 [[Mes aventures RPG/Aeden/01 — Personnage principal/Compétences/Modèle — Compétence|Modèle — Compétence]]
 
 - [[Mes aventures RPG/Aeden/01 — Personnage principal/Compétences/Socle racial Tiefling|Socle racial Tiefling]] — référence officielle ; race et sous-race validées ; compétences attribuées ci-dessus. Méditation, Cartographie et Communication : acquisitions biographiques validées. Total 22 compétences (7 Classe, 7 Profession, 3 raciales, 5 universelles).
+
+## J14 — Capacités acquises par décision du Fondateur
+- [[Mes aventures RPG/Aeden/01 — Personnage principal/Compétences/Captation du mana ambiant|Captation du mana ambiant]] — acquise ; paramètres inconnus.
+- [[Mes aventures RPG/Aeden/01 — Personnage principal/Compétences/Conversion infernale augmentée|Conversion infernale augmentée]] — acquise ; paramètres inconnus.
+[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 14 — Éveil d’ORION.md]]

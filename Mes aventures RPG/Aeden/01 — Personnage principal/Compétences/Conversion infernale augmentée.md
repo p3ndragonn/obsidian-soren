@@ -1,0 +1,2 @@
+# Conversion infernale augmentée
+Acquise J14 07:55:53 par décision explicite du Fondateur. Transformation améliorée du mana capté en mana infernal. Manifestation liée à la rune sous le poignet droit. Débit, rendement, coût, activation, rang et limites non définis ; aucun bonus de statistique ni modification automatique des 95 MP/min antérieurs. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 14 — Éveil d’ORION.md]]

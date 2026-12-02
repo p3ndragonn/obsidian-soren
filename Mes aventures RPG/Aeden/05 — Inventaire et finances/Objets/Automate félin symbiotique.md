@@ -37,3 +37,6 @@ Plaques originales restituées21:22 sans frais, emblème commun, fabricant incon
 ![ORION — mana infernal](../../08%20%E2%80%94%20Illustrations/Objets/ORION%20-%20Mana%20infernal.webp)
 
 Variante du même objet ; aucune transformation, modification de rareté ou acquisition supplémentaire. Voir la fiche maîtresse pour l'état mécanique.
+
+## J14 — Reconnaissance individuelle
+ORION reconnu individu de race Automate, châssis historique rareté A. Voir fiche maîtresse et [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 14 — Éveil d’ORION.md]]. Ne pas comptabiliser un nouvel objet ; ancien statut d'objet seul désormais historique, situation juridique non tranchée.

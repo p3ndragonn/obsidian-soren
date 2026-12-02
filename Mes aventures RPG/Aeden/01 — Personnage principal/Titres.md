@@ -24,3 +24,9 @@ sources:
 Maximum cinq Titres actifs ; possession illimitée. Titres secrets dans le registre réservé.
 
 Situation initiale : trois Titres possédés, actifs par défaut (choix du joueur), deux emplacements disponibles. Pas de cumul redondant avec compétences ; aucun bonus numérique ni récompense en Pièces.
+
+## J14 — Acquisition
+| Titre | Conditions satisfaites | Effet passif | Actif | Date/source | Visibilité |
+| --- | --- | --- | --- | --- | --- |
+| Créateur d'Automate | Éveil d'ORION, décision Fondateur | À définir | Non | J14 07:55:53 | Joueur |
+Quatre titres possédés (trois actifs), aucun bonus chiffré. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 14 — Éveil d’ORION.md]]
