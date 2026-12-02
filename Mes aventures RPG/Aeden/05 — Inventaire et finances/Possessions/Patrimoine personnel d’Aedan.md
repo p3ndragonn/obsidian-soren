@@ -40,3 +40,7 @@ Kharvoss propriété personnelle intégrale acquise gratuitement16:46, acte C33-
 ## J8 — 14:26
 220519 P de liquidités personnelles, 100% Arche Industries (capital nominal100000 P, non estimation de valeur marchande), Kharvoss reste personnel, valeur non expertisée. Compte professionnel100000 P non additionné comme liquidité personnelle. Aucun nouvel emprunt ni sûreté. [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Arche Industries.md]]
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+
+
+## Fin J13
+Liquidités personnelles128000 P. Elena reçoit26200 pour mobilier Kharvoss, propriétaire/affectation définitive à déterminer. Autorisation vider appartement et récupérer meubles, mise en vente ensemble atelier-appartement équipé demandée et acceptée pour estimation et présentation offres ; valeurs historiques360000+160000=520000 P, non prix ferme, aucune vente ni encaissement. Siège ARCHE à transférer avant vente. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 13 — Bilan.md]]

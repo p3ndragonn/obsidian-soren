@@ -22,3 +22,7 @@ AED-T012 −25000 P résidence B ; AED-T013 −1803 P Aquaeris B. Trésorerie731
 
 ## J11 — proposition de garantie mobilière
 25 Doréal J11 : Gabriel 06:36 propose garantie mobilière avec seuils indicatifs métaux 73 680 P, équipement courant 92 100 P, ancien/expérimental 122 800 P ; expertise, provenance, libre cessibilité, acceptation direction. AI-CON-1842-002 convention Aedan/ARCHE présignée 06:51, transmise à Victor 06:52 : matrice mémorielle 031-C A, 12×7 cm, intégrité99%, mémoire73%, libre, valeur matérielle estimée 95 000 P, BDA propriétaire ; prêt 61 400 P, restitution avant huit mois à compter de l'immobilisation, remboursement anticipé intégral ou substitution acceptée ; une semaine d'expertise d'Aedan sans rémunération supplémentaire, calendrier et travaux à convenir ; dépôt direct par Victor avec rapport expertise/provenance/état. Victor 06:54 favorable sous réserve avis Mira, expertise, signature et accord bancaire. Aucune garantie constituée, aucun dépôt, aucun prêt décaissé, aucune dette nouvelle, aucun engagement de prestation entré en vigueur.
+
+
+## J13 — 27 Doréal
+09:36 Gabriel confirme décaissement direct à Dorgan18420 P, prêt signé61400 P, restant mobilisable42980, dette décaissée18420. Pas de passage en trésorerie, solde73197 P. Mobilier26200 payé personnellement Aedan, sans débit ARCHE. Sécurité20000 due24 Cendréor, projection53197. Apports Maël75000/Eryan20000 annoncés pour3 Bruméal, non encaissés. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 13 — Bilan.md]]

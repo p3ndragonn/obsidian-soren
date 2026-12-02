@@ -44,3 +44,7 @@ Aucune transaction personnelle confirmée ; solde Aedan342932 P, Eryan49586 P, e
 ## Fin J8
 Solde200500 P (220519−17772−1050−1197), hors compte Arche73197 P. Valeurs de stock non liquides, aucun nouveau revenu.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+
+## J13 — 27 Doréal 19:58
+Virement personnel à Elena26200 P mobilier Kharvoss, reçu20:01, frais0. Solde154200−26200=128000 P. Marge1200 non versée, éventuel remboursement non encaissé, aucun remboursement ARCHE. Aucun autre mouvement personnel établi aujourd'hui. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 13 — Bilan.md]]
