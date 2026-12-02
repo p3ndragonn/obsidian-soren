@@ -69,3 +69,6 @@ Sortie de conservation selon le dossier et les procédures applicables. Aucune a
 Illustration originale générée le 29 novembre 2026, fournie par le joueur et intégrée sans réencodage. Référence graphique ; les données textuelles priment. Les effets lumineux figurés ne prouvent aucune activation.
 
 [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/Registre — Prototypes expérimentaux du KN3.md|Registre des prototypes expérimentaux du KN3]] · [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss.md|KN3]] · [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Inventaire actuel.md|Inventaire actuel]]
+
+## J14 — 08:10–08:12, potentiel d'éveil d'EIDOLON
+Décision explicite du Fondateur : EIDOLON ne peut pas évoluer vers la race Automate dans son état actuel. Aedan utilise les intuitions de son titre actif Créateur d'Automate par observation, sans démontage ni injection, et perçoit que l'architecture de commande encadre l'autonomie d'EIDOLON ; éveil impossible en configuration actuelle. Les causes structurelles précises et la possibilité ou méthode d'une modification future restent indéterminées. Aucun diagnostic exhaustif, aucune modification, dépense, transfert énergétique, nouvelle capacité ni évolution. EIDOLON demeure fonctionnel et poursuit ses tâches.
