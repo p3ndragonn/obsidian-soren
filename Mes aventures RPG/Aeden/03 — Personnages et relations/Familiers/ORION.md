@@ -4,7 +4,7 @@ campagne: Aeden
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
-version: 5
+version: 6
 id: COMP-AED-ORION
 date_univers: "1842 TC — 16 Doréal"
 derniere_validation: "2026-11-25"
@@ -45,6 +45,12 @@ Vestiges de Seravhen, environ 85 km à l'ouest de Novaréa ; rapport de découve
 
 ## Références visuelles officielles
 Deux illustrations originales générées le 25 novembre 2026, validées par le joueur. Version 1, WebP 1254 × 1254 pixels, archivées sans perte de résolution. Les deux configurations représentent le même automate.
+
+### Forme déployée — mana infernal (J13)
+
+![ORION — mana infernal](../../08%20%E2%80%94%20Illustrations/Objets/ORION%20-%20Mana%20infernal.webp)
+
+Variante visuelle v2 archivée le 2 décembre 2026 à la demande du joueur : runes bleues et violettes, anneau violet des yeux, circulation du mana infernal. Les éléments décoratifs et effets d'aura de l'illustration ne constituent pas de nouvelles propriétés ou mesures. Rareté A, morphologie et capacités inchangées. Les deux illustrations v1 restent conservées.
 
 ### Forme déployée
 ![ORION — forme déployée](../../08%20%E2%80%94%20Illustrations/Objets/ORION%20-%20Forme%20d%C3%A9ploy%C3%A9e.webp)

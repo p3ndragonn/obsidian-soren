@@ -4,7 +4,7 @@ campagne: Aeden
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
-version: 3
+version: 4
 id: OBJ-AED-AUTOMATE-FELIN
 date_univers: "1842 TC — 15 Doréal"
 derniere_validation: null
@@ -32,3 +32,8 @@ Plaques originales restituées21:22 sans frais, emblème commun, fabricant incon
 ## J8 — statut de familier et capacités observées
 07:35–41 petite injection infernale non quantifiée, cumul historique antérieur1250 MP (non réserve) ; 07:45 familier reconnu sur décision Fondateur, lien volontaire et réciproque, reconnaissance signatures neutre/infernale, transfert volontaire ; aucune lecture de pensée ni contrôle imposé.08:14 perception passive continue exacte position, actions, regard, environnement, sans concentration ni coût personnel détecté ; portée maximale inconnue.08:18 Identification Aedan complète, Alyssa partielle « entité liée », rareté A inchangée, pas de rang personnel ni stats/EXP.09:12 rangement compact bracelet : perception interrompue mais lien maintenu ; libéré09:27, perception revient.09:38–46 réponse intention simple, représentation mentale cohérente des espaces visités, signatures distinctes sans identification universelle, conversion ambiant→infernal autonome, trois griffes rétractiles, compaction et déploiement.09:59 choisit accompagner Aedan même stockage temporaire. Pas de transformation bijou, attaque nouvelle ou conscience confirmée.14:26 déployé canapé appartement, intact. Alyssa recherche anonyme autorisée, hors travail ; Elena/Eryan témoins, Victor/Maël non informés par Aedan.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+
+## Référence visuelle J13 — mana infernal
+![ORION — mana infernal](../../08%20%E2%80%94%20Illustrations/Objets/ORION%20-%20Mana%20infernal.webp)
+
+Variante du même objet ; aucune transformation, modification de rareté ou acquisition supplémentaire. Voir la fiche maîtresse pour l'état mécanique.

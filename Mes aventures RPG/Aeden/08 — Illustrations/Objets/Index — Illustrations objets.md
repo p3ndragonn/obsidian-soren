@@ -4,7 +4,7 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: index
 visibilite: joueur
-version: 5
+version: 6
 id: null
 date_univers: null
 derniere_validation: "2026-11-28"
@@ -25,6 +25,11 @@ Conserver ici les fichiers d'images associés, les réutiliser lorsque leur iden
 | --- | --- | --- | --- | --- |
 | IMG-AED-ORION-01 | [[Mes aventures RPG/Aeden/08 — Illustrations/Objets/ORION - Forme déployée.webp|ORION — forme déployée]] | Bronze et argent, yeux et runes bleus, articulations déployées, atelier | Officielle, WebP 1254 × 1254, v1, 426208 octets | Génération originale ChatGPT, 25 novembre 2026 |
 | IMG-AED-ORION-02 | [[Mes aventures RPG/Aeden/08 — Illustrations/Objets/ORION - Forme compacte.webp|ORION — forme compacte]] | Même automate, pattes et oreilles repliées, queue enroulée | Officielle, WebP 1254 × 1254, v1, 427818 octets | Génération originale ChatGPT, 25 novembre 2026 |
+| IMG-AED-ORION-03 | [ORION — mana infernal](ORION%20-%20Mana%20infernal.webp) | Forme déployée, bronze et argent, runes bleues/violettes, yeux à reflets violets | Variante v2 archivée à la demande du joueur, WebP 1254 × 1254, 200950 octets | Génération originale ChatGPT, 2 décembre 2026 |
+
+![ORION — mana infernal](ORION%20-%20Mana%20infernal.webp)
+
+Empreinte Git du fichier : `d2afb1c116d4d6ee0fe96319ee441b124d8c3d02`. Références v1 conservées ; les faits textuels priment sur les effets artistiques.
 
 Fiche : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familiers/ORION]]. Empreintes Git vérifiées contre les fichiers WebP locaux avant intégration.
 

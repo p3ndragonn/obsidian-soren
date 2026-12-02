@@ -4,7 +4,7 @@ campagne: Aeden
 branche_narrative: null
 statut_documentaire: index
 visibilite: joueur
-version: 7
+version: 8
 id: null
 date_univers: null
 derniere_validation: "2026-11-28"
@@ -32,8 +32,8 @@ Retour : [[Mes aventures RPG/Aeden/00 — Accueil et reprise/Tableau de bord —
 ## Collection initiale
 10 visuels archivés : six portraits, trois lieux, un véhicule. Les fiches et index de catégorie les référencent ; les portraits sont approuvés ; portraits conservés. Les images ne remplacent pas les descriptions canoniques ni les plans validés.
 
-## ORION — deux illustrations officielles archivées
-Les deux références WebP sont intégrées et liées à [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familiers/ORION]] et à [[Mes aventures RPG/Aeden/08 — Illustrations/Objets/Index — Illustrations objets]].
+## ORION — trois illustrations archivées
+Les deux références officielles initiales et la variante mana infernal v2 (2 décembre 2026) sont intégrées et liées à [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familiers/ORION]] et à [[Mes aventures RPG/Aeden/08 — Illustrations/Objets/Index — Illustrations objets]].
 
 ## Eryan Valeris
 Portrait officiel v1 archivé, lié à [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Eryan Valeris]] et à [[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Index — Illustrations personnages]].
