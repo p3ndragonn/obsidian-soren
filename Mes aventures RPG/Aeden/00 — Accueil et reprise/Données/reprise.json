@@ -103,5 +103,60 @@
     "etat_complet": "# AED-J10-013 — Clôture J10\nJour10 Astralis 24 Doréal 1842 TC 21:59, chambre Résidence Nomade B ARCHE, KN2-03 Kharvoss. Aedan endormi nu sous couette, ORION intact déployé contre lui, refuge verrouillé, terminal éteint. Reprendre par déroulement du sommeil et événements nocturnes, sans présumer fin des missions. \nAedan B classe A32 2031/2642 profession S28 1568/2098 (EXP J7/J9/J10 à arbitrer), FOR250 VIT265 END300 AGI282 SAG395 PER331,0point libre, HPmax2650 MPmax3950 EPmax3000 regen95MP/min, valeurs réelles non mesurées, aucune blessure. Identification base A effective S complète≤S partielle SS faible SSS. Titres Pionnier des deux disciplines, Protecteur des profondeurs, Vétéran des labyrinthes, Maître de Kharvoss.\nAedan200500P, ARCHE73197P capital100000 dette bancaire0 CA0 Aedan100%. Offre emprunt61400 P 5ans4,1% acceptée, signature/garantie/déblocages en attente ; mensualité1133,55, total68012,84. Dorgan devis61400 accepté conditionnel financement/autorisations,26Doréal–7Bruméal. Défense20000 engagement fournisseur non facturé, échéance24Cendréor sans acompte/intérêt, Victor coordonne Dorgan. Elena plafond27400, mobilier Aedan repris, reste communs, aucune commande. Trésorerie projetée25797 après tous investissements si prêt versé ; aucune nouvelle sortie P.\nEryan B C22 680/1402 B46 3980/5050,49526P dernier, domicile ; Maël B A28 750/2098 A29 850/2228 retour prévu24, répond20:26, position non confirmée. Alyssa C D25 430/1732 C34 1800/2938,185000P dernier. Aucun associé/transfert. Kharvoss personnel usage gratuit ARCHE, Aedan V lien100%, Eryan IV ORION III EIDOLON III physiques actifs (4), Maël IV doc actif physique préconfiguré, Alyssa III profil attente.69 cristaux vierges (dont6 automates),4 visiteurs expirés rendus non réinitialisés. KH-SUC-001 secret inchangé, IV confinement interdit, dérogation physique ORION/EID toutes14 salles sans ouvrir cellules. EID admin Aedan4, Maël/Eryan3 attente signature, Alyssa0 ORION protégé. RN-ACC-001 et MA-ACC-001 Maël/Eryan droits permanents résidentiels/malle attente auth.\nKH-REST-001 100%04:02; Veilleurs 20 neutralisés 7E9D4C, contrat clôturé07:00 NDA maintenu, aucun résidu détecté zones contrôlées, aucun dommage grave. KH-OPS-001 6/14+06 40% à20h, EID reprend20:19 ETA23h–minuit, non terminé au coucher. EID-INV-001 après clôture, rapport prix actuels et entretien90j avant7h estimé, pas de commande. EID-FAB-001 Maël prépare approvisionnement nouvelle unité, pas de commande. EID intégrité100%, réserve dernière mesure16740/18000 à11:04, seuil recharge15%, assistance Aedan prioritaire hors sécurité. ARTIFEX/TITAN fixes A opérationnels. \nKN3 stocks64 références : soldes KH-INV-002 corrigés R01 et PRI-MNT-001 : connecteurs C822, conducteurs B1229,5m, fluide transfert A117,80L, encre éthérique A11,98L, autres inchangés, totaux3381kg538,38L1229,5m5239u (derniers chiffrés ; consommables intégrés non quantifiés). Aucun S/SS consommé. Nexum SS cellule03 lié100%,1M m³ NX-01 345m³, portail fermé, vide. Primordia SS cellule06 scellée100%, EID actif cellule05 vide, cellules01/02/04 scellées. ORION Felis F01 confirmé architecture pas identité, familier A inchangé, réserve inconnue, aucune modification ni divulgation du rapport privé. AI-NET-001 actif, trois utilisateurs,69 rubriques, permissions inchangées.\nMalle B personnelle cuisine refuge :63 petits déjeuners60 plats61 ingrédients=184 +12 anciens=196, eau117,8L, jus17,5L, café1,492kg, fruits12kg, charcut/fromage6kg, biscuits5kg, thé0,5kg, hydromel3×75cl, bière10L, condiments. Aquaeris B ARCHE installé, 60L réservoir niveau non mesuré,96L/j estimation locale. \nDemain 25Doréal : EID rapport avant7h estimé, Eryan domicile08h, Maël Kharvoss09h avec diag,2 bouteilles/snacks, signatures et cristaux, accès refuge/malle ; Eryan mission15j25Doréal–9Bruméal, réunion3Bruméal12–18 ville à concilier. Gabriel documents et expertise, Dorgan autorisations chemin/financement, Victor coordination, Elena mesures/propositions/famille visite, défense installation, don BDA, Arvand devis, Mira résultats, Alyssa visite pro déclenche30j/5 expertises non réalisées, KH-AV-001 signature Aedan non jouée. Seravhen exclusivité C07-SER-1842-001 inchangée. \nSources : AED-J10-012 et Jour 10 — Bilan de clôture ; PRI-EXP-006. Aucun événement futur réputé réalisé.",
     "intermediaire": false,
     "repas_total": 196
+  },
+  "derniere_regularisation_progression": {
+    "id": "AED-REG-J14-001",
+    "date_univers": "1842 TC — 28 Doréal",
+    "heure": "11:56",
+    "lieu": "KN2-03 — Résidence Nomade",
+    "source": "Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md",
+    "personnages": {
+      "AED": {
+        "id": "PJ-AED-001",
+        "name": "Aedan",
+        "classe": {
+          "niveau": 32,
+          "exp": 2281,
+          "rarete": "A"
+        },
+        "profession": {
+          "niveau": 30,
+          "exp": 532,
+          "rarete": "S"
+        },
+        "points": 12
+      },
+      "MAE": {
+        "id": "PNJ-AED-MAEL",
+        "name": "Maël",
+        "classe": {
+          "niveau": 28,
+          "exp": 940,
+          "rarete": "A"
+        },
+        "profession": {
+          "niveau": 29,
+          "exp": 1850,
+          "rarete": "A"
+        },
+        "points": 0
+      },
+      "ERY": {
+        "id": "PNJ-AED-ERYAN",
+        "name": "Eryan",
+        "classe": {
+          "niveau": 22,
+          "exp": 870,
+          "rarete": "C"
+        },
+        "profession": {
+          "niveau": 46,
+          "exp": 4800,
+          "rarete": "B"
+        },
+        "points": 0
+      }
+    },
+    "note": "Dernier état Markdown prévaut, anciennes sauvegardes conservées. Aucune avance temporelle."
   }
 }

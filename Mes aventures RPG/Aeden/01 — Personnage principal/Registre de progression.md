@@ -110,3 +110,78 @@ J7 aucun combat ni gain classe ; profession Aedan activités recherche/archives/
 ## J8 — point intermédiaire
 Aucun gain EXP J8 attribué ; classe A32 2031/2642, profession S28 1568/2098, arbitrage J7 toujours en attente. Aucun point ni rang nouveau. Familier ORION reconnu sans bonus.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+
+## AED-REG-J14-001 — régularisation J7–J14, 28 Doréal 11:56 (temps figé)
+Demande explicite du joueur. Règlement p.5–6 et Annexe C art.C.2–4. Même arbitrage D/Q/N/A 0–3, 10 EXP/point pour activités professionnelles ; convention étendue ici aux exercices non létaux J12, sans multiplicateur de combat létal et sans EXP pour construction dans la voie classe. Aucun crédit pour les spectres éliminés par les Veilleurs, ni titres, accès administratifs, repas, dons, actions d'EIDOLON seul, transfert mana en soi ou acquisition de compétence seule. Eryan J7 +90 déjà inclus, non recrédité. Pas d'activité non jouée inventée. J14 arrêté à11:56 ; après-midi exclu. Événements individualisés ci-dessous, pas de double crédit des mêmes exercices. Les scores sont des décisions d'arbitrage MJ, non barème officiel. Sources J7–14, J10 archives Seravhen aussi dans bilan intermédiaire.
+
+| Personnage | Classe avant → après | Gain classe | Profession avant → après | Gain profession | Points libres acquis |
+|---|---|---:|---|---:|---:|
+| Aedan | 32 2031/2642 → 32 2281/2642 | 250 | 28 1568/2098 → 30 532/2362 | 3290 | 12 |
+| Maël | 28 750/2098 → 28 940/2098 | 190 | 29 850/2228 → 29 1850/2228 | 1000 | 0 |
+| Eryan | 22 680/1402 → 22 870/1402 | 190 | 46 3980/5050 → 46 4800/5050 | 820 | 0 |
+
+Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressources maximales inchangés. Tous gains de ce registre liquidés, ne pas recréditer. Voir [[Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md]].
+
+| ID | Personnage | Jour | Voie | Activité | D/Q/N/A | EXP |
+|---|---|---:|---|---|---|---:|
+| REG14-AED-001 | Aedan | 7 | profession | Diagnostic et relevé technique du KN3 | 2/3/2/1 | 80 |
+| REG14-AED-002 | Aedan | 7 | profession | Archives et programmes scientifiques | 2/2/2/2 | 80 |
+| REG14-AED-003 | Aedan | 7 | profession | Plaques et essais de conversion ORION | 2/3/3/1 | 90 |
+| REG14-AED-004 | Aedan | 8 | profession | Rapport technique KH-006 | 2/2/1/2 | 70 |
+| REG14-AED-005 | Aedan | 8 | profession | Observation des fonctions du familier | 1/2/1/1 | 50 |
+| REG14-AED-006 | Aedan | 9 | profession | Diagnostic et contrôle des installations | 2/3/1/2 | 80 |
+| REG14-AED-007 | Aedan | 9 | profession | Examen et première mise en œuvre de Nexum | 3/3/3/2 | 110 |
+| REG14-AED-008 | Aedan | 9 | profession | Relais et inventaire technique | 2/3/1/2 | 80 |
+| REG14-AED-009 | Aedan | 10 | profession | Archives Seravhen et modules symbiotiques | 2/2/3/2 | 90 |
+| REG14-AED-010 | Aedan | 10 | profession | Activation et diagnostic EIDOLON | 3/3/3/2 | 110 |
+| REG14-AED-011 | Aedan | 10 | profession | Étude, installation et activation Primordia | 3/3/3/3 | 120 |
+| REG14-AED-012 | Aedan | 10 | profession | Analyse, neutralisation et conversions initiales | 3/3/3/3 | 120 |
+| REG14-AED-013 | Aedan | 10 | profession | Matrice des 144 combinaisons à faible charge | 3/3/3/3 | 120 |
+| REG14-AED-014 | Aedan | 11 | profession | Caractérisation et conversion à 300 MP | 3/3/3/3 | 120 |
+| REG14-AED-015 | Aedan | 11 | profession | Spécialisation infernale et comparaison | 3/3/3/3 | 120 |
+| REG14-AED-016 | Aedan | 11 | profession | Série autres affinités | 3/3/2/2 | 100 |
+| REG14-AED-017 | Aedan | 11 | profession | Matrice complète et simulation indirecte | 3/3/3/2 | 110 |
+| REG14-AED-018 | Aedan | 12 | profession | Captation et auto-alimentation Primordia | 3/3/3/2 | 110 |
+| REG14-AED-019 | Aedan | 12 | profession | Stockage, transfert et extraction contrôlée | 3/3/3/2 | 110 |
+| REG14-AED-020 | Aedan | 12 | profession | Fabrication matrice Vesperyx | 3/3/3/3 | 120 |
+| REG14-AED-021 | Aedan | 12 | profession | Fabrication collecteur AED-CAP-001 | 3/3/3/2 | 110 |
+| REG14-AED-022 | Aedan | 12 | profession | Nexum : configuration et essais dimensionnels | 3/3/3/2 | 110 |
+| REG14-AED-023 | Aedan | 13 | profession | Démonstration et associations Vesperyx/Primordia | 2/3/2/2 | 90 |
+| REG14-AED-024 | Aedan | 13 | profession | Analyse documentaire KH-S-02 sans restauration | 2/2/2/2 | 80 |
+| REG14-AED-025 | Aedan | 13 | profession | Étude, diagnostic, maintenance Helion | 3/3/3/3 | 120 |
+| REG14-AED-026 | Aedan | 13 | profession | Séries Helion et caractérisation énergétique | 3/3/3/3 | 120 |
+| REG14-AED-027 | Aedan | 13 | profession | Étude symbiotique ORION-SYM-001 | 3/3/2/2 | 100 |
+| REG14-AED-028 | Aedan | 14 | profession | Couplage Helion/Primordia et transfert expérimental | 3/3/3/3 | 120 |
+| REG14-AED-029 | Aedan | 14 | profession | Étude première rune et diagnostic EIDOLON | 3/3/2/2 | 100 |
+| REG14-AED-030 | Aedan | 14 | profession | Reproduction runique Maël | 3/3/3/3 | 120 |
+| REG14-AED-031 | Aedan | 14 | profession | Reproduction lumineuse Eryan | 3/3/3/3 | 120 |
+| REG14-AED-032 | Aedan | 14 | profession | Captation autonome et enrichissement ambiant | 3/3/3/2 | 110 |
+| REG14-ERY-033 | Eryan | 9 | profession | Essai relais et documentation micrograveuses | 2/2/1/1 | 60 |
+| REG14-ERY-034 | Eryan | 11 | profession | Familiarisation microgravure KN3-06 | 3/2/3/2 | 100 |
+| REG14-ERY-035 | Eryan | 11 | profession | Étude des résultats Primordia communiqués | 1/2/2/1 | 60 |
+| REG14-ERY-036 | Eryan | 12 | profession | Fabrication du collecteur en équipe | 3/3/3/2 | 110 |
+| REG14-ERY-037 | Eryan | 13 | profession | Études associations et démonstrations | 3/3/2/2 | 100 |
+| REG14-ERY-038 | Eryan | 14 | profession | Surveillance couplage et éveil ORION | 3/3/3/2 | 110 |
+| REG14-ERY-039 | Eryan | 14 | profession | Instrumentation et suivi de Maël | 3/3/3/2 | 110 |
+| REG14-ERY-040 | Eryan | 14 | profession | Participation à sa reproduction lumineuse | 2/2/2/2 | 80 |
+| REG14-ERY-041 | Eryan | 14 | profession | Mesures captation autonome Aedan | 2/3/2/2 | 90 |
+| REG14-MAE-042 | Maël | 10 | profession | Étude EIDOLON R01 et projet unité secondaire | 2/2/1/1 | 60 |
+| REG14-MAE-043 | Maël | 11 | profession | Assistance mesures Primordia | 2/3/2/2 | 90 |
+| REG14-MAE-044 | Maël | 11 | profession | Familiarisation microgravure | 2/2/3/2 | 90 |
+| REG14-MAE-045 | Maël | 12 | profession | Fabrication collecteur en équipe | 3/3/3/2 | 110 |
+| REG14-MAE-046 | Maël | 13 | profession | Étude associations et tests Vesperyx/Primordia | 3/3/2/2 | 100 |
+| REG14-MAE-047 | Maël | 13 | profession | Observations symbiotiques ORION | 2/2/2/1 | 70 |
+| REG14-MAE-048 | Maël | 14 | profession | Surveillance éveil ORION | 3/3/3/2 | 110 |
+| REG14-MAE-049 | Maël | 14 | profession | Diagnostic première rune Aedan et EIDOLON | 2/3/2/2 | 90 |
+| REG14-MAE-050 | Maël | 14 | profession | Participation à sa reproduction infernale | 2/2/2/2 | 80 |
+| REG14-MAE-051 | Maël | 14 | profession | Instrumentation et suivi Eryan | 3/3/3/2 | 110 |
+| REG14-MAE-052 | Maël | 14 | profession | Mesures captation autonome Aedan | 2/3/2/2 | 90 |
+| REG14-AED-053 | Aedan | 12 | classe | Exercice précision et tirs techniques | 2/3/1/2 | 80 |
+| REG14-AED-054 | Aedan | 12 | classe | Exercice défensif Vesperyx/Rempart | 2/3/2/2 | 90 |
+| REG14-AED-055 | Aedan | 12 | classe | Combat amical contrôlé | 2/2/2/2 | 80 |
+| REG14-MAE-056 | Maël | 12 | classe | Exercice précision en équipe | 1/2/1/2 | 60 |
+| REG14-MAE-057 | Maël | 12 | classe | Exercice défensif en équipe | 2/2/1/1 | 60 |
+| REG14-MAE-058 | Maël | 12 | classe | Combat amical contrôlé | 2/2/1/2 | 70 |
+| REG14-ERY-059 | Eryan | 12 | classe | Exercice précision en équipe | 1/2/1/2 | 60 |
+| REG14-ERY-060 | Eryan | 12 | classe | Exercice défensif en équipe | 2/2/1/2 | 70 |
+| REG14-ERY-061 | Eryan | 12 | classe | Combat amical contrôlé | 2/2/1/1 | 60 |

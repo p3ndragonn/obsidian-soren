@@ -6,12 +6,12 @@
   "classe": {
     "rarete": "A",
     "niveau": 32,
-    "exp": 2031
+    "exp": 2281
   },
   "profession": {
     "rarete": "S",
-    "niveau": 28,
-    "exp": 1568
+    "niveau": 30,
+    "exp": 532
   },
   "permanentes": {
     "FOR": 250,
@@ -36,7 +36,7 @@
       "maximum": 2650
     },
     "MP": {
-      "actuelle": 3950,
+      "actuelle": 3713.2,
       "base": 3950,
       "maximum": 3950,
       "debit_confirme_j2": 390,
@@ -59,13 +59,14 @@
   "titres_actifs": [
     "Pionnier des deux disciplines",
     "Protecteur des profondeurs",
-    "Vétéran des labyrinthes"
+    "Vétéran des labyrinthes",
+    "Créateur d'Automate"
   ],
-  "points_libres": 0,
+  "points_libres": 12,
   "affiliations_ref": "affiliations.json",
-  "etat_date": "1842 TC — 22 Doréal 22:57",
+  "etat_date": "1842 TC — 28 Doréal 11:56",
   "exp_j2_statut": "combat_et_profession_attribues",
-  "ressources_note": "Short léger, sans blessure, HP2650 MP3950 au repos, EP non mesuré ; aucun gain J8, EXP métier J7 à arbitrer.",
+  "ressources_note": "Régularisation EXP à temps figé ; MP estimés 3523,2 à11:54, 3713,2 à11:56 (1908,2 à11:37 +19×95), sous réserve aucune dépense ; aucune restauration liée aux niveaux.",
   "exp_combat_j2": {
     "gain": 53,
     "avant": 1450,
@@ -158,5 +159,14 @@
   },
   "exp_j7_statut": "Aucun gain classe ; profession à arbitrer, non créditée",
   "exp_j8_statut": "Aucun gain attribué",
-  "familier": "ORION"
+  "familier": "ORION",
+  "exp_j14_regularisation": {
+    "id": "AED-REG-J14-001",
+    "gains": {
+      "classe": 250,
+      "profession": 3290
+    },
+    "points_libres_gagnes": 12,
+    "registre": "Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md"
+  }
 }

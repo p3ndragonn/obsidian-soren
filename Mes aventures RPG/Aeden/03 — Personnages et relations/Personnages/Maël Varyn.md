@@ -18,7 +18,7 @@ sources:
 Tiefling cornu, masculin, environ 67 ans. 1,84 m, athlétique, peau gris ardoise, cheveux châtain foncé, yeux vert doré, cornes gris noir épaisses recourbées. Origine : Novaréa. Naissance exacte non définie.
 
 ## 2 — Statut du SYSTÈME
-Rang personnel B. Classe Technicien de combat arcanotech [A], niveau 28, EXP 750/2098 ; Profession Concepteur d’automates [A], niveau 29, EXP 850/2228.
+Rang personnel B. Classe Technicien de combat arcanotech [A], niveau 28, EXP 940/2098 ; Profession Concepteur d’automates [A], niveau 29, EXP 1850/2228.
 
 | FOR | VIT | END | AGI | SAG | PER |
 |---:|---:|---:|---:|---:|---:|
@@ -74,3 +74,14 @@ Décision explicite du Fondateur : Maël Varyn et Eryan Valeris acquièrent chac
 
 ## J14 — MAE-RUN-001, 09:00–09:59:40
 Maël volontaire, capteurs tête/cœur/poignet droit/main droite et réserve, Eryan surveille, EIDOLON enregistre, Aedan commande artefacts. Récepteur instrumenté du laboratoire raccordé à récupération, ORION exclu du transfert par Aedan. 09:12–13 Maël transmet1500 MP, régénération estimée80/min, réserve3500→2080. 09:13–14 Primordia1000 infernaux/min, Maël assimile960/min, transmet1000, réserve2120. Puis Aedan ordonne ajustement et poursuite jusqu'à50000 MP au récepteur (prétransfert inclus). Maël transmet1040/min pendant47 500/1040=45,6730769 min, réserve stable2120. Fin 09:59:40 environ, total50 000 MP émis par Maël (récupération effective non chiffrée), Primordia émission46 673,08 MP au total, Maël assimile44 806,15 MP et régénère3733,85 MP pendant la circulation (+80 prétransfert), réserve2120. Réserve Helion mesurée60000 au départ09:13, baisse24/min pendant46,673min, ~58879,85 à l'arrêt ; régime précédent maintenu, pas de saturation récepteur, émission externe coupée à cible, auxiliaires maintenus. 09:50 concentration persistante poignet droit, en fin essai réorganisation locale et manifestation violette stable sous poignet droit, SYSTÈME reconnaît Captation du mana ambiant et Conversion infernale augmentée chez Maël conformément au principe validé par Fondateur J14. Débit, rendement, activité passive et rang des nouvelles capacités non établis ; aucun bonus de stats/EXP/titre. Aucun dommage observé, pas de coût financier. Seuil universel non démontré. Eryan n'a pas encore effectué son essai.
+
+## AED-REG-J14-001 — régularisation J7–J14, 28 Doréal 11:56 (temps figé)
+Demande explicite du joueur. Règlement p.5–6 et Annexe C art.C.2–4. Même arbitrage D/Q/N/A 0–3, 10 EXP/point pour activités professionnelles ; convention étendue ici aux exercices non létaux J12, sans multiplicateur de combat létal et sans EXP pour construction dans la voie classe. Aucun crédit pour les spectres éliminés par les Veilleurs, ni titres, accès administratifs, repas, dons, actions d'EIDOLON seul, transfert mana en soi ou acquisition de compétence seule. Eryan J7 +90 déjà inclus, non recrédité. Pas d'activité non jouée inventée. J14 arrêté à11:56 ; après-midi exclu. Événements individualisés ci-dessous, pas de double crédit des mêmes exercices. Les scores sont des décisions d'arbitrage MJ, non barème officiel. Sources J7–14, J10 archives Seravhen aussi dans bilan intermédiaire.
+
+| Personnage | Classe avant → après | Gain classe | Profession avant → après | Gain profession | Points libres acquis |
+|---|---|---:|---|---:|---:|
+| Aedan | 32 2031/2642 → 32 2281/2642 | 250 | 28 1568/2098 → 30 532/2362 | 3290 | 12 |
+| Maël | 28 750/2098 → 28 940/2098 | 190 | 29 850/2228 → 29 1850/2228 | 1000 | 0 |
+| Eryan | 22 680/1402 → 22 870/1402 | 190 | 46 3980/5050 → 46 4800/5050 | 820 | 0 |
+
+Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressources maximales inchangés. Tous gains de ce registre liquidés, ne pas recréditer. Voir [[Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md]].
