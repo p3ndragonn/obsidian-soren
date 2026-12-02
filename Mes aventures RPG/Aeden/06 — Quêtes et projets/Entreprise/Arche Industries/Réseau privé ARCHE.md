@@ -18,3 +18,7 @@ Actif 23 Doréal19:35, accès distant via relais moderne et continental, authent
 | Maël privé | Recherche ; automates ; matrices ; plans/simulations ; notes |
 
 Direction Aedan seul ; collaboration divisions et espaces communs Eryan/Maël ; espaces privés propriétaire seul ; documents confidentiels sur autorisation, pas de partage ORION/Nexum personnels automatique. À20:19 Maël IV documentaire distant : archives scientifiques I–IV, plans, six dossiers prototypes, programmes historiques, fabrication, stocks stratégiques, maintenance et diagnostic. Eryan IV. Aucun contrôle des machines distantes autorisé par seul profil documentaire. Eryan prépare programme15j, Maël brouillon automates. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+
+
+## J13 — Programme Helion
+18:00 : [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/AI-RD-002 — Codex Helion.md]] créé dans ARCHE Laboratories / Programmes, confidentiel scientifique interne. Aucun accès extérieur ni transfert de l'artefact.

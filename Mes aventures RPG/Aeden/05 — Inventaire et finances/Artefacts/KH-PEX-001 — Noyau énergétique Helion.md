@@ -70,3 +70,7 @@ Sortie de conservation selon le dossier et les procédures applicables. Aucune a
 Illustration originale générée le 29 novembre 2026, fournie par le joueur et intégrée sans réencodage. Référence graphique ; les données textuelles priment. Les effets lumineux figurés ne prouvent aucune activation.
 
 [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/Registre — Prototypes expérimentaux du KN3.md|Registre des prototypes expérimentaux du KN3]] · [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/KN3 — Laboratoire de Kharvoss.md|KN3]] · [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Inventaire actuel.md|Inventaire actuel]]
+
+
+## État prioritaire J13 — 27 Doréal 18:00
+Extrait cellule01, identification complète S, liaison Aedan100% et maîtrise intégrale permanente validées Fondateur, maintenance100%, démarrage autonome réussi. KN3-09 station02, actif en recharge modérée, réserve56452/60000 MP. Tous résultats et historique : [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/AI-RD-002 — Codex Helion.md]]. Propriété personnelle conservée, aucun transfert ni EXP arbitrée.
