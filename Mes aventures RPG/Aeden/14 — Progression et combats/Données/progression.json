@@ -12,7 +12,7 @@
         "niveau": 30,
         "exp": 532
       },
-      "points_libres": 12
+      "points_libres": 0
     },
     {
       "id": "PNJ-AED-MAEL",
@@ -85,6 +85,22 @@
       "profession": {
         "niveau": 46,
         "exp": 4800
+      },
+      "points_libres": 0
+    },
+    {
+      "id": "COMP-AED-ORION",
+      "branche": "principale",
+      "rang_personnel": "C",
+      "classe": {
+        "rarete": "B",
+        "niveau": 1,
+        "exp": 0
+      },
+      "profession": {
+        "rarete": "A",
+        "niveau": 1,
+        "exp": 0
       },
       "points_libres": 0
     }
@@ -1652,5 +1668,14 @@
         "profession": 1000
       }
     }
-  }
+  },
+  "repartition_j14": {
+    "id": "AED-FON-STAT-014",
+    "personnage_id": "PJ-AED-001",
+    "SAG": 7,
+    "PER": 5,
+    "points_depenses": 12
+  },
+  "distribution_automatique": true,
+  "regularisation_quotidienne": true
 }

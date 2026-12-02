@@ -18,8 +18,8 @@
     "VIT": 265,
     "END": 300,
     "AGI": 282,
-    "SAG": 395,
-    "PER": 331
+    "SAG": 402,
+    "PER": 336
   },
   "equipement": {
     "FOR": 0,
@@ -37,8 +37,8 @@
     },
     "MP": {
       "actuelle": 3713.2,
-      "base": 3950,
-      "maximum": 3950,
+      "base": 4020,
+      "maximum": 4020,
       "debit_confirme_j2": 390,
       "debit_confirme_j3": 2090,
       "regeneration_passive_par_minute": 95,
@@ -62,7 +62,7 @@
     "Vétéran des labyrinthes",
     "Créateur d'Automate"
   ],
-  "points_libres": 12,
+  "points_libres": 0,
   "affiliations_ref": "affiliations.json",
   "etat_date": "1842 TC — 28 Doréal 11:56",
   "exp_j2_statut": "combat_et_profession_attribues",
@@ -168,5 +168,12 @@
     },
     "points_libres_gagnes": 12,
     "registre": "Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md"
+  },
+  "repartition_statistiques_j14": {
+    "id": "AED-FON-STAT-014",
+    "SAG": 7,
+    "PER": 5,
+    "points_depenses": 12,
+    "source": "Délégation explicite Fondateur"
   }
 }
