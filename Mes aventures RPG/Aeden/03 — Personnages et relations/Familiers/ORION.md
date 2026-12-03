@@ -115,3 +115,9 @@ Décision explicite du Fondateur : ORION est naturellement de rang personnel C, 
 
 ## J14 — déjeuner, appels familiaux
 Pas salaire ni contrat ; Aedan propose financer besoins. Formation runes sur supports externes après essais cet après-midi. Terminal personnel souhaité, usage tactile imprécis ; stockage d'objets non établi. Elena promet collier dimensionnel léger violet le3 Bruméal ; pas encore livré. Appelle Elena mamie et Victor papi, relation affective, pas filiation juridique.
+
+
+## J14 — 13:29–15:32
+Victor confirme créneau BDA 3 Bruméal 09h–11h30, promet étude bouclier individuel miniature pour ORION et prise de mesures ce jour-là ; Maël promet terminal personnel ORION, interface vocale, bibliothèque, exercices, notes ; aucun prix, livraison ou commande commerciale. Aedan annonce autre proposition commerciale à Victor, plaisante chèque/NDA, pas de transaction ni nouveau NDA. Fin appel13:34. Retour KN3-04 13:45.
+ORION initiation14:12–36 : dirige mana neutre avant conversion dans griffe centrale droite, isolation réussie ; motifs pédagogiques illumination, fumée froide, filet d'eau sur plaques externes, trois activations réussies après correction jonction lumière. Première activation lumière6 MP annoncés, autres coûts inconnus ; pas d'EXP ni compétence nouvelle immédiate. Illumination offerte Aedan, signature ORION/ma première création/pour Aedan/28 Doréal1842 TC, empreinte ; autonomie lumineuse non démontrée. Fumée offerte Maël, eau Eryan (jet ~30cm), acceptées, valeurs/raretés non évaluées. À pause Maël et Eryan récupèrent leur plaque. Aedan promet répertoire théorique de runes sur futur terminal, reconnaissance de ses circuits, pas de modification interne ; bibliothèque vocale, zoom, exercices et notes envisagés par Maël. 
+ORION inquiet durant faibles réserves d'Aedan, rassuré par recharge. Aucun gain officiel, pas de modification matrice centrale. Terminal, collier et bouclier non reçus.
