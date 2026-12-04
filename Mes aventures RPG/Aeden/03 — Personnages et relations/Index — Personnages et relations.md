@@ -75,3 +75,13 @@ Retour : [[Mes aventures RPG/Aeden/00 — Accueil et reprise/Tableau de bord —
 
 ## J8 — nouveaux interlocuteurs
 [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Helga Dornel.md]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Gabriel Veldran.md]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Thélian Arvand.md]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Alaric Voss.md]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Sylena Aelwyn.md]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Brom Feracier.md]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Kaëlan Thorne.md]]. [[Mes aventures RPG/Aeden/03 — Personnages et relations/Groupes/Les Veilleurs d’Argent.md]]. Arvand et les quatre aventuriers non rencontrés physiquement.
+
+## Famille et dossier Maël Varyn — complément J14
+- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]
+- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Rhovan Varyn|Rhovan Varyn]] — fiche encyclopédique, non rencontré(e)
+- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Sélène Varyn|Sélène Varyn]] — fiche encyclopédique, non rencontré(e)
+- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Nahla Varyn|Nahla Varyn]] — fiche encyclopédique, non rencontré(e)
+- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Kaelis Varyn|Kaelis Varyn]] — fiche encyclopédique, non rencontré(e)
+- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn — Parcours et souvenirs|Parcours et souvenirs de Maël]]
+- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Relations/Aedan et Maël Varyn|Aedan et Maël Varyn]]
+- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Relations/Maël Varyn et Eryan Valeris|Maël et Eryan Valeris]]

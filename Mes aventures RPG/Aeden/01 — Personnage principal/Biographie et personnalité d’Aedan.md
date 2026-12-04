@@ -45,3 +45,6 @@ Vacances familiales ~15 ans auparavant une semaine capitale ; idéal vacances so
 ## Confidences J6
 Au retour d'expédition Aedan s'isole habituellement3–4 jours dans ses travaux avant de voir ses parents, néglige repas et hygiène quand absorbé. Admiration initiale de Maël puis amitié durable, nombreux donjons, quatre situations de non-retour redouté. Maël rappelle hygiène, repas et sorties ; Aedan lui rappelle de travailler. Informations sensibles sur formation et protocole consignées séparément.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 6 — Bilan.md]]
+
+## Complément J14 — origine de l'amitié avec Maël
+Aedan confirme avoir été initialement rival de Maël avant de s'allier à lui face à Darius Azarion. Projets et expéditions communs ont conduit à leur amitié. Auparavant peu tactile, Aedan a progressivement apprécié les câlins avec Maël. Leur lien demeure platonique, sans couple. Préférence exprimée pour indépendance financière permettant de se consacrer à ses recherches ; souhait de pouvoir parfois recevoir du soutien sans devoir tout résoudre seul. Voir [[Mes aventures RPG/Aeden/03 — Personnages et relations/Relations/Aedan et Maël Varyn|Aedan et Maël Varyn]]. Les nouveaux éléments familiaux de Maël sont dans ses fiches, sans rencontre rétroactive avec Aedan.

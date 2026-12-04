@@ -4,10 +4,10 @@ campagne: Aeden
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
-version: 2
+version: 3
 id: PNJ-AED-MAEL
-date_univers: "1842 TC — 15 Doréal"
-derniere_validation: "2026-11-24"
+date_univers: "1842 TC — 28 Doréal"
+derniere_validation: "2026-12-04"
 sources:
   - "Dernières fondations validées et délégation de finalisation du joueur, 24 novembre 2026"
 ---
@@ -15,7 +15,7 @@ sources:
 # Maël Varyn
 
 ## 1 — Identité générale
-Tiefling cornu, masculin, environ 67 ans. 1,84 m, athlétique, peau gris ardoise, cheveux châtain foncé, yeux vert doré, cornes gris noir épaisses recourbées. Origine : Novaréa. Naissance exacte non définie.
+Tiefling cornu, masculin, environ 67 ans. 1,84 m, athlétique, peau gris ardoise, cheveux châtain foncé, yeux vert doré, cornes gris noir épaisses recourbées. Origine : Novaréa. Né le 9 Sylvéor 1775 TC à Novaréa, Valthéria (67 ans au 28 Doréal 1842). Adulte, apparence d'environ 29–31 ans par repère humain, sans règle de conversion.
 
 ## 2 — Statut du SYSTÈME
 Rang personnel B. Classe Technicien de combat arcanotech [A], niveau 28, EXP 940/2098 ; Profession Concepteur d’automates [A], niveau 29, EXP 2010/2228.
@@ -24,21 +24,32 @@ Rang personnel B. Classe Technicien de combat arcanotech [A], niveau 28, EXP 940
 |---:|---:|---:|---:|---:|---:|
 | 230 | 245 | 280 | 270 | 350 | 355 |
 
-HP 2450, MP 3500, EP 2800, pleins au repos. Aucun bonus d’équipement, titre actif ni blessure établi. Statistiques initiales contextuelles, définies par délégation ; ascensions exactes non documentées, aucun gain joué.
+HP 2450, MP 3500, EP 2800, pleins au repos. Aucun bonus d’équipement ou blessure persistante établi au coucher J14 ; ressources actuelles hors dernier relevé à vérifier. Titre actif : Scientifiques de Kharvoss (J14). Statistiques permanentes contextuelles ; ascensions exactes non documentées. Gains d'expérience joués dans registre de progression.
 
 ## 3 — Compétences et capacités
 Sang infernal, Affinité infernale, Manifestation infernale (forme individuelle non définie), 16 aptitudes du Codex. Identification (seuil non défini), Traduction, Communication acquise par les études. Cartographie acquise en exploration. Méditation non établie ; aucun Stockage racial. Couverture arcanotech (MP, protection locale), coordination de drone (appareil disponible), tir technique (arme compatible), repli assisté (EP). Conception d’automates, assemblage mécanique, programmation runique, calibration de capteurs, diagnostic et maintenance. Capacités qualitatives, outils, matériaux, énergie et temps nécessaires ; aucun succès garanti.
 
 ## 4 — Équipement et possessions
-Tenue technique, terminal personnel, outillage de diagnostic ordinaire. Aucun drone exceptionnel attribué. Fortune et contrats non définis ; aucune ressource commune automatique.
+Tenue technique, terminal personnel, outillage de diagnostic ordinaire. Aucun drone exceptionnel attribué. Atelier personnel de Novaréa et plans privés proposés en apport à ARCHE ; inventaire/valorisation à fournir. Offre 75 000 P non versée, fortune exacte inconnue ; aucun fonds commun automatique.
 
 ## 5 — Histoire et personnalité
-Natif de Novaréa ; rencontre Aedan pendant les préparatifs d’admission, même double cursus et explorations, partenariat et présence à l’incident dimensionnel. Loyal, sociable, humour sec, prudent devant les anomalies, parfois obstiné. Poursuit ses recherches à Novaréa pour concevoir des auxiliaires d’exploration réduisant les risques. Amitié platonique réciproque, confiance élevée ; aucun groupe permanent. Croyance individuelle non définie. Autonomie et disponibilité non garanties.
+Natif de Novaréa ; rencontre Aedan pendant les préparatifs d’admission, même double cursus et explorations, partenariat et présence à l’incident dimensionnel. Loyal, sociable, humour sec, prudent devant les anomalies, parfois obstiné. Poursuit ses recherches à Novaréa pour concevoir des auxiliaires d’exploration réduisant les risques. Amitié platonique réciproque, confiance élevée ; coopération ARCHE en préparation, association non signée. Sympathisant non affilié du Cercle de la Raison (complément délégué). Autonomie et disponibilité non garanties.
 
 ## 6 — Particularités et évolution
 Identité et relation validées ; statut, compétences et équipement ordinaire complétés par délégation. Aucun secret majeur, paiement, EXP ou événement joué ajouté. Statut détaillé non automatiquement connu d’Aedan.
 
 ![[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Maël Varyn — Portrait officiel.webp]]
+
+
+## 7 — Identité détaillée, habitudes et entourage (complément délégué J14)
+- Morphologie : 86 kg approximatifs, physique athlétique, queue tiefling préhensile déjà attestée ; pilosité et traits du portrait officiel priment, aucune retouche physique. Voix plutôt grave, chaleureuse, débit calme sauf enthousiasme technique. Droitier ; soigne ses cornes et outils. Tenue de travail pratique, vêtements souples hors atelier ; short de nuit au coucher J14.
+- Caractère : sociable, affectueux envers les proches consentants, humour sec, pragmatique et prudent en exploration, capable de persévérer excessivement sur un échec technique. Fierté de ses propres inventions, autonomie ; refuse d'être seulement le faire-valoir d'Aedan. Aime voyages, motos, cuisine, cartes, films, repos entre amis ; préfère outils réparables et interfaces lisibles. Inquiet des automatismes opaques et des accidents évitables. Peut refuser une mission ou contredire un ami.
+- Famille : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]], parents Rhovan (246 ans) et Sélène (238), sœur aînée Nahla (101), frère cadet Kaelis (49), tous à Novaréa ; milieu artisanal technique stable, indépendant des Blackwell. Aucun contact familial joué depuis arrivée Kharvoss.
+- Formation et souvenirs : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn — Parcours et souvenirs|Parcours et souvenirs]]. Double cursus avec Aedan, rivalité puis amitié grâce à leur concurrence commune avec Darius. Aucun nouveau gain rétroactif.
+- Relations : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Relations/Aedan et Maël Varyn|Aedan et Maël]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Relations/Maël Varyn et Eryan Valeris|Maël et Eryan]]. Darius : rival intellectuel du cursus, talent reconnu, pas d'hostilité criminelle ; position actuelle inconnue. ORION : affection, le traite comme personne autonome, promet terminal adapté ; n'est ni son propriétaire ni administrateur. Victor/Elena/Alyssa : entourage familial d'Aedan, relation ancienne par l'amitié, aucune procuration. 
+- Métier : conception d'automates, reconnaissance et soutien technique, maintenance ; privilégie modularité, retours d'état, arrêt sûr et réparation de terrain. Compétences déjà acquises uniquement ; J14 Captation du mana ambiant et Conversion infernale augmentée reconnues, rune violette sous poignet droit, régénération naturelle80 MP/min, capacités mesurées MAE-RUN-002 (280/560/850 MP/min incidents, 94/91/89 % assimilés). Débit total stabilisé maximum testé836,5 MP/min en ambiance x2 ; limite réelle inconnue. 
+- Projets : terminal ORION, miniaturisation, seconde unité EIDOLON, atelier/apport à négocier3 Bruméal, voyages et expéditions. Aucun transfert, aucune fabrication acquise. 
+- Dossier privé et motivations réservées : registre Fondateur ; connaissances non automatiquement accessibles au joueur. Les grades administratifs précis, niveau d'Identification, ressources financières et propriétés restent non vérifiés, ne pas inventer une habilitation ou un solde.
 
 ## Premier contact joué J6
 Appel21:02–21:29, rencontre à distance Eryan. Intéressé association, souhaite discuter financement, propriété intellectuelle, responsabilité et partage ; difficultés miniaturisation commande automates, souhaite examiner ORION avec permission. Retour annoncé24 Doréal Portes d'Orion ; organise déjeuner3 Bruméal12:00 et salon privé après-midi, réservation à faire. Amitié Aedan : admiration initiale puis affinité, nombreux donjons, quatre situations où au moins un risquait de ne pas revenir, Aedan dit avoir principalement protégé Maël ; anecdote vague >100 monstres/4 automates, issue inconnue. Maël rappelle repas/hygiène/loisirs à Aedan, réciproquement travail. Protocole de confiance confirmé, détails réservés, aucun accès transmis. Aucun changement stats/fortune connu.
@@ -90,3 +101,6 @@ Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressour
 ## Fin J14
 A28 940/2098, profession A29 2010/2228.
 Amitié platonique maintenue, rivalité initiale puis alliance Darius, anecdotes et confidences privées, soirée pyjama et sommeil contre Aedan. Terminal ORION promis sans délai, apports non versés.
+
+## Rectification de lecture fin J14
+Classe Technicien de combat arcanotech [A] 28, 940/2098 ; profession Concepteur d’automates [A] 29, 2010/2228. Rang personnel B. FOR230 VIT245 END280 AGI270 SAG350 PER355 ; maxima2450/3500/2800. Titre Scientifiques de Kharvoss actif ; deux capacités J14, aucune nouvelle statistique ni dépense. État de reprise au coucher23:37, KN2 zone technique. Apports, compétences et droits inchangés.

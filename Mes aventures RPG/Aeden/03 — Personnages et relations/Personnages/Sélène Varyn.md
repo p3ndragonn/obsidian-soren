@@ -1,0 +1,32 @@
+---
+type: personnage
+campagne: Aeden
+branche_narrative: principale
+statut_documentaire: valide
+visibilite: joueur
+version: 1
+id: PNJ-AED-SELENE-V
+date_univers: "1842 TC — 28 Doréal"
+derniere_validation: "2026-12-04"
+sources:
+  - "Demande du joueur : actualiser Maël et inventer les éléments nécessaires, après J14 ; compléments biographiques délégués."
+---
+
+# Sélène Varyn
+
+> Nouveau PNJ biographique défini par délégation ; non rencontré en scène. Les informations privées et le statut du SYSTÈME ne sont pas automatiquement connus d'Aedan.
+
+## Identité
+Tiefling cendré, féminin, 238 ans au 28 Doréal 1842 TC, né(e) le 18 Luméal 1604 TC à Novaréa. 1,72 m, peau gris argenté, cornes fines incurvées vers l'arrière, yeux vert mousse, cheveux noirs mi-longs avec quelques mèches argentées. Tenues pratiques aux couleurs chaudes.
+
+## Activité et SYSTÈME
+Rang personnel C, défini biographiquement ; profession Formatrice en dessin technique et lecture de schémas [B] dans un établissement professionnel civil de Novaréa. Encadre des apprentis adultes. Classe, niveaux, statistiques, ressources actuelles, grades et fortune non mesurés. Pas de capacité de combat présumée, aucun gain ou ascension rétroactive.
+
+## Caractère
+Chaleureuse, directe, expressive, dotée d'un humour taquin. N'apprécie pas que ses enfants taisent un problème par peur de l'inquiéter. Respecte leur indépendance.
+
+## Relations et vie personnelle
+Mère de Maël. A favorisé son goût pour la transmission et sa manière de manifester l'affection par les gestes ordinaires. L'encourage à tenir ses engagements sans faire de son travail toute sa vie. Vit avec Rhovan. Aime les repas familiaux, les livres d'aventure et les jardins intérieurs. Prépare ses cours et organise des repas quand les enfants peuvent venir ; aucun rôle dans ARCHE.
+
+## Suivi
+[[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
