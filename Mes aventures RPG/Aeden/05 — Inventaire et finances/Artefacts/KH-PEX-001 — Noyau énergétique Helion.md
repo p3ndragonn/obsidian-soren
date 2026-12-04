@@ -78,3 +78,7 @@ Extrait cellule01, identification complète S, liaison Aedan100% et maîtrise in
 
 ## J13 — complément 18:12
 HEL-EXP-008 : recharge personnelle neutre, émission environ3450 MP, assimilation3347,97%, limiteur interrompt à3950/3950 Aedan. Réserve Helion58114 à18:09 puis59266 à18:12 après arrêt sécurisé. Intégrité100%, liaison100%. Retour cellule01 ordonné, en cours. Demain J14 07h cible30000 MP, couplage expérimental Primordia KN3-04 ordonné non réalisé. Voir AI-RD-002, HEL-PRI-PREP-001.
+
+
+## J14 — arrêt15:44
+Recharge intégrale60000/60000 neutre confirmée, arrêt Helion et Primordia, intégrités100%, droits temporaires révoqués. Aucun prélèvement après. 

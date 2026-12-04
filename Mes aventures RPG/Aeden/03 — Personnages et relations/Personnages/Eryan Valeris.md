@@ -28,7 +28,7 @@ sources:
 - Portrait officiel : [[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Eryan Valeris — Portrait officiel.webp|Eryan Valeris — portrait officiel]], version 1, tenue d'exploration du J2.
 
 ## 2 — Statut du SYSTÈME
-**Rang personnel B** (minimum racial officiel, né B ; l'ancien C est une erreur documentaire corrigée, pas une ascension). Classe **Tisseur de liens protecteurs [C]**, niveau 22, EXP 870/1402. Profession **Micrograveur de circuits arcaniques [B]**, niveau 46, EXP 4800/5050. Deux voies distinctes, niveau initial de référence à J2 ; aucun gain de jeu imputé. Aucun point libre ; aucun titre actif ou possédé. La faible expérience du combat reste un fait et ne découle pas du rang.
+**Rang personnel B** (minimum racial officiel, né B ; l'ancien C est une erreur documentaire corrigée, pas une ascension). Classe **Tisseur de liens protecteurs [C]**, niveau 22, EXP 870/1402. Profession **Micrograveur de circuits arcaniques [B]**, niveau 46, EXP 4980/5050. Deux voies distinctes, niveau initial de référence à J2 ; aucun gain de jeu imputé. Aucun point libre ; aucun titre actif ou possédé. La faible expérience du combat reste un fait et ne découle pas du rang.
 
 | Statistique | Permanente | Tenue et bottes portées | Effective |
 | --- | ---: | ---: | ---: |
@@ -215,3 +215,7 @@ Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressour
 
 ## J14 — déjeuner
 Envisage départ BDA après association, entretien privé Victor à solliciter après signature3 Bruméal ; veut terminer expertise Mira si accord. Aedan ne souhaite pas interférer. Date départ et prolongation non confirmées. Seravhen mi-Bruméal envisagé.
+
+
+## Fin J14
+Classe C22 870/1402, profession B46 4980/5050 (+180), aucun point. Proximité affectueuse, souhaite temps avant éventuelle intimité, aucun couple. Soirée pyjama, endormi sur matelas gauche. Aedan confirme absence de dette remboursement mise à disposition. Entretien Victor à organiser. Apport non versé.

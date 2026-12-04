@@ -54,3 +54,7 @@ Déployée sur terrasse, verrouillée, Aedan nu au lit, ORION auprès de lui, ma
 ## Scène du jour 12 — Petit-déjeuner
 ![Petit-déjeuner à la Résidence Nomade](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Jour%2012%20%E2%80%94%20Petit-d%C3%A9jeuner%20%C3%A0%20la%20R%C3%A9sidence%20Nomade.png)
 26 Doréal 1842 TC, Aedan, Maël, Eryan et ORION. Illustration narrative archivée, distincte du visuel intérieur officiel et du plan.
+
+
+## J14 — emplacement actuel
+Déplacée avec accord Aedan depuis KN2-03 vers zone technique KN2 dégagée temporairement ; déploiement17:38–49, contrôles et Aquaeris reconnecté, 0P. Soirée pyjama trois matelas dans salon, table basse et fauteuils repoussés, Aedan/Maël/Eryan/ORION présents au coucher23:37. 

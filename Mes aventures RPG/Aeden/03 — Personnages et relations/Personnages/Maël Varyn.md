@@ -18,7 +18,7 @@ sources:
 Tiefling cornu, masculin, environ 67 ans. 1,84 m, athlétique, peau gris ardoise, cheveux châtain foncé, yeux vert doré, cornes gris noir épaisses recourbées. Origine : Novaréa. Naissance exacte non définie.
 
 ## 2 — Statut du SYSTÈME
-Rang personnel B. Classe Technicien de combat arcanotech [A], niveau 28, EXP 940/2098 ; Profession Concepteur d’automates [A], niveau 29, EXP 1850/2228.
+Rang personnel B. Classe Technicien de combat arcanotech [A], niveau 28, EXP 940/2098 ; Profession Concepteur d’automates [A], niveau 29, EXP 2010/2228.
 
 | FOR | VIT | END | AGI | SAG | PER |
 |---:|---:|---:|---:|---:|---:|
@@ -85,3 +85,8 @@ Demande explicite du joueur. Règlement p.5–6 et Annexe C art.C.2–4. Même a
 | Eryan | 22 680/1402 → 22 870/1402 | 190 | 46 3980/5050 → 46 4800/5050 | 820 | 0 |
 
 Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressources maximales inchangés. Tous gains de ce registre liquidés, ne pas recréditer. Voir [[Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md]].
+
+
+## Fin J14
+A28 940/2098, profession A29 2010/2228.
+Amitié platonique maintenue, rivalité initiale puis alliance Darius, anecdotes et confidences privées, soirée pyjama et sommeil contre Aedan. Terminal ORION promis sans délai, apports non versés.

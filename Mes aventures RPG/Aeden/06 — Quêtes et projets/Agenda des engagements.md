@@ -73,3 +73,7 @@ Sous NDA, Aedan communique oralement recherches Helion/Primordia, 144 combinaiso
 
 ## J14 — nouvelles intentions
 3 Bruméal : Elena promet collier dimensionnel violet ORION, non acquis ; entretien Eryan/Victor après signature association à organiser. Mi-Bruméal (~15 envisagé) Seravhen, date et équipe non fixées. 28 Doréal après-midi essais runes Eryan puis Maël, puis enseignement ORION. NDA Victor signé13:12.
+
+
+## Fin J14 — prochaines échéances
+29 Doréal inspection chemin véhicule chargé, chantier KN2-03 ; rapports Dorgan/Elena/EIDOLON reçus non lus. 1 Bruméal KN1 utilisable, 4 logements, 7 fin chantier. 3 Bruméal BDA09–11:30, mesures bouclier ORION, collier Elena promis, examen Alyssa consenti ; Nexum envisagé sous autorisation, 12–18 association, soirée bar/La Débouche envisagée. Entretien privé Eryan/Victor à organiser après signature. 5–11 Bruméal expertise Mira, mise à disposition Eryan jusqu'au9 seulement, prolongation non obtenue. Seravhen ~15 Bruméal envisagé, équipe et date non fixées. 24 Cendréor échéance sécurité20000P. Terminal ORION promis Maël sans délai, lexique Aedan, aucune commande. 
