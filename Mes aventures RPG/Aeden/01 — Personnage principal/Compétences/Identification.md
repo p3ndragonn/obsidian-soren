@@ -23,3 +23,8 @@ Seuil de base B validé ; pénétration de rang personnel B : +1 selon Règlemen
 
 ## J15 — AED-FON-AET-016
 Titre permanent Premier Contact avec le SYSTÈME : Identification au seuil effectif LG (précédemment S). Interprétation MJ : LG est le seuil final conféré par le titre, pas LG+1. Objets jusqu'à LG complets selon limites habituelles ; Semi-unique partiel, Unique faible, sauf masquage ou secret protégé. Vivants : espèce et rang seulement selon opposition ; aucune révélation automatique de classe, profession, statistiques ou secrets. Aucun usage de cette nouvelle capacité encore joué.
+
+
+## J15 — essais 10:53–11:00
+Aedan identifie Eryan Haut-Elfe B, Maël Tiefling cornu B, ORION Automate C. Aucun autre champ. Essai inverse : ## J15 — AED-FON-ID-017 — 29 Doréal 1842 TC, 10:57–11:00
+Décision explicite du Fondateur : Maël, Eryan et ORION utilisent chacun Identification sur Aedan ; résultat individuel strictement « ? », aucune autre information, y compris espèce et rang. Les trois partagent leurs résultats. Le statut personnel d'Aedan reste accessible et inchangé (Tiefling écarlate, B). ORION conserve sa reconnaissance par liaison symbiotique. Cause, durée, seuil de résistance et portée à d'autres utilisateurs inconnus ; aucune immunité universelle ni modification de rang déduite. Pas de nouvelle compétence ou de coût chiffré attribué à ORION au-delà de cet essai autorisé.
