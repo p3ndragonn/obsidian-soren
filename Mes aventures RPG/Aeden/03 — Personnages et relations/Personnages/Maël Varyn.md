@@ -104,3 +104,10 @@ Amitié platonique maintenue, rivalité initiale puis alliance Darius, anecdotes
 
 ## Rectification de lecture fin J14
 Classe Technicien de combat arcanotech [A] 28, 940/2098 ; profession Concepteur d’automates [A] 29, 2010/2228. Rang personnel B. FOR230 VIT245 END280 AGI270 SAG350 PER355 ; maxima2450/3500/2800. Titre Scientifiques de Kharvoss actif ; deux capacités J14, aucune nouvelle statistique ni dépense. État de reprise au coucher23:37, KN2 zone technique. Apports, compétences et droits inchangés.
+
+
+## Référence morphologique — 360°
+
+184 cm, environ 86 kg ; Tiefling cornu athlétique à peau gris ardoise ; cornes et queue ; short-boxer noir. Planche complémentaire de face, de dos et des deux profils, à utiliser pour la continuité visuelle. Le portrait officiel et la description canonique priment ; rune violette uniquement à l'intérieur du poignet droit, même si la planche la décale. Génération du 6 décembre 2026 ; aucune modification physique ou narrative.
+
+![Maël Varyn — Référence morphologique 360°](../../08%20%E2%80%94%20Illustrations/Personnages/Ma%C3%ABl%20Varyn%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp)

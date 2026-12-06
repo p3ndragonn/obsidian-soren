@@ -219,3 +219,10 @@ Envisage départ BDA après association, entretien privé Victor à solliciter a
 
 ## Fin J14
 Classe C22 870/1402, profession B46 4980/5050 (+180), aucun point. Proximité affectueuse, souhaite temps avant éventuelle intimité, aucun couple. Soirée pyjama, endormi sur matelas gauche. Aedan confirme absence de dette remboursement mise à disposition. Entretien Victor à organiser. Apport non versé.
+
+
+## Référence morphologique — 360°
+
+183 cm, 74 kg ; Haut-Elfe élancé, cheveux blond argenté, oreilles effilées ; short-boxer écru. Planche complémentaire de face, de dos et des deux profils, à utiliser pour la continuité visuelle. Le portrait officiel et la description canonique priment ; rune dorée uniquement à l'intérieur du poignet droit, même si la planche la décale. Génération du 6 décembre 2026 ; aucune modification physique ou narrative.
+
+![Eryan Valeris — Référence morphologique 360°](../../08%20%E2%80%94%20Illustrations/Personnages/Eryan%20Valeris%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp)

@@ -113,3 +113,10 @@ Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressour
 **Tenue d’affaires noire** — Chemise noire ajustée à manches longues, col légèrement ouvert, pantalon de costume noir, ceinture discrète et chaussures de ville noires en cuir ; sans veste ni cravate.
 
 ![Aedan Blackwell — Tenue d’affaires noire](../08%20%E2%80%94%20Illustrations/Personnages/Aedan%20Blackwell%20%E2%80%94%20Tenue%20d%E2%80%99affaires%20noire.webp)
+
+
+## Référence morphologique — 360°
+
+187 cm, 88 kg ; Tiefling écarlate athlétique ; cornes, queue et sceau sur le pectoral droit ; short-boxer noir. Planche complémentaire de face, de dos et des deux profils, à utiliser pour la continuité visuelle. Le portrait officiel et la description canonique priment ; rune violette uniquement à l'intérieur du poignet droit, même si la planche la décale. Génération du 6 décembre 2026 ; aucune modification physique ou narrative.
+
+![Aedan Blackwell — Référence morphologique 360°](../08%20%E2%80%94%20Illustrations/Personnages/Aedan%20Blackwell%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp)

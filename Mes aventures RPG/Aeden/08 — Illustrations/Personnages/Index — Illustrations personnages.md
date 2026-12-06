@@ -47,3 +47,12 @@ Variantes visuelles générées dans la conversation le 6 décembre 2026, décou
 - IMG-AED-TENUE-04 — [Sortie de douche](Aedan%20Blackwell%20%E2%80%94%20Sortie%20de%20douche.webp) ; v1, WebP 507 × 831 ; Torse nu, short blanc léger, pieds nus, cheveux humides. ; référence complémentaire archivée.
 
 - IMG-AED-TENUE-05 — [Tenue d’affaires noire](Aedan%20Blackwell%20%E2%80%94%20Tenue%20d%E2%80%99affaires%20noire.webp) ; v1, WebP 1024 × 1536 ; Chemise noire ajustée à manches longues, col légèrement ouvert, pantalon de costume noir, ceinture discrète et chaussures de ville noires en cuir ; sans veste ni cravate. Génération originale ChatGPT à partir du portrait officiel, 6 décembre 2026 ; référence complémentaire archivée, aucune action narrative ni acquisition d'équipement impliquée.
+
+
+## Références morphologiques 360° — Aedan, Maël et Eryan
+
+Planches générées à partir des portraits officiels le 6 décembre 2026, quatre orientations (face, deux profils, dos). Références complémentaires pour les futures illustrations, dans des poses neutres. Les fiches textuelles priment sur tout écart de rendu : rune uniquement à la face interne du poignet droit (violette pour Aedan et Maël, dorée pour Eryan), notamment lorsqu'elle apparaît déplacée visuellement. Ces images ne modifient ni la morphologie canonique ni les possessions.
+
+- IMG-AED-MORPH-01 — [Aedan Blackwell — Référence morphologique 360°](Aedan%20Blackwell%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp) ; v1, WebP 1774 × 887 ; 187 cm, 88 kg ; Tiefling écarlate athlétique ; cornes, queue et sceau sur le pectoral droit ; short-boxer noir. Génération originale ChatGPT, 6 décembre 2026.
+- IMG-AED-MORPH-02 — [Maël Varyn — Référence morphologique 360°](Ma%C3%ABl%20Varyn%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp) ; v1, WebP 1774 × 887 ; 184 cm, environ 86 kg ; Tiefling cornu athlétique à peau gris ardoise ; cornes et queue ; short-boxer noir. Génération originale ChatGPT, 6 décembre 2026.
+- IMG-AED-MORPH-03 — [Eryan Valeris — Référence morphologique 360°](Eryan%20Valeris%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp) ; v1, WebP 1536 × 1024 ; 183 cm, 74 kg ; Haut-Elfe élancé, cheveux blond argenté, oreilles effilées ; short-boxer écru. Génération originale ChatGPT, 6 décembre 2026.
