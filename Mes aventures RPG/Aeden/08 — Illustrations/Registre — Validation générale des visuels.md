@@ -164,3 +164,11 @@ Ces deux fichiers postérieurs à l'approbation générale du 28 novembre ne son
 | --- | --- | --- |
 | [Personnages/Dorgan Pierrevoûte — Portrait.webp](Personnages/Dorgan%20Pierrevo%C3%BBte%20%E2%80%94%20Portrait.webp) | `23a3f00afe5fbe86243896ef6bbd9022835fcadb` | Archivé, validation visuelle à confirmer |
 | [Scènes/Jour 12 — Petit-déjeuner à la Résidence Nomade.png](Sc%C3%A8nes/Jour%2012%20%E2%80%94%20Petit-d%C3%A9jeuner%20%C3%A0%20la%20R%C3%A9sidence%20Nomade.png) | `42ae76308e4244c65a6ff6dc3518daa6cf305741` | Scène archivée, validation visuelle à confirmer |
+
+## Ajout du 6 décembre 2026 — NX-04 (Fondateur)
+
+| Fichier | Empreinte Git | Statut |
+| --- | --- | --- |
+| [Lieux/Pièce secrète Nexum pour Aeden.webp](Lieux/Pi%C3%A8ce%20secr%C3%A8te%20Nexum%20pour%20Aeden.webp) | `ea82022afab5d9371655f054a36dc86adb468a06` | Archivé, référence demandée par le joueur ; secret narratif |
+
+Origine : génération originale du 6 décembre 2026, deuxième rendu, WebP 1672 × 941 px, fichier fourni par le joueur. Description et historique dans le [registre réservé au Fondateur](../07%20%E2%80%94%20R%C3%A8gles%20et%20secrets/Registre%20r%C3%A9serv%C3%A9%20au%20Fondateur/Nexum%20%E2%80%94%20NX-04%20et%20d%C3%A9rogation%20personnelle.md). Aucun changement du périmètre historique de validation du 28 novembre.
