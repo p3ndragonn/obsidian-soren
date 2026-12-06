@@ -94,3 +94,17 @@ Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressour
 **Tenue légère noire** — chemise entrouverte, short et chaussures noirs. Illustration complémentaire du personnage, 6 décembre 2026 ; le portrait officiel reste inchangé.
 
 ![Aedan Blackwell — Tenue légère noire](../08%20%E2%80%94%20Illustrations/Personnages/Aedan%20Blackwell%20%E2%80%94%20Tenue%20l%C3%A9g%C3%A8re%20noire.webp)
+
+**Tenue légère anthracite** — Chemise entrouverte et short anthracite, chaussures noires.
+
+![Aedan Blackwell — Tenue légère anthracite](../08%20%E2%80%94%20Illustrations/Personnages/Aedan%20Blackwell%20%E2%80%94%20Tenue%20l%C3%A9g%C3%A8re%20anthracite.webp)
+
+
+**Tenue légère blanche** — Chemise entrouverte, short et chaussures blancs.
+
+![Aedan Blackwell — Tenue légère blanche](../08%20%E2%80%94%20Illustrations/Personnages/Aedan%20Blackwell%20%E2%80%94%20Tenue%20l%C3%A9g%C3%A8re%20blanche.webp)
+
+
+**Sortie de douche** — Torse nu, short blanc léger, pieds nus, cheveux humides.
+
+![Aedan Blackwell — Sortie de douche](../08%20%E2%80%94%20Illustrations/Personnages/Aedan%20Blackwell%20%E2%80%94%20Sortie%20de%20douche.webp)

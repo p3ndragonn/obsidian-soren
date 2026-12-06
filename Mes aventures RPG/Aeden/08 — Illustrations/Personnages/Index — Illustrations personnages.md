@@ -35,3 +35,13 @@ Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illust
 
 ## Dorgan Pierrevoûte — portrait
 - ID : IMG-AED-DORGAN-01 ; [Portrait](Dorgan%20Pierrevo%C3%BBte%20%E2%80%94%20Portrait.webp) ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Dorgan Pierrevoûte]] ; v1, WebP, 3 016 111 octets, fichier fourni par le joueur, archivé le 30 novembre 2026, date de création non confirmée. Architecte nain des structures souterraines ; contrôle visuel détaillé en attente. Aucun fait narratif modifié.
+
+
+## Aedan Blackwell — Galerie des tenues alternatives
+
+Variantes visuelles générées dans la conversation le 6 décembre 2026, découpées de la même planche et intégrées à la demande du joueur. Le portrait officiel et le canon textuel restent prioritaires ; aucune action narrative ni modification d'inventaire n'en découle.
+
+- IMG-AED-TENUE-01 — [Tenue légère noire](Aedan%20Blackwell%20%E2%80%94%20Tenue%20l%C3%A9g%C3%A8re%20noire.webp) ; v1, WebP 507 × 697 ; Chemise entrouverte, short et chaussures noirs. ; référence complémentaire archivée.
+- IMG-AED-TENUE-02 — [Tenue légère anthracite](Aedan%20Blackwell%20%E2%80%94%20Tenue%20l%C3%A9g%C3%A8re%20anthracite.webp) ; v1, WebP 507 × 697 ; Chemise entrouverte et short anthracite, chaussures noires. ; référence complémentaire archivée.
+- IMG-AED-TENUE-03 — [Tenue légère blanche](Aedan%20Blackwell%20%E2%80%94%20Tenue%20l%C3%A9g%C3%A8re%20blanche.webp) ; v1, WebP 507 × 831 ; Chemise entrouverte, short et chaussures blancs. ; référence complémentaire archivée.
+- IMG-AED-TENUE-04 — [Sortie de douche](Aedan%20Blackwell%20%E2%80%94%20Sortie%20de%20douche.webp) ; v1, WebP 507 × 831 ; Torse nu, short blanc léger, pieds nus, cheveux humides. ; référence complémentaire archivée.
