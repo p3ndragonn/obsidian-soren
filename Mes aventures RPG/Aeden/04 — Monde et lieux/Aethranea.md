@@ -57,3 +57,77 @@ Variante supplémentaire archivée séparément : [[Mes aventures RPG/Aeden/04 �
 
 ## Approbation visuelle — 28 novembre 2026
 Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Restaurant hybride — Ambiance proposée
+
+![Restaurant hybride — Ambiance proposée](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Restaurant%20hybride%20%E2%80%94%20Ambiance%20propos%C3%A9e.webp)
+
+
+### Eldoria — Repas traditionnel (concept)
+
+![Eldoria — Repas traditionnel (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Eldoria%20%E2%80%94%20Repas%20traditionnel%20(concept).webp)
+
+
+### Nexaris — Machine à café magitech (concept)
+
+![Nexaris — Machine à café magitech (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Nexaris%20%E2%80%94%20Machine%20%C3%A0%20caf%C3%A9%20magitech%20(concept).webp)
+
+
+### Valthéria — Double burger et frites
+
+![Valthéria — Double burger et frites](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Double%20burger%20et%20frites.webp)
+
+
+### Hydromel — Bouteille et verre
+
+![Hydromel — Bouteille et verre](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Hydromel%20%E2%80%94%20Bouteille%20et%20verre.webp)
+
+
+### Valthéria — Boutique de vêtements (concept)
+
+![Valthéria — Boutique de vêtements (concept)](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Boutique%20de%20v%C3%AAtements%20(concept).webp)
+
+
+### Forêts d’Argent — Paysage proposé
+
+![Forêts d’Argent — Paysage proposé](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/For%C3%AAts%20d%E2%80%99Argent%20%E2%80%94%20Paysage%20propos%C3%A9.webp)
+
+
+### Plaines Dorées — Paysage proposé
+
+![Plaines Dorées — Paysage proposé](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Plaines%20Dor%C3%A9es%20%E2%80%94%20Paysage%20propos%C3%A9.webp)
+
+
+### Montagnes Écarlates — Paysage proposé
+
+![Montagnes Écarlates — Paysage proposé](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Montagnes%20%C3%89carlates%20%E2%80%94%20Paysage%20propos%C3%A9.webp)
+
+
+### Massif Cristallin — Paysage proposé
+
+![Massif Cristallin — Paysage proposé](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Massif%20Cristallin%20%E2%80%94%20Paysage%20propos%C3%A9.webp)
+
+
+### Côte d’Azur — Paysage proposé
+
+![Côte d’Azur — Paysage proposé](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/C%C3%B4te%20d%E2%80%99Azur%20%E2%80%94%20Paysage%20propos%C3%A9.webp)
+
+
+### Vallée des Rivières — Paysage proposé
+
+![Vallée des Rivières — Paysage proposé](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Vall%C3%A9e%20des%20Rivi%C3%A8res%20%E2%80%94%20Paysage%20propos%C3%A9.webp)
+
+
+### Aethranea — Terres septentrionales inexplorées (concept)
+
+![Aethranea — Terres septentrionales inexplorées (concept)](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Aethranea%20%E2%80%94%20Terres%20septentrionales%20inexplor%C3%A9es%20(concept).webp)
+
+
+### Donjon — Seuil générique (concept)
+
+![Donjon — Seuil générique (concept)](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Donjon%20%E2%80%94%20Seuil%20g%C3%A9n%C3%A9rique%20(concept).webp)

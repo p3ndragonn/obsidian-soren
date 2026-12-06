@@ -30,3 +30,12 @@ Charte continentale, sièges nationaux et antennes locales ; autonomie interne e
 
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
 
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Guilde des Marchands — Emblème proposé
+
+![Guilde des Marchands — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Marchands%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)

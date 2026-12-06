@@ -91,3 +91,32 @@ Proposition visuelle complémentaire ; les données textuelles priment.
 Proposition visuelle complémentaire ; les données textuelles priment.
 
 ![Nexum — Espace NX-01 vide](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Nexum%20%E2%80%94%20Espace%20NX-01%20vide.webp)
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Nexum NX-02 — Immeuble résidentiel
+
+![Nexum NX-02 — Immeuble résidentiel](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Immeuble%20r%C3%A9sidentiel.webp)
+
+
+### Nexum NX-02 — Esplanade
+
+![Nexum NX-02 — Esplanade](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Esplanade.webp)
+
+
+### Nexum NX-02 — Espaces communs
+
+![Nexum NX-02 — Espaces communs](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Espaces%20communs.webp)
+
+
+### Nexum NX-02 — Appartement vide
+
+![Nexum NX-02 — Appartement vide](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Appartement%20vide.webp)
+
+
+### Nexum NX-02 — Circuit de vol
+
+![Nexum NX-02 — Circuit de vol](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Circuit%20de%20vol.webp)

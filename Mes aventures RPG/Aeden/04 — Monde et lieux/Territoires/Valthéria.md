@@ -74,3 +74,12 @@ Domaine d'Astrée : couronne ; Plateaux de Nova, Vallée des Rivières et Platea
 
 ## Approbation visuelle — 28 novembre 2026
 Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Valthéria — Emblème proposé
+
+![Valthéria — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)

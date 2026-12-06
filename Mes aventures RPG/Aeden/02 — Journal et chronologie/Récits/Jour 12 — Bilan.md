@@ -14,3 +14,27 @@ Déjeuner 3 plats préparés. Pari Aedan gagne 30 jours sans cuisine/vaisselle/l
 ## Administration et soirée
 18:07 messages Victor convention AI-CON-1842-002 contresignée, garantie031-C déposée, expertise Gabriel/Mira; banque accepte, Dorgan route demain7:30, Elena cadeaux demain10h, Mira vidéo. 18:13 prêt ARCHE61400 P à4,1% fixe60mois, mensualité indicative1133,55, intérêts6612,84, total68012,84; pas frais/caution/hypothèque personnelle, anticipation sans pénalité, tirages sur factures, aucun tirage. Garantie matrice BDA95000 P max8mois, une semaine expertise BDA non rémunérée due, tâches à fixer. Aedan garde tous travaux 61400 P; Dorgan route confirmée, confirmation écrite intérieurs encore à envoyer. Mira27 Doréal13:30 confirmée. 18:29 poulet/pommes de terre/légumes au four.
 18:29–19:07 négociation association : voir AI-PREP-001. Aedan45%, Maël27,5%, Eryan13,75%, future associée13,75% ajustable vers Eryan; accord verbal. Apports Maël75000 P et matériel à inventorier/plans, Eryan20000 P + trousse C22000 estimée/recherches. Rémunération1800 P chacun Maël/Eryan, logement gratuit, premier versement mois après signature, accord verbal. Aucune signature, transfert, paiement. 19:07 dîner trois portions préparées sur place, vaisselle Maël. Aedan révèle à Maël/Eryan Alyssa légataire universelle selon testament déclaré, réciprocité Alyssa déclarée par Aedan, Maël et Alyssa successeurs V KH-SUC-001 à décès confirmé/acceptation/authentification, Alyssa ignore les deux dispositions; Maël/Eryan promettent discrétion. Pas de changement acte. Règles Blackwell1 business famille reste famille;2 tout sujet permis;3 jamais cartes ni en parler en présence Elena;4 vérifier alimentation/hygiène Aedan48h après retour, veto humoristique contre réduction. Clause chaperonnage Eryan plaisanterie sans effet. 19:46 dîner terminé. 19:53–22:01 film Les Ruines du Septième Empire, fiction2h08; proximité affectueuse Maël/Eryan, ORION, pas de couple. 20h rapport EID reçu non lu, aucune alerte prioritaire pendant film. 22:06 baiser front Maël et plaisanteries, chacun chambre; douche tiède Aedan, nu au lit ORION flanc22:24. Aucun événement nocturne anticipé.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Lúmerys — Bracelet dimensionnel
+
+![Lúmerys — Bracelet dimensionnel](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/L%C3%BAmerys%20%E2%80%94%20Bracelet%20dimensionnel.webp)
+
+
+### Artéon — Coffret d’artisan
+
+![Artéon — Coffret d’artisan](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Art%C3%A9on%20%E2%80%94%20Coffret%20d%E2%80%99artisan.webp)
+
+
+### VES-P01 — Matrice amovible
+
+![VES-P01 — Matrice amovible](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/VES-P01%20%E2%80%94%20Matrice%20amovible.webp)
+
+
+### AED-CAP-001 — Collecteur de mana
+
+![AED-CAP-001 — Collecteur de mana](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/AED-CAP-001%20%E2%80%94%20Collecteur%20de%20mana.webp)

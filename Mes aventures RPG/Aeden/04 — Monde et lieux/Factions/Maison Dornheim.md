@@ -21,3 +21,12 @@ sources:
 Allégeance au souverain, responsabilités administratives, certains impôts provinciaux, sécurité et infrastructures ; forces autorisées par la couronne.
 Entreprise associée : [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Les Forges Dornheim|Les Forges Dornheim]]
 Membres, fortune, biens et effectifs non définis. Le titre social ne confère pas de rang SYSTÈME.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Maison Dornheim — Emblème proposé
+
+![Maison Dornheim — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Dornheim%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)

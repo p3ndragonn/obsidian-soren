@@ -20,3 +20,12 @@ sources:
 - Spécialité : Magie et sylviculture
 - Administration : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Sylvandor|Maison Sylvandor]] ; titulaire individuel non défini.
 Population du chef-lieu : voir fiche cité. Population provinciale, limites et superficie non définies.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Forêts d’Argent — Paysage proposé
+
+![Forêts d’Argent — Paysage proposé](../../../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/For%C3%AAts%20d%E2%80%99Argent%20%E2%80%94%20Paysage%20propos%C3%A9.webp)

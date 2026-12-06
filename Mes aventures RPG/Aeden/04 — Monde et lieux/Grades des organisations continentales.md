@@ -28,3 +28,52 @@ Les adaptations des huit premiers grades aux professions et exemples de missions
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Académie des Savoirs|Académie des Savoirs]]
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Ordre des Experts|Ordre des Experts]]
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Ordre des Soigneurs|Ordre des Soigneurs]]
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Grade administratif — Cuivre
+
+![Grade administratif — Cuivre](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Cuivre.webp)
+
+
+### Grade administratif — Bronze
+
+![Grade administratif — Bronze](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Bronze.webp)
+
+
+### Grade administratif — Fer
+
+![Grade administratif — Fer](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Fer.webp)
+
+
+### Grade administratif — Argent
+
+![Grade administratif — Argent](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Argent.webp)
+
+
+### Grade administratif — Or
+
+![Grade administratif — Or](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Or.webp)
+
+
+### Grade administratif — Platine
+
+![Grade administratif — Platine](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Platine.webp)
+
+
+### Grade administratif — Mithril
+
+![Grade administratif — Mithril](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Mithril.webp)
+
+
+### Grade administratif — Adamantite
+
+![Grade administratif — Adamantite](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Adamantite.webp)
+
+
+### Grade administratif — Hors classe
+
+![Grade administratif — Hors classe](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Hors%20classe.webp)

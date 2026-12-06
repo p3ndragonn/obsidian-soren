@@ -222,3 +222,84 @@ Propositions nouvelles, sans remplacement des visuels validés. [Registre du tri
 | [Véhicule de logistique](Extraits%20de%20la%20bible%20visuelle/V%C3%A9hicule%20de%20logistique.webp) | 17 | 435 × 435 |
 | [Navire marchand traditionnel](Extraits%20de%20la%20bible%20visuelle/Navire%20marchand%20traditionnel.webp) | 17 | 435 × 435 |
 | [Calèche traditionnelle](Extraits%20de%20la%20bible%20visuelle/Cal%C3%A8che%20traditionnelle.webp) | 17 | 436 × 435 |
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+| Illustration | Fichier | Statut |
+|---|---|---|
+| Lúmerys — Bracelet dimensionnel | [WebP](Extraits%20de%20la%20bible%20visuelle/L%C3%BAmerys%20%E2%80%94%20Bracelet%20dimensionnel.webp) | Proposition v1 |
+| Artéon — Coffret d’artisan | [WebP](Extraits%20de%20la%20bible%20visuelle/Art%C3%A9on%20%E2%80%94%20Coffret%20d%E2%80%99artisan.webp) | Proposition v1 |
+| VES-P01 — Matrice amovible | [WebP](Extraits%20de%20la%20bible%20visuelle/VES-P01%20%E2%80%94%20Matrice%20amovible.webp) | Proposition v1 |
+| AED-CAP-001 — Collecteur de mana | [WebP](Extraits%20de%20la%20bible%20visuelle/AED-CAP-001%20%E2%80%94%20Collecteur%20de%20mana.webp) | Proposition v1 |
+| ORION — Plaque d’illumination | [WebP](Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20d%E2%80%99illumination.webp) | Proposition v1 |
+| ORION — Plaque de fumée froide | [WebP](Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20de%20fum%C3%A9e%20froide.webp) | Proposition v1 |
+| ORION — Plaque d’eau | [WebP](Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20d%E2%80%99eau.webp) | Proposition v1 |
+| Seravhen — Lynxis F02 (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Lynxis%20F02%20(concept).webp) | Proposition v1 |
+| Seravhen — Pantheris F03 (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Pantheris%20F03%20(concept).webp) | Proposition v1 |
+| Seravhen — Automate aviaire (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20aviaire%20(concept).webp) | Proposition v1 |
+| Seravhen — Automate canin (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20canin%20(concept).webp) | Proposition v1 |
+| Seravhen — Automate de maintenance (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20de%20maintenance%20(concept).webp) | Proposition v1 |
+| Seravhen — Automate scientifique (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20scientifique%20(concept).webp) | Proposition v1 |
+| Seravhen — Automate logistique (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20logistique%20(concept).webp) | Proposition v1 |
+| Seravhen — Automate de protection (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20de%20protection%20(concept).webp) | Proposition v1 |
+| Felis — Module Oculus (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Oculus%20(concept).webp) | Proposition v1 |
+| Felis — Module Spectra (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Spectra%20(concept).webp) | Proposition v1 |
+| Felis — Module Echo (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Echo%20(concept).webp) | Proposition v1 |
+| Felis — Module Arachne (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Arachne%20(concept).webp) | Proposition v1 |
+| Felis — Module Zephyr (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Zephyr%20(concept).webp) | Proposition v1 |
+| Felis — Module Reservis (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Reservis%20(concept).webp) | Proposition v1 |
+| Felis — Module Fluxaris (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Fluxaris%20(concept).webp) | Proposition v1 |
+| Felis — Module Carapax (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Carapax%20(concept).webp) | Proposition v1 |
+| Felis — Module Aegis (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Aegis%20(concept).webp) | Proposition v1 |
+| Felis — Module Memoria (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Memoria%20(concept).webp) | Proposition v1 |
+| Felis — Module Evolutis (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Evolutis%20(concept).webp) | Proposition v1 |
+| Felis — Module Arcanum (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Arcanum%20(concept).webp) | Proposition v1 |
+| Felis — Module Atlas (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Atlas%20(concept).webp) | Proposition v1 |
+| Eldoria — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Eldoria%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Nexaris — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Nexaris%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Valthéria — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Guilde des Aventuriers — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Aventuriers%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Guilde des Artisans — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Artisans%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Guilde des Marchands — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Marchands%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Guilde des Explorateurs — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Explorateurs%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Banque continentale — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Banque%20continentale%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Académie des Savoirs — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Acad%C3%A9mie%20des%20Savoirs%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Ordre des Experts — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Ordre%20des%20Experts%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Ordre des Soigneurs — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Ordre%20des%20Soigneurs%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Maison Dornheim — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Maison%20Dornheim%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Maison Sylvandor — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Maison%20Sylvandor%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Maison Kessler — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Maison%20Kessler%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Maison Ironfeld — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Maison%20Ironfeld%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Maison Elarion — Emblème proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Maison%20Elarion%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | Proposition v1 |
+| Grade administratif — Cuivre | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Cuivre.webp) | Proposition v1 |
+| Grade administratif — Bronze | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Bronze.webp) | Proposition v1 |
+| Grade administratif — Fer | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Fer.webp) | Proposition v1 |
+| Grade administratif — Argent | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Argent.webp) | Proposition v1 |
+| Grade administratif — Or | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Or.webp) | Proposition v1 |
+| Grade administratif — Platine | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Platine.webp) | Proposition v1 |
+| Grade administratif — Mithril | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Mithril.webp) | Proposition v1 |
+| Grade administratif — Adamantite | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Adamantite.webp) | Proposition v1 |
+| Grade administratif — Hors classe | [WebP](Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Hors%20classe.webp) | Proposition v1 |
+| Carte de guilde — Modèle vierge | [WebP](Extraits%20de%20la%20bible%20visuelle/Carte%20de%20guilde%20%E2%80%94%20Mod%C3%A8le%20vierge.webp) | Proposition v1 |
+| Mandat de guilde — Modèle vierge | [WebP](Extraits%20de%20la%20bible%20visuelle/Mandat%20de%20guilde%20%E2%80%94%20Mod%C3%A8le%20vierge.webp) | Proposition v1 |
+| Carte d’accréditation — Modèle vierge | [WebP](Extraits%20de%20la%20bible%20visuelle/Carte%20d%E2%80%99accr%C3%A9ditation%20%E2%80%94%20Mod%C3%A8le%20vierge.webp) | Proposition v1 |
+| Mana — Affinité neutre (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20neutre%20(concept).webp) | Proposition v1 |
+| Mana — Affinité infernal (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20infernal%20(concept).webp) | Proposition v1 |
+| Mana — Affinité feu (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20feu%20(concept).webp) | Proposition v1 |
+| Mana — Affinité eau (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20eau%20(concept).webp) | Proposition v1 |
+| Mana — Affinité glace (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20glace%20(concept).webp) | Proposition v1 |
+| Mana — Affinité terre (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20terre%20(concept).webp) | Proposition v1 |
+| Mana — Affinité vent (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20vent%20(concept).webp) | Proposition v1 |
+| Mana — Affinité foudre (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20foudre%20(concept).webp) | Proposition v1 |
+| Mana — Affinité protection (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20protection%20(concept).webp) | Proposition v1 |
+| Mana — Affinité lumière (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20lumi%C3%A8re%20(concept).webp) | Proposition v1 |
+| Mana — Affinité ombre (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20ombre%20(concept).webp) | Proposition v1 |
+| Mana — Affinité vitalité (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20vitalit%C3%A9%20(concept).webp) | Proposition v1 |
+| Les Quatre Couronnes — Jeu de cartes (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Les%20Quatre%20Couronnes%20%E2%80%94%20Jeu%20de%20cartes%20(concept).webp) | Proposition v1 |
+| Eldoria — Repas traditionnel (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Eldoria%20%E2%80%94%20Repas%20traditionnel%20(concept).webp) | Proposition v1 |
+| Nexaris — Machine à café magitech (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Nexaris%20%E2%80%94%20Machine%20%C3%A0%20caf%C3%A9%20magitech%20(concept).webp) | Proposition v1 |
+| Valthéria — Double burger et frites | [WebP](Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Double%20burger%20et%20frites.webp) | Proposition v1 |
+| Hydromel — Bouteille et verre | [WebP](Extraits%20de%20la%20bible%20visuelle/Hydromel%20%E2%80%94%20Bouteille%20et%20verre.webp) | Proposition v1 |

@@ -103,3 +103,26 @@ Propositions nouvelles, sans remplacement des visuels validés. [Registre du tri
 | [Lydia — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Lydia%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |
 | [Garrick — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Garrick%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |
 | [Edric Valmont — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Edric%20Valmont%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+| Illustration | Fichier | Statut |
+|---|---|---|
+| Aldérion Aurelian — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Ald%C3%A9rion%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Élyssia Aurelian — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/%C3%89lyssia%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Caëlan Aurelian — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Ca%C3%ABlan%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Lyria Aurelian — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Lyria%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Adrian Veyron — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Adrian%20Veyron%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Victoria Veyron — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Victoria%20Veyron%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Alexander Veyron — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Alexander%20Veyron%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Elias Veyron — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Elias%20Veyron%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Kaëron Vaelarys — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Ka%C3%ABron%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Naëlys Vaelarys — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Na%C3%ABlys%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Aerion Vaelarys — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Aerion%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Vaëlan Vaelarys — Portrait proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Va%C3%ABlan%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | Proposition v1 |
+| Uniforme — Garde municipale d’Eldoria | [WebP](Extraits%20de%20la%20bible%20visuelle/Uniforme%20%E2%80%94%20Garde%20municipale%20d%E2%80%99Eldoria.webp) | Proposition v1 |
+| Uniforme — Police municipale de Nexaris | [WebP](Extraits%20de%20la%20bible%20visuelle/Uniforme%20%E2%80%94%20Police%20municipale%20de%20Nexaris.webp) | Proposition v1 |
+| Uniforme — Garde urbaine de Valthéria | [WebP](Extraits%20de%20la%20bible%20visuelle/Uniforme%20%E2%80%94%20Garde%20urbaine%20de%20Valth%C3%A9ria.webp) | Proposition v1 |

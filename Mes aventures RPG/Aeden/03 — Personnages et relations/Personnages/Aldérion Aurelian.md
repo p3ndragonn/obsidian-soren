@@ -37,3 +37,12 @@ Famille : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Aureli
 
 ## 6 — Particularités et évolution
 Aucune rencontre jouée. Localisation individuelle, naissance précise et motivations cachées non définies. Fiche encyclopédique.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Aldérion Aurelian — Portrait proposé
+
+![Aldérion Aurelian — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Ald%C3%A9rion%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp)

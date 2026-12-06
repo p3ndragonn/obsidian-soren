@@ -48,3 +48,32 @@ Plateaux de Nova, Vallée des Rivières, Plateaux d'Éther : gouverneurs civils 
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Synthel|Maison Synthel]]
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Silverfang|Maison Silverfang]]
 Aucun membre individuel supplémentaire ni fortune établi.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Maison Dornheim — Emblème proposé
+
+![Maison Dornheim — Emblème proposé](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Dornheim%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+### Maison Sylvandor — Emblème proposé
+
+![Maison Sylvandor — Emblème proposé](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Sylvandor%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+### Maison Kessler — Emblème proposé
+
+![Maison Kessler — Emblème proposé](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Kessler%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+### Maison Ironfeld — Emblème proposé
+
+![Maison Ironfeld — Emblème proposé](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Ironfeld%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+### Maison Elarion — Emblème proposé
+
+![Maison Elarion — Emblème proposé](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Elarion%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)

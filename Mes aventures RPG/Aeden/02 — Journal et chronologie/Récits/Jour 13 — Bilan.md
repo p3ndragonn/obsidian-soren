@@ -15,3 +15,12 @@ J14 28 Doréal : 07h couplage Helion/Primordia opérationnel demandé ; essais c
 [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/AI-RD-002 — Codex Helion.md]]
 [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familiers/ORION.md]]
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 12 — Bilan.md]]
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### La Débouche — Façade proposée
+
+![La Débouche — Façade proposée](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/La%20D%C3%A9bouche%20%E2%80%94%20Fa%C3%A7ade%20propos%C3%A9e.webp)

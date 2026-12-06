@@ -93,3 +93,27 @@ Fin : Aedan128000P, ARCHE73197P, dette tirée18420, autorisation restante42980, 
 
 ## AED-REG-J14-002 — clôture J14, 23:37
 Complément après11:56 exclusivement ; barème d'arbitrage D/Q/N/A 0–3,10 EXP/point, Règlement p.5–6, Annexe C.4. Aedan AED-RUN-003 3/3/3/2=110, AED-RUN-004 3/3/3/2=110, enseignement ORION 2/2/1/1=60 : profession +280. Maël essais comparatifs captation 2/2/2/2=80, assistance instrumentation et observations nouvelles 2/3/2/1=80 : +160 profession. Eryan essais captation 2/3/2/2=90, diagnostic et suivi des injections/plaques 2/3/2/2=90 : +180 profession. ORION initiation pratique trois motifs et correction, isolation mana neutre, 2/2/3/3=100 profession : niveau1→2,0/122. Pas d'EXP classe : pas d'entraînement combat ou exploration significative après11:56. Aedan classe A32 2281/2642, profession S30 812/2362. Maël classe A28 940/2098, profession A29 2010/2228. Eryan classe C22 870/1402, profession B46 4980/5050. ORION classe B1 0/100, profession A2 0/122. Rang C, profession A : +5 points distribués automatiquement +2 SAG120→122,+2 PER135→137,+1 AGI96→97. FOR18 VIT55 END65, total494, maxima550/1220/650 ; valeurs actuelles non mesurées, aucun remplissage gratuit ni nouvelle compétence. Autres aucun niveau ni point. Dorgan activité professionnelle constatée, progression individuelle non chiffrable sans niveau de départ ni détail suffisant du travail réel ; ne pas inventer. Autres intervenants : échanges familiaux/administratifs, pas de réalisation professionnelle démontrée donnant crédit supplémentaire ; EIDOLON non conscient pas de voie personnelle. Aucun EXP pour titre/race, transfert mana seul, cadeaux, jeu, repos. Gains précédents J14-001 déjà liquidés. 
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### ORION — Plaque d’illumination
+
+![ORION — Plaque d’illumination](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20d%E2%80%99illumination.webp)
+
+
+### ORION — Plaque de fumée froide
+
+![ORION — Plaque de fumée froide](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20de%20fum%C3%A9e%20froide.webp)
+
+
+### ORION — Plaque d’eau
+
+![ORION — Plaque d’eau](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20d%E2%80%99eau.webp)
+
+
+### Les Quatre Couronnes — Jeu de cartes (concept)
+
+![Les Quatre Couronnes — Jeu de cartes (concept)](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Les%20Quatre%20Couronnes%20%E2%80%94%20Jeu%20de%20cartes%20(concept).webp)

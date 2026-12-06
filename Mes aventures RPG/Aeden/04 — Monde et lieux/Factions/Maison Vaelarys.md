@@ -20,3 +20,27 @@ Famille royale de [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Va
 - [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Aerion Vaelarys|Aerion Vaelarys]] — Prince héritier
 - [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Vaëlan Vaelarys|Vaëlan Vaelarys]] — Prince
 Règles successorales détaillées, fortune, biens et branches secondaires non définis.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Kaëron Vaelarys — Portrait proposé
+
+![Kaëron Vaelarys — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Ka%C3%ABron%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+
+### Naëlys Vaelarys — Portrait proposé
+
+![Naëlys Vaelarys — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Na%C3%ABlys%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+
+### Aerion Vaelarys — Portrait proposé
+
+![Aerion Vaelarys — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Aerion%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+
+### Vaëlan Vaelarys — Portrait proposé
+
+![Vaëlan Vaelarys — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Va%C3%ABlan%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp)

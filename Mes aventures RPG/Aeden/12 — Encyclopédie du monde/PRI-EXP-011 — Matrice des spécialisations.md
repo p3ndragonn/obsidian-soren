@@ -53,3 +53,67 @@ Total 3600 incidents,2649 cible,105 résidu,846 dissipation/pertes,254,2 auxilia
 | Vitalité | 54 | 16 | 56 | 43 | 48 | 42 | 27 | 69 | 0 | 73 | 20 | 96 |
 
 144 combinaisons spécialisées,43200 MP incidents,30927 MP cible,3230,2 MP auxiliaires (2976 sur les132 nouveaux). PRI-SIM-002 routes indirectes produit des rendements, hypothèse non validée. Programme total J11 157 tirs,47100 MP incidents,840 activation,3530,8 auxiliaires,51470,8 MP centrale quantifiés (hors veille, instruments et reconfigurations). Intégrité Primordia et récepteur100%, aucun matériau ni P ni mana personnel. Aucune capacité nouvelle de Vesperyx, absorption ambiante et drainage vivant non prouvés. Maël/Eryan familiarisation et conception documentaire, pas de fabrication. EXP à arbitrer. 22:48 arrêt sécurisé, Primordia reste KN3-04, configuration vitalité, KH-SEC-004.
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Mana — Affinité neutre (concept)
+
+![Mana — Affinité neutre (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20neutre%20(concept).webp)
+
+
+### Mana — Affinité infernal (concept)
+
+![Mana — Affinité infernal (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20infernal%20(concept).webp)
+
+
+### Mana — Affinité feu (concept)
+
+![Mana — Affinité feu (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20feu%20(concept).webp)
+
+
+### Mana — Affinité eau (concept)
+
+![Mana — Affinité eau (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20eau%20(concept).webp)
+
+
+### Mana — Affinité glace (concept)
+
+![Mana — Affinité glace (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20glace%20(concept).webp)
+
+
+### Mana — Affinité terre (concept)
+
+![Mana — Affinité terre (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20terre%20(concept).webp)
+
+
+### Mana — Affinité vent (concept)
+
+![Mana — Affinité vent (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20vent%20(concept).webp)
+
+
+### Mana — Affinité foudre (concept)
+
+![Mana — Affinité foudre (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20foudre%20(concept).webp)
+
+
+### Mana — Affinité protection (concept)
+
+![Mana — Affinité protection (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20protection%20(concept).webp)
+
+
+### Mana — Affinité lumière (concept)
+
+![Mana — Affinité lumière (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20lumi%C3%A8re%20(concept).webp)
+
+
+### Mana — Affinité ombre (concept)
+
+![Mana — Affinité ombre (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20ombre%20(concept).webp)
+
+
+### Mana — Affinité vitalité (concept)
+
+![Mana — Affinité vitalité (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20vitalit%C3%A9%20(concept).webp)

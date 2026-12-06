@@ -64,3 +64,12 @@ Les technologies ont des coûts, ressources, compétences et besoins d'entretien
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Solvex|Maison Solvex]] — Crystalys
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Greenwell|Maison Greenwell]] — Verdanex
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Noblesse et familles influentes|Noblesse et familles influentes]] · [[Mes aventures RPG/Aeden/04 — Monde et lieux/Réseaux de transport|Réseaux de transport]] · [[Mes aventures RPG/Aeden/15 — Économie et commerces/Commerce entre les royaumes|Commerce entre les royaumes]]
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Nexaris — Emblème proposé
+
+![Nexaris — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Nexaris%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)

@@ -43,3 +43,12 @@ Extraits distincts des planches du 6 décembre 2026, à titre de propositions vi
 Décor proposé, emblèmes ornementaux non officiels.
 
 ![Banque continentale — Façade](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Banque%20continentale%20%E2%80%94%20Fa%C3%A7ade.webp)
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Banque continentale — Emblème proposé
+
+![Banque continentale — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Banque%20continentale%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)

@@ -147,3 +147,27 @@ Propositions nouvelles, sans remplacement des visuels validés. [Registre du tri
 | [Forgeval — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Forgeval%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 20 | 501 × 473 |
 | [Riveclaire — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Riveclaire%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 20 | 760 × 534 |
 | [Aetheris — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Aetheris%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 20 | 759 × 534 |
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+| Illustration | Fichier | Statut |
+|---|---|---|
+| Nexum NX-02 — Immeuble résidentiel | [WebP](Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Immeuble%20r%C3%A9sidentiel.webp) | Proposition v1 |
+| Nexum NX-02 — Esplanade | [WebP](Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Esplanade.webp) | Proposition v1 |
+| Nexum NX-02 — Espaces communs | [WebP](Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Espaces%20communs.webp) | Proposition v1 |
+| Nexum NX-02 — Appartement vide | [WebP](Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Appartement%20vide.webp) | Proposition v1 |
+| Nexum NX-02 — Circuit de vol | [WebP](Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Circuit%20de%20vol.webp) | Proposition v1 |
+| La Débouche — Façade proposée | [WebP](Extraits%20de%20la%20bible%20visuelle/La%20D%C3%A9bouche%20%E2%80%94%20Fa%C3%A7ade%20propos%C3%A9e.webp) | Proposition v1 |
+| Restaurant hybride — Ambiance proposée | [WebP](Extraits%20de%20la%20bible%20visuelle/Restaurant%20hybride%20%E2%80%94%20Ambiance%20propos%C3%A9e.webp) | Proposition v1 |
+| Valthéria — Boutique de vêtements (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Boutique%20de%20v%C3%AAtements%20(concept).webp) | Proposition v1 |
+| Forêts d’Argent — Paysage proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/For%C3%AAts%20d%E2%80%99Argent%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | Proposition v1 |
+| Plaines Dorées — Paysage proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Plaines%20Dor%C3%A9es%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | Proposition v1 |
+| Montagnes Écarlates — Paysage proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Montagnes%20%C3%89carlates%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | Proposition v1 |
+| Massif Cristallin — Paysage proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Massif%20Cristallin%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | Proposition v1 |
+| Côte d’Azur — Paysage proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/C%C3%B4te%20d%E2%80%99Azur%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | Proposition v1 |
+| Vallée des Rivières — Paysage proposé | [WebP](Extraits%20de%20la%20bible%20visuelle/Vall%C3%A9e%20des%20Rivi%C3%A8res%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | Proposition v1 |
+| Aethranea — Terres septentrionales inexplorées (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Aethranea%20%E2%80%94%20Terres%20septentrionales%20inexplor%C3%A9es%20(concept).webp) | Proposition v1 |
+| Donjon — Seuil générique (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Donjon%20%E2%80%94%20Seuil%20g%C3%A9n%C3%A9rique%20(concept).webp) | Proposition v1 |

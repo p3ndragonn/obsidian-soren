@@ -104,3 +104,112 @@ Proposition visuelle complémentaire ; les données textuelles priment.
 Proposition visuelle complémentaire ; les données textuelles priment.
 
 ![Felis — Concepts de modules Transmutis et Nexus](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Concepts%20de%20modules%20Transmutis%20et%20Nexus.webp)
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Seravhen — Lynxis F02 (concept)
+
+![Seravhen — Lynxis F02 (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Lynxis%20F02%20(concept).webp)
+
+
+### Seravhen — Pantheris F03 (concept)
+
+![Seravhen — Pantheris F03 (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Pantheris%20F03%20(concept).webp)
+
+
+### Seravhen — Automate aviaire (concept)
+
+![Seravhen — Automate aviaire (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20aviaire%20(concept).webp)
+
+
+### Seravhen — Automate canin (concept)
+
+![Seravhen — Automate canin (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20canin%20(concept).webp)
+
+
+### Seravhen — Automate de maintenance (concept)
+
+![Seravhen — Automate de maintenance (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20de%20maintenance%20(concept).webp)
+
+
+### Seravhen — Automate scientifique (concept)
+
+![Seravhen — Automate scientifique (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20scientifique%20(concept).webp)
+
+
+### Seravhen — Automate logistique (concept)
+
+![Seravhen — Automate logistique (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20logistique%20(concept).webp)
+
+
+### Seravhen — Automate de protection (concept)
+
+![Seravhen — Automate de protection (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20de%20protection%20(concept).webp)
+
+
+### Felis — Module Oculus (concept)
+
+![Felis — Module Oculus (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Oculus%20(concept).webp)
+
+
+### Felis — Module Spectra (concept)
+
+![Felis — Module Spectra (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Spectra%20(concept).webp)
+
+
+### Felis — Module Echo (concept)
+
+![Felis — Module Echo (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Echo%20(concept).webp)
+
+
+### Felis — Module Arachne (concept)
+
+![Felis — Module Arachne (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Arachne%20(concept).webp)
+
+
+### Felis — Module Zephyr (concept)
+
+![Felis — Module Zephyr (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Zephyr%20(concept).webp)
+
+
+### Felis — Module Reservis (concept)
+
+![Felis — Module Reservis (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Reservis%20(concept).webp)
+
+
+### Felis — Module Fluxaris (concept)
+
+![Felis — Module Fluxaris (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Fluxaris%20(concept).webp)
+
+
+### Felis — Module Carapax (concept)
+
+![Felis — Module Carapax (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Carapax%20(concept).webp)
+
+
+### Felis — Module Aegis (concept)
+
+![Felis — Module Aegis (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Aegis%20(concept).webp)
+
+
+### Felis — Module Memoria (concept)
+
+![Felis — Module Memoria (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Memoria%20(concept).webp)
+
+
+### Felis — Module Evolutis (concept)
+
+![Felis — Module Evolutis (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Evolutis%20(concept).webp)
+
+
+### Felis — Module Arcanum (concept)
+
+![Felis — Module Arcanum (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Arcanum%20(concept).webp)
+
+
+### Felis — Module Atlas (concept)
+
+![Felis — Module Atlas (concept)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Atlas%20(concept).webp)

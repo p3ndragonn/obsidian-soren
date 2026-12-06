@@ -64,3 +64,12 @@ Aucune infériorité automatique vis-à-vis de Nexaris.
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Arvandell|Maison Arvandell]] — Hautes-Terres arcanes
 - [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Drakarys|Maison Drakarys]] — Montagnes Écarlates
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Noblesse et familles influentes|Noblesse et familles influentes]] · [[Mes aventures RPG/Aeden/04 — Monde et lieux/Réseaux de transport|Réseaux de transport]] · [[Mes aventures RPG/Aeden/15 — Économie et commerces/Commerce entre les royaumes|Commerce entre les royaumes]]
+
+
+## Bible visuelle — troisième série (6 décembre 2026)
+
+Propositions visuelles complémentaires, version 1, générées pour la bible visuelle. Les données canoniques et les illustrations officielles priment ; aucune découverte, rencontre, acquisition, activation, capacité ou évolution nouvelle n’en découle.
+
+### Eldoria — Emblème proposé
+
+![Eldoria — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Eldoria%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)

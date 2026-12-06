@@ -373,3 +373,204 @@ Cinq cités manquantes, hybrides ; géographie et emblèmes non contractuels.
 | [Riveclaire — Panorama proposé](../Lieux/Extraits%20de%20la%20bible%20visuelle/Riveclaire%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 760 × 534 | `5c3add5ebc7d9319474eca4526ed02473b590687` |
 | [Aetheris — Panorama proposé](../Lieux/Extraits%20de%20la%20bible%20visuelle/Aetheris%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 759 × 534 | `3ead87d1df60b3fdadd0e5a5b433904aa39855a4` |
 
+
+
+## Troisième série — planches 21 à 30 (6 décembre 2026)
+
+Illustrations originales générées, version 1, propositions complémentaires. Les sources canoniques et illustrations officielles priment. Les originaux sont archivés ; les vignettes non retenues ne sont pas affichées. Aucun changement narratif, d’équipement ou de statut.
+
+### 21 — Créations et objets uniques
+
+Quatre créations et cadeaux documentés J12–13 ; trois plaques enseignement ORION J14. Dernière vignette du coffret écartée car redondante.
+
+[Planche d’origine (archive)](21%20%E2%80%94%20Cr%C3%A9ations%20et%20objets%20uniques.webp) — 1774x887 ; empreinte Git : `a770ba491fe945b48fae24c66a8805a746978bcd`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Lúmerys — Bracelet dimensionnel](../Objets/Extraits%20de%20la%20bible%20visuelle/L%C3%BAmerys%20%E2%80%94%20Bracelet%20dimensionnel.webp) | 434x434 | `53042409074ab671090b5fa61a44087ba033519f` |
+| [Artéon — Coffret d’artisan](../Objets/Extraits%20de%20la%20bible%20visuelle/Art%C3%A9on%20%E2%80%94%20Coffret%20d%E2%80%99artisan.webp) | 433x434 | `47a952e456ed363af98183261d04e7ab707cec8b` |
+| [VES-P01 — Matrice amovible](../Objets/Extraits%20de%20la%20bible%20visuelle/VES-P01%20%E2%80%94%20Matrice%20amovible.webp) | 433x434 | `3c527dd37c4b3cebac44d32622dab22dd1575e28` |
+| [AED-CAP-001 — Collecteur de mana](../Objets/Extraits%20de%20la%20bible%20visuelle/AED-CAP-001%20%E2%80%94%20Collecteur%20de%20mana.webp) | 434x434 | `77261cc95ce30c0b849724f6b13a4a2417a600f4` |
+| [ORION — Plaque d’illumination](../Objets/Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20d%E2%80%99illumination.webp) | 434x433 | `276c27667b7d0cf02ff97cac8ae14b8d3ab3324e` |
+| [ORION — Plaque de fumée froide](../Objets/Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20de%20fum%C3%A9e%20froide.webp) | 433x433 | `a5753de76ff23d9ea2a7ae44993e0d9484bf7b84` |
+| [ORION — Plaque d’eau](../Objets/Extraits%20de%20la%20bible%20visuelle/ORION%20%E2%80%94%20Plaque%20d%E2%80%99eau.webp) | 433x433 | `9043a91bdff53853cd9ce2a2939b776ed0e39156` |
+
+### 22 — Espaces dimensionnels de Nexum
+
+NX-02, immeuble vacant, esplanade, communs, appartement vide et circuit. Écart d’un second angle du circuit. Architecture indicative.
+
+[Planche d’origine (archive)](22%20%E2%80%94%20Espaces%20dimensionnels%20de%20Nexum.webp) — 2172x724 ; empreinte Git : `b118d38d4fe2c17385e575d0da1acc9d9a8d777a`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Nexum NX-02 — Immeuble résidentiel](../Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Immeuble%20r%C3%A9sidentiel.webp) | 714x352 | `5695570487cda9900e0f5ce4232ae5ff9f7ffc59` |
+| [Nexum NX-02 — Esplanade](../Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Esplanade.webp) | 714x352 | `d95ea58bb80250120fc6f0a76a6242214b9f525a` |
+| [Nexum NX-02 — Espaces communs](../Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Espaces%20communs.webp) | 714x352 | `e8809b9f244897a4c0ff16a996389c470d323c5e` |
+| [Nexum NX-02 — Appartement vide](../Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Appartement%20vide.webp) | 714x352 | `343eac470c46bc70032c923cc611097905fef6d0` |
+| [Nexum NX-02 — Circuit de vol](../Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Circuit%20de%20vol.webp) | 714x352 | `caee3c9ae94ba8f67a69c3e94454dc012e393322` |
+
+### 23 — Automates de Seravhen
+
+Reconstitutions documentaires de deux modèles félins et de six familles/morphologies. Aeltheris écarté : morphologie non féline. Aucun automate retrouvé. À illustrer ultérieurement : F04 Aeltheris (prototype félin polyvalent, achèvement et taille inconnus).
+
+[Planche d’origine (archive)](23%20%E2%80%94%20Automates%20de%20Seravhen.webp) — 1261x1247 ; empreinte Git : `dcf058fedcb9dc848a19d7a7b177f27e122ee7d9`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Seravhen — Lynxis F02 (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Lynxis%20F02%20(concept).webp) | 412x359 | `d4d29497b3a3cbd9fa87c10000f5041ba2af056f` |
+| [Seravhen — Pantheris F03 (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Pantheris%20F03%20(concept).webp) | 413x359 | `52f0711250ee0d719bbcf4355c3f86eefaf10728` |
+| [Seravhen — Automate aviaire (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20aviaire%20(concept).webp) | 412x365 | `98054a6a8217d6f0adcc56d06826077f55dad17c` |
+| [Seravhen — Automate canin (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20canin%20(concept).webp) | 413x365 | `92eadc3f81014c43900cf95aa2556f4d7b4a3b7a` |
+| [Seravhen — Automate de maintenance (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20de%20maintenance%20(concept).webp) | 412x365 | `7e212fd6e315987f8ed6a09651810d659aaf1d7e` |
+| [Seravhen — Automate scientifique (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20scientifique%20(concept).webp) | 412x499 | `8715754436433658d047f2bcdf1cc672deada230` |
+| [Seravhen — Automate logistique (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20logistique%20(concept).webp) | 413x499 | `18dff09175cb153251b18e942ec2418c1b43fea8` |
+| [Seravhen — Automate de protection (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Automate%20de%20protection%20(concept).webp) | 412x499 | `4db100f3053e1e50e9d09f3d95ddabdf4267a32d` |
+
+### 24 — Catalogue des modules Felis
+
+Treize modules restants ; Transmutis et Nexus déjà illustrés. Aucune installation ni dimension garantie.
+
+[Planche d’origine (archive)](24%20%E2%80%94%20Catalogue%20des%20modules%20Felis.webp) — 1618x972 ; empreinte Git : `aa208b696b18cbbdcdc780ec4d230c1b04b6dbd7`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Felis — Module Oculus (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Oculus%20(concept).webp) | 314x314 | `ec4316ceffc485d8fc4c6ae541221b2a6884e882` |
+| [Felis — Module Spectra (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Spectra%20(concept).webp) | 313x314 | `7c8acab688c46e8122dc75c139f38b050503e2c7` |
+| [Felis — Module Echo (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Echo%20(concept).webp) | 314x314 | `bcc3a43cfb9f5104ef84f25752f24146602bc824` |
+| [Felis — Module Arachne (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Arachne%20(concept).webp) | 313x314 | `e12b2b4feb50abdc59be32741961c18749aad2d7` |
+| [Felis — Module Zephyr (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Zephyr%20(concept).webp) | 314x314 | `4add45bec915ff74b6d56c21c838aca0bb6a59a0` |
+| [Felis — Module Reservis (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Reservis%20(concept).webp) | 314x314 | `a1e1076e9dd1d107c4cc27eabaade638dec41a3d` |
+| [Felis — Module Fluxaris (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Fluxaris%20(concept).webp) | 313x314 | `c083f56074d4e113675589067142a65eacef5135` |
+| [Felis — Module Carapax (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Carapax%20(concept).webp) | 314x314 | `6c95a8a741c2b86c13b4092c4f3d88d50ca2dec8` |
+| [Felis — Module Aegis (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Aegis%20(concept).webp) | 313x314 | `10771f75cd03c7c3cfae8e71fa2edaf14a30b3bb` |
+| [Felis — Module Memoria (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Memoria%20(concept).webp) | 314x314 | `ff7d91abbcbcc1e16849effb0c9c672034b5a70d` |
+| [Felis — Module Evolutis (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Evolutis%20(concept).webp) | 314x314 | `fe0de4b3cfd2f23aab41cb988b702d6508ca3740` |
+| [Felis — Module Arcanum (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Arcanum%20(concept).webp) | 313x314 | `5c9fe9db618863d3c303c7dff8b3491fb60011d9` |
+| [Felis — Module Atlas (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Module%20Atlas%20(concept).webp) | 314x314 | `9b84a855cc104cad632d81ab7d2a12269a8440dd` |
+
+### 25 — Familles royales
+
+Douze portraits proposés, races, lignées et âges canoniques respectés ; aucun portrait officiel ni rencontre.
+
+[Planche d’origine (archive)](25%20%E2%80%94%20Familles%20royales.webp) — 1448x1086 ; empreinte Git : `f30b3d41ca0bb6fc842253b00bdfb3bdcc3e8b32`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Aldérion Aurelian — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Ald%C3%A9rion%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `5d053bd2f03dc19d66c07b620980a8ae589aae7e` |
+| [Élyssia Aurelian — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/%C3%89lyssia%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `525c585911309051822b7c4dd069600ad69ddc95` |
+| [Caëlan Aurelian — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Ca%C3%ABlan%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `c5cc08dfe5291049ff021ad6d63c11518b5edc7e` |
+| [Lyria Aurelian — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Lyria%20Aurelian%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `35b40d42875a5dc9dddbc7ec756d5504a281441c` |
+| [Adrian Veyron — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Adrian%20Veyron%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `6b01489b6bcc764b3b0d235c603bf691c9742120` |
+| [Victoria Veyron — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Victoria%20Veyron%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `c5aa114bc2261374bd47055a2ce07d9dd46bada3` |
+| [Alexander Veyron — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Alexander%20Veyron%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `d0dc249a29cd92860c5e41dec39f198f8f92f6d2` |
+| [Elias Veyron — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Elias%20Veyron%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `a34acd6afb99f70b6a4e051e2edd7cc545f079ce` |
+| [Kaëron Vaelarys — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Ka%C3%ABron%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `8bcba1136f05dccbdd0bcf06f38546298db63130` |
+| [Naëlys Vaelarys — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Na%C3%ABlys%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `1dd0dfeb50f4c7ffb8deca1754dbc3bf6631b120` |
+| [Aerion Vaelarys — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Aerion%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `af3cef7168fbc298422822533b69f47387b2a961` |
+| [Vaëlan Vaelarys — Portrait proposé](../Personnages/Extraits%20de%20la%20bible%20visuelle/Va%C3%ABlan%20Vaelarys%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 352x352 | `a6bf35bd5e7332a62ea4928bd5f48a12deb17e96` |
+
+### 26 — Héraldique et institutions
+
+Trois emblèmes nationaux selon descriptions validées ; huit institutions et cinq familles : graphismes proposés, non officiels.
+
+[Planche d’origine (archive)](26%20%E2%80%94%20H%C3%A9raldique%20et%20institutions.webp) — 1254x1254 ; empreinte Git : `51b6afcabae26783df001b01136c7e06ede4b99f`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Eldoria — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Eldoria%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 301x279 | `f8cd71b999d4ded9e2ae70575c622f09f9f7c156` |
+| [Nexaris — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Nexaris%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 302x279 | `f8dd0adfb4e315f9e60446fc3fa9e2f18b3dd0a2` |
+| [Valthéria — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 305x279 | `78e79b1df8ef7d7f7d0f1cd85235072825b34739` |
+| [Guilde des Aventuriers — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Aventuriers%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 299x279 | `683f030caf885bf655f89c871ab65f2434ef69bd` |
+| [Guilde des Artisans — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Artisans%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 301x282 | `cd606ba5dc2df542df9d34994d743b777bcf4ef0` |
+| [Guilde des Marchands — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Marchands%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 302x282 | `24c845fde3e1fd942ff9c9f1b97da01d70e5373b` |
+| [Guilde des Explorateurs — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Explorateurs%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 305x282 | `986a25f8794894df192af6d7efe5aad0c37613e0` |
+| [Banque continentale — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Banque%20continentale%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 299x282 | `2221a3e282b0761a7bb9fd857e57161a576ff632` |
+| [Académie des Savoirs — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Acad%C3%A9mie%20des%20Savoirs%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 301x278 | `5ba40059a78511215d682f9752d59142e29465a4` |
+| [Ordre des Experts — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Ordre%20des%20Experts%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 302x278 | `8cff04cc5bce64b6731bd4032e006678a0eaa0ef` |
+| [Ordre des Soigneurs — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Ordre%20des%20Soigneurs%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 305x278 | `1cbf4cadedd33b3529c854c6be5e7959c261caab` |
+| [Maison Dornheim — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Dornheim%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 299x278 | `d1cae2166d3c7cd25ad92d0bdcfbbbe3fcd7684a` |
+| [Maison Sylvandor — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Sylvandor%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 301x357 | `79cb463ba2331841256a1a120d9986b543ff984c` |
+| [Maison Kessler — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Kessler%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 302x357 | `6de17b1bfa32016d1736e84630ba058115d4cee4` |
+| [Maison Ironfeld — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Ironfeld%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 305x357 | `a7c7d3710308217d4d19882fd6be5e7d4e2c92a8` |
+| [Maison Elarion — Emblème proposé](../Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Elarion%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp) | 299x357 | `145dbd20d2d7616724d9fc5bed124e467ffcebfb` |
+
+### 27 — Uniformes, insignes et documents
+
+Neuf grades administratifs, uniformes et exemples de documents fictifs. Aucune équivalence au rang personnel, aucune accréditation accordée.
+
+[Planche d’origine (archive)](27%20%E2%80%94%20Uniformes%2C%20insignes%20et%20documents.webp) — 1619x972 ; empreinte Git : `d37537308716596d5913248b62157fb6ae8a842f`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Grade administratif — Cuivre](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Cuivre.webp) | 312x271 | `cbc9c8a36fce2996740deefd8b2347faa51f378a` |
+| [Grade administratif — Bronze](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Bronze.webp) | 315x271 | `0f2564ccc4a6d2bc90f5a8d859d1322a42e837e5` |
+| [Grade administratif — Fer](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Fer.webp) | 315x271 | `fbd7e3b957489a5fcc8b2fca9ea2794ee79acdd4` |
+| [Grade administratif — Argent](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Argent.webp) | 315x271 | `a32d8171c397fb1251cb6cee186785dc865b989a` |
+| [Grade administratif — Or](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Or.webp) | 314x271 | `1c1a0ad8627c87f4dc299c50f53b553b2e3189c1` |
+| [Grade administratif — Platine](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Platine.webp) | 312x254 | `51d272f749b8b7272aa19438de66c1047888e5aa` |
+| [Grade administratif — Mithril](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Mithril.webp) | 315x254 | `912cbda6700add0d36d0f1db7d2f0b94220337f5` |
+| [Grade administratif — Adamantite](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Adamantite.webp) | 315x254 | `fb6b78c29423ddddfb20a43cc61d59bb37523223` |
+| [Grade administratif — Hors classe](../Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Hors%20classe.webp) | 315x254 | `8cc418ae6ab0e9f4964925be879a549cc21cdecb` |
+| [Carte de guilde — Modèle vierge](../Objets/Extraits%20de%20la%20bible%20visuelle/Carte%20de%20guilde%20%E2%80%94%20Mod%C3%A8le%20vierge.webp) | 314x254 | `3852ac96f61c22a4f17c7b0700f8da5d29e27b9f` |
+| [Uniforme — Garde municipale d’Eldoria](../Personnages/Extraits%20de%20la%20bible%20visuelle/Uniforme%20%E2%80%94%20Garde%20municipale%20d%E2%80%99Eldoria.webp) | 312x411 | `09830d1544df22e1d09d86ed633770987fdb446c` |
+| [Uniforme — Police municipale de Nexaris](../Personnages/Extraits%20de%20la%20bible%20visuelle/Uniforme%20%E2%80%94%20Police%20municipale%20de%20Nexaris.webp) | 315x411 | `a97b7d9d5f6c39d7346c03e735f63f89dea258f4` |
+| [Uniforme — Garde urbaine de Valthéria](../Personnages/Extraits%20de%20la%20bible%20visuelle/Uniforme%20%E2%80%94%20Garde%20urbaine%20de%20Valth%C3%A9ria.webp) | 315x411 | `b5282712d03fbe5c9ad81e5e5d62a789a01f3678` |
+| [Mandat de guilde — Modèle vierge](../Objets/Extraits%20de%20la%20bible%20visuelle/Mandat%20de%20guilde%20%E2%80%94%20Mod%C3%A8le%20vierge.webp) | 315x411 | `25da538d45d771bd744dfd91a76176ebac7593de` |
+| [Carte d’accréditation — Modèle vierge](../Objets/Extraits%20de%20la%20bible%20visuelle/Carte%20d%E2%80%99accr%C3%A9ditation%20%E2%80%94%20Mod%C3%A8le%20vierge.webp) | 314x411 | `85fbf7d61b6e043b8bf7c8cd2c0f4240b163148c` |
+
+### 28 — Affinités et manifestations du mana
+
+Manifestations artistiques des douze affinités expérimentées à Primordia ; aucune couleur ni forme universelle imposée.
+
+[Planche d’origine (archive)](28%20%E2%80%94%20Affinit%C3%A9s%20et%20manifestations%20du%20mana.webp) — 1448x1086 ; empreinte Git : `dc59a11eca6953d91fb65fd38462df021177286e`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Mana — Affinité neutre (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20neutre%20(concept).webp) | 352x352 | `adeb1ee570d4405d5b6373c87ad94192afd5f5cc` |
+| [Mana — Affinité infernal (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20infernal%20(concept).webp) | 352x352 | `f6cd363a3c22ec73cc4fb40a8a8ad250ea31a767` |
+| [Mana — Affinité feu (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20feu%20(concept).webp) | 352x352 | `7d426d4d483748e1077e7110cad14e580087c16e` |
+| [Mana — Affinité eau (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20eau%20(concept).webp) | 352x352 | `2830ff65bfc16833238888fa01aace55aea48a49` |
+| [Mana — Affinité glace (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20glace%20(concept).webp) | 352x352 | `9d00ccb226d025514ae72a96474c973d8d653764` |
+| [Mana — Affinité terre (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20terre%20(concept).webp) | 352x352 | `4b3602e666b4d239ef79bd701de80210de64ffe3` |
+| [Mana — Affinité vent (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20vent%20(concept).webp) | 352x352 | `ae678968c37d01d429f5d3792fd9ad0254e030a8` |
+| [Mana — Affinité foudre (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20foudre%20(concept).webp) | 352x352 | `a4b94789f96d7c6a59df411c4c422fd6e92875d4` |
+| [Mana — Affinité protection (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20protection%20(concept).webp) | 352x352 | `f4df37282109b805f939f24573e3994dfdb84184` |
+| [Mana — Affinité lumière (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20lumi%C3%A8re%20(concept).webp) | 352x352 | `678c2a8e32b072aade7cde0dbda80de601a00b1b` |
+| [Mana — Affinité ombre (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20ombre%20(concept).webp) | 352x352 | `3a57d4405335c8a32d0582a6d7274c1f2d3c82e4` |
+| [Mana — Affinité vitalité (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Mana%20%E2%80%94%20Affinit%C3%A9%20vitalit%C3%A9%20(concept).webp) | 352x352 | `5268624d76d86471bec9e0ead23594f1b8fc93cb` |
+
+### 29 — Gastronomie, loisirs et vie quotidienne
+
+Objets de loisir, plats et ambiances de vie quotidienne ; propositions, pas de visite ni de consommation supplémentaire.
+
+[Planche d’origine (archive)](29%20%E2%80%94%20Gastronomie%2C%20loisirs%20et%20vie%20quotidienne.webp) — 1774x887 ; empreinte Git : `3debf996a2f6fba903a9ca6090de53a4976f4e48`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Les Quatre Couronnes — Jeu de cartes (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Les%20Quatre%20Couronnes%20%E2%80%94%20Jeu%20de%20cartes%20(concept).webp) | 434x434 | `db8b0e8026a772c0324f4316fb6660968638a11e` |
+| [La Débouche — Façade proposée](../Lieux/Extraits%20de%20la%20bible%20visuelle/La%20D%C3%A9bouche%20%E2%80%94%20Fa%C3%A7ade%20propos%C3%A9e.webp) | 433x434 | `c4c182bc6f84faf632452a6e32955a9850437b99` |
+| [Restaurant hybride — Ambiance proposée](../Lieux/Extraits%20de%20la%20bible%20visuelle/Restaurant%20hybride%20%E2%80%94%20Ambiance%20propos%C3%A9e.webp) | 433x434 | `84f1e5db1ea734185697dfc469c863168537e109` |
+| [Eldoria — Repas traditionnel (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Eldoria%20%E2%80%94%20Repas%20traditionnel%20(concept).webp) | 434x434 | `b736cbf2ee33c05a3cf420b49211ebce821454c6` |
+| [Nexaris — Machine à café magitech (concept)](../Objets/Extraits%20de%20la%20bible%20visuelle/Nexaris%20%E2%80%94%20Machine%20%C3%A0%20caf%C3%A9%20magitech%20(concept).webp) | 434x433 | `4558c7ebbfa715015491c8f8c260636924645a14` |
+| [Valthéria — Double burger et frites](../Objets/Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Double%20burger%20et%20frites.webp) | 433x433 | `49932589b3a58d6d73c250d63f5ed69b3d324d8e` |
+| [Hydromel — Bouteille et verre](../Objets/Extraits%20de%20la%20bible%20visuelle/Hydromel%20%E2%80%94%20Bouteille%20et%20verre.webp) | 433x433 | `84a3800b88a2777fe1d795c248ec1617b6c28f31` |
+| [Valthéria — Boutique de vêtements (concept)](../Lieux/Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Boutique%20de%20v%C3%AAtements%20(concept).webp) | 434x433 | `721c4c4499b0834bb9abb4e42471672f0dfd6534` |
+
+### 30 — Biomes et paysages naturels d’Aethranea
+
+Paysages-types, non cartographiés ; aucune position, nouvelle découverte, présence de créature ou donjon précis établie.
+
+[Planche d’origine (archive)](30%20%E2%80%94%20Biomes%20et%20paysages%20naturels%20d%E2%80%99Aethranea.webp) — 1774x887 ; empreinte Git : `21bc95d651e05b2ca29d9c6ca44b3493e4ba32cf`.
+
+| Illustration | Dimensions | Empreinte Git |
+|---|---|---|
+| [Forêts d’Argent — Paysage proposé](../Lieux/Extraits%20de%20la%20bible%20visuelle/For%C3%AAts%20d%E2%80%99Argent%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | 434x434 | `53399eddff6041ebdbc9aeb11dfe39a584036e69` |
+| [Plaines Dorées — Paysage proposé](../Lieux/Extraits%20de%20la%20bible%20visuelle/Plaines%20Dor%C3%A9es%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | 433x434 | `a585ce03aa31082535b8510b9d29ce864338c4e8` |
+| [Montagnes Écarlates — Paysage proposé](../Lieux/Extraits%20de%20la%20bible%20visuelle/Montagnes%20%C3%89carlates%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | 433x434 | `5e3ec77140dd929e47cba7500e9e755aac798b6f` |
+| [Massif Cristallin — Paysage proposé](../Lieux/Extraits%20de%20la%20bible%20visuelle/Massif%20Cristallin%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | 434x434 | `06b31fbf8634346abbfb56175c3d356794b319b4` |
+| [Côte d’Azur — Paysage proposé](../Lieux/Extraits%20de%20la%20bible%20visuelle/C%C3%B4te%20d%E2%80%99Azur%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | 434x433 | `9e3a3c7fc68e8e563d6af21f8d8c0f509faa1ed5` |
+| [Vallée des Rivières — Paysage proposé](../Lieux/Extraits%20de%20la%20bible%20visuelle/Vall%C3%A9e%20des%20Rivi%C3%A8res%20%E2%80%94%20Paysage%20propos%C3%A9.webp) | 433x433 | `65b8dc99ae0c5958cad338004681bc2898e4a718` |
+| [Aethranea — Terres septentrionales inexplorées (concept)](../Lieux/Extraits%20de%20la%20bible%20visuelle/Aethranea%20%E2%80%94%20Terres%20septentrionales%20inexplor%C3%A9es%20(concept).webp) | 433x433 | `c299028a54f79e6370af1fde60aee2a6b00936ca` |
+| [Donjon — Seuil générique (concept)](../Lieux/Extraits%20de%20la%20bible%20visuelle/Donjon%20%E2%80%94%20Seuil%20g%C3%A9n%C3%A9rique%20(concept).webp) | 434x433 | `8941b9dca7de585af1c2575d0ba086b736007f8e` |
+
+Total de cette série : **104 extraits**.
