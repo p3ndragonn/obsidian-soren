@@ -39,3 +39,22 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Académie des Savoirs — Emblème proposé
 
 ![Académie des Savoirs — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Acad%C3%A9mie%20des%20Savoirs%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+## Insignes administratifs — propositions visuelles v1
+
+Les neuf grades de la fiche sont représentés ci-dessous. Graphismes proposés, aucune nouvelle attribution, promotion ni prérogative.
+
+[Planche complète](../../08%20%E2%80%94%20Illustrations/Planches/36%20%E2%80%94%20Acad%C3%A9mie%20des%20Savoirs%20%E2%80%94%20Insignes.webp)
+
+| Cuivre | Bronze | Fer |
+|---|---|---|
+| ![Cuivre](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Cuivre.webp) | ![Bronze](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Bronze.webp) | ![Fer](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Fer.webp) |
+
+| Argent | Or | Platine |
+|---|---|---|
+| ![Argent](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Argent.webp) | ![Or](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Or.webp) | ![Platine](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Platine.webp) |
+
+| Mithril | Adamantite | Hors classe |
+|---|---|---|
+| ![Mithril](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Mithril.webp) | ![Adamantite](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Adamantite.webp) | ![Hors classe](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Hors%20classe.webp) |

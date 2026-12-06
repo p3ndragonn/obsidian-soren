@@ -39,3 +39,22 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Guilde des Artisans — Emblème proposé
 
 ![Guilde des Artisans — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Artisans%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+## Insignes administratifs — propositions visuelles v1
+
+Les neuf grades de la fiche sont représentés ci-dessous. Graphismes proposés, aucune nouvelle attribution, promotion ni prérogative.
+
+[Planche complète](../../08%20%E2%80%94%20Illustrations/Planches/32%20%E2%80%94%20Guilde%20des%20Artisans%20%E2%80%94%20Insignes.webp)
+
+| Cuivre | Bronze | Fer |
+|---|---|---|
+| ![Cuivre](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Cuivre.webp) | ![Bronze](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Bronze.webp) | ![Fer](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Fer.webp) |
+
+| Argent | Or | Platine |
+|---|---|---|
+| ![Argent](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Argent.webp) | ![Or](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Or.webp) | ![Platine](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Platine.webp) |
+
+| Mithril | Adamantite | Hors classe |
+|---|---|---|
+| ![Mithril](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Mithril.webp) | ![Adamantite](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Adamantite.webp) | ![Hors classe](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Hors%20classe.webp) |

@@ -67,4 +67,9 @@ Validation visuelle explicite du joueur — 28 novembre 2026 : tous les fichiers
 
 ## Illustrations en attente — insignes des organisations
 
-[Registre de préparation des huit planches](Planches/Insignes%20des%20organisations%20%E2%80%94%20En%20attente.md) : 72 insignes à générer, aucun encore intégré.
+[Registre de préparation des huit planches](Planches/Insignes%20des%20organisations%20%E2%80%94%20En%20attente.md) : 72 insignes intégrés sur 72.
+
+
+## Quatrième série — insignes
+
+8 planches et 72 insignes distincts. [Catalogue](Planches/Index%20%E2%80%94%20Bible%20visuelle.md).

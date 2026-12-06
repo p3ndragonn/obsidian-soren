@@ -303,3 +303,104 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 | Nexaris — Machine à café magitech (concept) | [WebP](Extraits%20de%20la%20bible%20visuelle/Nexaris%20%E2%80%94%20Machine%20%C3%A0%20caf%C3%A9%20magitech%20(concept).webp) | Proposition v1 |
 | Valthéria — Double burger et frites | [WebP](Extraits%20de%20la%20bible%20visuelle/Valth%C3%A9ria%20%E2%80%94%20Double%20burger%20et%20frites.webp) | Proposition v1 |
 | Hydromel — Bouteille et verre | [WebP](Extraits%20de%20la%20bible%20visuelle/Hydromel%20%E2%80%94%20Bouteille%20et%20verre.webp) | Proposition v1 |
+
+
+## Insignes administratifs spécifiques (6 décembre 2026)
+
+Propositions v1 ; une illustration par grade et organisation.
+
+### Guilde des Aventuriers
+
+- [Cuivre](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Cuivre.webp)
+- [Bronze](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Bronze.webp)
+- [Fer](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Fer.webp)
+- [Argent](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Argent.webp)
+- [Or](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Or.webp)
+- [Platine](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Platine.webp)
+- [Mithril](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Mithril.webp)
+- [Adamantite](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Adamantite.webp)
+- [Hors classe](Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Hors%20classe.webp)
+
+### Guilde des Artisans
+
+- [Cuivre](Insignes%20des%20organisations/Guilde%20des%20Artisans/Cuivre.webp)
+- [Bronze](Insignes%20des%20organisations/Guilde%20des%20Artisans/Bronze.webp)
+- [Fer](Insignes%20des%20organisations/Guilde%20des%20Artisans/Fer.webp)
+- [Argent](Insignes%20des%20organisations/Guilde%20des%20Artisans/Argent.webp)
+- [Or](Insignes%20des%20organisations/Guilde%20des%20Artisans/Or.webp)
+- [Platine](Insignes%20des%20organisations/Guilde%20des%20Artisans/Platine.webp)
+- [Mithril](Insignes%20des%20organisations/Guilde%20des%20Artisans/Mithril.webp)
+- [Adamantite](Insignes%20des%20organisations/Guilde%20des%20Artisans/Adamantite.webp)
+- [Hors classe](Insignes%20des%20organisations/Guilde%20des%20Artisans/Hors%20classe.webp)
+
+### Guilde des Marchands
+
+- [Cuivre](Insignes%20des%20organisations/Guilde%20des%20Marchands/Cuivre.webp)
+- [Bronze](Insignes%20des%20organisations/Guilde%20des%20Marchands/Bronze.webp)
+- [Fer](Insignes%20des%20organisations/Guilde%20des%20Marchands/Fer.webp)
+- [Argent](Insignes%20des%20organisations/Guilde%20des%20Marchands/Argent.webp)
+- [Or](Insignes%20des%20organisations/Guilde%20des%20Marchands/Or.webp)
+- [Platine](Insignes%20des%20organisations/Guilde%20des%20Marchands/Platine.webp)
+- [Mithril](Insignes%20des%20organisations/Guilde%20des%20Marchands/Mithril.webp)
+- [Adamantite](Insignes%20des%20organisations/Guilde%20des%20Marchands/Adamantite.webp)
+- [Hors classe](Insignes%20des%20organisations/Guilde%20des%20Marchands/Hors%20classe.webp)
+
+### Guilde des Explorateurs
+
+- [Cuivre](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Cuivre.webp)
+- [Bronze](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Bronze.webp)
+- [Fer](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Fer.webp)
+- [Argent](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Argent.webp)
+- [Or](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Or.webp)
+- [Platine](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Platine.webp)
+- [Mithril](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Mithril.webp)
+- [Adamantite](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Adamantite.webp)
+- [Hors classe](Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Hors%20classe.webp)
+
+### Banque continentale
+
+- [Cuivre](Insignes%20des%20organisations/Banque%20continentale/Cuivre.webp)
+- [Bronze](Insignes%20des%20organisations/Banque%20continentale/Bronze.webp)
+- [Fer](Insignes%20des%20organisations/Banque%20continentale/Fer.webp)
+- [Argent](Insignes%20des%20organisations/Banque%20continentale/Argent.webp)
+- [Or](Insignes%20des%20organisations/Banque%20continentale/Or.webp)
+- [Platine](Insignes%20des%20organisations/Banque%20continentale/Platine.webp)
+- [Mithril](Insignes%20des%20organisations/Banque%20continentale/Mithril.webp)
+- [Adamantite](Insignes%20des%20organisations/Banque%20continentale/Adamantite.webp)
+- [Hors classe](Insignes%20des%20organisations/Banque%20continentale/Hors%20classe.webp)
+
+### Académie des Savoirs
+
+- [Cuivre](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Cuivre.webp)
+- [Bronze](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Bronze.webp)
+- [Fer](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Fer.webp)
+- [Argent](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Argent.webp)
+- [Or](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Or.webp)
+- [Platine](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Platine.webp)
+- [Mithril](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Mithril.webp)
+- [Adamantite](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Adamantite.webp)
+- [Hors classe](Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Hors%20classe.webp)
+
+### Ordre des Experts
+
+- [Cuivre](Insignes%20des%20organisations/Ordre%20des%20Experts/Cuivre.webp)
+- [Bronze](Insignes%20des%20organisations/Ordre%20des%20Experts/Bronze.webp)
+- [Fer](Insignes%20des%20organisations/Ordre%20des%20Experts/Fer.webp)
+- [Argent](Insignes%20des%20organisations/Ordre%20des%20Experts/Argent.webp)
+- [Or](Insignes%20des%20organisations/Ordre%20des%20Experts/Or.webp)
+- [Platine](Insignes%20des%20organisations/Ordre%20des%20Experts/Platine.webp)
+- [Mithril](Insignes%20des%20organisations/Ordre%20des%20Experts/Mithril.webp)
+- [Adamantite](Insignes%20des%20organisations/Ordre%20des%20Experts/Adamantite.webp)
+- [Hors classe](Insignes%20des%20organisations/Ordre%20des%20Experts/Hors%20classe.webp)
+
+### Ordre des Soigneurs
+
+- [Cuivre](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Cuivre.webp)
+- [Bronze](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Bronze.webp)
+- [Fer](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Fer.webp)
+- [Argent](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Argent.webp)
+- [Or](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Or.webp)
+- [Platine](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Platine.webp)
+- [Mithril](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Mithril.webp)
+- [Adamantite](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Adamantite.webp)
+- [Hors classe](Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Hors%20classe.webp)

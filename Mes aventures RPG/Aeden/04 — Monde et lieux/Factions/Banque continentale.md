@@ -52,3 +52,22 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Banque continentale — Emblème proposé
 
 ![Banque continentale — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Banque%20continentale%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+## Insignes administratifs — propositions visuelles v1
+
+Les neuf grades de la fiche sont représentés ci-dessous. Graphismes proposés, aucune nouvelle attribution, promotion ni prérogative.
+
+[Planche complète](../../08%20%E2%80%94%20Illustrations/Planches/35%20%E2%80%94%20Banque%20continentale%20%E2%80%94%20Insignes.webp)
+
+| Cuivre | Bronze | Fer |
+|---|---|---|
+| ![Cuivre](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Cuivre.webp) | ![Bronze](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Bronze.webp) | ![Fer](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Fer.webp) |
+
+| Argent | Or | Platine |
+|---|---|---|
+| ![Argent](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Argent.webp) | ![Or](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Or.webp) | ![Platine](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Platine.webp) |
+
+| Mithril | Adamantite | Hors classe |
+|---|---|---|
+| ![Mithril](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Mithril.webp) | ![Adamantite](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Adamantite.webp) | ![Hors classe](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Banque%20continentale/Hors%20classe.webp) |

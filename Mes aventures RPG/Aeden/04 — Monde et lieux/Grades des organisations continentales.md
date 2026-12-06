@@ -77,3 +77,17 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Grade administratif — Hors classe
 
 ![Grade administratif — Hors classe](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Grade%20administratif%20%E2%80%94%20Hors%20classe.webp)
+
+
+## Insignes spécifiques par organisation
+
+| Organisation | Planche | Insignes |
+|---|---|---|
+| [Guilde des Aventuriers](Factions/Guilde%20des%20Aventuriers.md) | [Planche](../08%20%E2%80%94%20Illustrations/Planches/31%20%E2%80%94%20Guilde%20des%20Aventuriers%20%E2%80%94%20Insignes.webp) | 9 |
+| [Guilde des Artisans](Factions/Guilde%20des%20Artisans.md) | [Planche](../08%20%E2%80%94%20Illustrations/Planches/32%20%E2%80%94%20Guilde%20des%20Artisans%20%E2%80%94%20Insignes.webp) | 9 |
+| [Guilde des Marchands](Factions/Guilde%20des%20Marchands.md) | [Planche](../08%20%E2%80%94%20Illustrations/Planches/33%20%E2%80%94%20Guilde%20des%20Marchands%20%E2%80%94%20Insignes.webp) | 9 |
+| [Guilde des Explorateurs](Factions/Guilde%20des%20Explorateurs.md) | [Planche](../08%20%E2%80%94%20Illustrations/Planches/34%20%E2%80%94%20Guilde%20des%20Explorateurs%20%E2%80%94%20Insignes.webp) | 9 |
+| [Banque continentale](Factions/Banque%20continentale.md) | [Planche](../08%20%E2%80%94%20Illustrations/Planches/35%20%E2%80%94%20Banque%20continentale%20%E2%80%94%20Insignes.webp) | 9 |
+| [Académie des Savoirs](Factions/Acad%C3%A9mie%20des%20Savoirs.md) | [Planche](../08%20%E2%80%94%20Illustrations/Planches/36%20%E2%80%94%20Acad%C3%A9mie%20des%20Savoirs%20%E2%80%94%20Insignes.webp) | 9 |
+| [Ordre des Experts](Factions/Ordre%20des%20Experts.md) | [Planche](../08%20%E2%80%94%20Illustrations/Planches/37%20%E2%80%94%20Ordre%20des%20Experts%20%E2%80%94%20Insignes.webp) | 9 |
+| [Ordre des Soigneurs](Factions/Ordre%20des%20Soigneurs.md) | [Planche](../08%20%E2%80%94%20Illustrations/Planches/38%20%E2%80%94%20Ordre%20des%20Soigneurs%20%E2%80%94%20Insignes.webp) | 9 |

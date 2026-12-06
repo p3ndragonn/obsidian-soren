@@ -39,3 +39,22 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Ordre des Soigneurs — Emblème proposé
 
 ![Ordre des Soigneurs — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Ordre%20des%20Soigneurs%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+## Insignes administratifs — propositions visuelles v1
+
+Les neuf grades de la fiche sont représentés ci-dessous. Graphismes proposés, aucune nouvelle attribution, promotion ni prérogative.
+
+[Planche complète](../../08%20%E2%80%94%20Illustrations/Planches/38%20%E2%80%94%20Ordre%20des%20Soigneurs%20%E2%80%94%20Insignes.webp)
+
+| Cuivre | Bronze | Fer |
+|---|---|---|
+| ![Cuivre](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Cuivre.webp) | ![Bronze](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Bronze.webp) | ![Fer](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Fer.webp) |
+
+| Argent | Or | Platine |
+|---|---|---|
+| ![Argent](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Argent.webp) | ![Or](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Or.webp) | ![Platine](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Platine.webp) |
+
+| Mithril | Adamantite | Hors classe |
+|---|---|---|
+| ![Mithril](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Mithril.webp) | ![Adamantite](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Adamantite.webp) | ![Hors classe](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Hors%20classe.webp) |

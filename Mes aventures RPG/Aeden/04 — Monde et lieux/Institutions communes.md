@@ -97,3 +97,8 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Carte d’accréditation — Modèle vierge
 
 ![Carte d’accréditation — Modèle vierge](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Carte%20d%E2%80%99accr%C3%A9ditation%20%E2%80%94%20Mod%C3%A8le%20vierge.webp)
+
+
+## Catalogue d’insignes administratifs
+
+Consulter [les planches par organisation](Grades%20des%20organisations%20continentales.md). 8 planches et 72 insignes archivés.

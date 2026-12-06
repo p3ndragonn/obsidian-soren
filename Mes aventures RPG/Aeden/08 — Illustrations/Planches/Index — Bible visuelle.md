@@ -574,3 +574,138 @@ Paysages-types, non cartographiés ; aucune position, nouvelle découverte, pré
 | [Donjon — Seuil générique (concept)](../Lieux/Extraits%20de%20la%20bible%20visuelle/Donjon%20%E2%80%94%20Seuil%20g%C3%A9n%C3%A9rique%20(concept).webp) | 434x433 | `8941b9dca7de585af1c2575d0ba086b736007f8e` |
 
 Total de cette série : **104 extraits**.
+
+
+## Quatrième série — Insignes des organisations (6 décembre 2026)
+
+Propositions de neuf insignes pour chaque organisation, inspirées des emblèmes de la planche 26. Les grades canoniques restent distincts des rangs personnels ; Hors classe n’est pas une promotion automatique. Les insignes génériques de la planche 27 demeurent archivés. Version 1.
+
+### 31 — Guilde des Aventuriers
+
+[Planche complète](31%20%E2%80%94%20Guilde%20des%20Aventuriers%20%E2%80%94%20Insignes.webp) · 1262x1246 · `dfde93da23e40313bfdd3e0894f2d24f53df1bb8`
+
+| Grade | Illustration WebP | Empreinte Git |
+|---|---|---|
+| Cuivre | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Cuivre.webp) | `bb6d389b42d64abfbd2f165727a7352b65c0909a` |
+| Bronze | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Bronze.webp) | `c5218fbe65ce01b40e48ca109363d770677c8f62` |
+| Fer | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Fer.webp) | `b0e1d8047efb75d802e0b05003526b21556d0e12` |
+| Argent | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Argent.webp) | `dff69314ecd30a891fbfcef3414bab6e1e407775` |
+| Or | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Or.webp) | `e30023c9c7a9053fb69a74048cacaa5d15b5997c` |
+| Platine | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Platine.webp) | `7398d2563d3f73d6263a4bd7573f8f8effb5300e` |
+| Mithril | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Mithril.webp) | `9a3f71411482a152b87816730c2b80985bb7f589` |
+| Adamantite | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Adamantite.webp) | `6ff23850a1888b03615bc96e88524f9546716394` |
+| Hors classe | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Aventuriers/Hors%20classe.webp) | `4fa8f740786ea23c2555d3de3386299869f4dc8c` |
+
+### 32 — Guilde des Artisans
+
+[Planche complète](32%20%E2%80%94%20Guilde%20des%20Artisans%20%E2%80%94%20Insignes.webp) · 1236x1273 · `de5d3187d179e1eab4766824e389560ead0f4c35`
+
+| Grade | Illustration WebP | Empreinte Git |
+|---|---|---|
+| Cuivre | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Cuivre.webp) | `e5558d24ebd52db4ed900327e1216929260bf8ea` |
+| Bronze | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Bronze.webp) | `edb0bd82b01fc871c23667c42d642e75edacaf42` |
+| Fer | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Fer.webp) | `d591c0b07f69fec7b6d3f77ec0765f0cf3176cf4` |
+| Argent | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Argent.webp) | `afd7d3a5893589d20fb6c94f9d9dbdfbbbb02d13` |
+| Or | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Or.webp) | `ef5a45ab2ea42f1a1ff25d911616803ffc186556` |
+| Platine | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Platine.webp) | `7f91d7ddb181ffe6bb294220ff31f6ba4362f2cc` |
+| Mithril | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Mithril.webp) | `1ab688851e99fb42d90fc3594e06bc6fcf55063f` |
+| Adamantite | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Adamantite.webp) | `46d5637bed4fd5fe11310693ece20e98b96d0a4e` |
+| Hors classe | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Hors%20classe.webp) | `ca3b1abc61c4b1880abcfe3215ef5efb298a7f71` |
+
+### 33 — Guilde des Marchands
+
+[Planche complète](33%20%E2%80%94%20Guilde%20des%20Marchands%20%E2%80%94%20Insignes.webp) · 1246x1262 · `be6785a5ecfe9549e450b3f8d9d40e2191b5d801`
+
+| Grade | Illustration WebP | Empreinte Git |
+|---|---|---|
+| Cuivre | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Cuivre.webp) | `f890f1995a9326dbc98d0cfec0be3785740b8e33` |
+| Bronze | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Bronze.webp) | `70c9c1a0b570f973bc3e1ecd8bf6830f99455a54` |
+| Fer | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Fer.webp) | `f882574b26e02e656acade8028d809685e48baec` |
+| Argent | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Argent.webp) | `b55a10d3e564fe0c05ecc22e0e8152eccdf57831` |
+| Or | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Or.webp) | `4ddaad01c4bd77f6ff4ff44acef71eff01241cf7` |
+| Platine | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Platine.webp) | `72721d7d9e55b2841599933a1e01034afb02017d` |
+| Mithril | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Mithril.webp) | `9d6a8f74c9702b38b6450f429bea8063b54a1c4f` |
+| Adamantite | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Adamantite.webp) | `e455a45617a7783760403a741c23d698bf0be30f` |
+| Hors classe | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Marchands/Hors%20classe.webp) | `d8b5c2eda5c7096829ffeaf8abb0f8b65592fa62` |
+
+### 34 — Guilde des Explorateurs
+
+[Planche complète](34%20%E2%80%94%20Guilde%20des%20Explorateurs%20%E2%80%94%20Insignes.webp) · 1247x1261 · `00dbf9b7520acbb7b1b80e693aefbcb416e3b786`
+
+| Grade | Illustration WebP | Empreinte Git |
+|---|---|---|
+| Cuivre | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Cuivre.webp) | `c5708fbceefb8df0320e55b686256d36f90b8f0c` |
+| Bronze | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Bronze.webp) | `016253d5b569f0b13b3b82d66c58dc0bbe1e3954` |
+| Fer | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Fer.webp) | `284fed5a5c9e29ce249444fe6fabe6cf44696665` |
+| Argent | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Argent.webp) | `75c83d8fc7d5a21eca5b420fca0eac2a3b30668f` |
+| Or | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Or.webp) | `e2918e4397e53dbb917e56df53a4f161f0c10f87` |
+| Platine | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Platine.webp) | `01f3b71af0c66ab1c7818ffa5c2ebc48b7a7d69d` |
+| Mithril | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Mithril.webp) | `1f0349653c96dd80021d77a2de763ac9356184d6` |
+| Adamantite | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Adamantite.webp) | `af6b1d9151a9b442c71b73debbf2197f6fd1e5e6` |
+| Hors classe | [Illustration](../Objets/Insignes%20des%20organisations/Guilde%20des%20Explorateurs/Hors%20classe.webp) | `8c7439dd79ae4e1d83bb7b6cc528a39d0e9ec038` |
+
+### 35 — Banque continentale
+
+[Planche complète](35%20%E2%80%94%20Banque%20continentale%20%E2%80%94%20Insignes.webp) · 1216x1293 · `3f08eaa3efbe8d6a324527de2689eb15c3ed8231`
+
+| Grade | Illustration WebP | Empreinte Git |
+|---|---|---|
+| Cuivre | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Cuivre.webp) | `1811410aa709e906941429241a63c10a3b9172b7` |
+| Bronze | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Bronze.webp) | `99974e3c1500afbc9c559bb019ce5829547730e7` |
+| Fer | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Fer.webp) | `71ba889234f5e29d9224a271571b4d4da99b4b88` |
+| Argent | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Argent.webp) | `909353d3f78404ed7c98b9f89776090030d221ba` |
+| Or | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Or.webp) | `3b4b741d1cb5d9d25f99e722f27b5133f46e1bd9` |
+| Platine | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Platine.webp) | `1e3b7f00a96cf5b166ff952d00a04811723f91b5` |
+| Mithril | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Mithril.webp) | `018a27aaa0c9ddfa65f0c0ffc8e15b3fc54522ec` |
+| Adamantite | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Adamantite.webp) | `fdbfa900a8f801046f5688f47ef3363e5b0b259a` |
+| Hors classe | [Illustration](../Objets/Insignes%20des%20organisations/Banque%20continentale/Hors%20classe.webp) | `1621e17d3733ed611c5e48a5a02f46022d6dfdb1` |
+
+### 36 — Académie des Savoirs
+
+[Planche complète](36%20%E2%80%94%20Acad%C3%A9mie%20des%20Savoirs%20%E2%80%94%20Insignes.webp) · 1263x1246 · `304e9ca466ebc7dc523799735e623040beb0b12c`
+
+| Grade | Illustration WebP | Empreinte Git |
+|---|---|---|
+| Cuivre | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Cuivre.webp) | `f353279ea340f738689b5bfb94a298c257a5a2b4` |
+| Bronze | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Bronze.webp) | `c9ababebbc0e574a24c3d79e60aba29d3859c04b` |
+| Fer | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Fer.webp) | `e188bcc61c4475eb4f574074557022809ee4b6d7` |
+| Argent | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Argent.webp) | `ba2acd723e74cd36d9243e04a45b61bbd7e865d6` |
+| Or | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Or.webp) | `8cc3afba1f88b2d82412faae6a0f3a0e7483302a` |
+| Platine | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Platine.webp) | `237b827262fa1dd20f6b57eb258c67c721537c09` |
+| Mithril | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Mithril.webp) | `4fc69f9e0b70e5cfa925927305eb6260e6b7bc21` |
+| Adamantite | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Adamantite.webp) | `437b5d348226dd51219d26877b2d4d707210962f` |
+| Hors classe | [Illustration](../Objets/Insignes%20des%20organisations/Acad%C3%A9mie%20des%20Savoirs/Hors%20classe.webp) | `8c65ce78a7cd6d7a567f705b1ebbc81c7fd6c66b` |
+
+### 37 — Ordre des Experts
+
+[Planche complète](37%20%E2%80%94%20Ordre%20des%20Experts%20%E2%80%94%20Insignes.webp) · 1243x1265 · `7fb8e16beebd5a001b84a34880cc473f6cf3387b`
+
+| Grade | Illustration WebP | Empreinte Git |
+|---|---|---|
+| Cuivre | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Cuivre.webp) | `31d90981d4836abc252882c36096b139be2a304a` |
+| Bronze | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Bronze.webp) | `f497d7d5b9136c9b4e3c9d1cead367b2741dcf3a` |
+| Fer | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Fer.webp) | `1d58af1d229db6235efb334b7321c2467bd9a327` |
+| Argent | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Argent.webp) | `cca9ab5fdf46925f41a1f2ebb1caa9c963f544d4` |
+| Or | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Or.webp) | `899e7959ab2db2cabb99dd618ac0e6461c2deebc` |
+| Platine | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Platine.webp) | `42a850ce457d3d67dfa8ef131e9ec9a01abccdaf` |
+| Mithril | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Mithril.webp) | `f3faefd1c5ce979553abd3466c941dfc85456936` |
+| Adamantite | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Adamantite.webp) | `f79959d80116d8bc7d75fe2833a8ecdd0c65a1ee` |
+| Hors classe | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Experts/Hors%20classe.webp) | `4c1a25ab7a27769b6fa5f035225ca2ddd7fcc0cd` |
+
+### 38 — Ordre des Soigneurs
+
+[Planche complète](38%20%E2%80%94%20Ordre%20des%20Soigneurs%20%E2%80%94%20Insignes.webp) · 1218x1292 · `bddd82dde7cf28cef356dfe6f86e45973d1dbf9e`
+
+| Grade | Illustration WebP | Empreinte Git |
+|---|---|---|
+| Cuivre | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Cuivre.webp) | `628e6b0a2db3ea3efee67c82db04cea7e16013cc` |
+| Bronze | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Bronze.webp) | `a986cf9c8cc16941dcbedb21a2ba3e2980ebaa89` |
+| Fer | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Fer.webp) | `3bc003decd1f3407a1128a2ef21fa5c7d09ce80e` |
+| Argent | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Argent.webp) | `c095826cc9503f8753bd90afb2898f1112109e3f` |
+| Or | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Or.webp) | `9e8d78638f138c5054c77d4a7a497edd00afb60d` |
+| Platine | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Platine.webp) | `a01899a2eac36516a1d79bf1c8010e6d4881c4a3` |
+| Mithril | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Mithril.webp) | `41b039be38c5b3eb4a4997d504acd87104e17a6c` |
+| Adamantite | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Adamantite.webp) | `7adc0864acab9c7cfb89b749582227dd79584c9a` |
+| Hors classe | [Illustration](../Objets/Insignes%20des%20organisations/Ordre%20des%20Soigneurs/Hors%20classe.webp) | `255257964434318f3ce835b047481254dfcffe53` |
+
+**Total : 8 planches, 72 insignes.**
