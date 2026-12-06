@@ -63,3 +63,8 @@ Validation visuelle explicite du joueur — 28 novembre 2026 : tous les fichiers
 ## Troisième série de la bible visuelle
 
 104 extraits complémentaires des planches 21–30, datés du 6 décembre 2026 ; [registre et archives](Planches/Index%20%E2%80%94%20Bible%20visuelle.md). Les visuels officiels restent prioritaires.
+
+
+## Illustrations en attente — insignes des organisations
+
+[Registre de préparation des huit planches](Planches/Insignes%20des%20organisations%20%E2%80%94%20En%20attente.md) : 72 insignes à générer, aucun encore intégré.
