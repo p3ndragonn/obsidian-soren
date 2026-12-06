@@ -157,3 +157,7 @@ Extraits des planches 11 à 20. Propositions visuelles complémentaires, en atte
 Proposition visuelle complémentaire ; les données textuelles priment.
 
 ![Felis — Concepts de modules Transmutis et Nexus](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Concepts%20de%20modules%20Transmutis%20et%20Nexus.webp)
+
+
+## J15 — Anniversaire et projet de mémoires
+J15, 29 Doréal 1842 TC, vers11:30 : Aedan choisit le 28 Doréal comme anniversaire d'ORION, date de sa naissance en tant qu'individu Automate (éveil 28 Doréal 1842 TC à07:55:53). ORION accepte. Le 15 Doréal demeure la rencontre et l'acquisition, le 16 la réparation, la première liaison et le nom. ORION souhaite écrire « Les mémoires d'un petit automate » sur son futur terminal, et réunir Aedan, Maël, Eryan, Elena, Victor et Alyssa pour son premier anniversaire annuel. Souhait, aucune invitation ni dépense effectuée.
