@@ -169,3 +169,37 @@ Composition à valeur relationnelle, pas une scène jouée ; marques éventuelle
 Reconstitution de la partie de cartes dans la Résidence Nomade ; détails et marques indicatifs.
 
 ![Jour 14 — Les Quatre Couronnes](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Famille Varyn — Portrait collectif
+
+Portrait documentaire composé ; aucune réunion jouée.
+
+![Famille Varyn — Portrait collectif](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Famille%20Varyn%20%E2%80%94%20Portrait%20collectif.webp)
+
+### Atelier personnel de Maël à Novaréa
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Atelier personnel de Maël à Novaréa](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Atelier%20personnel%20de%20Ma%C3%ABl%20%C3%A0%20Novar%C3%A9a.webp)
+
+### Institut d’Innovation de Novaréa
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Institut d’Innovation de Novaréa](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Institut%20d%E2%80%99Innovation%20de%20Novar%C3%A9a.webp)
+
+### Maël — Terminal personnel
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Maël — Terminal personnel](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20%E2%80%94%20Terminal%20personnel.webp)
+
+### Maël — Trousse de diagnostic
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Maël — Trousse de diagnostic](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20%E2%80%94%20Trousse%20de%20diagnostic.webp)

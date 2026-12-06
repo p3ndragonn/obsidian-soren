@@ -284,3 +284,73 @@ Composition à valeur relationnelle, pas une scène jouée ; marques éventuelle
 Reconstitution de la partie de cartes dans la Résidence Nomade ; détails et marques indicatifs.
 
 ![Jour 14 — Les Quatre Couronnes](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Famille Valeris — Portrait collectif
+
+Portrait documentaire proposé ; aucun événement joué.
+
+![Famille Valeris — Portrait collectif](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Famille%20Valeris%20%E2%80%94%20Portrait%20collectif.webp)
+
+### Sélian Valeris — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Sélian Valeris — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/S%C3%A9lian%20Valeris%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+### Lyséa Valeris — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Lyséa Valeris — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Lys%C3%A9a%20Valeris%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+### Néria Valeris — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Néria Valeris — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/N%C3%A9ria%20Valeris%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+### Appartement d’Eryan — Séjour
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Appartement d’Eryan — Séjour](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Appartement%20d%E2%80%99Eryan%20%E2%80%94%20S%C3%A9jour.webp)
+
+### Appartement d’Eryan — Poste de microgravure
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Appartement d’Eryan — Poste de microgravure](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Appartement%20d%E2%80%99Eryan%20%E2%80%94%20Poste%20de%20microgravure.webp)
+
+### Institut d’Innovation de Novaréa
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Institut d’Innovation de Novaréa](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Institut%20d%E2%80%99Innovation%20de%20Novar%C3%A9a.webp)
+
+### Eryan — Bâton arcanique court
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Eryan — Bâton arcanique court](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Eryan%20%E2%80%94%20B%C3%A2ton%20arcanique%20court.webp)
+
+### Eryan — Trousse de microgravure portable
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Eryan — Trousse de microgravure portable](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Eryan%20%E2%80%94%20Trousse%20de%20microgravure%20portable.webp)
+
+### Eryan — Terminal personnel
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Eryan — Terminal personnel](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Eryan%20%E2%80%94%20Terminal%20personnel.webp)
+
+### Eryan — Sac d’exploration
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Eryan — Sac d’exploration](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Eryan%20%E2%80%94%20Sac%20d%E2%80%99exploration.webp)

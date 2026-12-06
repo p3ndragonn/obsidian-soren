@@ -42,3 +42,19 @@ J7 départ14:18, abri laissé verrouillé et protection active, outils et deux c
 ## Fin J8 — 22 Doréal 1842 TC
 12 portions, outils,2 cristaux terre, verrouillé. Nouvel abri B Arche et Aquaeris au bracelet non installés. Ancien abri à vider23 Aedan/Eryan puis reprise par techniciens. Ancien paiement location non réconcilié.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Campement initial de Kharvoss
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Campement initial de Kharvoss](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Campement%20initial%20de%20Kharvoss.webp)
+
+### Module de stockage dimensionnel A
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Module de stockage dimensionnel A](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Module%20de%20stockage%20dimensionnel%20A.webp)

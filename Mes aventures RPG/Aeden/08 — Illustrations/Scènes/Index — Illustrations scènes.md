@@ -37,3 +37,12 @@ Illustrations distinctes, propositions complémentaires à valider. Les référe
 | [Maël et Eryan — Complicité](Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Complicit%C3%A9.webp) | 05 | 527 × 337 |
 | [Jour 14 — Première rune d’ORION](Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Premi%C3%A8re%20rune%20d%E2%80%99ORION.webp) | 09 | 752 × 382 |
 | [Jour 14 — Les Quatre Couronnes](Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp) | 09 | 753 × 382 |
+
+## Bible visuelle — deuxième série : 2 extraits (6 décembre 2026)
+
+Propositions nouvelles, sans remplacement des visuels validés. [Registre du tri](../Planches/Index%20%E2%80%94%20Bible%20visuelle.md).
+
+| Illustration | Planche | Dimensions |
+|---|---:|---|
+| [Famille Varyn — Portrait collectif](Extraits%20de%20la%20bible%20visuelle/Famille%20Varyn%20%E2%80%94%20Portrait%20collectif.webp) | 11 | 1528 × 572 |
+| [Famille Valeris — Portrait collectif](Extraits%20de%20la%20bible%20visuelle/Famille%20Valeris%20%E2%80%94%20Portrait%20collectif.webp) | 12 | 824 × 1016 |

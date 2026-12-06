@@ -117,3 +117,33 @@ Illustrations distinctes, propositions complémentaires à valider. Les référe
 | [Khazdûren — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Khazd%C3%BBren%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 584 × 326 |
 | [Ferronyx — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Ferronyx%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 579 × 326 |
 | [Novaréa — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Novar%C3%A9a%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 581 × 326 |
+
+## Bible visuelle — deuxième série : 23 extraits (6 décembre 2026)
+
+Propositions nouvelles, sans remplacement des visuels validés. [Registre du tri](../Planches/Index%20%E2%80%94%20Bible%20visuelle.md).
+
+| Illustration | Planche | Dimensions |
+|---|---:|---|
+| [Appartement d’Eryan — Séjour](Extraits%20de%20la%20bible%20visuelle/Appartement%20d%E2%80%99Eryan%20%E2%80%94%20S%C3%A9jour.webp) | 14 | 576 × 440 |
+| [Appartement d’Eryan — Poste de microgravure](Extraits%20de%20la%20bible%20visuelle/Appartement%20d%E2%80%99Eryan%20%E2%80%94%20Poste%20de%20microgravure.webp) | 14 | 575 × 440 |
+| [Atelier personnel de Maël à Novaréa](Extraits%20de%20la%20bible%20visuelle/Atelier%20personnel%20de%20Ma%C3%ABl%20%C3%A0%20Novar%C3%A9a.webp) | 14 | 577 × 440 |
+| [Maison familiale des Varyn](Extraits%20de%20la%20bible%20visuelle/Maison%20familiale%20des%20Varyn.webp) | 14 | 576 × 441 |
+| [Institut d’Innovation de Novaréa](Extraits%20de%20la%20bible%20visuelle/Institut%20d%E2%80%99Innovation%20de%20Novar%C3%A9a.webp) | 14 | 575 × 441 |
+| [Campement initial de Kharvoss](Extraits%20de%20la%20bible%20visuelle/Campement%20initial%20de%20Kharvoss.webp) | 14 | 577 × 441 |
+| [Sylvarën — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Sylvar%C3%ABn%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 18 | 504 × 504 |
+| [Port-Lysandre — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Port-Lysandre%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 18 | 504 × 504 |
+| [Valdoré — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Valdor%C3%A9%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 18 | 504 × 504 |
+| [Thornheim — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Thornheim%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 18 | 504 × 504 |
+| [Arcanélys — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Arcan%C3%A9lys%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 18 | 504 × 504 |
+| [Roc-Écarlate — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Roc-%C3%89carlate%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 18 | 504 × 504 |
+| [Luméra — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Lum%C3%A9ra%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 19 | 504 × 504 |
+| [Automéria — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Autom%C3%A9ria%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 19 | 504 × 504 |
+| [Aéroportis — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/A%C3%A9roportis%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 19 | 504 × 504 |
+| [Verdanex — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Verdanex%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 19 | 504 × 504 |
+| [Sentinelle-Prime — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Sentinelle-Prime%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 19 | 504 × 504 |
+| [Crystalys — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Crystalys%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 19 | 504 × 504 |
+| [Clairbois — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Clairbois%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 20 | 502 × 473 |
+| [Port-Azur — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Port-Azur%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 20 | 507 × 473 |
+| [Forgeval — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Forgeval%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 20 | 501 × 473 |
+| [Riveclaire — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Riveclaire%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 20 | 760 × 534 |
+| [Aetheris — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Aetheris%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 20 | 759 × 534 |

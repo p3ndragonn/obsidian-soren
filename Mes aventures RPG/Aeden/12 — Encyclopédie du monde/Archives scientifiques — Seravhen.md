@@ -88,3 +88,19 @@ Felis : châssis miniature, matrice adaptative, cristaux sensoriels, conducteurs
 Aucun module physique localisé, ni plans détaillés disponibles, quantités/coûts/compatibilité/slots inconnus. Transmutis et Nexus ressemblent aux fonctions déjà observées chez ORION sans preuve d'installation. Rareté de l'unité non automatiquement augmentée. Ressources Kharvoss potentiellement utiles : bronze318kg, mithril209,5kg, argent éthérique144,5kg,120 cristaux perception,64 mémoire,24 convertisseurs A,8 matrices adaptatives vierges S,4 modules synchronisation SS. Deux micrograveuses S ; aucune fabrication. Suite possible : plans, interfaces sans démontage, dossiers Transmutis/Evolutis/Arcanum, Aeltheris, concepteurs, annexes, transferts, correspondances. Aucune recherche supplémentaire jouée.
 
 [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Vestiges de Seravhen.md]] · [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familiers/ORION.md]] · [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md]]
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Seravhen — Plaques originales (reconstitution)
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Seravhen — Plaques originales (reconstitution)](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Plaques%20originales%20(reconstitution).webp)
+
+### Felis — Concepts de modules Transmutis et Nexus
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Felis — Concepts de modules Transmutis et Nexus](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Concepts%20de%20modules%20Transmutis%20et%20Nexus.webp)

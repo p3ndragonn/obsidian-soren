@@ -30,3 +30,13 @@ Frère cadet de Maël. Admire ses automates et a longtemps voulu suivre la même
 
 ## Suivi
 [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Kaelis Varyn — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Kaelis Varyn — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Kaelis%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp)

@@ -48,3 +48,55 @@ Distances réelles, tracés, horaires, tarifs hors téléportation et capacité 
 
 ## Téléportation — précision validée
 Principalement réservée aux voyages entre les trois capitales Auréval, Néopolis, Astréval ; environ **10 000 P par personne et trajet**. Service coûteux, non accessible à tous, non gratuit. Autres usages éventuels selon capacités établies ; aucune téléportation automatique. Chaque capitale possède une gare de téléportation sécurisée sous autorité royale, accessible sur réservation ; contrôles frontaliers applicables. Capacité, fréquence, durée, bagages et modalités administratives précises non définies. Aucun déplacement ni paiement effectué.
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Véhicule routier magitech
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Véhicule routier magitech](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/V%C3%A9hicule%20routier%20magitech.webp)
+
+### Train régional arcanotech
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Train régional arcanotech](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Train%20r%C3%A9gional%20arcanotech.webp)
+
+### Train grande vitesse
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Train grande vitesse](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Train%20grande%20vitesse.webp)
+
+### Aéronef commercial
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Aéronef commercial](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/A%C3%A9ronef%20commercial.webp)
+
+### Aéronef rapide
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Aéronef rapide](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/A%C3%A9ronef%20rapide.webp)
+
+### Véhicule de logistique
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Véhicule de logistique](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/V%C3%A9hicule%20de%20logistique.webp)
+
+### Navire marchand traditionnel
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Navire marchand traditionnel](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Navire%20marchand%20traditionnel.webp)
+
+### Calèche traditionnelle
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Calèche traditionnelle](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Cal%C3%A8che%20traditionnelle.webp)

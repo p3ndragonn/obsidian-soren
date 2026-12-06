@@ -83,3 +83,23 @@ Illustrations distinctes, propositions complémentaires à valider. Les référe
 | [Sylena Aelwyn — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Sylena%20Aelwyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 431 × 402 |
 | [Brom Feracier — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Brom%20Feracier%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 431 × 402 |
 | [Kaëlan Thorne — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Ka%C3%ABlan%20Thorne%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 424 × 402 |
+
+## Bible visuelle — deuxième série : 13 extraits (6 décembre 2026)
+
+Propositions nouvelles, sans remplacement des visuels validés. [Registre du tri](../Planches/Index%20%E2%80%94%20Bible%20visuelle.md).
+
+| Illustration | Planche | Dimensions |
+|---|---:|---|
+| [Rhovan Varyn — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Rhovan%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 11 | 373 × 431 |
+| [Sélène Varyn — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/S%C3%A9l%C3%A8ne%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 11 | 377 × 431 |
+| [Nahla Varyn — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Nahla%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 11 | 377 × 431 |
+| [Kaelis Varyn — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Kaelis%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 11 | 369 × 431 |
+| [Sélian Valeris — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/S%C3%A9lian%20Valeris%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 12 | 695 × 304 |
+| [Lyséa Valeris — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Lys%C3%A9a%20Valeris%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 12 | 695 × 352 |
+| [Néria Valeris — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/N%C3%A9ria%20Valeris%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 12 | 695 × 339 |
+| [Gabriel Veldran — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Gabriel%20Veldran%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |
+| [Thélian Arvand — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Th%C3%A9lian%20Arvand%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |
+| [Léna Arven — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/L%C3%A9na%20Arven%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |
+| [Lydia — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Lydia%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |
+| [Garrick — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Garrick%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |
+| [Edric Valmont — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Edric%20Valmont%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 13 | 504 × 504 |

@@ -36,3 +36,13 @@ Extraits distincts des planches du 6 décembre 2026, à titre de propositions vi
 Panorama documentaire, géographie et emblèmes non contractuels. Aucune visite impliquée.
 
 ![Novaréa — Panorama proposé](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Novar%C3%A9a%20%E2%80%94%20Panorama%20propos%C3%A9.webp)
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Institut d’Innovation de Novaréa
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Institut d’Innovation de Novaréa](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Institut%20d%E2%80%99Innovation%20de%20Novar%C3%A9a.webp)

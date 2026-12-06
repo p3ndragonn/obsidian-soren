@@ -35,3 +35,43 @@ Les familles sont distinctes. Maël connaît la famille Blackwell par son amiti�
 
 ## État au 28 Doréal
 Maël réside provisoirement à Kharvoss ; les quatre autres poursuivent leurs activités à Novaréa. Aucune visite, invitation, transaction ou appel familial nouveau n'a été joué. Les prochaines interactions dépendent des choix et disponibilités réels.
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Rhovan Varyn — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Rhovan Varyn — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Rhovan%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+### Sélène Varyn — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Sélène Varyn — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/S%C3%A9l%C3%A8ne%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+### Nahla Varyn — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Nahla Varyn — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Nahla%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+### Kaelis Varyn — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Kaelis Varyn — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Kaelis%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
+
+### Famille Varyn — Portrait collectif
+
+Portrait documentaire composé ; aucune réunion jouée.
+
+![Famille Varyn — Portrait collectif](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Famille%20Varyn%20%E2%80%94%20Portrait%20collectif.webp)
+
+### Maison familiale des Varyn
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Maison familiale des Varyn](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Maison%20familiale%20des%20Varyn.webp)

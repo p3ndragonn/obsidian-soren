@@ -172,3 +172,31 @@ Composition à valeur relationnelle, pas une scène jouée ; marques éventuelle
 Reconstitution de la partie de cartes dans la Résidence Nomade ; détails et marques indicatifs.
 
 ![Jour 14 — Les Quatre Couronnes](../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Aedan — Brassards de canalisation
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Aedan — Brassards de canalisation](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Aedan%20%E2%80%94%20Brassards%20de%20canalisation.webp)
+
+### Aedan — Ceinture d’exploration
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Aedan — Ceinture d’exploration](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Aedan%20%E2%80%94%20Ceinture%20d%E2%80%99exploration.webp)
+
+### Aedan — Bottes de progression
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Aedan — Bottes de progression](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Aedan%20%E2%80%94%20Bottes%20de%20progression.webp)
+
+### Aedan — Gourde
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Aedan — Gourde](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Aedan%20%E2%80%94%20Gourde.webp)

@@ -124,3 +124,13 @@ Vue conceptuelle du chantier/aménagement, état réel selon fiches. Logo décor
 Vue conceptuelle du chantier/aménagement, état réel selon fiches. Logo décoratif non officiel.
 
 ![Kharvoss — KN2 — Espace commun (projet)](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20KN2%20%E2%80%94%20Espace%20commun%20(projet).webp)
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Kharvoss — Cristaux d’accréditation
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Kharvoss — Cristaux d’accréditation](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20Cristaux%20d%E2%80%99accr%C3%A9ditation.webp)

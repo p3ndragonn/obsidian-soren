@@ -189,3 +189,36 @@ Six images originales intégrées à la demande du joueur ; WebP déplacés sans
 | [KH-PEX-004 - Alchemion.webp](KH-PEX-004%20-%20Alchemion.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-004 — Synthétiseur de matériaux Alchemion.md|Synthétiseur de matériaux Alchemion]] | `3be2cc6840a78d92331baaec72956e53f8aae62c` | 411882 |
 | [KH-PEX-005 - EIDOLON.webp](KH-PEX-005%20-%20EIDOLON.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-005 — Unité autonome EIDOLON.md|Unité autonome EIDOLON]] | `2071e5a3a40a9f949a3ce242074483c5da276d02` | 262044 |
 | [KH-PEX-006 - Primordia.webp](KH-PEX-006%20-%20Primordia.webp) | [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Artefacts/KH-PEX-006 — Prisme de convergence Primordia.md|Prisme de convergence Primordia]] | `e9b01645188d0a121eda2d389355d1e8e656b3a3` | 356920 |
+
+## Bible visuelle — deuxième série : 26 extraits (6 décembre 2026)
+
+Propositions nouvelles, sans remplacement des visuels validés. [Registre du tri](../Planches/Index%20%E2%80%94%20Bible%20visuelle.md).
+
+| Illustration | Planche | Dimensions |
+|---|---:|---|
+| [Aedan — Brassards de canalisation](Extraits%20de%20la%20bible%20visuelle/Aedan%20%E2%80%94%20Brassards%20de%20canalisation.webp) | 15 | 347 × 436 |
+| [Aedan — Ceinture d’exploration](Extraits%20de%20la%20bible%20visuelle/Aedan%20%E2%80%94%20Ceinture%20d%E2%80%99exploration.webp) | 15 | 347 × 436 |
+| [Aedan — Bottes de progression](Extraits%20de%20la%20bible%20visuelle/Aedan%20%E2%80%94%20Bottes%20de%20progression.webp) | 15 | 346 × 436 |
+| [Aedan — Gourde](Extraits%20de%20la%20bible%20visuelle/Aedan%20%E2%80%94%20Gourde.webp) | 15 | 347 × 436 |
+| [Maël — Terminal personnel](Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20%E2%80%94%20Terminal%20personnel.webp) | 15 | 347 × 436 |
+| [Maël — Trousse de diagnostic](Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20%E2%80%94%20Trousse%20de%20diagnostic.webp) | 15 | 347 × 435 |
+| [Eryan — Bâton arcanique court](Extraits%20de%20la%20bible%20visuelle/Eryan%20%E2%80%94%20B%C3%A2ton%20arcanique%20court.webp) | 15 | 347 × 435 |
+| [Eryan — Trousse de microgravure portable](Extraits%20de%20la%20bible%20visuelle/Eryan%20%E2%80%94%20Trousse%20de%20microgravure%20portable.webp) | 15 | 346 × 435 |
+| [Eryan — Terminal personnel](Extraits%20de%20la%20bible%20visuelle/Eryan%20%E2%80%94%20Terminal%20personnel.webp) | 15 | 347 × 435 |
+| [Eryan — Sac d’exploration](Extraits%20de%20la%20bible%20visuelle/Eryan%20%E2%80%94%20Sac%20d%E2%80%99exploration.webp) | 15 | 347 × 435 |
+| [Aquaeris — Concept](Extraits%20de%20la%20bible%20visuelle/Aquaeris%20%E2%80%94%20Concept.webp) | 16 | 436 × 436 |
+| [Module de stockage dimensionnel A](Extraits%20de%20la%20bible%20visuelle/Module%20de%20stockage%20dimensionnel%20A.webp) | 16 | 435 × 436 |
+| [Malle alimentaire B](Extraits%20de%20la%20bible%20visuelle/Malle%20alimentaire%20B.webp) | 16 | 435 × 436 |
+| [Kharvoss — Cristaux d’accréditation](Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20Cristaux%20d%E2%80%99accr%C3%A9ditation.webp) | 16 | 436 × 436 |
+| [Seravhen — Plaques originales (reconstitution)](Extraits%20de%20la%20bible%20visuelle/Seravhen%20%E2%80%94%20Plaques%20originales%20(reconstitution).webp) | 16 | 436 × 435 |
+| [Nexum — Portail NX-P01](Extraits%20de%20la%20bible%20visuelle/Nexum%20%E2%80%94%20Portail%20NX-P01.webp) | 16 | 435 × 435 |
+| [Nexum — Espace NX-01 vide](Extraits%20de%20la%20bible%20visuelle/Nexum%20%E2%80%94%20Espace%20NX-01%20vide.webp) | 16 | 435 × 435 |
+| [Felis — Concepts de modules Transmutis et Nexus](Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Concepts%20de%20modules%20Transmutis%20et%20Nexus.webp) | 16 | 436 × 435 |
+| [Véhicule routier magitech](Extraits%20de%20la%20bible%20visuelle/V%C3%A9hicule%20routier%20magitech.webp) | 17 | 436 × 436 |
+| [Train régional arcanotech](Extraits%20de%20la%20bible%20visuelle/Train%20r%C3%A9gional%20arcanotech.webp) | 17 | 435 × 436 |
+| [Train grande vitesse](Extraits%20de%20la%20bible%20visuelle/Train%20grande%20vitesse.webp) | 17 | 435 × 436 |
+| [Aéronef commercial](Extraits%20de%20la%20bible%20visuelle/A%C3%A9ronef%20commercial.webp) | 17 | 436 × 436 |
+| [Aéronef rapide](Extraits%20de%20la%20bible%20visuelle/A%C3%A9ronef%20rapide.webp) | 17 | 436 × 435 |
+| [Véhicule de logistique](Extraits%20de%20la%20bible%20visuelle/V%C3%A9hicule%20de%20logistique.webp) | 17 | 435 × 435 |
+| [Navire marchand traditionnel](Extraits%20de%20la%20bible%20visuelle/Navire%20marchand%20traditionnel.webp) | 17 | 435 × 435 |
+| [Calèche traditionnelle](Extraits%20de%20la%20bible%20visuelle/Cal%C3%A8che%20traditionnelle.webp) | 17 | 436 × 435 |

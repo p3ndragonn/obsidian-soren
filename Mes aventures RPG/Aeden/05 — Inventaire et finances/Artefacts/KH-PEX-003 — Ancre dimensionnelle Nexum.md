@@ -75,3 +75,19 @@ Illustration originale générée le 29 novembre 2026, fournie par le joueur et 
 ## J9 — état courant prioritaire
 Retiré cellule03 15:14–15:21, Identification partielle SS15:23 ; Fondateur liaison personnelle100% et connaissance intégrale15:26. Capacité1000000m³, stabilité parfaite, atmosphère respirable, gravité normale. Premier portail NX-P01 20:29,2,5×2m terrasse Kharvoss↔séjour. Aedan seul visite20:30–34, ORION reste dehors ;21°C éclairage diffus. NX-01 reconfiguré20:37 : salon-cuisine34m²,3 chambres15m² et3 salles d'eau5m², dégagement10m²,buanderie6m²,rangement technique5m²,total115m² hauteur3m,345m³ alloués,999655m³ non alloués, aucun meuble ni installation réelle. Décors dimensionnels actifs bois/pierre et lumière chaude, porte coulissante, cuisine visuelle. 20:38 sortie, portail fermé,0 occupant,0 contenu. Compatibilité imbriquée Résidence Nomade inconnue. Ancre personnelle, pas transférée à ARCHE ; emplacement physique précis après retrait non explicité. Énergie portail fournie par ancre, coûts/réserve inconnus.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Nexum — Portail NX-P01
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Nexum — Portail NX-P01](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Nexum%20%E2%80%94%20Portail%20NX-P01.webp)
+
+### Nexum — Espace NX-01 vide
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Nexum — Espace NX-01 vide](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Nexum%20%E2%80%94%20Espace%20NX-01%20vide.webp)

@@ -57,4 +57,20 @@ Déployée sur terrasse, verrouillée, Aedan nu au lit, ORION auprès de lui, ma
 
 
 ## J14 — emplacement actuel
-Déplacée avec accord Aedan depuis KN2-03 vers zone technique KN2 dégagée temporairement ; déploiement17:38–49, contrôles et Aquaeris reconnecté, 0P. Soirée pyjama trois matelas dans salon, table basse et fauteuils repoussés, Aedan/Maël/Eryan/ORION présents au coucher23:37. 
+Déplacée avec accord Aedan depuis KN2-03 vers zone technique KN2 dégagée temporairement ; déploiement17:38–49, contrôles et Aquaeris reconnecté, 0P. Soirée pyjama trois matelas dans salon, table basse et fauteuils repoussés, Aedan/Maël/Eryan/ORION présents au coucher23:37.
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Aquaeris — Concept
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Aquaeris — Concept](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Aquaeris%20%E2%80%94%20Concept.webp)
+
+### Malle alimentaire B
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Malle alimentaire B](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Malle%20alimentaire%20B.webp)
