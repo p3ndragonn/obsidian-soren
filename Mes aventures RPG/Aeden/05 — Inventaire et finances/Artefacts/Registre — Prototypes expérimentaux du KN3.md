@@ -37,3 +37,7 @@ Helion cellule01 vide, hors tension au KN3-09 station02, retour en cours. Primor
 
 ## J15 — 10:46
 Aetheris cellule02 vide, extraction09:22, activation09:33 (480MP accumulateurs), liaison Aedan100%09:39, alimentation externe interrompue pendant incident, banc KN3-04. Nature SYSTÈME révélée à Aedan seul, rareté SS documentaire non réidentifiée. Alchemion04 toujours scellé. Nexum03 réseau actif, Helion/Primordia arrêtés sur banc depuis J14, EIDOLON actif. Aucun changement de propriété.
+
+
+## J15 — 15:59 état prioritaire
+Helion, Primordia (24 canaux), Aetheris (SS confirmé, artefact SYSTÈME) en veille sur banc KN3-04, connexions conservées, liaison Aedan100%. Nexum actif cellule03, Alchemion scellé04, EIDOLON actif recherche documentaire. Cristal multimana A isolé. Réserve finale Helion non mesurée.

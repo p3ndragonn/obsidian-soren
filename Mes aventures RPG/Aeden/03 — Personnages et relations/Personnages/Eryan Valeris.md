@@ -363,3 +363,7 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Lúmerys — Bracelet dimensionnel
 
 ![Lúmerys — Bracelet dimensionnel](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/L%C3%BAmerys%20%E2%80%94%20Bracelet%20dimensionnel.webp)
+
+
+## J15 — essais corporels
+Réserve cervicale observée, transfert sortant30MP au toucher nuque puis Trame protectrice45MP, transfert entrant30MP converti en lumière par Aedan. Aucune lésion. Connaît découvertes après-midi, discrétion maintenue.

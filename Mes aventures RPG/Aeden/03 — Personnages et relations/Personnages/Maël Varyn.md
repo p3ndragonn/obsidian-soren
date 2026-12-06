@@ -212,3 +212,7 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Artéon — Coffret d’artisan
 
 ![Artéon — Coffret d’artisan](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Art%C3%A9on%20%E2%80%94%20Coffret%20d%E2%80%99artisan.webp)
+
+
+## J15 — MAE-BIO-001
+15:34–37 réserve cervicale, manifestation violette localisée (marques avant-bras/épaules, cornes, brume mains),50MP activation+15/min,3min,95MP. Couverture arcanotech utilisée à30s, coût inconnu. Rune inchangée. Connaît les découvertes de l'après-midi, discrétion maintenue.

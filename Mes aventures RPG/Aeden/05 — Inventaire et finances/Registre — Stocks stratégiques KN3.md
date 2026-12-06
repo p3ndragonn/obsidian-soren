@@ -215,3 +215,7 @@ Bilan : 26 références consommées, 38 inchangées. 0 P débité. Aucune ressou
 
 ## Rectification J11 — agrégats EID-INV-001
 Les lignes individuelles du registre et du rapport font foi : refroidissement B 234 L (non 222), roulements B 83 (non 82), articulations B 63 (non 61). Totaux 3 381 kg, 538,38 L, 1 229,5 m, 5 239 unités, valorisation indicative partielle 28 527 842 P (47 références, 17 S/SS non valorisées). Correction documentaire +12 300 P, sans transaction, prélèvement ni acquisition. Prévision 90j inchangée 565 682 P, achats nécessaires 0 P.
+
+
+## J15 — mouvement à rapprocher
+Un cristal runique vierge transformé en cristal multimana A. Référence exacte non identifiée ; ne pas déduire deux fois ni imputer arbitrairement à une catégorie. Aucun achat.

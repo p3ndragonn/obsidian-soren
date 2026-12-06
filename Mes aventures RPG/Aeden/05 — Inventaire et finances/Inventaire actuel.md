@@ -127,3 +127,7 @@ Primordia SS sur banc KN3-04 hors tension,100%, KH-SEC-004. 68 cristaux vierges,
 
 ## J15 — Aetheris
 KH-PEX-002, 1, propriété personnelle Aedan inchangée, déplacé cellule02→banc KN3-04, liaison100%, alimentation externe interrompue, rareté documentaire SS, nature artefact SYSTÈME révélée à Aedan. Aucun achat, aucune consommation de matériau.
+
+
+## J15 — 15:59
+Cristal multimana A, 1, propriété Aedan,12000MP (24×500), isolé KN3-04. Un cristal vierge transformé, catégorie source à confirmer avant déduction ; aucun achat. Helion/Primordia/Aetheris en veille sur banc, connexions conservées.

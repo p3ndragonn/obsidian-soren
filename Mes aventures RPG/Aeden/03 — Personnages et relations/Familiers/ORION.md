@@ -161,3 +161,7 @@ Proposition visuelle complémentaire ; les données textuelles priment.
 
 ## J15 — Anniversaire et projet de mémoires
 J15, 29 Doréal 1842 TC, vers11:30 : Aedan choisit le 28 Doréal comme anniversaire d'ORION, date de sa naissance en tant qu'individu Automate (éveil 28 Doréal 1842 TC à07:55:53). ORION accepte. Le 15 Doréal demeure la rencontre et l'acquisition, le 16 la réparation, la première liaison et le nom. ORION souhaite écrire « Les mémoires d'un petit automate » sur son futur terminal, et réunir Aedan, Maël, Eryan, Elena, Victor et Alyssa pour son premier anniversaire annuel. Souhait, aucune invitation ni dépense effectuée.
+
+
+## J15 — après-midi
+Travail terminal avec Maël, rejoint laboratoire15:32. Souhaite analyse de ses propres flux et petites ailes de mana ; aucun essai ni création effectué. Café à apprendre, non réalisé à15:59.

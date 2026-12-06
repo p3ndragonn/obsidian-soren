@@ -89,3 +89,7 @@ Le Fondateur autorise exclusivement Aedan Blackwell à générer du mobilier et 
 
 ## J15 — AED-FON-ID-017 — 29 Doréal 1842 TC, 10:57–11:00
 Décision explicite du Fondateur : Maël, Eryan et ORION utilisent chacun Identification sur Aedan ; résultat individuel strictement « ? », aucune autre information, y compris espèce et rang. Les trois partagent leurs résultats. Le statut personnel d'Aedan reste accessible et inchangé (Tiefling écarlate, B). ORION conserve sa reconnaissance par liaison symbiotique. Cause, durée, seuil de résistance et portée à d'autres utilisateurs inconnus ; aucune immunité universelle ni modification de rang déduite. Pas de nouvelle compétence ou de coût chiffré attribué à ORION au-delà de cet essai autorisé.
+
+
+## J15 — AED-FON-RUN-018 à 020
+Décisions explicites : convergence24 affinités crée rune unique et cristal multimana A (500MP chacune,12000 total) ; rune stabilise et contrôle tout mana, applicable au vivant et remplacement rune corporelle. Nom Rune Ambivalente Arcane, inconnu des personnages. Injection14000MP provoque apparition de cette rune sur Aedan. Contact nuque Eryan absorbe30MP. Manifestation infernale Aedan coûte30MP/s, effets délégués au MJ (voir fiche). Près épuisement, rune s'active, recharge réserve et prolonge manifestation à15min. Mécanisme ambiant et recharge complète finale arbitrés MJ ; limites non établies. Aucune généralisation automatique à Maël/Eryan.
