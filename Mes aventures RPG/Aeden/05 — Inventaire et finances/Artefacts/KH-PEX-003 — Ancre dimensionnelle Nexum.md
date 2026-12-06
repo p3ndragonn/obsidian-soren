@@ -120,3 +120,7 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Nexum NX-02 — Circuit de vol
 
 ![Nexum NX-02 — Circuit de vol](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Nexum%20NX-02%20%E2%80%94%20Circuit%20de%20vol.webp)
+
+
+## J15 — réseau de transit, état courant 08:42
+Nexum toujours en cellule03 KN3-12, liaison Aedan100%, conservation active compatible avec les trois ancrages (NX-EXP-002,08:35–38, pas de test d'urgence). NX-03 hall central 20×20×5 m, 2000 m³. NX-A001 mur latéral entrée KN1 I, NX-A002 mur entrée KN2 I, NX-A003 mur latéral KN3-01 IV. Permanents bidirectionnels, invisibles et infranchissables sans accréditation, test Dorgan sans droit confirmé par contact solide. Accréditations Nexum distinctes de Kharvoss : Aedan V admin, Maël/Eryan/ORION IV, Dorgan I temporaire jusqu'à réception finale chantier (prévue7 Bruméal), EIDOLON aucune. Maël/Eryan délégations J12 maintenues, ORION passage seulement. Dorgan encadrement pierre discret KN1 intégré aux finitions sans supplément annoncé. 08:41 ORION emprunte KN3→NX-03→KN2 seul et rejoint Maël. Volume des secteurs partagés 14825 m³ ; détails privés hors registre partagé. Pas de coût monétaire ni EXP attribué.
