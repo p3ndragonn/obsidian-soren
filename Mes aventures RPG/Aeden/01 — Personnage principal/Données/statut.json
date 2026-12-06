@@ -11,14 +11,14 @@
   "profession": {
     "rarete": "S",
     "niveau": 30,
-    "exp": 532
+    "exp": 812
   },
   "permanentes": {
     "FOR": 250,
     "VIT": 265,
     "END": 300,
     "AGI": 282,
-    "SAG": 402,
+    "SAG": 1402,
     "PER": 336
   },
   "equipement": {
@@ -36,9 +36,9 @@
       "maximum": 2650
     },
     "MP": {
-      "actuelle": 3713.2,
-      "base": 4020,
-      "maximum": 4020,
+      "actuelle": null,
+      "base": 14020,
+      "maximum": 14020,
       "debit_confirme_j2": 390,
       "debit_confirme_j3": 2090,
       "regeneration_passive_par_minute": 95,
@@ -48,7 +48,8 @@
       "reveil_j6_prevu": 3950,
       "reveil_j7_prevu": 3950,
       "debit_confirme_j7": 1000,
-      "debit_j8_non_quantifie": true
+      "debit_j8_non_quantifie": true,
+      "derniere_valeur_connue_avant_gain": 4020
     },
     "EP": {
       "actuelle": null,
@@ -64,9 +65,9 @@
   ],
   "points_libres": 0,
   "affiliations_ref": "affiliations.json",
-  "etat_date": "1842 TC — 28 Doréal 11:56",
+  "etat_date": "1842 TC — 29 Doréal 10:46",
   "exp_j2_statut": "combat_et_profession_attribues",
-  "ressources_note": "Régularisation EXP à temps figé ; MP estimés 3523,2 à11:54, 3713,2 à11:56 (1908,2 à11:37 +19×95), sous réserve aucune dépense ; aucune restauration liée aux niveaux.",
+  "ressources_note": "Après incident Aetheris : constantes stables, HP dernière valeur connue2650, MP actuel non mesuré, dernier plafond avant gain4020, EP inconnu. Pas de remplissage gratuit. Régénération95/min inchangée.",
   "exp_combat_j2": {
     "gain": 53,
     "avant": 1450,
@@ -175,5 +176,22 @@
     "PER": 5,
     "points_depenses": 12,
     "source": "Délégation explicite Fondateur"
+  },
+  "titres_permanents": [
+    {
+      "nom": "Premier Contact avec le SYSTÈME",
+      "actif": true,
+      "hors_plafond": true,
+      "effet": "Identification — seuil effectif LG"
+    }
+  ],
+  "identification": {
+    "seuil_effectif": "LG",
+    "source": "AED-FON-AET-016"
+  },
+  "gain_exceptionnel_j15": {
+    "id": "AED-FON-AET-016",
+    "SAG": 1000,
+    "MP_max": 10000
   }
 }

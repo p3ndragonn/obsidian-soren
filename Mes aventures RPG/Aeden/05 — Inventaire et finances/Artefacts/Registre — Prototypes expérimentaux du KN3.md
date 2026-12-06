@@ -33,3 +33,7 @@ Cellule03 vide depuis15:21 : Nexum retiré et lié Aedan100%, SS confirmé parti
 
 ## J13 — ordre 18:12
 Helion cellule01 vide, hors tension au KN3-09 station02, retour en cours. Primordia cellule06 vide, hors tension KN3-04, retour en cours. Nexum cellule03 réinstallé J10, EIDOLON actif cellule05 vide, Aetheris02/Alchemion04 scellés. HEL-PRI-PREP-001 : retour conservation puis couplage J14 07h demandé, non réalisé.
+
+
+## J15 — 10:46
+Aetheris cellule02 vide, extraction09:22, activation09:33 (480MP accumulateurs), liaison Aedan100%09:39, alimentation externe interrompue pendant incident, banc KN3-04. Nature SYSTÈME révélée à Aedan seul, rareté SS documentaire non réidentifiée. Alchemion04 toujours scellé. Nexum03 réseau actif, Helion/Primordia arrêtés sur banc depuis J14, EIDOLON actif. Aucun changement de propriété.

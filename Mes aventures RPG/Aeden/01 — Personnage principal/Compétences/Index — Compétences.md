@@ -50,3 +50,7 @@ Référencer uniquement les compétences réellement acquises, dans les catégor
 - [[Mes aventures RPG/Aeden/01 — Personnage principal/Compétences/Captation du mana ambiant|Captation du mana ambiant]] — acquise ; paramètres inconnus.
 - [[Mes aventures RPG/Aeden/01 — Personnage principal/Compétences/Conversion infernale augmentée|Conversion infernale augmentée]] — acquise ; paramètres inconnus.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 14 — Éveil d’ORION.md]]
+
+
+## J15 — AED-FON-AET-016
+Identification : seuil effectif LG via titre permanent Premier Contact avec le SYSTÈME. Pas de nouvelle compétence distincte.

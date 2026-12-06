@@ -123,3 +123,7 @@ Inventaire complet réconcilié : [[Mes aventures RPG/Aeden/05 — Inventaire et
 Les lignes individuelles du registre et du rapport font foi : refroidissement B 234 L (non 222), roulements B 83 (non 82), articulations B 63 (non 61). Totaux 3 381 kg, 538,38 L, 1 229,5 m, 5 239 unités, valorisation indicative partielle 28 527 842 P (47 références, 17 S/SS non valorisées). Correction documentaire +12 300 P, sans transaction, prélèvement ni acquisition. Prévision 90j inchangée 565 682 P, achats nécessaires 0 P.
 
 Primordia SS sur banc KN3-04 hors tension,100%, KH-SEC-004. 68 cristaux vierges,5 actifs. Vesperyx inchangé. Chemise crème/pantalon noir rendus. Malle apports et repas : voir AED-J11-015, solde exact dîner non mesuré. Aucune nouvelle dépense.
+
+
+## J15 — Aetheris
+KH-PEX-002, 1, propriété personnelle Aedan inchangée, déplacé cellule02→banc KN3-04, liaison100%, alimentation externe interrompue, rareté documentaire SS, nature artefact SYSTÈME révélée à Aedan. Aucun achat, aucune consommation de matériau.

@@ -14,3 +14,7 @@ Visibilité narrative : Aedan et Fondateur exclusivement. Aucun PNJ informé. Le
 
 
 ![Pièce secrète Nexum pour Aeden](../../08%20%E2%80%94%20Illustrations/Lieux/Pi%C3%A8ce%20secr%C3%A8te%20Nexum%20pour%20Aeden.webp)
+
+
+## J15 — 09:11
+08:50 fermeture du portail depuis NX-04, repos20min, réouverture09:10 et sortie KN3-12 à09:11, fermeture confirmée. NX-04 vide, réseau permanent inchangé. Aucun PNJ informé.
