@@ -108,3 +108,8 @@ Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressour
 **Sortie de douche** — Torse nu, short blanc léger, pieds nus, cheveux humides.
 
 ![Aedan Blackwell — Sortie de douche](../08%20%E2%80%94%20Illustrations/Personnages/Aedan%20Blackwell%20%E2%80%94%20Sortie%20de%20douche.webp)
+
+
+**Tenue d’affaires noire** — Chemise noire ajustée à manches longues, col légèrement ouvert, pantalon de costume noir, ceinture discrète et chaussures de ville noires en cuir ; sans veste ni cravate.
+
+![Aedan Blackwell — Tenue d’affaires noire](../08%20%E2%80%94%20Illustrations/Personnages/Aedan%20Blackwell%20%E2%80%94%20Tenue%20d%E2%80%99affaires%20noire.webp)
