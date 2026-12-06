@@ -18,13 +18,13 @@ sources:
 Tiefling cornu, masculin, environ 67 ans. 1,84 m, athlétique, peau gris ardoise, cheveux châtain foncé, yeux vert doré, cornes gris noir épaisses recourbées. Origine : Novaréa. Né le 9 Sylvéor 1775 TC à Novaréa, Valthéria (67 ans au 28 Doréal 1842). Adulte, apparence d'environ 29–31 ans par repère humain, sans règle de conversion.
 
 ## 2 — Statut du SYSTÈME
-Rang personnel B. Classe Technicien de combat arcanotech [A], niveau 28, EXP 940/2098 ; Profession Concepteur d’automates [A], niveau 29, EXP 2010/2228.
+Rang personnel B. Classe Technicien de combat arcanotech [A], niveau 28, EXP 940/2098 ; Profession Concepteur d’automates [A], niveau 30, EXP 22/2362.
 
 | FOR | VIT | END | AGI | SAG | PER |
 |---:|---:|---:|---:|---:|---:|
-| 230 | 245 | 280 | 270 | 350 | 355 |
+| 230 | 245 | 280 | 271 | 352 | 357 |
 
-HP 2450, MP 3500, EP 2800, pleins au repos. Aucun bonus d’équipement ou blessure persistante établi au coucher J14 ; ressources actuelles hors dernier relevé à vérifier. Titre actif : Scientifiques de Kharvoss (J14). Statistiques permanentes contextuelles ; ascensions exactes non documentées. Gains d'expérience joués dans registre de progression.
+HP 2450, MP 3520, EP 2800, pleins au repos. Aucun bonus d’équipement ou blessure persistante établi au coucher J14 ; ressources actuelles hors dernier relevé à vérifier. Titre actif : Scientifiques de Kharvoss (J14). Statistiques permanentes contextuelles ; ascensions exactes non documentées. Gains d'expérience joués dans registre de progression.
 
 ## 3 — Compétences et capacités
 Sang infernal, Affinité infernale, Manifestation infernale (forme individuelle non définie), 16 aptitudes du Codex. Identification (seuil non défini), Traduction, Communication acquise par les études. Cartographie acquise en exploration. Méditation non établie ; aucun Stockage racial. Couverture arcanotech (MP, protection locale), coordination de drone (appareil disponible), tir technique (arme compatible), repli assisté (EP). Conception d’automates, assemblage mécanique, programmation runique, calibration de capteurs, diagnostic et maintenance. Capacités qualitatives, outils, matériaux, énergie et temps nécessaires ; aucun succès garanti.
@@ -216,3 +216,5 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 
 ## J15 — MAE-BIO-001
 15:34–37 réserve cervicale, manifestation violette localisée (marques avant-bras/épaules, cornes, brume mains),50MP activation+15/min,3min,95MP. Couverture arcanotech utilisée à30s, coût inconnu. Rune inchangée. Connaît les découvertes de l'après-midi, discrétion maintenue.
+
+Fin J15 : profession A30 22/2362 (+240 EXP), +2 SAG +2 PER +1 AGI, classe inchangée. Terminal ORION en conception. Nuit avec Aedan, privée.

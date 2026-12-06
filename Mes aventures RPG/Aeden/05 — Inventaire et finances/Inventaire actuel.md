@@ -131,3 +131,5 @@ KH-PEX-002, 1, propriété personnelle Aedan inchangée, déplacé cellule02→b
 
 ## J15 — 15:59
 Cristal multimana A, 1, propriété Aedan,12000MP (24×500), isolé KN3-04. Un cristal vierge transformé, catégorie source à confirmer avant déduction ; aucun achat. Helion/Primordia/Aetheris en veille sur banc, connexions conservées.
+
+Fin J15 : cristal multimana [A] transféré du banc KN3-04 à inventaire personnel Aedan, 12000 MP (24×500), aucun doublon. Trois portions dîner consommées, stock exact inconnu. Aucun paiement.

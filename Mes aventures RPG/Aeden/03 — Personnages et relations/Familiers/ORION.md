@@ -165,3 +165,5 @@ J15, 29 Doréal 1842 TC, vers11:30 : Aedan choisit le 28 Doréal comme anniversa
 
 ## J15 — après-midi
 Travail terminal avec Maël, rejoint laboratoire15:32. Souhaite analyse de ses propres flux et petites ailes de mana ; aucun essai ni création effectué. Café à apprendre, non réalisé à15:59.
+
+Fin J15 : profession A2 40/122 (+40 EXP), classe B1 0/100, stats inchangées. Participation interface terminal, café avec Maël, souhaite photos/dessins/messages/jeux. Dort auprès d'Aedan et Maël, discrétion convenue.

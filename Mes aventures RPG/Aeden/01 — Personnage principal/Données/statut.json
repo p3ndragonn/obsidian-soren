@@ -11,7 +11,7 @@
   "profession": {
     "rarete": "S",
     "niveau": 30,
-    "exp": 812
+    "exp": 1662
   },
   "permanentes": {
     "FOR": 250,
@@ -36,7 +36,7 @@
       "maximum": 2650
     },
     "MP": {
-      "actuelle": null,
+      "actuelle": 14020,
       "base": 14020,
       "maximum": 14020,
       "debit_confirme_j2": 390,
@@ -65,9 +65,9 @@
   ],
   "points_libres": 0,
   "affiliations_ref": "affiliations.json",
-  "etat_date": "1842 TC — 29 Doréal 10:46",
+  "etat_date": "1842 TC — 29 Doréal 21:19",
   "exp_j2_statut": "combat_et_profession_attribues",
-  "ressources_note": "Après incident Aetheris : constantes stables, HP dernière valeur connue2650, MP actuel non mesuré, dernier plafond avant gain4020, EP inconnu. Pas de remplissage gratuit. Régénération95/min inchangée.",
+  "ressources_note": "Fin J15, EP non mesuré.",
   "exp_combat_j2": {
     "gain": 53,
     "avant": 1450,
@@ -193,5 +193,10 @@
     "id": "AED-FON-AET-016",
     "SAG": 1000,
     "MP_max": 10000
+  },
+  "exp_j15_regularisation": {
+    "id": "AED-REG-J15-001",
+    "classe_gain": 0,
+    "profession_gain": 850
   }
 }

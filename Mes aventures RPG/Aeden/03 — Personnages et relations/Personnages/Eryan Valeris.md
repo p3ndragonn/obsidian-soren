@@ -28,7 +28,7 @@ sources:
 - Portrait officiel : [[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Eryan Valeris — Portrait officiel.webp|Eryan Valeris — portrait officiel]], version 1, tenue d'exploration du J2.
 
 ## 2 — Statut du SYSTÈME
-**Rang personnel B** (minimum racial officiel, né B ; l'ancien C est une erreur documentaire corrigée, pas une ascension). Classe **Tisseur de liens protecteurs [C]**, niveau 22, EXP 870/1402. Profession **Micrograveur de circuits arcaniques [B]**, niveau 46, EXP 4980/5050. Deux voies distinctes, niveau initial de référence à J2 ; aucun gain de jeu imputé. Aucun point libre ; aucun titre actif ou possédé. La faible expérience du combat reste un fait et ne découle pas du rang.
+**Rang personnel B** (minimum racial officiel, né B ; l'ancien C est une erreur documentaire corrigée, pas une ascension). Classe **Tisseur de liens protecteurs [C]**, niveau 22, EXP 870/1402. Profession **Micrograveur de circuits arcaniques [B]**, niveau 47, EXP 360/5252. Deux voies distinctes, niveau initial de référence à J2 ; aucun gain de jeu imputé. Aucun point libre ; aucun titre actif ou possédé. La faible expérience du combat reste un fait et ne découle pas du rang.
 
 | Statistique | Permanente | Tenue et bottes portées | Effective |
 | --- | ---: | ---: | ---: |
@@ -36,8 +36,8 @@ sources:
 | VIT | 84 | 0 | 84 |
 | END | 88 | 6 | 94 |
 | AGI | 118 | 7 | 125 |
-| SAG | 158 | 0 | 158 |
-| PER | 128 | 0 | 128 |
+| SAG | 161 | 0 | 161 |
+| PER | 130 | 0 | 130 |
 
 Total permanent 640 ; initialisation biographique : socle contextuel 331, puis 21 niveaux gagnés de classe C à rang B (84 points) et 45 niveaux de profession B à rang B (225 points), soit 640. Répartition d'orientation métier, pas de barème racial fixe. Aucune ascension passée à inventer. Pas de bonus automatique de race ou de grade. Bonus du bâton tenu en main seulement : SAG +10, PER +4 ; alors SAG 168, PER 132 ; plafond équipement 12 % respecté.
 | Ressource | Base | Max avec tenue | État de référence J2 09:23 |
@@ -367,3 +367,5 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 
 ## J15 — essais corporels
 Réserve cervicale observée, transfert sortant30MP au toucher nuque puis Trame protectrice45MP, transfert entrant30MP converti en lumière par Aedan. Aucune lésion. Connaît découvertes après-midi, discrétion maintenue.
+
+Fin J15 : profession B47 360/5252 (+430 EXP), +3 SAG +2 PER, MPmax1610 (1710 bâton), total645. Classe inchangée. Rapport en cours, dort dans sa chambre.
