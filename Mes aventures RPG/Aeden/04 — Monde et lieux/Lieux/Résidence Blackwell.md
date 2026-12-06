@@ -23,3 +23,7 @@ Aedan dispose toujours de sa suite privée familiale si nécessaire, à titre d'
 ## J7 — 21 Doréal 1842 TC
 J7 dîner famille et Eryan, chambre d'amis voisine suite Aedan, sdb privée, linge propre. Suite Aedan conserve ouvrages, anciens prototypes et photos études. Coucher Aedan00:14 avec ORION, Eryan chambre amis. Moto résidence, quatre S atelier privé Victor.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md]]
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 04 — Résidence Blackwell. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

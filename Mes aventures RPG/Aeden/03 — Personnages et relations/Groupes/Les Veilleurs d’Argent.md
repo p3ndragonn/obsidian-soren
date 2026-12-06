@@ -15,3 +15,7 @@ Source : [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 
 
 ## J9/J10 — état joué
 Rencontre 23 Doréal18:45. Alaric cheveux/barbe gris courts, cuir sombre plaques argent et sceptre runique argenté ; Sylena cheveux noirs tressés, manteau violet, instruments ; Brom barbe rousse, armure renforcée, bouclier runique ; Kaëlan peau cendrée, cornes courtes, cheveux noirs, sac médical et bâton. Aucun portrait officiel. 4 cristaux I actifs18:54–24 07:00. 01:51 rapport : 13 neutralisés KN1 4/KN2 9, extérieur0, 3 objets détruits, énergie/structure intactes. NDA signé tous, pause02:02, entrée KN3 02:28 avec autorisation autonome. Dernier contact02:28 Alaric ; à03:39 inspection en cours. Aucun bilan KN3. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md]].
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 06 — PNJ récurrents. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

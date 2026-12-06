@@ -24,3 +24,7 @@ Conserver ici les fichiers d'images associés, les réutiliser lorsque leur iden
 ![Petit-déjeuner à la Résidence Nomade](Jour%2012%20%E2%80%94%20Petit-d%C3%A9jeuner%20%C3%A0%20la%20R%C3%A9sidence%20Nomade.png)
 
 [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Résidence Nomade]]
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 05 — Portraits collectifs ; 09 — Chronique des moments vécus. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

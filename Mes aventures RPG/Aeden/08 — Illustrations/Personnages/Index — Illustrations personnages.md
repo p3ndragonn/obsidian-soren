@@ -56,3 +56,7 @@ Planches générées à partir des portraits officiels le 6 décembre 2026, quat
 - IMG-AED-MORPH-01 — [Aedan Blackwell — Référence morphologique 360°](Aedan%20Blackwell%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp) ; v1, WebP 1774 × 887 ; 187 cm, 88 kg ; Tiefling écarlate athlétique ; cornes, queue et sceau sur le pectoral droit ; short-boxer noir. Génération originale ChatGPT, 6 décembre 2026.
 - IMG-AED-MORPH-02 — [Maël Varyn — Référence morphologique 360°](Ma%C3%ABl%20Varyn%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp) ; v1, WebP 1774 × 887 ; 184 cm, environ 86 kg ; Tiefling cornu athlétique à peau gris ardoise ; cornes et queue ; short-boxer noir. Génération originale ChatGPT, 6 décembre 2026.
 - IMG-AED-MORPH-03 — [Eryan Valeris — Référence morphologique 360°](Eryan%20Valeris%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp) ; v1, WebP 1536 × 1024 ; 183 cm, 74 kg ; Haut-Elfe élancé, cheveux blond argenté, oreilles effilées ; short-boxer écru. Génération originale ChatGPT, 6 décembre 2026.
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 01 — Comparatif morphologique ; 02 — Marques runiques et tatouage ; 03 — Garde-robes ; 05 — Portraits collectifs ; 06 — PNJ récurrents. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

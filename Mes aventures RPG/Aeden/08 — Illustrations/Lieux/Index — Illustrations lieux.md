@@ -87,3 +87,7 @@ Plans illustrés validés pour archivage par le joueur le 27 novembre 2026. Vers
 Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illustrations existantes de cette collection sont approuvées comme références graphiques ou variantes. Les descriptions et données canoniques priment ; aucune découverte, rencontre, activation ou modification mécanique n’en découle.
 
 [[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 04 — Résidence Blackwell ; 07 — Bâtiments des Portes d’Orion ; 08 — ARCHE Industries et Kharvoss ; 10 — Atlas des cités. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

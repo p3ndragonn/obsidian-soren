@@ -43,3 +43,7 @@ sources:
 
 ## Approbation visuelle — 28 novembre 2026
 Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 07 — Bâtiments des Portes d’Orion. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

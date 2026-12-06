@@ -26,3 +26,7 @@ sources:
 - **Première visite réelle :** aucune ; fiche encyclopédique.
 - **Illustration officielle :** non définie (références d'ambiance non archivées).
 - **Carte :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 10 — Atlas des cités. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

@@ -111,3 +111,7 @@ Classe Technicien de combat arcanotech [A] 28, 940/2098 ; profession Concepteur 
 184 cm, environ 86 kg ; Tiefling cornu athlétique à peau gris ardoise ; cornes et queue ; short-boxer noir. Planche complémentaire de face, de dos et des deux profils, à utiliser pour la continuité visuelle. Le portrait officiel et la description canonique priment ; rune violette uniquement à l'intérieur du poignet droit, même si la planche la décale. Génération du 6 décembre 2026 ; aucune modification physique ou narrative.
 
 ![Maël Varyn — Référence morphologique 360°](../../08%20%E2%80%94%20Illustrations/Personnages/Ma%C3%ABl%20Varyn%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp)
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 01 — Comparatif morphologique ; 02 — Marques runiques et tatouage ; 03 — Garde-robes ; 05 — Portraits collectifs. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

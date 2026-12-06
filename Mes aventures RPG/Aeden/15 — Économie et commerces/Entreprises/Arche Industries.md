@@ -57,3 +57,7 @@ Trésorerie73197 P, capital100000 P, dette0, CA0, Aedan100%. Défense sur mesure
 
 ## J12 — Financement et association
 Prêt61400 P signé18:13,4,1%60mois,0 tirage, garantie031-C BDA déposée, trésorerie73197 P inchangée. Conditions/apports/rémunérations accord verbal, voir [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/AI-PREP-001 — Dossier préparatoire à l’association.md]]. Aucun versement, transfert ni contrat d'association signé.
+
+
+## Planches visuelles complémentaires
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 08 — ARCHE Industries et Kharvoss. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.

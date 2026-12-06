@@ -49,3 +49,7 @@ Trois cartes schématiques et une variante artistique approuvée par le joueur, 
 Validation visuelle explicite du joueur — 28 novembre 2026 : tous les fichiers visuels existants d’Aeden sont approuvés. Les descriptions et données canoniques priment ; aucune découverte, rencontre ou modification mécanique n’en découle. Les variantes historiques sont approuvées sans remplacer les références principales.
 
 [[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].
+
+
+## Bible visuelle — 6 décembre 2026
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — dix compositions originales complémentaires en attente de validation ; ne remplacent pas les images officielles.
