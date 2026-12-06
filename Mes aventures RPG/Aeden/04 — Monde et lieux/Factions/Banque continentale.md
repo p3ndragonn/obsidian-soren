@@ -33,3 +33,13 @@ Charte continentale, sièges nationaux et antennes locales ; autonomie interne e
 ## J8
 [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Gabriel Veldran.md]] ouvre compte Arche12:27, capital100000 P, commission internationale0,05%, tenue60 P/mois, aucun emprunt. [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Arche Industries.md]].
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+
+## Illustrations complémentaires — sélection recadrée
+
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Banque continentale — Façade
+
+Décor proposé, emblèmes ornementaux non officiels.
+
+![Banque continentale — Façade](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Banque%20continentale%20%E2%80%94%20Fa%C3%A7ade.webp)

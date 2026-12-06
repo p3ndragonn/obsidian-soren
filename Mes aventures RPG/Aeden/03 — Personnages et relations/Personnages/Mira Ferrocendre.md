@@ -20,6 +20,12 @@ Naine adulte, cheveux châtains attachés, veste de protection grise et lunettes
 Message J5 21:12 lu05:21 : transmet KH-TR-001 (trois traductions presque complètes, une partielle), analyse autres documents en cours. Destinataire KH-00517:43, réception non vérifiée. Quatre S à analyser après transfert prévu J7, protocole passif puis faibles essais individuels sûrs ; pas interconnexion avant retour. Pas de résultat expérimental nouveau.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 6 — Bilan.md]]
 
+## Illustrations complémentaires — sélection recadrée
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 06 — PNJ récurrents. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Mira Ferrocendre — Portrait proposé
+
+Portrait proposé ; traits non établis à valider.
+
+![Mira Ferrocendre — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Mira%20Ferrocendre%20%E2%80%94%20Portrait%20propos%C3%A9.webp)

@@ -33,6 +33,12 @@ J7 module plein100m³ reçu15:18, quatre S remis22:18 et stockés atelier famili
 07:19 quatre artefacts S remis au laboratoire Mira, analyses débutent, demande KH-006. Convention Eryan signée08:40, [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Contrats/BDA-MAD-1842-027 — Mise à disposition Eryan.md]]. Entreprise distincte d'Arche ; ancien butin Kharvoss reste à Victor/entreprise ; aucun transfert. Référence trésorerie999600 P hors frais non quantifiés, engagements27000 P non attestés payés.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
 
+## Illustrations complémentaires — sélection recadrée
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 07 — Bâtiments des Portes d’Orion. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Blackwell Défense Arcanotech — Laboratoire
+
+Décor proposé, emblèmes ornementaux non officiels.
+
+![Blackwell Défense Arcanotech — Laboratoire](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Blackwell%20D%C3%A9fense%20Arcanotech%20%E2%80%94%20Laboratoire.webp)

@@ -57,6 +57,29 @@ Planches générées à partir des portraits officiels le 6 décembre 2026, quat
 - IMG-AED-MORPH-02 — [Maël Varyn — Référence morphologique 360°](Ma%C3%ABl%20Varyn%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp) ; v1, WebP 1774 × 887 ; 184 cm, environ 86 kg ; Tiefling cornu athlétique à peau gris ardoise ; cornes et queue ; short-boxer noir. Génération originale ChatGPT, 6 décembre 2026.
 - IMG-AED-MORPH-03 — [Eryan Valeris — Référence morphologique 360°](Eryan%20Valeris%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp) ; v1, WebP 1536 × 1024 ; 183 cm, 74 kg ; Haut-Elfe élancé, cheveux blond argenté, oreilles effilées ; short-boxer écru. Génération originale ChatGPT, 6 décembre 2026.
 
+## Bible visuelle — 20 extraits sélectionnés (6 décembre 2026)
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 01 — Comparatif morphologique ; 02 — Marques runiques et tatouage ; 03 — Garde-robes ; 05 — Portraits collectifs ; 06 — PNJ récurrents. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Illustrations distinctes, propositions complémentaires à valider. Les références officielles restent prioritaires. [Consulter le registre du tri et les planches d’origine](../Planches/Index%20%E2%80%94%20Bible%20visuelle.md).
+
+| Illustration | Planche | Dimensions |
+|---|---:|---|
+| [Aedan, Maël et Eryan — Comparatif morphologique](Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Comparatif%20morphologique.webp) | 01 | 940 × 839 |
+| [Aedan Blackwell — Marque runique du poignet droit](Extraits%20de%20la%20bible%20visuelle/Aedan%20Blackwell%20%E2%80%94%20Marque%20runique%20du%20poignet%20droit.webp) | 02 | 486 × 442 |
+| [Maël Varyn — Marque runique du poignet droit](Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20Varyn%20%E2%80%94%20Marque%20runique%20du%20poignet%20droit.webp) | 02 | 478 × 442 |
+| [Eryan Valeris — Marque runique du poignet droit](Extraits%20de%20la%20bible%20visuelle/Eryan%20Valeris%20%E2%80%94%20Marque%20runique%20du%20poignet%20droit.webp) | 02 | 481 × 442 |
+| [Aedan Blackwell — Sceau du pectoral droit](Extraits%20de%20la%20bible%20visuelle/Aedan%20Blackwell%20%E2%80%94%20Sceau%20du%20pectoral%20droit.webp) | 02 | 1487 × 411 |
+| [Aedan Blackwell — Tenue de laboratoire](Extraits%20de%20la%20bible%20visuelle/Aedan%20Blackwell%20%E2%80%94%20Tenue%20de%20laboratoire.webp) | 03 | 244 × 313 |
+| [Maël Varyn — Tenue de détente](Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20Varyn%20%E2%80%94%20Tenue%20de%20d%C3%A9tente.webp) | 03 | 247 × 315 |
+| [Maël Varyn — Tenue d’affaires](Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20Varyn%20%E2%80%94%20Tenue%20d%E2%80%99affaires.webp) | 03 | 247 × 315 |
+| [Maël Varyn — Tenue de laboratoire](Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20Varyn%20%E2%80%94%20Tenue%20de%20laboratoire.webp) | 03 | 244 × 315 |
+| [Eryan Valeris — Tenue de détente](Extraits%20de%20la%20bible%20visuelle/Eryan%20Valeris%20%E2%80%94%20Tenue%20de%20d%C3%A9tente.webp) | 03 | 247 × 331 |
+| [Eryan Valeris — Tenue d’affaires](Extraits%20de%20la%20bible%20visuelle/Eryan%20Valeris%20%E2%80%94%20Tenue%20d%E2%80%99affaires.webp) | 03 | 247 × 331 |
+| [Eryan Valeris — Uniforme de laboratoire](Extraits%20de%20la%20bible%20visuelle/Eryan%20Valeris%20%E2%80%94%20Uniforme%20de%20laboratoire.webp) | 03 | 244 × 331 |
+| [Mira Ferrocendre — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Mira%20Ferrocendre%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 431 × 370 |
+| [Thoren Brisemétal — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Thoren%20Brisem%C3%A9tal%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 431 × 370 |
+| [Helga Dornel — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Helga%20Dornel%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 431 × 370 |
+| [Marielle Doucesève — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Marielle%20Douces%C3%A8ve%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 424 × 370 |
+| [Alaric Voss — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Alaric%20Voss%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 431 × 402 |
+| [Sylena Aelwyn — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Sylena%20Aelwyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 431 × 402 |
+| [Brom Feracier — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Brom%20Feracier%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 431 × 402 |
+| [Kaëlan Thorne — Portrait proposé](Extraits%20de%20la%20bible%20visuelle/Ka%C3%ABlan%20Thorne%20%E2%80%94%20Portrait%20propos%C3%A9.webp) | 06 | 424 × 402 |

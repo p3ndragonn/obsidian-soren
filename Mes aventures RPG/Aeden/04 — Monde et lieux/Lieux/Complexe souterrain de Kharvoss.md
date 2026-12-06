@@ -91,6 +91,36 @@ Structure déclarée excellente par Fondateur, tous espaces exploitables sans gr
 ## J10 — état prioritaire 03:39
 KN1/2 éclairage100%, KN3 nocturne5/3/30%. Extérieur/KN1/KN2 inspectés,13 spectres neutralisés, aucun résidu détecté au contrôle, pas de garantie absolue. Veilleurs entrés KN3 02:28, inspection en cours, NDA signé. Restauration six étapes100%, contrôles finaux96% dernier relevé. 64 stocks réconciliés KH-INV-002. Accréditation IV exclut confinement artefacts ; Alyssa III profil validé, physique en attente. Voir [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Kharvoss — Maintenance KH-REST-001.md]] et [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md]].
 
+## Illustrations complémentaires — sélection recadrée
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 08 — ARCHE Industries et Kharvoss. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Kharvoss — Route d’accès
+
+Vue conceptuelle du chantier/aménagement, état réel selon fiches. Logo décoratif non officiel.
+
+![Kharvoss — Route d’accès](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20Route%20d%E2%80%99acc%C3%A8s.webp)
+
+### Kharvoss — Parking en chantier
+
+Vue conceptuelle du chantier/aménagement, état réel selon fiches. Logo décoratif non officiel.
+
+![Kharvoss — Parking en chantier](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20Parking%20en%20chantier.webp)
+
+### Kharvoss — KN1 — Entrepôt logistique (projet)
+
+Vue conceptuelle du chantier/aménagement, état réel selon fiches. Logo décoratif non officiel.
+
+![Kharvoss — KN1 — Entrepôt logistique (projet)](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20KN1%20%E2%80%94%20Entrep%C3%B4t%20logistique%20(projet).webp)
+
+### Kharvoss — KN2 — Couloir des logements (projet)
+
+Vue conceptuelle du chantier/aménagement, état réel selon fiches. Logo décoratif non officiel.
+
+![Kharvoss — KN2 — Couloir des logements (projet)](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20KN2%20%E2%80%94%20Couloir%20des%20logements%20(projet).webp)
+
+### Kharvoss — KN2 — Espace commun (projet)
+
+Vue conceptuelle du chantier/aménagement, état réel selon fiches. Logo décoratif non officiel.
+
+![Kharvoss — KN2 — Espace commun (projet)](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20KN2%20%E2%80%94%20Espace%20commun%20(projet).webp)

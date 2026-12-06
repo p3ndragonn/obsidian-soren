@@ -16,6 +16,12 @@ sources:
 
 Halfeline, pâtissière et propriétaire des Délices d'Ambre. Cheveux châtains grisonnants attachés, chaleureuse, connaît la famille depuis plusieurs années. A vendu le Cœur rubis 68 P à Aedan et offert un chocolat individuel. Âge et statut SYSTÈME inconnus.
 
+## Illustrations complémentaires — sélection recadrée
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 06 — PNJ récurrents. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Marielle Doucesève — Portrait proposé
+
+Portrait proposé ; traits non établis à valider.
+
+![Marielle Doucesève — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Marielle%20Douces%C3%A8ve%20%E2%80%94%20Portrait%20propos%C3%A9.webp)

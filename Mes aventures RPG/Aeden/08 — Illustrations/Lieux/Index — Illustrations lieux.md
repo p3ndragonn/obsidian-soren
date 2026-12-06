@@ -88,6 +88,32 @@ Validation visuelle explicite du joueur — 28 novembre 2026 : toutes les illust
 
 [[Mes aventures RPG/Aeden/08 — Illustrations/Registre — Validation générale des visuels|Registre général des visuels approuvés]].
 
+## Bible visuelle — 23 extraits sélectionnés (6 décembre 2026)
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 04 — Résidence Blackwell ; 07 — Bâtiments des Portes d’Orion ; 08 — ARCHE Industries et Kharvoss ; 10 — Atlas des cités. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Illustrations distinctes, propositions complémentaires à valider. Les références officielles restent prioritaires. [Consulter le registre du tri et les planches d’origine](../Planches/Index%20%E2%80%94%20Bible%20visuelle.md).
+
+| Illustration | Planche | Dimensions |
+|---|---:|---|
+| [Résidence Blackwell — Extérieur et jardin](Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Ext%C3%A9rieur%20et%20jardin.webp) | 04 | 1356 × 260 |
+| [Résidence Blackwell — Salon et salle à manger](Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Salon%20et%20salle%20%C3%A0%20manger.webp) | 04 | 815 × 198 |
+| [Résidence Blackwell — Suite d’Aedan](Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Suite%20d%E2%80%99Aedan.webp) | 04 | 814 × 198 |
+| [Résidence Blackwell — Atelier privé de Victor](Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Atelier%20priv%C3%A9%20de%20Victor.webp) | 04 | 541 × 237 |
+| [Résidence Blackwell — Piscine intérieure](Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Piscine%20int%C3%A9rieure.webp) | 04 | 558 × 236 |
+| [Résidence Blackwell — Bibliothèque](Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Biblioth%C3%A8que.webp) | 04 | 501 × 236 |
+| [Guilde des Aventuriers — Accueil](Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Aventuriers%20%E2%80%94%20Accueil.webp) | 07 | 507 × 421 |
+| [Banque continentale — Façade](Extraits%20de%20la%20bible%20visuelle/Banque%20continentale%20%E2%80%94%20Fa%C3%A7ade.webp) | 07 | 500 × 421 |
+| [Blackwell Défense Arcanotech — Laboratoire](Extraits%20de%20la%20bible%20visuelle/Blackwell%20D%C3%A9fense%20Arcanotech%20%E2%80%94%20Laboratoire.webp) | 07 | 495 × 421 |
+| [L’Écrin d’Éther — Boutique](Extraits%20de%20la%20bible%20visuelle/L%E2%80%99%C3%89crin%20d%E2%80%99%C3%89ther%20%E2%80%94%20Boutique.webp) | 07 | 507 × 443 |
+| [Les Délices d’Ambre — Pâtisserie](Extraits%20de%20la%20bible%20visuelle/Les%20D%C3%A9lices%20d%E2%80%99Ambre%20%E2%80%94%20P%C3%A2tisserie.webp) | 07 | 500 × 443 |
+| [Les Portes d’Orion — Quartier commerçant](Extraits%20de%20la%20bible%20visuelle/Les%20Portes%20d%E2%80%99Orion%20%E2%80%94%20Quartier%20commer%C3%A7ant.webp) | 07 | 495 × 443 |
+| [Kharvoss — Route d’accès](Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20Route%20d%E2%80%99acc%C3%A8s.webp) | 08 | 495 × 209 |
+| [Kharvoss — Parking en chantier](Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20Parking%20en%20chantier.webp) | 08 | 492 × 264 |
+| [Kharvoss — KN1 — Entrepôt logistique (projet)](Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20KN1%20%E2%80%94%20Entrep%C3%B4t%20logistique%20(projet).webp) | 08 | 493 × 206 |
+| [Kharvoss — KN2 — Couloir des logements (projet)](Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20KN2%20%E2%80%94%20Couloir%20des%20logements%20(projet).webp) | 08 | 496 × 247 |
+| [Kharvoss — KN2 — Espace commun (projet)](Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20KN2%20%E2%80%94%20Espace%20commun%20(projet).webp) | 08 | 492 × 305 |
+| [Auréval — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Aur%C3%A9val%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 584 × 430 |
+| [Néopolis — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/N%C3%A9opolis%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 579 × 430 |
+| [Astréval — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Astr%C3%A9val%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 581 × 430 |
+| [Khazdûren — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Khazd%C3%BBren%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 584 × 326 |
+| [Ferronyx — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Ferronyx%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 579 × 326 |
+| [Novaréa — Panorama proposé](Extraits%20de%20la%20bible%20visuelle/Novar%C3%A9a%20%E2%80%94%20Panorama%20propos%C3%A9.webp) | 10 | 581 × 326 |

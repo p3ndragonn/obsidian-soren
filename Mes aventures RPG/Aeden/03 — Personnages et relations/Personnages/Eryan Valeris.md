@@ -227,6 +227,60 @@ Classe C22 870/1402, profession B46 4980/5050 (+180), aucun point. Proximité af
 
 ![Eryan Valeris — Référence morphologique 360°](../../08%20%E2%80%94%20Illustrations/Personnages/Eryan%20Valeris%20%E2%80%94%20R%C3%A9f%C3%A9rence%20morphologique%20360.webp)
 
+## Illustrations complémentaires — sélection recadrée
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 01 — Comparatif morphologique ; 02 — Marques runiques et tatouage ; 03 — Garde-robes ; 05 — Portraits collectifs. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Aedan, Maël et Eryan — Comparatif morphologique
+
+Comparaison visuelle en tenue sportive ; tailles et poids textuels priment. Marques uniquement à l’intérieur du poignet droit.
+
+![Aedan, Maël et Eryan — Comparatif morphologique](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Comparatif%20morphologique.webp)
+
+### Eryan Valeris — Marque runique du poignet droit
+
+Rune dorée, dessin proposé.
+
+![Eryan Valeris — Marque runique du poignet droit](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Eryan%20Valeris%20%E2%80%94%20Marque%20runique%20du%20poignet%20droit.webp)
+
+### Eryan Valeris — Tenue de détente
+
+Variante vestimentaire proposée ; aucune acquisition. Détail limité par le recadrage.
+
+![Eryan Valeris — Tenue de détente](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Eryan%20Valeris%20%E2%80%94%20Tenue%20de%20d%C3%A9tente.webp)
+
+### Eryan Valeris — Tenue d’affaires
+
+Variante vestimentaire proposée ; aucune acquisition. Détail limité par le recadrage.
+
+![Eryan Valeris — Tenue d’affaires](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Eryan%20Valeris%20%E2%80%94%20Tenue%20d%E2%80%99affaires.webp)
+
+### Eryan Valeris — Uniforme de laboratoire
+
+Variante vestimentaire proposée ; aucune acquisition. Détail limité par le recadrage.
+
+![Eryan Valeris — Uniforme de laboratoire](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Eryan%20Valeris%20%E2%80%94%20Uniforme%20de%20laboratoire.webp)
+
+### Aedan, Maël, Eryan et ORION — Portrait de groupe
+
+Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
+
+![Aedan, Maël, Eryan et ORION — Portrait de groupe](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%2C%20Eryan%20et%20ORION%20%E2%80%94%20Portrait%20de%20groupe.webp)
+
+### Aedan et Eryan — Collaboration
+
+Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
+
+![Aedan et Eryan — Collaboration](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Aedan%20et%20Eryan%20%E2%80%94%20Collaboration.webp)
+
+### Maël et Eryan — Complicité
+
+Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
+
+![Maël et Eryan — Complicité](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Complicit%C3%A9.webp)
+
+### Jour 14 — Les Quatre Couronnes
+
+Reconstitution de la partie de cartes dans la Résidence Nomade ; détails et marques indicatifs.
+
+![Jour 14 — Les Quatre Couronnes](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)

@@ -24,6 +24,42 @@ Aedan dispose toujours de sa suite privée familiale si nécessaire, à titre d'
 J7 dîner famille et Eryan, chambre d'amis voisine suite Aedan, sdb privée, linge propre. Suite Aedan conserve ouvrages, anciens prototypes et photos études. Coucher Aedan00:14 avec ORION, Eryan chambre amis. Moto résidence, quatre S atelier privé Victor.
 [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md]]
 
+## Illustrations complémentaires — sélection recadrée
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 04 — Résidence Blackwell. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Résidence Blackwell — Extérieur et jardin
+
+Proposition architecturale, pas un plan technique.
+
+![Résidence Blackwell — Extérieur et jardin](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Ext%C3%A9rieur%20et%20jardin.webp)
+
+### Résidence Blackwell — Salon et salle à manger
+
+Proposition architecturale, pas un plan technique.
+
+![Résidence Blackwell — Salon et salle à manger](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Salon%20et%20salle%20%C3%A0%20manger.webp)
+
+### Résidence Blackwell — Suite d’Aedan
+
+Proposition architecturale, pas un plan technique.
+
+![Résidence Blackwell — Suite d’Aedan](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Suite%20d%E2%80%99Aedan.webp)
+
+### Résidence Blackwell — Atelier privé de Victor
+
+Proposition architecturale, pas un plan technique.
+
+![Résidence Blackwell — Atelier privé de Victor](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Atelier%20priv%C3%A9%20de%20Victor.webp)
+
+### Résidence Blackwell — Piscine intérieure
+
+Proposition architecturale, pas un plan technique.
+
+![Résidence Blackwell — Piscine intérieure](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Piscine%20int%C3%A9rieure.webp)
+
+### Résidence Blackwell — Bibliothèque
+
+Proposition architecturale, pas un plan technique.
+
+![Résidence Blackwell — Bibliothèque](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/R%C3%A9sidence%20Blackwell%20%E2%80%94%20Biblioth%C3%A8que.webp)

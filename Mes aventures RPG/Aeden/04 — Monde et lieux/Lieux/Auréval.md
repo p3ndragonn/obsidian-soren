@@ -27,6 +27,12 @@ sources:
 - **Illustration officielle :** non définie (références d'ambiance non archivées).
 - **Carte :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
 
+## Illustrations complémentaires — sélection recadrée
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 10 — Atlas des cités. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Auréval — Panorama proposé
+
+Panorama documentaire, géographie et emblèmes non contractuels. Aucune visite impliquée.
+
+![Auréval — Panorama proposé](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Aur%C3%A9val%20%E2%80%94%20Panorama%20propos%C3%A9.webp)

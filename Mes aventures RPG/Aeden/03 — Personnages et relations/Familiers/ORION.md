@@ -124,4 +124,26 @@ ORION inquiet durant faibles réserves d'Aedan, rassuré par recharge. Aucun gai
 
 
 ## Fin J14
-Profession Analyste arcanotechnique A2 0/122 (+100), classe B1 0/100. +5 points auto AGI+1 SAG+2 PER+2. FOR18 VIT55 END65 AGI97 SAG122 PER137, maxima550/1220/650, actuels inconnus. Identité masculine choisie, appelle Aedan papa, amis oncles. Souhaite atelier, terminal, meilleur ami Automate et village hypothétique. Aucun achat ni commande. Première journée consciente, films et jeu, dort près oreiller Aedan. Aucun changement de lien ni compétence. 
+Profession Analyste arcanotechnique A2 0/122 (+100), classe B1 0/100. +5 points auto AGI+1 SAG+2 PER+2. FOR18 VIT55 END65 AGI97 SAG122 PER137, maxima550/1220/650, actuels inconnus. Identité masculine choisie, appelle Aedan papa, amis oncles. Souhaite atelier, terminal, meilleur ami Automate et village hypothétique. Aucun achat ni commande. Première journée consciente, films et jeu, dort près oreiller Aedan. Aucun changement de lien ni compétence.
+
+## Illustrations complémentaires — sélection recadrée
+
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Aedan, Maël, Eryan et ORION — Portrait de groupe
+
+Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
+
+![Aedan, Maël, Eryan et ORION — Portrait de groupe](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%2C%20Eryan%20et%20ORION%20%E2%80%94%20Portrait%20de%20groupe.webp)
+
+### Jour 14 — Première rune d’ORION
+
+Reconstitution de la gravure de la première plaque lumineuse ; détails graphiques indicatifs.
+
+![Jour 14 — Première rune d’ORION](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Premi%C3%A8re%20rune%20d%E2%80%99ORION.webp)
+
+### Jour 14 — Les Quatre Couronnes
+
+Reconstitution de la partie de cartes dans la Résidence Nomade ; détails et marques indicatifs.
+
+![Jour 14 — Les Quatre Couronnes](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)

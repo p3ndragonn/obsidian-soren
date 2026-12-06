@@ -44,6 +44,24 @@ sources:
 ## Approbation visuelle — 28 novembre 2026
 Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.
 
+## Illustrations complémentaires — sélection recadrée
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 07 — Bâtiments des Portes d’Orion. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Extraits distincts des planches du 6 décembre 2026, à titre de propositions visuelles. Les références officielles, la chronologie et les données textuelles restent prioritaires. Aucun nouveau fait, achat ou événement n’est impliqué.
+
+### Guilde des Aventuriers — Accueil
+
+Décor proposé, emblèmes ornementaux non officiels.
+
+![Guilde des Aventuriers — Accueil](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Guilde%20des%20Aventuriers%20%E2%80%94%20Accueil.webp)
+
+### Banque continentale — Façade
+
+Décor proposé, emblèmes ornementaux non officiels.
+
+![Banque continentale — Façade](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Banque%20continentale%20%E2%80%94%20Fa%C3%A7ade.webp)
+
+### Les Portes d’Orion — Quartier commerçant
+
+Décor proposé, emblèmes ornementaux non officiels.
+
+![Les Portes d’Orion — Quartier commerçant](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Les%20Portes%20d%E2%80%99Orion%20%E2%80%94%20Quartier%20commer%C3%A7ant.webp)

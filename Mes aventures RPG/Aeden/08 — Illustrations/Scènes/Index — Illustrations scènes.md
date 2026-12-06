@@ -25,6 +25,15 @@ Conserver ici les fichiers d'images associés, les réutiliser lorsque leur iden
 
 [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Objets/Résidence Nomade]]
 
+## Bible visuelle — 6 extraits sélectionnés (6 décembre 2026)
 
-## Planches visuelles complémentaires
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — 05 — Portraits collectifs ; 09 — Chronique des moments vécus. Références artistiques en attente de validation ; la fiche textuelle et les portraits officiels priment.
+Illustrations distinctes, propositions complémentaires à valider. Les références officielles restent prioritaires. [Consulter le registre du tri et les planches d’origine](../Planches/Index%20%E2%80%94%20Bible%20visuelle.md).
+
+| Illustration | Planche | Dimensions |
+|---|---:|---|
+| [Aedan, Maël, Eryan et ORION — Portrait de groupe](Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%2C%20Eryan%20et%20ORION%20%E2%80%94%20Portrait%20de%20groupe.webp) | 05 | 965 × 761 |
+| [Aedan et Maël — Amitié](Extraits%20de%20la%20bible%20visuelle/Aedan%20et%20Ma%C3%ABl%20%E2%80%94%20Amiti%C3%A9.webp) | 05 | 525 × 318 |
+| [Aedan et Eryan — Collaboration](Extraits%20de%20la%20bible%20visuelle/Aedan%20et%20Eryan%20%E2%80%94%20Collaboration.webp) | 05 | 527 × 316 |
+| [Maël et Eryan — Complicité](Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Complicit%C3%A9.webp) | 05 | 527 × 337 |
+| [Jour 14 — Première rune d’ORION](Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Premi%C3%A8re%20rune%20d%E2%80%99ORION.webp) | 09 | 752 × 382 |
+| [Jour 14 — Les Quatre Couronnes](Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp) | 09 | 753 × 382 |

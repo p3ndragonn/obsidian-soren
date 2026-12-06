@@ -52,4 +52,5 @@ Validation visuelle explicite du joueur — 28 novembre 2026 : tous les fichiers
 
 
 ## Bible visuelle — 6 décembre 2026
-[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — dix planches thématiques]] — dix compositions originales complémentaires en attente de validation ; ne remplacent pas les images officielles.
+
+[[Mes aventures RPG/Aeden/08 — Illustrations/Planches/Index — Bible visuelle|Bible visuelle — sélection de 49 extraits distincts]] : 20 illustrations de personnages, 23 de lieux et 6 scènes. Dix planches originales conservées en archive, hors galerie active. Propositions complémentaires en attente de validation ; ne remplacent pas les visuels officiels.
