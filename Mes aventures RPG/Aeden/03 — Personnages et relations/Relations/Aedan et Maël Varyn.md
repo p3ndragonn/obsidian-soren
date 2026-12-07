@@ -32,3 +32,6 @@ Résidence Nomade en KN2 zone technique, soirée pyjama, Aedan et Maël dorment 
 
 ## Suivi futur
 Continuer à faire exister l'amitié hors travail, préserver la communication, négocier apports et droits à part. Les relations évoluent selon actes joués. Aucun événement futur garanti.
+
+## AED-FON-REL-021 — Décision prioritaire du Fondateur, J16 06:09
+Aedan et Maël restent des amis de très longue date, frères de cœur, avec des moments intimes consentis. Ils ne sont pas amoureux l'un de l'autre et ne forment pas un couple amoureux. Les gestes tendres, nuits partagées et paroles historiques restent joués ; toute qualification romantique antérieure est corrigée et non canonique. Aucun engagement ou exclusivité sentimentale implicite. Cette décision prime sur les descriptions antérieures. Aucun changement de chronologie, EXP ou finances.

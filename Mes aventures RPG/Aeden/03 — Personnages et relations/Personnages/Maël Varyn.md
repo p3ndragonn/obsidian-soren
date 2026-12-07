@@ -218,3 +218,6 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 15:34–37 réserve cervicale, manifestation violette localisée (marques avant-bras/épaules, cornes, brume mains),50MP activation+15/min,3min,95MP. Couverture arcanotech utilisée à30s, coût inconnu. Rune inchangée. Connaît les découvertes de l'après-midi, discrétion maintenue.
 
 Fin J15 : profession A30 22/2362 (+240 EXP), +2 SAG +2 PER +1 AGI, classe inchangée. Terminal ORION en conception. Nuit avec Aedan, privée.
+
+## AED-FON-REL-021 — Décision prioritaire du Fondateur, J16 06:09
+Aedan et Maël restent des amis de très longue date, frères de cœur, avec des moments intimes consentis. Ils ne sont pas amoureux l'un de l'autre et ne forment pas un couple amoureux. Les gestes tendres, nuits partagées et paroles historiques restent joués ; toute qualification romantique antérieure est corrigée et non canonique. Aucun engagement ou exclusivité sentimentale implicite. Cette décision prime sur les descriptions antérieures. Aucun changement de chronologie, EXP ou finances.

@@ -93,3 +93,6 @@ Décision explicite du Fondateur : Maël, Eryan et ORION utilisent chacun Identi
 
 ## J15 — AED-FON-RUN-018 à 020
 Décisions explicites : convergence24 affinités crée rune unique et cristal multimana A (500MP chacune,12000 total) ; rune stabilise et contrôle tout mana, applicable au vivant et remplacement rune corporelle. Nom Rune Ambivalente Arcane, inconnu des personnages. Injection14000MP provoque apparition de cette rune sur Aedan. Contact nuque Eryan absorbe30MP. Manifestation infernale Aedan coûte30MP/s, effets délégués au MJ (voir fiche). Près épuisement, rune s'active, recharge réserve et prolonge manifestation à15min. Mécanisme ambiant et recharge complète finale arbitrés MJ ; limites non établies. Aucune généralisation automatique à Maël/Eryan.
+
+## AED-FON-REL-021 — Décision prioritaire du Fondateur, J16 06:09
+Aedan et Maël restent des amis de très longue date, frères de cœur, avec des moments intimes consentis. Ils ne sont pas amoureux l'un de l'autre et ne forment pas un couple amoureux. Les gestes tendres, nuits partagées et paroles historiques restent joués ; toute qualification romantique antérieure est corrigée et non canonique. Aucun engagement ou exclusivité sentimentale implicite. Cette décision prime sur les descriptions antérieures. Aucun changement de chronologie, EXP ou finances.
