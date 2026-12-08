@@ -1,6 +1,6 @@
 ---
 type: entreprise
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,8 +14,8 @@ sources:
 
 # Riverwell Gastronomie
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Riveclaire|Riveclaire]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Riveclaire|Riveclaire]]
 - Activité : Alimentation raffinée, restauration et distribution agricole
-- Famille associée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Riverwell|Maison Riverwell]]
+- Famille associée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Riverwell|Maison Riverwell]]
 Propriétaire juridique, dirigeants, capitaux, chiffre d'affaires, bénéfices, effectifs, contrats et patrimoine non définis. Comptes distincts des finances personnelles. Aucune transaction jouée.

@@ -1,6 +1,6 @@
 ---
 type: entreprise
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,7 +14,9 @@ sources:
 
 # L'Écrin d'Éther
 
-Commerce indépendant haut de gamme aux [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Les Portes d'Orion|Portes d'Orion]]. Propriétaire et gérante à 100 % : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Elena Blackwell|Elena Blackwell]]. Vente d'accessoires enchantés, équipement de voyage, outils spécialisés, vêtements de qualité, cristaux énergétiques, terminaux et objets magitech du quotidien ; commandes personnalisées. Fournisseurs des trois royaumes ; clients fortunés, voyageurs, artisans et aventuriers. Boutique, réserve sécurisée, espace de commandes. 11 salariés hors Elena (6 vente, 2 logistique, 2 commandes/administration, 1 responsable de réserve). Trésorerie initiale 650 000 P incluse dans valeur nette estimée des parts de 1 700 000 P ; aucune dette initiale. CA annuel de référence estimé 2 400 000 P ; bénéfice annuel après charges et rémunérations avant distributions estimé 480 000 P ; aucun flux garanti. Stocks détaillés à créer au besoin, aucun bien du commerce attribué à Aedan. [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Patrimoine Blackwell|Patrimoine Blackwell]].
+> Référence du monde : les événements, prix constatés, engagements et chiffres de l’ancienne campagne sont historiques ; ils ne constituent ni un état comptable actuel ni une transaction du nouveau personnage.
+
+Commerce indépendant haut de gamme aux [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Les Portes d'Orion|Portes d'Orion]]. Propriétaire et gérante à 100 % : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Elena Blackwell|Elena Blackwell]]. Vente d'accessoires enchantés, équipement de voyage, outils spécialisés, vêtements de qualité, cristaux énergétiques, terminaux et objets magitech du quotidien ; commandes personnalisées. Fournisseurs des trois royaumes ; clients fortunés, voyageurs, artisans et aventuriers. Boutique, réserve sécurisée, espace de commandes. 11 salariés hors Elena (6 vente, 2 logistique, 2 commandes/administration, 1 responsable de réserve). Trésorerie initiale 650 000 P incluse dans valeur nette estimée des parts de 1 700 000 P ; aucune dette initiale. CA annuel de référence estimé 2 400 000 P ; bénéfice annuel après charges et rémunérations avant distributions estimé 480 000 P ; aucun flux garanti. Stocks détaillés à créer au besoin, aucun bien du commerce attribué à Aedan. [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Patrimoine Blackwell|Patrimoine Blackwell]].
 
 ## Illustrations complémentaires — sélection recadrée
 

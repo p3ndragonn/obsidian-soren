@@ -1,6 +1,6 @@
 ---
 type: entreprise
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,8 +14,8 @@ sources:
 
 # Solvex Énergie
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Crystalys|Crystalys]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Crystalys|Crystalys]]
 - Activité : Production, stockage et distribution d'énergie magitech
-- Famille associée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Solvex|Maison Solvex]]
+- Famille associée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Solvex|Maison Solvex]]
 Propriétaire juridique, dirigeants, capitaux, chiffre d'affaires, bénéfices, effectifs, contrats et patrimoine non définis. Comptes distincts des finances personnelles. Aucune transaction jouée.
