@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** B ; **niveau de combat :** 66 (adultes 49–81). Variation individuelle possible.
 - **Type de mana / affinité :** Eau/glace.
-- **Biotope :** Sources froides et grottes ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Vallée des Rivières|Vallée des Rivières]], Valthéria. Présence précise non attestée.
+- **Biotope :** Sources froides et grottes ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Vallée des Rivières|Vallée des Rivières]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 5,8 m, 1,2 t, quadrupède écailleux bleu.
 - **Régime, comportement, reproduction et fréquence :** Carnivore amphibie, solitaire, ponte en grotte; rare.
 

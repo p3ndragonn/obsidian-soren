@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** A ; **niveau de combat :** 78 (adultes 60–93). Variation individuelle possible.
 - **Type de mana / affinité :** Eau, vibration acoustique.
-- **Biotope :** Grands fonds ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Côte d'Azur|Côte d'Azur]], Valthéria. Présence précise non attestée.
+- **Biotope :** Grands fonds ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Côte d'Azur|Côte d'Azur]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 15 m, 6 t, huit tentacules pâles.
 - **Régime, comportement, reproduction et fréquence :** Prédateur solitaire, ponte profonde; très rare.
 

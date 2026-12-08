@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 47 (adultes envisagés 33–61). Variation individuelle possible.
 - **Type de mana / affinité :** Glace.
-- **Biotope proposé :** Cavernes froides ; **zone potentielle :** Nord inexploré, habitat potentiel, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Cavernes froides ; **zone potentielle :** Nord inexploré, habitat potentiel, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 3 m d'envergure, 120 kg, abdomen vitreux.
 - **Régime, comportement, reproduction et fréquence :** Prédateur nocturne, cocons isolés; fréquence inconnue.
 

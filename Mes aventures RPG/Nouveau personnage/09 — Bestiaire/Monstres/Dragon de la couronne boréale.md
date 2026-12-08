@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** SS ; **niveau de combat :** 92 (adultes envisagés 75–100). Variation individuelle possible.
 - **Type de mana / affinité :** Glace/air.
-- **Biotope proposé :** Glaciers et sommets ; **zone potentielle :** Nord inexploré, aucune tanière connue, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Glaciers et sommets ; **zone potentielle :** Nord inexploré, aucune tanière connue, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 35 m d'envergure, 19 t, écailles bleues et cornes blanches.
 - **Régime, comportement, reproduction et fréquence :** Prédateur non humanoïde, solitaire, reproduction pluridé décennale; hypothèse de rareté extrême.
 

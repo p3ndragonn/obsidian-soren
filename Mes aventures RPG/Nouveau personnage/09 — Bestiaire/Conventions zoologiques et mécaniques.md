@@ -1,6 +1,6 @@
 ---
 type: conventions
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: index
 visibilite: fondateur
@@ -14,7 +14,7 @@ sources: []
 # Conventions zoologiques et mécaniques
 
 ## Portée
-Les 120 fiches sont des créations originales compatibles avec les lieux établis de la campagne Aeden. Elles constituent des propositions encyclopédiques ; elles ne fixent ni événement joué, ni connaissance du personnage, ni emplacement exact d'un individu. Les 40 % de terres inexplorées ne sont pas cartographiés rétroactivement. Les profils septentrionaux et abyssaux sont des hypothèses de conception confidentielles.
+Les 120 fiches sont des créations originales compatibles avec les lieux établis de l’univers 827 (référentiel hérité de la campagne Aeden). Elles constituent des propositions encyclopédiques ; elles ne fixent ni événement joué, ni connaissance du personnage, ni emplacement exact d'un individu. Les 40 % de terres inexplorées ne sont pas cartographiés rétroactivement. Les profils septentrionaux et abyssaux sont des hypothèses de conception confidentielles.
 
 ## Lecture des profils
 - Animal : organisme ordinaire ou doté d'adaptations magiques limitées ; monstre : créature atypique, dangereuse ou remarquable, y compris herbivores et entités non biologiques. Cette séparation documentaire n'est pas une race officielle et ne crée aucun effet mécanique.
@@ -26,7 +26,7 @@ Les 120 fiches sont des créations originales compatibles avec les lieux établi
 - Les créatures existent indépendamment du rang du personnage ; aucun ajustement automatique, aucune rencontre forcée. Ne pas appliquer de formule d'EXP sans niveau et rang individuels effectivement établis, contribution et règles officielles.
 
 ## Sources de cadrage
-Règlement universel, p. 4–7 (rangs, statistiques, EXP, Identification, dégâts et objets), p. 18–24 (arbitrage, secrets et sauvegardes) ; Annexe A-D, annexe C (dangers et comportement), annexe B (monde autonome). Géographie : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea]] et fiches provinciales des trois royaumes. Les fiches du présent catalogue ne recopient pas le bestiaire de Soren.
+Règlement universel, p. 4–7 (rangs, statistiques, EXP, Identification, dégâts et objets), p. 18–24 (arbitrage, secrets et sauvegardes) ; Annexe A-D, annexe C (dangers et comportement), annexe B (monde autonome). Géographie : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea]] et fiches provinciales des trois royaumes. Les fiches du présent catalogue ne recopient pas le bestiaire de Soren.
 
 ## Après une rencontre
 Créer un relevé de spécimen lié à la fiche d'espèce avec ID individuel, lieu/date, rang effectivement identifié, état, comportement, résultats, composants récupérés et sources. Conserver l'incertitude et ne pas présenter la fiche administrative complète au PJ. Valider les éléments utilisés ; ne jamais réécrire un fait joué pour faire correspondre un profil proposé.

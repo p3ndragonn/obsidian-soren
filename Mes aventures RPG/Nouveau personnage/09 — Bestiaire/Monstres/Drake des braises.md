@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** B ; **niveau de combat de référence :** 61 (adultes typiques 46–78). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Feu.
-- **Biotope :** Cavernes chaudes et versants rocheux ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Cavernes chaudes et versants rocheux ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 5,5 m, 1,1 t, quadrupède sans ailes.
 - **Écologie, régime, activité et fréquence :** Carnivore solitaire, ponte dans sable chaud; rare.
 

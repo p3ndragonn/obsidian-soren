@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 44 (adultes 31–58). Variation individuelle possible.
 - **Type de mana / affinité :** Air.
-- **Biotope :** Cols et falaises ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Marche d'Orion|Marche d'Orion]], Valthéria. Présence précise non attestée.
+- **Biotope :** Cols et falaises ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Marche d'Orion|Marche d'Orion]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 5 m d'envergure, 65 kg, plumes noires à liseré blanc.
 - **Régime, comportement, reproduction et fréquence :** Rapace territorial, couples, nid inaccessible; localisé.
 

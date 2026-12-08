@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** A ; **niveau de combat :** 74 (adultes envisagés 55–90). Variation individuelle possible.
 - **Type de mana / affinité :** Air/lumière.
-- **Biotope proposé :** Plateaux élevés ; **zone potentielle :** Nord inexploré, aucune localisation attestée, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Plateaux élevés ; **zone potentielle :** Nord inexploré, aucune localisation attestée, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 9 m d'envergure, 380 kg, six membranes violet pâle.
 - **Régime, comportement, reproduction et fréquence :** Prédateur aérien, couples possibles, reproduction inconnue; rare proposé.
 

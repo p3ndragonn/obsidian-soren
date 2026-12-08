@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** C ; **niveau de combat de référence :** 47 (adultes typiques 34–61). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Terre, rigidification minérale.
-- **Biotope :** Éboulis secs ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Éboulis secs ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 3 m, 290 kg, lézard à écailles ocre et crête.
 - **Écologie, régime, activité et fréquence :** Carnivore d'affût solitaire, ponte enfouie; rare.
 

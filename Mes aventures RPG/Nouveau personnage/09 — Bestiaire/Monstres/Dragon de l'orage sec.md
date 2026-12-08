@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** S ; **niveau de combat :** 85 (adultes 68–100). Variation individuelle possible.
 - **Type de mana / affinité :** Foudre/air.
-- **Biotope :** Hauteurs isolées ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/District frontalier|District frontalier]], Nexaris. Présence précise non attestée.
+- **Biotope :** Hauteurs isolées ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/District frontalier|District frontalier]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 22 m d'envergure, 7 t, reptile ailé ardoise.
 - **Régime, comportement, reproduction et fréquence :** Prédateur non humanoïde territorial, reproduction lente; exceptionnel.
 
