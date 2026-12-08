@@ -1,6 +1,6 @@
 ---
 type: famille_royale
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,11 +14,11 @@ sources:
 
 # Maison Vaelarys
 
-Famille royale de [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]].
-- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Kaëron Vaelarys|Kaëron Vaelarys]] — Roi
-- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Naëlys Vaelarys|Naëlys Vaelarys]] — Reine
-- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Aerion Vaelarys|Aerion Vaelarys]] — Prince héritier
-- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Vaëlan Vaelarys|Vaëlan Vaelarys]] — Prince
+Famille royale de [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]].
+- [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Kaëron Vaelarys|Kaëron Vaelarys]] — Roi
+- [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Naëlys Vaelarys|Naëlys Vaelarys]] — Reine
+- [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Aerion Vaelarys|Aerion Vaelarys]] — Prince héritier
+- [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Vaëlan Vaelarys|Vaëlan Vaelarys]] — Prince
 Règles successorales détaillées, fortune, biens et branches secondaires non définis.
 
 

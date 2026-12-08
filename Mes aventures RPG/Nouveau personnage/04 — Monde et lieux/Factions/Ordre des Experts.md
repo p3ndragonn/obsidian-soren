@@ -1,6 +1,6 @@
 ---
 type: organisation
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -28,11 +28,11 @@ Charte continentale, sièges nationaux et antennes locales ; autonomie interne e
 | 8 — Adamantite | Reconnaissance continentale exceptionnelle |
 | 9 — Hors classe | Distinction exceptionnelle de confiance ; Expertises confidentielles, authentification d'objets sensibles et dossiers top secrets. |
 
-[[Mes aventures RPG/Aeden/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
 
-## J8
-[[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Thélian Arvand.md]] sollicité pour N3 Kharvoss ; indépendant Mithril, devis/disponibilité en attente.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+## 22 Doréal 1842 TC (historique)
+[[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Thélian Arvand.md]] sollicité pour N3 Kharvoss ; indépendant Mithril, devis/disponibilité en attente.
+22 Doréal 1842 TC (historique) — Bilan intermédiaire.md (archive historique)
 
 
 ## Bible visuelle — troisième série (6 décembre 2026)

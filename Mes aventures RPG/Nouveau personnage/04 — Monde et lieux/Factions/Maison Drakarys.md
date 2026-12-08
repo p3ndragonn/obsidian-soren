@@ -1,6 +1,6 @@
 ---
 type: maison_ducale
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,9 +14,9 @@ sources:
 
 # Maison Drakarys
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
 - Lignée principale : Draconoïde rouge
-- Province administrée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]]
+- Province administrée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]]
 - Influence : Défense et métallurgie
 Allégeance au souverain, responsabilités administratives, certains impôts provinciaux, sécurité et infrastructures ; forces autorisées par la couronne.
 

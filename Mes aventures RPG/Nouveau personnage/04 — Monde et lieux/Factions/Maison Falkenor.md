@@ -1,6 +1,6 @@
 ---
 type: maison_ducale
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,9 +14,9 @@ sources:
 
 # Maison Falkenor
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
 - Lignée principale : Homme-bête, Avien
-- Province administrée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Marche d'Orion|Marche d'Orion]]
+- Province administrée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Marche d'Orion|Marche d'Orion]]
 - Influence : Défense et transport
 Maison ducale du régime mixte ; responsabilités exactes à préciser.
 

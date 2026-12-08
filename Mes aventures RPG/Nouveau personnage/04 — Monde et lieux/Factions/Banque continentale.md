@@ -1,6 +1,6 @@
 ---
 type: organisation
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -28,11 +28,11 @@ Charte continentale, sièges nationaux et antennes locales ; autonomie interne e
 | 8 — Adamantite | Reconnaissance continentale exceptionnelle |
 | 9 — Hors classe | Distinction exceptionnelle de confiance ; Dossiers financiers et opérations sensibles confiés par la direction générale équivalente. |
 
-[[Mes aventures RPG/Aeden/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
 
-## J8
-[[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Gabriel Veldran.md]] ouvre compte Arche12:27, capital100000 P, commission internationale0,05%, tenue60 P/mois, aucun emprunt. [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Arche Industries.md]].
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+## 22 Doréal 1842 TC (historique)
+[[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Gabriel Veldran.md]] ouvre compte Arche12:27, capital100000 P, commission internationale0,05%, tenue60 P/mois, aucun emprunt. [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Arche Industries.md]].
+22 Doréal 1842 TC (historique) — Bilan intermédiaire.md (archive historique)
 
 ## Illustrations complémentaires — sélection recadrée
 

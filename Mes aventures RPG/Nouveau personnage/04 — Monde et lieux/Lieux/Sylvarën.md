@@ -1,6 +1,6 @@
 ---
 type: lieu
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -16,16 +16,16 @@ sources:
 # Sylvarën
 
 - **Type :** Grande cité elfique.
-- **Parent géographique :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]].
+- **Parent géographique :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]].
 - **Localisation :** Forêts du nord-ouest.
 - **Description :** Ville ancienne intégrée à une forêt, savoirs magiques et naturels.
 - **Orientation culturelle :** fantasy médiévale.
 - **Population :** 480 000 habitants.
-- **Province :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]] (chef-lieu).
+- **Province :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]] (chef-lieu).
 - **Distances, temps de trajet, danger et progression territoriale :** À définir.
 - **Première visite réelle :** aucune ; fiche encyclopédique.
 - **Illustration officielle :** non définie (références d'ambiance non archivées).
-- **Carte :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
+- **Carte :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

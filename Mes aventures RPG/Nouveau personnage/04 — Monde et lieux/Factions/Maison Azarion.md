@@ -1,6 +1,6 @@
 ---
 type: famille_influente
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,11 +14,11 @@ sources:
 
 # Maison Azarion
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
 - Lignée principale : Tiefling
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Novaréa|Novaréa]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Novaréa|Novaréa]]
 - Influence : Technologies magiques
 Famille économique ; titre de noblesse non établi.
 
-Entreprise associée : [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Azarion Innovations|Azarion Innovations]]
+Entreprise associée : [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Azarion Innovations|Azarion Innovations]]
 Membres, patrimoine et participations non définis.

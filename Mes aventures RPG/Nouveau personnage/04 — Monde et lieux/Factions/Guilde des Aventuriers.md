@@ -1,6 +1,6 @@
 ---
 type: organisation
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -28,17 +28,17 @@ Charte continentale, sièges nationaux et antennes locales ; autonomie interne e
 | 8 — Adamantite | Reconnaissance continentale exceptionnelle |
 | 9 — Hors classe | Distinction exceptionnelle de confiance ; Contrats d'exploration, escorte, récupération ou protection top secrets confiés personnellement par le maître général ; jamais pouvoirs de police. |
 
-[[Mes aventures RPG/Aeden/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
 Aventuriers jamais police : exécutent seulement des contrats, port d'armes autorisé. Un contrat ne devient quête que selon conditions officielles ; pas de récompense privée sans possession et immobilisation. Un individu Rang A peut entrer Cuivre ; évaluation adaptée possible, pas de grade automatique.
 
 
-## J7 — 21 Doréal 1842 TC
+## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
 Edhran Varek, maître local Portes d'Orion, ancien aventurier Mithril, humain ~56 ans. Acte C33-KH-1842-001 signé16:46, propriété personnelle Kharvoss Aedan,0 P, permis caduc. C07-SER-1842-001 exclusivité Seravhen17:09, aucune propriété,0 P, public temporairement indisponible. Voir charte et registre confidentiel. Demande de mission élimination spectrale à venir22 Doréal, intervention souhaitée23 soir, aucun contrat.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md]]
+21 Doréal 1842 TC (historique) — Bilan.md (archive historique)
 
-## J8
-Contrat personnel [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Contrats/KH-SP-1842-001 — Sécurisation spectrale.md]] payé9680 P ; équipe [[Mes aventures RPG/Aeden/03 — Personnages et relations/Groupes/Les Veilleurs d’Argent.md]]. [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Missions/Propositions de missions — Eryan J8.md]] envoyées14:05. Aucune directive imposée Bruméal (Fondateur).
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+## 22 Doréal 1842 TC (historique)
+Contrat personnel KH-SP-1842-001 — Sécurisation spectrale.md (archive historique) payé9680 P ; équipe [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Groupes/Les Veilleurs d’Argent.md]]. Propositions de missions — Eryan 22 Doréal 1842 TC (historique).md (archive historique) envoyées14:05. Aucune directive imposée Bruméal (Fondateur).
+22 Doréal 1842 TC (historique) — Bilan intermédiaire.md (archive historique)
 
 ## Illustrations complémentaires — sélection recadrée
 

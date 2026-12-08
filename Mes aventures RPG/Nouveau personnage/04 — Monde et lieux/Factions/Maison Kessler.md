@@ -1,6 +1,6 @@
 ---
 type: famille_influente
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,9 +14,9 @@ sources:
 
 # Maison Kessler
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
 - Lignée principale : Humaine
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Néopolis|Néopolis]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Néopolis|Néopolis]]
 - Influence : Finance et investissements
 Influence économique ; aucun pouvoir politique automatique, statut noble individuel non défini.
 

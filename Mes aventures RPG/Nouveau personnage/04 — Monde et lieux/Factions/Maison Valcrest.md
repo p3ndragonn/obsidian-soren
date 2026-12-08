@@ -1,6 +1,6 @@
 ---
 type: famille_influente
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,9 +14,9 @@ sources:
 
 # Maison Valcrest
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
 - Lignée principale : Humaine
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Astréval|Astréval]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Astréval|Astréval]]
 - Influence : Immobilier et investissement
 Famille économique ; titre de noblesse non établi.
 

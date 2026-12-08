@@ -1,6 +1,6 @@
 ---
 type: organisation
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -28,7 +28,7 @@ Charte continentale, sièges nationaux et antennes locales ; autonomie interne e
 | 8 — Adamantite | Reconnaissance continentale exceptionnelle |
 | 9 — Hors classe | Distinction exceptionnelle de confiance ; Recherches et archives top secrètes confiées par la direction générale équivalente. |
 
-[[Mes aventures RPG/Aeden/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]. Grade 9 attribué exclusivement par le maître général (ou dirigeant général équivalent). Aucun titulaire identifié, siège exact ou dirigeant inventé.
 
 
 

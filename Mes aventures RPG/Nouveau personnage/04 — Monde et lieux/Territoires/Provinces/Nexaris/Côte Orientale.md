@@ -1,6 +1,6 @@
 ---
 type: province
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,8 +14,8 @@ sources:
 
 # Côte Orientale
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
-- Chef-lieu : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Aéroportis|Aéroportis]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
+- Chef-lieu : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Aéroportis|Aéroportis]]
 - Spécialité : Logistique
 - Administration : Gouvernance provinciale principalement élue ; titulaire à définir.
 Population du chef-lieu : voir fiche cité. Population provinciale, limites et superficie non définies.

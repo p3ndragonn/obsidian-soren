@@ -1,6 +1,6 @@
 ---
 type: province
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -15,10 +15,10 @@ sources:
 
 # Forêts d'Argent
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
-- Chef-lieu : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Sylvarën|Sylvarën]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
+- Chef-lieu : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Sylvarën|Sylvarën]]
 - Spécialité : Magie et sylviculture
-- Administration : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Sylvandor|Maison Sylvandor]] ; titulaire individuel non défini.
+- Administration : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Sylvandor|Maison Sylvandor]] ; titulaire individuel non défini.
 Population du chef-lieu : voir fiche cité. Population provinciale, limites et superficie non définies.
 
 

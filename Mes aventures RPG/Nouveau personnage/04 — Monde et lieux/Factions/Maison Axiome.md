@@ -1,6 +1,6 @@
 ---
 type: famille_influente
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,11 +14,11 @@ sources:
 
 # Maison Axiome
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
 - Lignée principale : Automate
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Automéria|Automéria]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Automéria|Automéria]]
 - Influence : Mécanique de précision
 Influence économique ; aucun pouvoir politique automatique, statut noble individuel non défini.
 Filiation juridiquement reconnue et liens familiaux choisis ; aucune nouvelle règle biologique universelle.
-Entreprise associée : [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Axiome Mécanique|Axiome Mécanique]]
+Entreprise associée : [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Axiome Mécanique|Axiome Mécanique]]
 Membres, patrimoine et participations non définis.

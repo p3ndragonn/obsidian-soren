@@ -1,6 +1,6 @@
 ---
 type: grades
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -20,14 +20,14 @@ sources:
 
 Les adaptations des huit premiers grades aux professions et exemples de missions du neuvième découlent de la délégation explicite du joueur ; ne constituent pas de contrats déjà confiés.
 
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Aventuriers|Guilde des Aventuriers]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Artisans|Guilde des Artisans]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Marchands|Guilde des Marchands]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Explorateurs|Guilde des Explorateurs]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Banque continentale|Banque continentale]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Académie des Savoirs|Académie des Savoirs]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Ordre des Experts|Ordre des Experts]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Ordre des Soigneurs|Ordre des Soigneurs]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Aventuriers|Guilde des Aventuriers]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Artisans|Guilde des Artisans]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Marchands|Guilde des Marchands]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Explorateurs|Guilde des Explorateurs]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Banque continentale|Banque continentale]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Académie des Savoirs|Académie des Savoirs]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Ordre des Experts|Ordre des Experts]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Ordre des Soigneurs|Ordre des Soigneurs]]
 
 
 ## Bible visuelle — troisième série (6 décembre 2026)

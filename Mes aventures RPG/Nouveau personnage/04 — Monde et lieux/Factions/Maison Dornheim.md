@@ -1,6 +1,6 @@
 ---
 type: maison_ducale
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,12 +14,12 @@ sources:
 
 # Maison Dornheim
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
 - Lignée principale : Naine
-- Province administrée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Forges|Hautes-Forges]]
+- Province administrée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Forges|Hautes-Forges]]
 - Influence : Mines et forge
 Allégeance au souverain, responsabilités administratives, certains impôts provinciaux, sécurité et infrastructures ; forces autorisées par la couronne.
-Entreprise associée : [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Les Forges Dornheim|Les Forges Dornheim]]
+Entreprise associée : [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Les Forges Dornheim|Les Forges Dornheim]]
 Membres, fortune, biens et effectifs non définis. Le titre social ne confère pas de rang SYSTÈME.
 
 

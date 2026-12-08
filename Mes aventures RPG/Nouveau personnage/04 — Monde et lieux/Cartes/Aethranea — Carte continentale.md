@@ -1,6 +1,6 @@
 ---
 type: carte
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -21,9 +21,9 @@ Supercontinent : les trois royaumes, les 24 cités selon leurs positions relativ
 **Statut :** Carte documentaire schématique de référence ; seules les données déjà validées font canon. Aucune modification du canon ni de la chronologie. PNG original, version 1, 476028 octets.
 
 ## Sources
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Carte schématique des 24 cités]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Réseaux de transport]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Cartes/Carte schématique des 24 cités]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Réseaux de transport]]
 
 ## Approbation visuelle — 28 novembre 2026
 Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.

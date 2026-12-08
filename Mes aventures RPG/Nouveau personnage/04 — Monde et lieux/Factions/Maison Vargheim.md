@@ -1,6 +1,6 @@
 ---
 type: maison_ducale
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,9 +14,9 @@ sources:
 
 # Maison Vargheim
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
 - Lignée principale : Homme-bête, Lupin
-- Province administrée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Marche du Nord|Marche du Nord]]
+- Province administrée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Marche du Nord|Marche du Nord]]
 - Influence : Défense et exploration
 Allégeance au souverain, responsabilités administratives, certains impôts provinciaux, sécurité et infrastructures ; forces autorisées par la couronne.
 

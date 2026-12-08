@@ -1,6 +1,6 @@
 ---
 type: carte
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -21,11 +21,11 @@ Cité fortifiée hybride de 780 000 habitants, chef-lieu de la Marche d’Orion.
 **Statut :** Carte documentaire schématique de référence ; seules les données déjà validées font canon. Aucune modification du canon ni de la chronologie. PNG original, version 1, 333746 octets.
 
 ## Sources
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Les Portes d'Orion]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Atelier et appartement d’Aedan Blackwell]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Résidence Blackwell]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Les Délices d’Ambre]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Complexe souterrain de Kharvoss]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Les Portes d'Orion]]
+- Atelier et appartement d’Aedan Blackwell (archive historique)
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Résidence Blackwell]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Les Délices d’Ambre]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Complexe souterrain de Kharvoss]]
 
 ## Approbation visuelle — 28 novembre 2026
 Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.

@@ -1,6 +1,6 @@
 ---
 type: province
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -15,10 +15,10 @@ sources:
 
 # Côte d'Azur
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
-- Chef-lieu : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Port-Azur|Port-Azur]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Chef-lieu : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Port-Azur|Port-Azur]]
 - Orientation : Hybride
-- Administration : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Marélys|Maison Marélys]] ; titulaire individuel non défini.
+- Administration : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Marélys|Maison Marélys]] ; titulaire individuel non défini.
 Population du chef-lieu : voir fiche cité. Population provinciale, limites et superficie non définies.
 
 

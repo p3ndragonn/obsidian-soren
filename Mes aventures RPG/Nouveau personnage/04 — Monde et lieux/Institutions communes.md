@@ -1,6 +1,6 @@
 ---
 type: institutions
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -29,15 +29,15 @@ Institutions présentes dans les trois royaumes, charte continentale, sièges na
 
 Les neuf grades administratifs validés restent distincts des rangs personnels et raretés du SYSTÈME. La monnaie officielle est la Pièce. Les règles universelles régissent les quêtes, récompenses et objets.
 
-[[Mes aventures RPG/Aeden/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Aventuriers|Guilde des Aventuriers]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Artisans|Guilde des Artisans]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Marchands|Guilde des Marchands]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Explorateurs|Guilde des Explorateurs]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Banque continentale|Banque continentale]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Académie des Savoirs|Académie des Savoirs]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Ordre des Experts|Ordre des Experts]]
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Ordre des Soigneurs|Ordre des Soigneurs]]
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Grades des organisations continentales|Grades des organisations continentales]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Aventuriers|Guilde des Aventuriers]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Artisans|Guilde des Artisans]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Marchands|Guilde des Marchands]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Explorateurs|Guilde des Explorateurs]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Banque continentale|Banque continentale]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Académie des Savoirs|Académie des Savoirs]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Ordre des Experts|Ordre des Experts]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Ordre des Soigneurs|Ordre des Soigneurs]]
 
 
 ## Bible visuelle — troisième série (6 décembre 2026)

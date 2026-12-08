@@ -1,6 +1,6 @@
 ---
 type: lieu
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -16,16 +16,16 @@ sources:
 # Sentinelle-Prime
 
 - **Type :** Cité militaire et exploratoire.
-- **Parent géographique :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Nexaris|Nexaris]].
+- **Parent géographique :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Nexaris|Nexaris]].
 - **Localisation :** Frontière septentrionale.
 - **Description :** Base fortifiée de défense et d'expéditions scientifiques vers les terres inconnues.
 - **Orientation culturelle :** magitech.
 - **Population :** 1 200 000 habitants.
-- **Province :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/District frontalier|District frontalier]] (chef-lieu).
+- **Province :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/District frontalier|District frontalier]] (chef-lieu).
 - **Distances, temps de trajet, danger et progression territoriale :** À définir.
 - **Première visite réelle :** aucune ; fiche encyclopédique.
 - **Illustration officielle :** non définie (références d'ambiance non archivées).
-- **Carte :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
+- **Carte :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

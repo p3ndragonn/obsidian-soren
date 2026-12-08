@@ -1,6 +1,6 @@
 ---
 type: maison_ducale
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,9 +14,9 @@ sources:
 
 # Maison Arvandell
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
 - Lignée principale : Elfique
-- Province administrée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres arcanes|Hautes-Terres arcanes]]
+- Province administrée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres arcanes|Hautes-Terres arcanes]]
 - Influence : Enchantement et enseignement
 Allégeance au souverain, responsabilités administratives, certains impôts provinciaux, sécurité et infrastructures ; forces autorisées par la couronne.
 

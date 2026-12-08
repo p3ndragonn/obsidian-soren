@@ -1,6 +1,6 @@
 ---
 type: famille_influente
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,11 +14,11 @@ sources:
 
 # Maison Aetheron
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
 - Lignée principale : Draconoïde doré
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Aetheris|Aetheris]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Aetheris|Aetheris]]
 - Influence : Construction aéronautique
 Famille économique ; titre de noblesse non établi.
 
-Entreprise associée : [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Aetheron Aéronautique|Aetheron Aéronautique]]
+Entreprise associée : [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Aetheron Aéronautique|Aetheron Aéronautique]]
 Membres, patrimoine et participations non définis.

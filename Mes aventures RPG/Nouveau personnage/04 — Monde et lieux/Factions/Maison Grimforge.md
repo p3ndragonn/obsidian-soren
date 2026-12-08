@@ -1,6 +1,6 @@
 ---
 type: maison_ducale
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,10 +14,10 @@ sources:
 
 # Maison Grimforge
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
 - Lignée principale : Naine
-- Province administrée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Hautes-Forges|Hautes-Forges]]
+- Province administrée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Hautes-Forges|Hautes-Forges]]
 - Influence : Forge et ingénierie
 Maison ducale du régime mixte ; responsabilités exactes à préciser.
-Entreprise associée : [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Grimforge Manufacture|Grimforge Manufacture]]
+Entreprise associée : [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Grimforge Manufacture|Grimforge Manufacture]]
 Membres, fortune, biens et effectifs non définis. Le titre social ne confère pas de rang SYSTÈME.

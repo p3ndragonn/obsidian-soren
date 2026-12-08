@@ -1,6 +1,6 @@
 ---
 type: famille_influente
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,13 +14,13 @@ sources:
 
 # Maison Ironfeld
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Nexaris|Nexaris]]
 - Lignée principale : Naine
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Ferronyx|Ferronyx]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Ferronyx|Ferronyx]]
 - Influence : Industrie lourde
 Influence économique ; aucun pouvoir politique automatique, statut noble individuel non défini.
 
-Entreprise associée : [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Ironfeld Industries|Ironfeld Industries]]
+Entreprise associée : [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Ironfeld Industries|Ironfeld Industries]]
 Membres, patrimoine et participations non définis.
 
 

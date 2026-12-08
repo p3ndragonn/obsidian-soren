@@ -1,6 +1,6 @@
 ---
 type: lieu
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -16,16 +16,16 @@ sources:
 # Valdoré
 
 - **Type :** Centre agricole.
-- **Parent géographique :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]].
+- **Parent géographique :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]].
 - **Localisation :** Plaines du sud-ouest.
 - **Description :** Cité entourée de terres fertiles et de communautés rurales notamment halfelines.
 - **Orientation culturelle :** fantasy médiévale.
 - **Population :** 550 000 habitants.
-- **Province :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Plaines Dorées|Plaines Dorées]] (chef-lieu).
+- **Province :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Plaines Dorées|Plaines Dorées]] (chef-lieu).
 - **Distances, temps de trajet, danger et progression territoriale :** À définir.
 - **Première visite réelle :** aucune ; fiche encyclopédique.
 - **Illustration officielle :** non définie (références d'ambiance non archivées).
-- **Carte :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
+- **Carte :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

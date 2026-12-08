@@ -1,6 +1,6 @@
 ---
 type: histoire_monde
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -22,4 +22,4 @@ sources:
 | Âge de la Reconstruction | Environ 12 000 à 2 000 ans avant le présent | Émergence de nouvelles sociétés, redécouverte progressive des savoirs. |
 | Âge des Trois Couronnes | Environ 2 000 ans avant le présent à aujourd'hui | Fondation successive des royaumes, commerce, territoires et institutions contemporaines. |
 
-Année actuelle 1842 TC ; origine du calendrier : fondation du premier royaume actuel. Ordre de fondation, dates exactes et véritables causes de l'Effondrement à définir. [[Mes aventures RPG/Aeden/11 — Calendrier et événements/Calendrier de l’univers|Calendrier continental]]. Aucune théorie n'est automatiquement vraie. Ne pas divulguer de secrets non découverts ni inventer de chronologie précise.
+Année actuelle 1842 TC ; origine du calendrier : fondation du premier royaume actuel. Ordre de fondation, dates exactes et véritables causes de l'Effondrement à définir. [[Mes aventures RPG/Nouveau personnage/11 — Calendrier et événements/Calendrier de l’univers|Calendrier continental]]. Aucune théorie n'est automatiquement vraie. Ne pas divulguer de secrets non découverts ni inventer de chronologie précise.

@@ -1,6 +1,6 @@
 ---
 type: province
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -15,10 +15,10 @@ sources:
 
 # Plaines Dorées
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
-- Chef-lieu : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Valdoré|Valdoré]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
+- Chef-lieu : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Valdoré|Valdoré]]
 - Spécialité : Agriculture
-- Administration : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Bellecombe|Maison Bellecombe]] ; titulaire individuel non défini.
+- Administration : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Bellecombe|Maison Bellecombe]] ; titulaire individuel non défini.
 Population du chef-lieu : voir fiche cité. Population provinciale, limites et superficie non définies.
 
 

@@ -1,6 +1,6 @@
 ---
 type: faction
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: fiche
 visibilite: joueur
@@ -20,4 +20,4 @@ Conserve et restaure les artefacts et objets anciens.
 Division d’[ARCHE Industries](ARCHE%20Industries.md).
 
 ## Rattachement J8
-Division interne d'AI-1842-001, [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Arche Industries.md]]. Restauration et conservation, patrimoine et installations anciennes ; N3 préservation, expertise Arvand indépendante en attente, aucun travail lancé. Aucun budget, personnel ou société distincte validé. [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Entreprise/Arche Industries/Activités, projets et gouvernance.md]].
+Division interne d'AI-1842-001, [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Arche Industries.md]]. Restauration et conservation, patrimoine et installations anciennes ; N3 préservation, expertise Arvand indépendante en attente, aucun travail lancé. Aucun budget, personnel ou société distincte validé. Activités, projets et gouvernance.md (archive historique).

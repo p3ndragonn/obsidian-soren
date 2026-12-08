@@ -1,6 +1,6 @@
 ---
 type: famille_influente
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,11 +14,11 @@ sources:
 
 # Maison Riverwell
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
 - Lignée principale : Halfeline
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Riveclaire|Riveclaire]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Riveclaire|Riveclaire]]
 - Influence : Agriculture et gastronomie
 Famille économique ; titre de noblesse non établi.
 
-Entreprise associée : [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Riverwell Gastronomie|Riverwell Gastronomie]]
+Entreprise associée : [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Riverwell Gastronomie|Riverwell Gastronomie]]
 Membres, patrimoine et participations non définis.

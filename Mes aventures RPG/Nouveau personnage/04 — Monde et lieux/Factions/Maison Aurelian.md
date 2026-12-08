@@ -1,6 +1,6 @@
 ---
 type: famille_royale
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,11 +14,11 @@ sources:
 
 # Maison Aurelian
 
-Famille royale de [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]].
-- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Aldérion Aurelian|Aldérion Aurelian]] — Roi
-- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Élyssia Aurelian|Élyssia Aurelian]] — Reine
-- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Caëlan Aurelian|Caëlan Aurelian]] — Prince héritier
-- [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Lyria Aurelian|Lyria Aurelian]] — Princesse
+Famille royale de [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]].
+- [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Aldérion Aurelian|Aldérion Aurelian]] — Roi
+- [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Élyssia Aurelian|Élyssia Aurelian]] — Reine
+- [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Caëlan Aurelian|Caëlan Aurelian]] — Prince héritier
+- [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Lyria Aurelian|Lyria Aurelian]] — Princesse
 Règles successorales détaillées, fortune, biens et branches secondaires non définis.
 
 

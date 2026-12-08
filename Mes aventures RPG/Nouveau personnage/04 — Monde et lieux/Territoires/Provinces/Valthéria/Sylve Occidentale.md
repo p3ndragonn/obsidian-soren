@@ -1,6 +1,6 @@
 ---
 type: province
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -15,8 +15,8 @@ sources:
 
 # Sylve Occidentale
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
-- Chef-lieu : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Clairbois|Clairbois]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]]
+- Chef-lieu : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Clairbois|Clairbois]]
 - Orientation : Médiévale
-- Administration : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Elarion|Maison Elarion]] ; titulaire individuel non défini.
+- Administration : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Elarion|Maison Elarion]] ; titulaire individuel non défini.
 Population du chef-lieu : voir fiche cité. Population provinciale, limites et superficie non définies.

@@ -1,6 +1,6 @@
 ---
 type: etablissement
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,7 +14,7 @@ sources:
 
 # Institut d'Innovation de Novaréa
 
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Novaréa|Novaréa]].
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Novaréa|Novaréa]].
 - Spécialité : Technologies hybrides.
 - Admission, frais, durée, diplômes et dirigeants : non définis.
-[[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/Éducation et formation|Éducation et formation]].
+[[Mes aventures RPG/Nouveau personnage/12 — Encyclopédie du monde/Éducation et formation|Éducation et formation]].

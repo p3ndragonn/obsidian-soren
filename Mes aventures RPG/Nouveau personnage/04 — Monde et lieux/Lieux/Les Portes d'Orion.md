@@ -1,6 +1,6 @@
 ---
 type: lieu
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -17,29 +17,29 @@ sources:
 # Les Portes d'Orion
 
 - **Type :** Cité fortifiée hybride.
-- **Parent géographique :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Valthéria|Valthéria]].
+- **Parent géographique :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Valthéria|Valthéria]].
 - **Localisation :** Frontière montagneuse septentrionale.
 - **Description :** Contrôle de plusieurs routes commerciales traversant les territoires sauvages vers les deux autres royaumes.
 - **Orientation culturelle :** hybride.
 - **Population :** 780 000 habitants.
-- **Province :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Marche d'Orion|Marche d'Orion]] (chef-lieu).
+- **Province :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Marche d'Orion|Marche d'Orion]] (chef-lieu).
 - **Distances, temps de trajet, danger et progression territoriale :** À définir.
 - **Première visite réelle :** aucune ; fiche encyclopédique.
-- **Illustration officielle :** [[Mes aventures RPG/Aeden/08 — Illustrations/Lieux/Les Portes d’Orion — Panorama officiel.webp|Les Portes d’Orion]].
-- **Carte :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
+- **Illustration officielle :** [[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Lieux/Les Portes d’Orion — Panorama officiel.webp|Les Portes d’Orion]].
+- **Carte :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]].
 
 ## Lieux et activités liés à la famille Blackwell
-- [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Résidence Blackwell|Résidence Blackwell]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Blackwell Défense Arcanotech|Blackwell Défense Arcanotech]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/L'Écrin d'Éther|L'Écrin d'Éther]]
+- [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Résidence Blackwell|Résidence Blackwell]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Blackwell Défense Arcanotech|Blackwell Défense Arcanotech]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/L'Écrin d'Éther|L'Écrin d'Éther]]
 
 ## Panorama
-![[Mes aventures RPG/Aeden/08 — Illustrations/Lieux/Les Portes d’Orion — Panorama officiel.webp]]
+![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Lieux/Les Portes d’Orion — Panorama officiel.webp]]
 
 ## Carte documentaire — atlas
 ![Les Portes d’Orion — Plan urbain](../../08%20%E2%80%94%20Illustrations/Cartes/Les%20Portes%20d%E2%80%99Orion%20%E2%80%94%20Plan%20urbain.png)
 
-[[Mes aventures RPG/Aeden/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain|Fiche cartographique et sources]]. Les éléments géographiques non établis restent indicatifs.
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Cartes/Les Portes d’Orion — Plan urbain|Fiche cartographique et sources]]. Les éléments géographiques non établis restent indicatifs.
 
 ## Approbation visuelle — 28 novembre 2026
 Validation visuelle explicite du joueur — 28 novembre 2026 : cartes et variante artistique approuvées comme références graphiques. Les frontières, distances, reliefs et tracés urbains non établis restent indicatifs ; aucune modification du canon géographique.
