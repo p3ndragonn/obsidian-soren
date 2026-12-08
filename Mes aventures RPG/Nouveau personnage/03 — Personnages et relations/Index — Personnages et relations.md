@@ -1,3 +1,11 @@
+---
+type: index
+campagne: Nouveau personnage
+statut_documentaire: index
+---
+
 # Index — Personnages et relations
 
-Les PNJ sont des habitants du monde, pas des rencontres du nouveau PJ.
+
+
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

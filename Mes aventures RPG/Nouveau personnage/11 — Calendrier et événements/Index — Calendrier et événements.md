@@ -1,16 +1,12 @@
 ---
 type: index
 campagne: Nouveau personnage
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
+statut_documentaire: index
 ---
 
 # Index — Calendrier et événements
 
-Calendrier continental et événements publics hérités. Les échéances du nouveau PJ sont indépendantes ; échéances historiques à suivre dans les sources d'Aeden.
+- [[Mes aventures RPG/Nouveau personnage/11 — Calendrier et événements/Calendrier de l’univers|Calendrier de l’univers]]
+- [[Mes aventures RPG/Nouveau personnage/11 — Calendrier et événements/Évolution publique du monde|Évolution publique du monde]]
+
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

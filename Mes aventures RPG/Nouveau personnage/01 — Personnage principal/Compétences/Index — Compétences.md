@@ -1,16 +1,11 @@
 ---
-type: registre
+type: index
 campagne: Nouveau personnage
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
+statut_documentaire: index
 ---
 
 # Index — Compétences
 
-Aucune compétence individuelle validée. Consulter le Codex et le Règlement universels ; Identification et Traduction selon attribution officielle, autres compétences selon acquisition.
+- [[Mes aventures RPG/Nouveau personnage/01 — Personnage principal/Compétences/Modèle — Compétence|Modèle — Compétence]]
+
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

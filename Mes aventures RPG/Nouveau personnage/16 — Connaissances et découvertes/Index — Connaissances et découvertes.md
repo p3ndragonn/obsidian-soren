@@ -1,16 +1,12 @@
 ---
 type: index
 campagne: Nouveau personnage
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
+statut_documentaire: index
 ---
 
 # Index — Connaissances et découvertes
 
-Aucune découverte personnelle. Les documents du monde ne donnent pas accès à leurs secrets au personnage.
+- [[Mes aventures RPG/Nouveau personnage/16 — Connaissances et découvertes/Modèle — Indice ou mystère|Modèle — Indice ou mystère]]
+- [[Mes aventures RPG/Nouveau personnage/16 — Connaissances et découvertes/Registre des découvertes|Registre des découvertes]]
+
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

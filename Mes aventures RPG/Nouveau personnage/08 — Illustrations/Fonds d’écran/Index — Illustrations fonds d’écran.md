@@ -1,19 +1,11 @@
 ---
-type: index_illustrations
-campagne: Aeden
-branche_narrative: null
+type: index
+campagne: Nouveau personnage
 statut_documentaire: index
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
 ---
 
 # Index — Illustrations fonds d’écran
 
-| ID illustration | Fichier relatif | Entité ou événement lié | Statut de validation | Source et date |
-| --- | --- | --- | --- | --- |
 
-Conserver ici les fichiers d'images associés, les réutiliser lorsque leur identité reste inchangée. Aucune image créée à l'initialisation.
+
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

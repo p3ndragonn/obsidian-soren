@@ -1,16 +1,13 @@
 ---
 type: index
 campagne: Nouveau personnage
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
+statut_documentaire: index
 ---
 
 # Index — Progression et combats
 
-Aucun combat, entraînement ou gain d’EXP enregistré pour le nouveau PJ.
+- [[Mes aventures RPG/Nouveau personnage/14 — Progression et combats/Journal de progression|Journal de progression]]
+- [[Mes aventures RPG/Nouveau personnage/14 — Progression et combats/Modèle — Combat|Modèle — Combat]]
+- [[Mes aventures RPG/Nouveau personnage/14 — Progression et combats/Modèle — Entraînement|Modèle — Entraînement]]
+
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

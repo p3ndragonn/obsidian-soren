@@ -1,3 +1,11 @@
+---
+type: index
+campagne: Nouveau personnage
+statut_documentaire: index
+---
+
 # Index — Bible visuelle
 
-Planches de référence conservées pour les lieux, peuples, organisations, technologies et paysages. Les anciennes scènes et planches personnelles retirées ne sont pas des références actives.
+- [[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Planches/Insignes des organisations — En attente|Insignes des organisations — En attente]]
+
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

@@ -1,21 +1,16 @@
 ---
 type: index
-campagne: Aeden
-branche_narrative: null
+campagne: Nouveau personnage
 statut_documentaire: index
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
 ---
 
 # Index — Contrôle de cohérence
 
-Les contrôles automatiques signalent uniquement des anomalies. L’arbitrage narratif et la validation du Fondateur restent nécessaires.
+- [[Mes aventures RPG/Nouveau personnage/18 — Contrôle de cohérence/Commandes rapides|Commandes rapides]]
+- [[Mes aventures RPG/Nouveau personnage/18 — Contrôle de cohérence/Contrôles techniques|Contrôles techniques]]
+- [[Mes aventures RPG/Nouveau personnage/18 — Contrôle de cohérence/Protocole de maintenance|Protocole de maintenance]]
+- [[Mes aventures RPG/Nouveau personnage/18 — Contrôle de cohérence/Rapport de transfert|Rapport de transfert]]
+- [[Mes aventures RPG/Nouveau personnage/18 — Contrôle de cohérence/Registre des anomalies|Registre des anomalies]]
+- [[Mes aventures RPG/Nouveau personnage/18 — Contrôle de cohérence/Schéma des données|Schéma des données]]
 
-- [[Mes aventures RPG/Aeden/18 — Contrôle de cohérence/Protocole de maintenance|Protocole de maintenance]]
-- [[Mes aventures RPG/Aeden/18 — Contrôle de cohérence/Registre des anomalies|Registre des anomalies]]
-- [[Mes aventures RPG/Aeden/18 — Contrôle de cohérence/Commandes rapides|Commandes rapides]]
-- [[Mes aventures RPG/Aeden/18 — Contrôle de cohérence/Contrôles techniques|Contrôles techniques]]
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

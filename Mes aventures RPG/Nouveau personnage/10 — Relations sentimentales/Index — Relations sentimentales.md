@@ -1,16 +1,11 @@
 ---
 type: index
 campagne: Nouveau personnage
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
+statut_documentaire: index
 ---
 
 # Index — Relations sentimentales
 
-Aucune relation sentimentale connue du nouveau personnage.
+- [[Mes aventures RPG/Nouveau personnage/10 — Relations sentimentales/Modèle — Lien sentimental|Modèle — Lien sentimental]]
+
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.

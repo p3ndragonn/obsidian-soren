@@ -1,18 +1,13 @@
 ---
 type: index
 campagne: Nouveau personnage
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: fondateur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
+statut_documentaire: index
 ---
 
 # Index — Administration du Fondateur
 
-Référence héritée d’Aeden : état documentaire au commit source, non connaissance du nouveau PJ et non preuve d’un événement nouveau. Les liens qualifiés vers Aeden conservent leur provenance. Les fiches historiques ne doivent jamais être interprétées comme des possessions ou engagements du nouveau personnage.
+- [[Mes aventures RPG/Nouveau personnage/17 — Administration du Fondateur/Connaissances individuelles|Connaissances individuelles]]
+- [[Mes aventures RPG/Nouveau personnage/17 — Administration du Fondateur/Mortalité et héritages|Mortalité et héritages]]
+- [[Mes aventures RPG/Nouveau personnage/17 — Administration du Fondateur/Évolution autonome confidentielle|Évolution autonome confidentielle]]
 
-Les registres historiques restent des références confidentielles en jeu. Les connaissances, événements et conséquences doivent être vérifiés au moment de la création. Aucun décès ou héritage d'Aedan n'est établi par l'arrêt de partie.
+Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.
