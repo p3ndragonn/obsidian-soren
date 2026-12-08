@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Sélène Varyn
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 > Nouveau PNJ biographique défini par délégation ; non rencontré en scène. Les informations privées et le statut du SYSTÈME ne sont pas automatiquement connus d'Aedan.
 

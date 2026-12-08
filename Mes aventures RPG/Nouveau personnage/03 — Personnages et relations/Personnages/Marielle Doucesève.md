@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Marielle Doucesève
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Halfeline, pâtissière et propriétaire des Délices d'Ambre. Cheveux châtains grisonnants attachés, chaleureuse, connaît la famille depuis plusieurs années. A vendu le Cœur rubis 68 P à Aedan et offert un chocolat individuel. Âge et statut SYSTÈME inconnus.
 

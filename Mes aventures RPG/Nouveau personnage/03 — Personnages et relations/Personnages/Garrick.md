@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Garrick
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Chef des six aventuriers ayant exploré Kharvoss. Négociation avec Victor : lot vendu 85 000 P, payé au 15 Doréal 1842 TC (historique). A confirmé machines ancrées, risques d'effondrement, troisième niveau scellé. Pas de rencontre physique établie avec Aedan ; autres caractéristiques inconnues.
 

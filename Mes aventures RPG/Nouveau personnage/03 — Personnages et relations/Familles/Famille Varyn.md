@@ -1,7 +1,7 @@
 ---
 type: famille
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Famille Varyn
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Famille tiefling de Novaréa, milieu artisanal et technique stable, non noble, sans lien de dépendance envers les Blackwell. Le foyer parental est un logement familial avec petit espace de bricolage dans un quartier résidentiel ; adresse, valeur, titres de propriété et fortune non établis. La famille a pu soutenir la formation des enfants par son travail et son expérience, sans rivaliser avec la fortune Blackwell. Les parents n'ont aucun droit sur l'atelier ou les recherches de Maël.
 
@@ -68,7 +70,7 @@ Proposition visuelle complémentaire ; les données textuelles priment.
 
 Portrait documentaire composé ; aucune réunion jouée.
 
-![Famille Varyn — Portrait collectif](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Famille%20Varyn%20%E2%80%94%20Portrait%20collectif.webp)
+Famille Varyn — Portrait collectif *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Maison familiale des Varyn
 

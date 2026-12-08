@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Léna Arven
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Humaine, apparence ~30 ans, chignon châtain, lunettes, gilet bordeaux, chemise crème. Réceptionniste Guilde des Aventuriers aux Portes d'Orion. 16 Doréal 1842 TC (historique) 09:23–39 traite l'éligibilité Or/Bronze et permis EXP-KH-1842-016. Rang, classe, profession, âge exact et vie privée inconnus. 16 Doréal 1842 TC (historique) — Bilan.md (archive historique).
 

@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 3
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Maël Varyn
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 ## 1 — Identité générale
 Tiefling cornu, masculin, environ 67 ans. 1,84 m, athlétique, peau gris ardoise, cheveux châtain foncé, yeux vert doré, cornes gris noir épaisses recourbées. Origine : Novaréa. Né le 9 Sylvéor 1775 TC à Novaréa, Valthéria (67 ans au 28 Doréal 1842). Adulte, apparence d'environ 29–31 ans par repère humain, sans règle de conversion.
@@ -54,13 +56,13 @@ Identité et relation validées ; statut, compétences et équipement ordinaire 
 ## Premier contact joué 20 Doréal 1842 TC (historique)
 Appel21:02–21:29, rencontre à distance Eryan. Intéressé association, souhaite discuter financement, propriété intellectuelle, responsabilité et partage ; difficultés miniaturisation commande automates, souhaite examiner ORION avec permission. Retour annoncé24 Doréal Portes d'Orion ; organise déjeuner3 Bruméal12:00 et salon privé après-midi, réservation à faire. Amitié Aedan : admiration initiale puis affinité, nombreux donjons, quatre situations où au moins un risquait de ne pas revenir, Aedan dit avoir principalement protégé Maël ; anecdote vague >100 monstres/4 automates, issue inconnue. Maël rappelle repas/hygiène/loisirs à Aedan, réciproquement travail. Protocole de confiance confirmé, détails réservés, aucun accès transmis. Aucun changement stats/fortune connu.
 
-## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
+## 21 Doréal 1842 TC (historique)
 21 Doréal 1842 TC (historique) 05:08 réservation demandée3 Bruméal midi–18h, non confirmée. 17:17 message Aedan,17:24 réponse, appel17:34 confirme retour Aedan, protocole non-retour levé, aucun accès transmis. Photos N3 et titre envoyés ; enthousiasme, retour24 maintenu, souhaite visite avant3 Bruméal, propose automates sécurité/maintenance. Aucun engagement d'association. Ne sait pas qu'Aedan refuse son accès ORION.
 
 ## 22 Doréal 1842 TC (historique)
 07:02 confirme table trois le3 Bruméal12h et salon privé jusqu'à18h, restaurant et prix inconnus. Retour annoncé24 Doréal. Aucun engagement associé ni accès ORION.
 
-## Fin 22 Doréal 1842 TC (historique) — 22 Doréal 1842 TC
+## Fin 22 Doréal 1842 TC (historique)
 Dossier Arche reçu, discussion apports financiers/matériels/IP, propositions3 Bruméal, localisation privée Kharvoss reçue, visite25 matin avec diagnostics, boissons envisagées. Retour24 maintenu. Aucun engagement capital ou salaire.
 
 ## 23 Doréal 1842 TC (historique)
@@ -113,7 +115,7 @@ Extraits distincts des planches du 6 décembre 2026, à titre de propositions vi
 
 Comparaison visuelle en tenue sportive ; tailles et poids textuels priment. Marques uniquement à l’intérieur du poignet droit.
 
-![Aedan, Maël et Eryan — Comparatif morphologique](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Comparatif%20morphologique.webp)
+Aedan, Maël et Eryan — Comparatif morphologique *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Maël Varyn — Marque runique du poignet droit
 
@@ -143,25 +145,25 @@ Variante vestimentaire proposée ; aucune acquisition. Détail limité par le re
 
 Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
 
-![Aedan, Maël, Eryan et ORION — Portrait de groupe](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%2C%20Eryan%20et%20ORION%20%E2%80%94%20Portrait%20de%20groupe.webp)
+Aedan, Maël, Eryan et ORION — Portrait de groupe *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Aedan et Maël — Amitié
 
 Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
 
-![Aedan et Maël — Amitié](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Aedan%20et%20Ma%C3%ABl%20%E2%80%94%20Amiti%C3%A9.webp)
+Aedan et Maël — Amitié *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Maël et Eryan — Complicité
 
 Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
 
-![Maël et Eryan — Complicité](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Complicit%C3%A9.webp)
+Maël et Eryan — Complicité *(archive historique d’Aeden ; fichier non transféré)*
 
 ### 28 Doréal 1842 TC (historique) — Les Quatre Couronnes
 
 Reconstitution de la partie de cartes dans la Résidence Nomade ; détails et marques indicatifs.
 
-![28 Doréal 1842 TC (historique) — Les Quatre Couronnes](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)
+28 Doréal 1842 TC (historique) — Les Quatre Couronnes *(archive historique d’Aeden ; fichier non transféré)*
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 
@@ -171,7 +173,7 @@ Extraits des planches 11 à 20. Propositions visuelles complémentaires, en atte
 
 Portrait documentaire composé ; aucune réunion jouée.
 
-![Famille Varyn — Portrait collectif](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Famille%20Varyn%20%E2%80%94%20Portrait%20collectif.webp)
+Famille Varyn — Portrait collectif *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Atelier personnel de Maël à Novaréa
 

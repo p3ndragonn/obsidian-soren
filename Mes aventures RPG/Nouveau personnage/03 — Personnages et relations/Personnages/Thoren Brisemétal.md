@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Thoren Brisemétal
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Nain, 142 ans, rang C, barbe épaisse brun roux. Spécialiste métallurgie, pragmatique, humour sec. A trié les composants avec Eryan au 15 Doréal 1842 TC (historique). Chargé de préparer matériel de démontage. Classe et profession SYSTÈME non établies.
 

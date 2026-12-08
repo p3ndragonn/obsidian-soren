@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Mira Ferrocendre
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Naine adulte, cheveux châtains attachés, veste de protection grise et lunettes. Responsable laboratoire expérimentation Blackwell Défense Arcanotech, 37 ans d'expérience en systèmes énergétiques. Prudente et coopérative. A assisté Aedan au diagnostic, à la réparation et aux essais du convertisseur S. Préparation des deux artefacts pour le départ demain. Âge exact, rang, classe et profession SYSTÈME inconnus.
 

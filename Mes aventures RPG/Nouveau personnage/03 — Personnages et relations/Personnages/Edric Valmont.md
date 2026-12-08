@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Edric Valmont
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Marchand retraité, collectionneur depuis près d'un siècle. A acheté l'automate en 1795 TC. A cédé l'automate et deux plaques à Aedan pour 32 000 P sans garantie ni retour. A transmis rapport, photos, historique ; plaques originales à récupérer par Alyssa. Contact téléphonique indirect au 15 Doréal 1842 TC (historique). Race, âge et rang inconnus.
 

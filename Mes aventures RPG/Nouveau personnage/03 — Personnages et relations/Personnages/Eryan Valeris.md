@@ -1,7 +1,7 @@
 ---
 type: personnage
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 7
@@ -14,6 +14,8 @@ sources:
 ---
 
 # Eryan Valeris
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 > Fiche canonique de référence administrative. Les données chiffrées et les éléments biographiques non communiqués ne sont pas des connaissances automatiques d'Aedan. Vie privée et motivations non révélées dans le complément Fondateur.
 
@@ -169,13 +171,13 @@ Régularisation AED-REG-J5-001.md (archive historique)
 ## Fin 20 Doréal 1842 TC (historique)
 Profession B46 3890/5050 (+450 :180 petites salles,90 diagnostic/cartographie énergie,100 G2/G3,80 A3/A4/P3/P4), classe C22 680/1402 inchangée ; 30MP diagnostic confirmés, ressources exactes coucher non mesurées, aucune blessure. Solde49586 P inchangé. Accord prolongation conditionnel, ouverture N3 ensemble, repli archives et Communication après vérification verrou intérieur. Présent au premier appel Maël, intérêt réel association autonome, rendez-vous3 Bruméal midi. Projet matrice miniaturisée non fonctionnel (interférences/précision). Meilleure amie d'enfance Lïanna Merivel, Haute-Elfe restauratrice instruments anciens Novaréa, connue depuis ~20 ans d'âge, familles voisines, soutien après Térian, appels2–3/mois, sait expédition avec Aedan. Souhait éventuel adoption chat, aucune adoption. Coucher21:55, réveil05:30.
 
-## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
+## 21 Doréal 1842 TC (historique)
 21 Doréal 1842 TC (historique) N3 G1 réactivé, +90 EXP profession B46 3980/5050, classe C22 680/1402 inchangée,45 MP diagnostics confirmés, coucher sans blessure, ressources non mesurées. Témoin acquisition Kharvoss/exclusivité Seravhen, discrétion promise. Congé22–24 Doréal (22 spécifiquement accordé), mise à disposition15j début25, fin9 Bruméal si calendaires,9600 P payé entreprise par Aedan, convention tripartite à signer. Aucun transfert salaire ni démission. Achète5 pâtisseries amandes60P, solde49526. Visite atelier/appartement et famille, emprunte pantalon noir et chemise crème, équipement combat chez Aedan. A apprécié compagnie au-delà du travail, aucune relation sentimentale établie. Chambre d'amis résidence Blackwell, retour domicile prévu matin. ORION expériences passives, deux fonctions confirmées. Rendez-vous Maël3 Bruméal midi ; aucun contrat association.
 
 ## 22 Doréal 1842 TC (historique) — 22 Doréal
 Repos22–24, convention tripartite signée08:40, mission25 Doréal–9 Bruméal,9600 P payés 21 Doréal 1842 TC (historique) par Aedan. BDA-MAD-1842-027 — Mise à disposition Eryan.md (archive historique). Petit-déjeuner famille, témoin familier ORION/perception passive.09:38 quitte appartement Aedan, matériel récupéré, emprunte chemise crème/pantalon noir à rendre lavés, courses et marche prévues. Amitié affirmée, Aedan autorise à le tirer de ses recherches pour sorties comme Maël. Visite famille évoquée sans réservation, disponible demain si sollicité sans confirmation. Lïanna amie d'enfance ; pas d'association ni couple.14:05 Propositions de missions — Eryan 22 Doréal 1842 TC (historique).md (archive historique) transmises par Guilde, choix libre non reçu. Grade Bronze, classe C22 680/1402, profession B46 3980/5050, solde49526 P, aucune variation 22 Doréal 1842 TC (historique) confirmée.
 
-## Fin 22 Doréal 1842 TC (historique) — 22 Doréal 1842 TC
+## Fin 22 Doréal 1842 TC (historique)
 Appel vidéo14:34–15:24, dossier Arche reçu, propositions apports/IP à préparer3 Bruméal ; pas associé ni démission. Val-Cendre/Merath intéressants mais aucun choix. Accompagne Aedan volontairement23, rendez-vous06:20 café, départ06:30, retour fin après-midi, repos24. KH-006 reçu, confirme22:46, vêtements empruntés lavés à rendre, solitude inhabituelle après semaine ensemble. Aucun gain EXP ni dépense.
 
 ## 23 Doréal 1842 TC (historique)
@@ -227,7 +229,7 @@ Extraits distincts des planches du 6 décembre 2026, à titre de propositions vi
 
 Comparaison visuelle en tenue sportive ; tailles et poids textuels priment. Marques uniquement à l’intérieur du poignet droit.
 
-![Aedan, Maël et Eryan — Comparatif morphologique](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Comparatif%20morphologique.webp)
+Aedan, Maël et Eryan — Comparatif morphologique *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Eryan Valeris — Marque runique du poignet droit
 
@@ -257,25 +259,25 @@ Variante vestimentaire proposée ; aucune acquisition. Détail limité par le re
 
 Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
 
-![Aedan, Maël, Eryan et ORION — Portrait de groupe](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%2C%20Eryan%20et%20ORION%20%E2%80%94%20Portrait%20de%20groupe.webp)
+Aedan, Maël, Eryan et ORION — Portrait de groupe *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Aedan et Eryan — Collaboration
 
 Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
 
-![Aedan et Eryan — Collaboration](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Aedan%20et%20Eryan%20%E2%80%94%20Collaboration.webp)
+Aedan et Eryan — Collaboration *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Maël et Eryan — Complicité
 
 Composition à valeur relationnelle, pas une scène jouée ; marques éventuellement décalées, textes canoniques prioritaires.
 
-![Maël et Eryan — Complicité](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Ma%C3%ABl%20et%20Eryan%20%E2%80%94%20Complicit%C3%A9.webp)
+Maël et Eryan — Complicité *(archive historique d’Aeden ; fichier non transféré)*
 
 ### 28 Doréal 1842 TC (historique) — Les Quatre Couronnes
 
 Reconstitution de la partie de cartes dans la Résidence Nomade ; détails et marques indicatifs.
 
-![28 Doréal 1842 TC (historique) — Les Quatre Couronnes](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)
+28 Doréal 1842 TC (historique) — Les Quatre Couronnes *(archive historique d’Aeden ; fichier non transféré)*
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 
@@ -285,7 +287,7 @@ Extraits des planches 11 à 20. Propositions visuelles complémentaires, en atte
 
 Portrait documentaire proposé ; aucun événement joué.
 
-![Famille Valeris — Portrait collectif](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Famille%20Valeris%20%E2%80%94%20Portrait%20collectif.webp)
+Famille Valeris — Portrait collectif *(archive historique d’Aeden ; fichier non transféré)*
 
 ### Sélian Valeris — Portrait proposé
 

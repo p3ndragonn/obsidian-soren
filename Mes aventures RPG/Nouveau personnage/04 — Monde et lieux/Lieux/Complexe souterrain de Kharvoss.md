@@ -1,7 +1,7 @@
 ---
 type: lieu
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 5
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Complexe souterrain de Kharvoss
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Ruines hors donjon, danger provisoire C. Versant oriental mont Kharvoss, 11,8 km NNE des Portes d'Orion, altitude entrée 1460 m, route ~15 km puis sentier 1,4 km, trajet estimé 45–60 min. Découvert après éboulement. Trois niveaux : N1 circulation/stockage, N2 recherche et énergie, deux partiellement parcourus, salles secondaires non sécurisées ; N3 porte scellée, intérieur inconnu. Machines ancrées, éboulements possibles. Rapport six aventuriers de Garrick : Rongeur des profondeurs D, Scolopendre cuirassé D, Traqueur lithique C (un neutralisé). Aedan n'a pas encore visité. Schémas indicatifs non métriques. Voir bilan 15 Doréal 1842 TC (historique) et projet.
 
@@ -41,7 +43,7 @@ N2-02/03/04 objets fixes utiles sélectionnés et récupérés (11 objets10,600m
 20 Doréal 1842 TC (historique) — Bilan.md (archive historique)
 
 
-## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
+## 21 Doréal 1842 TC (historique)
 Propriété personnelle d'Aedan depuis16:46, acte C33-KH-1842-001, gratuit. N1/N2 éclairage autonome, installations restantes conservées. N3 ouvert06:53, 14 salles localisées,12 intérieurs reconnus, N3-10/11 non entrés et cellules12 scellées. N3-01 hall240m²,02 contrôle120,03 conception420,04 analyse360,05 archives180,06 microgravure480,07 métallurgie720,08 assemblage540,09 essais560,10 confinement640,11 matières360,12 prototypes420,13 maintenance180,14 énergie480 ; circulation720. Total annoncé6420m², somme6440, écart20 à vérifier. N3-14 G1 12% au rétablissement, G2 veille G3 arrêté,8 accumulateurs,4 consoles,distributeur,6 armoires,passerelle. Présence deux stations microgravure S, banc convergence, table conception, four,3 assemblage,4 tests,6 cellules, raretés documentaires non vérifiées. Fermeture volontaire ~12184 ans,186 évacués, aucune intrusion enregistrée, cause inconnue. KH-DIR-087/091/096, KH-PC-01–08 copiés. IV temporaire liée signature Aedan via lecteur archanomanique, V inaccessible. N3 refermé hermétiquement13:22, énergie conservation/surveillance, aucun essai ni prélèvement. Projet N1 stockage, N2 cinq appartements max50m² et commun, N3 laboratoire préservé. Devis sécurité extérieur/N1/N2 et Dorgan proposés23 Doréal, à confirmer. Mission spectrale nocturne souhaitée23, non commandée.
 21 Doréal 1842 TC (historique) — Bilan.md (archive historique)
 
