@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 15 (adultes 8–23). Variation individuelle possible.
 - **Type de mana / affinité :** Air passif.
-- **Biotope :** Falaises et cultures ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux de Nova|Plateaux de Nova]], Valthéria. Présence précise non attestée.
+- **Biotope :** Falaises et cultures ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux de Nova|Plateaux de Nova]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 1,2 m d'envergure, 1,9 kg, ailes brunes.
 - **Régime, comportement, reproduction et fréquence :** Rapace diurne, couples, nichées; localisé.
 

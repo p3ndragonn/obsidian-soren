@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 18 (adultes 10–27). Variation individuelle possible.
 - **Type de mana / affinité :** Air passif, respiration adaptée.
-- **Biotope :** Hauts plateaux herbeux ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux d'Éther|Plateaux d'Éther]], Valthéria. Présence précise non attestée.
+- **Biotope :** Hauts plateaux herbeux ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux d'Éther|Plateaux d'Éther]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 1,65 m au garrot, 510 kg, crins argentés.
 - **Régime, comportement, reproduction et fréquence :** Herbivore grégaire, domestication possible; fréquent.
 

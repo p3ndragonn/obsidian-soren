@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 7 (adultes 3–12). Variation individuelle possible.
 - **Type de mana / affinité :** Terre passive, pigments.
-- **Biotope :** Estrans ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Côte Orientale|Côte Orientale]], Nexaris. Présence précise non attestée.
+- **Biotope :** Estrans ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Côte Orientale|Côte Orientale]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 25 cm, 1,8 kg, carapace cuivrée.
 - **Régime, comportement, reproduction et fréquence :** Détritivore, ponte marine; commun.
 

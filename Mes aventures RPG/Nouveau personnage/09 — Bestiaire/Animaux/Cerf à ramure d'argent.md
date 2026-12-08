@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** F ; **niveau de combat de référence :** 9 (adultes typiques 5–15). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Aucun usage volontaire.
-- **Biotope :** Forêts tempérées ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Forêts tempérées ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 1,5 m au garrot, 120 kg, bois pâles réfléchissant la lumière.
 - **Écologie, régime, activité et fréquence :** Herbivore crépusculaire en hardes, rut automnal; commun.
 

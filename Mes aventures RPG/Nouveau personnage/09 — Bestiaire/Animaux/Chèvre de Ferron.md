@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 14 (adultes 8–22). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Pentes rocheuses ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Ferron|Bassin de Ferron]], Nexaris. Présence précise non attestée.
+- **Biotope :** Pentes rocheuses ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Ferron|Bassin de Ferron]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 90 cm au garrot, 70 kg, cornes striées.
 - **Régime, comportement, reproduction et fréquence :** Herbivore grégaire, sauvage ou domestique; commun.
 

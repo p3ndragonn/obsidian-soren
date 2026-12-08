@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 11 (adultes envisagés 5–18). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope proposé :** Landes froides ; **zone potentielle :** Marges septentrionales connues, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Landes froides ; **zone potentielle :** Marges septentrionales connues, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 1,7 m d'envergure, 3,5 kg, blanc tacheté.
 - **Régime, comportement, reproduction et fréquence :** Rapace diurne, nids au sol, régime rongeurs; localisé.
 

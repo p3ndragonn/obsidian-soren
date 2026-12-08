@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 19 (adultes 12–28). Variation individuelle possible.
 - **Type de mana / affinité :** Eau passive, écholocation naturelle.
-- **Biotope :** Mer côtière ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Côte d'Azur|Côte d'Azur]], Valthéria. Présence précise non attestée.
+- **Biotope :** Mer côtière ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Côte d'Azur|Côte d'Azur]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 3 m, 220 kg, nageoire blanche.
 - **Régime, comportement, reproduction et fréquence :** Piscivore social, petits protégés en groupe; fréquent.
 

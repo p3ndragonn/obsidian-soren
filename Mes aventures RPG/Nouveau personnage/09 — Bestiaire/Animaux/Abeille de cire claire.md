@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** F ; **niveau de combat de référence :** 1 (adultes typiques 1–3). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Vergers et ruchers ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Domaine royal|Domaine royal]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Vergers et ruchers ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Domaine royal|Domaine royal]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 2 cm, 0,15 g, bandes crème.
 - **Écologie, régime, activité et fréquence :** Pollinisateur eusocial, essaimage printanier; abondant.
 

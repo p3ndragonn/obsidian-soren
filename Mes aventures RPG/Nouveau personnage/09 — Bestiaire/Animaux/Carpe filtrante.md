@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 6 (adultes 2–11). Variation individuelle possible.
 - **Type de mana / affinité :** Eau passive.
-- **Biotope :** Étangs et canaux ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Verdan|Bassin de Verdan]], Nexaris. Présence précise non attestée.
+- **Biotope :** Étangs et canaux ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Verdan|Bassin de Verdan]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 60 cm, 5 kg, vert bronze.
 - **Régime, comportement, reproduction et fréquence :** Omnivore aquatique, fraie peu profonde; commune.
 

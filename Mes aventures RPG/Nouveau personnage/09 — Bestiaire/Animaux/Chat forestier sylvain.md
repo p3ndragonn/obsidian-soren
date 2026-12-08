@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** F ; **niveau de combat de référence :** 10 (adultes typiques 5–16). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Sous-bois ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Sous-bois ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 85 cm hors queue, 13 kg, robe tabby argentée.
 - **Écologie, régime, activité et fréquence :** Carnivore solitaire nocturne, portée en tanière; fréquent.
 

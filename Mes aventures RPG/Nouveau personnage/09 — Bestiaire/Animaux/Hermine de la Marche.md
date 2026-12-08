@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** F ; **niveau de combat de référence :** 7 (adultes typiques 3–12). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Landes froides ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Marche du Nord|Marche du Nord]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Landes froides ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Marche du Nord|Marche du Nord]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 34 cm, 0,7 kg, pelage blanc saisonnier.
 - **Écologie, régime, activité et fréquence :** Carnivore solitaire, chasse rongeurs et œufs; fréquent.
 
