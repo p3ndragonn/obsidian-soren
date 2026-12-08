@@ -60,21 +60,17 @@ Révision initiale explicite : âge et rang modifiés avant toute scène ; long�
 ![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Victor Blackwell — Portrait officiel.webp]]
 
 
-## J7 — 21 Doréal 1842 TC
+## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
 KH-AV-001 signe personnel/entreprise15:24 renonciation Kharvoss, Aedan signature non jouée. Reçoit module plein15:18, quatre S22:18, stockage atelier familial23:31. Propose inspection sécurité extérieur/N1/N2 23 Doréal avec3 spécialistes et Dorgan, à confirmer demain. Mira accepte15j Eryan, devis9600 P après20% remise, payé22:23, convention tripartite demain, salaire/droits maintenus. Offre conseil aménagement, prêt, pas financement ni devis signé.
-Jour 7 — Bilan.md (archive historique)
 
-## J8
-06:48 Dorgan disponible23, horaire à confirmer, sécurité non confirmée. Convention mise à disposition Eryan signée tripartite08:40, 9600 P encaissés J7 ; quatre S au labo Mira07:19, KH-006 demandé non envoyé. Aucun apport de Victor à Arche ni financement accordé.
-Jour 8 — Bilan intermédiaire.md (archive historique)
+## 22 Doréal 1842 TC (historique)
+06:48 Dorgan disponible23, horaire à confirmer, sécurité non confirmée. Convention mise à disposition Eryan signée tripartite08:40, 9600 P encaissés 21 Doréal 1842 TC (historique) ; quatre S au labo Mira07:19, KH-006 demandé non envoyé. Aucun apport de Victor à Arche ni financement accordé.
 
-
-## Fin J8 — 22 Doréal 1842 TC
+## Fin 22 Doréal 1842 TC (historique) — 22 Doréal 1842 TC
 Confirme Dorgan et3 techniciens23 09h ; reprise ancien abri après vidage Aedan/Eryan ; anciens équipements communication/relais à vérifier, don labo promis sous cession écrite après contrôle par Mira, pas livré. Invitation Mira KN3 conditionnelle pour essais4 S, collaboration résultats à négocier. Visite famille semaine prochaine. KH-006 reçu en transmission22:08, pas de réponse attestée.
-Jour 8 — Bilan.md (archive historique)
 
-## J14 — 13:12
+## 28 Doréal 1842 TC (historique) — 13:12
 Informé éveil racial ORION, titre Créateur d'Automate et principe général, pas protocole ni artefacts. ORION l'appelle papi. Signature personnelle de AI-NDA-1842-002 — Victor Blackwell.md (archive historique), interdiction usage BDA/commercial/concurrentiel, sans modifier contrats existants. Appel en cours.
 
-## J14 — 13:12–13:29, communication scientifique confidentielle à Victor
+## 28 Doréal 1842 TC (historique) — 13:12–13:29, communication scientifique confidentielle à Victor
 Sous NDA AI-NDA-1842-002 signé, Aedan explique oralement maîtrise spécifique Helion S et Primordia SS, capacités et séries d'essais (60000 réserve Helion,1200 MP/min stabilisés,48 internes, 12 affinités/144 configurations initiales Primordia), couplage, transfert volontaire ORION 50000 MP prétransfert inclus, éveil Automate et titre, impossibilité actuelle d'éveil EIDOLON. ORION participe volontairement. Aedan montre rune poignet droit et explique Captation du mana ambiant, Conversion infernale augmentée, essais 311 puis389,4/635/913,8 MP/min totaux dont95 naturels, dernier palier densité relative x2, non plafond. Maël/Eryan confirment reproduction volontaire avec récepteur inerte, deux affinités, 50000 MP retransmis chacun, rune violette et dorée, performances individuelles à tester. Victor comprend intérêt énergétique et scientifique, demande si effet reproductible chez sujets de rang inférieur ; aucune hypothèse validée, aucun document technique transféré, aucun droit BDA, brevet, licence, commande, expérience nouvelle ni dépense. Appel en cours, 13:29. Informations privées d'ORION non nécessaires au protocole (mémoire intime etc.) non transmises. 

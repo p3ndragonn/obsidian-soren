@@ -1,8 +1,6 @@
 # Thélian Arvand
 
-Haut-Elfe, grade Mithril Ordre des Experts, indépendant agréé Banque continentale, spécialiste installations anciennes/artefacts haute rareté. J8 demande de devis N3 Kharvoss transmise par Gabriel, disponibilité et honoraires inconnus ; expertise non destructive/confidentielle. Pas de rencontre physique ni engagement.
-
-Source : Jour 8 — Bilan intermédiaire.md (archive historique).
+Haut-Elfe, grade Mithril Ordre des Experts, indépendant agréé Banque continentale, spécialiste installations anciennes/artefacts haute rareté. 22 Doréal 1842 TC (historique) demande de devis N3 Kharvoss transmise par Gabriel, disponibilité et honoraires inconnus ; expertise non destructive/confidentielle. Pas de rencontre physique ni engagement.
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

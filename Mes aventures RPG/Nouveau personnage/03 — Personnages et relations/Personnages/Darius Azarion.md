@@ -40,5 +40,5 @@ Identité et relation validées ; statut, compétences et équipement ordinaire 
 
 ![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Darius Azarion — Portrait officiel.webp]]
 
-## J14 — précisions biographiques de la rivalité
+## 28 Doréal 1842 TC (historique) — précisions biographiques de la rivalité
 Selon Aedan et Maël, leur rivalité initiale s'est transformée en coopération contre Darius pendant le double cursus. Ils reconnaissent ses talents tout en jugeant son attitude condescendante. Darius a joué indirectement un rôle dans leur amitié ; aucune connaissance de cette conversation par lui. Aedan suppose qu'il a rejoint l'entreprise familiale à Novaréa : hypothèse non vérifiée, ni emploi ni entreprise précisément établis. Aucun contact ou événement actuel avec Darius.

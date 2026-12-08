@@ -9,21 +9,21 @@ id: COMP-AED-ORION
 date_univers: "1842 TC — 16 Doréal"
 derniere_validation: "2026-11-25"
 sources:
-  - "Scènes jouées J1 et J2 jusqu'à 09:04 ; nom et illustrations explicitement validés par le joueur"
+  - "Scènes jouées 15 Doréal 1842 TC (historique) et 16 Doréal 1842 TC (historique) jusqu'à 09:04 ; nom et illustrations explicitement validés par le joueur"
 ---
 
 # ORION — Organisme Runique Intelligent d’Observation et de Navigation
 
 ## Identité et liaison
-- Nature actuelle : Automate conscient, morphologie féline symbiotique, rang personnel naturel C depuis l'éveil J14 ; châssis historique rareté A. Classe Éclaireur symbiotique [B] niveau1 EXP0/100 ; profession Analyste arcanotechnique [A] niveau1 EXP0/100. Avant J14 : construct arcanotech non vivant, sans rang personnel ni voies acquises.
-- Propriétaire et utilisateur principal : Aedan Blackwell. Acquisition J1, 15 Doréal 1842 TC, pour 32 000 P auprès d'Edric Valmont, deux plaques gravées incluses mais originales à récupérer.
+- Nature actuelle : Automate conscient, morphologie féline symbiotique, rang personnel naturel C depuis l'éveil 28 Doréal 1842 TC (historique) ; châssis historique rareté A. Classe Éclaireur symbiotique [B] niveau1 EXP0/100 ; profession Analyste arcanotechnique [A] niveau1 EXP0/100. Avant 28 Doréal 1842 TC (historique) : construct arcanotech non vivant, sans rang personnel ni voies acquises.
+- Propriétaire et utilisateur principal : Aedan Blackwell. Acquisition 15 Doréal 1842 TC (historique), 15 Doréal 1842 TC, pour 32 000 P auprès d'Edric Valmont, deux plaques gravées incluses mais originales à récupérer.
 - Référence d'objet unique : OBJ-AED-AUTOMATE-FELIN (archive historique). Pas de double comptabilisation.
-- Liaison symbiotique volontaire confirmée J2 à 08:41 ; nom ORION attribué 08:42. Aucun bonus de statistique pour Aedan ; aucune consommation de mana personnel établie pour la liaison.
+- Liaison symbiotique volontaire confirmée 16 Doréal 1842 TC (historique) à 08:41 ; nom ORION attribué 08:42. Aucun bonus de statistique pour Aedan ; aucune consommation de mana personnel établie pour la liaison.
 
 ## Morphologie et état
-26 cm hors queue, moins de 2 kg. Plaques bronze arcanique B, argent éthérique A (captation), mithril A (conduction), cristaux de perception B. Yeux cristallins bleu pâle, runes bleues, articulations et queue segmentées. Structure très bonne ; microfissure près patte avant gauche réparée par microfusion du tracé existant J2 08:14–08:39, sans matériau supplémentaire ni dépense. Recharge ambiante et matrice opérationnelles, fiabilité à long terme non établie.
+26 cm hors queue, moins de 2 kg. Plaques bronze arcanique B, argent éthérique A (captation), mithril A (conduction), cristaux de perception B. Yeux cristallins bleu pâle, runes bleues, articulations et queue segmentées. Structure très bonne ; microfissure près patte avant gauche réparée par microfusion du tracé existant 16 Doréal 1842 TC (historique) 08:14–08:39, sans matériau supplémentaire ni dépense. Recharge ambiante et matrice opérationnelles, fiabilité à long terme non établie.
 
-## Fonctions — essais J2 de 08:44 à 09:04
+## Fonctions — essais 16 Doréal 1842 TC (historique) de 08:44 à 09:04
 | Fonction | Résultat observé | Limites |
 | --- | --- | --- |
 | Déplacement autonome | Commandes verbales simples, contournement d'obstacles, itinéraire adapté, saut avec appui intermédiaire | Terrain hostile, vitesse et résistance inconnus |
@@ -46,7 +46,7 @@ Vestiges de Seravhen, environ 85 km à l'ouest de Novaréa ; rapport de découve
 ## Références visuelles officielles
 Deux illustrations originales générées le 25 novembre 2026, validées par le joueur. Version 1, WebP 1254 × 1254 pixels, archivées sans perte de résolution. Les deux configurations représentent le même automate.
 
-### Forme déployée — mana infernal (J13)
+### Forme déployée — mana infernal (27 Doréal 1842 TC (historique))
 
 ![ORION — mana infernal](../../08%20%E2%80%94%20Illustrations/Objets/ORION%20-%20Mana%20infernal.webp)
 
@@ -59,71 +59,63 @@ Variante visuelle v2 archivée le 2 décembre 2026 à la demande du joueur : run
 ![ORION — forme compacte](../../08%20%E2%80%94%20Illustrations/Objets/ORION%20-%20Forme%20compacte.webp)
 
 
-## J2 terrain et soir
-Compact bracelet09:05–13:31, réactivation réussie, pas signal dedans. Reconnaissance N1, quatre signatures entrepôt, cavité4m. Repousse jeune rongeur par esquive/patte, griffes rétractables observées ; aucune compétence combat ni dégâts chiffrés. Aedan priorité reconnaissance. Intact. Vidéo1min24 envoyée Alyssa21:38, compactage/réactivation. Eryan tentative donner patte échouée. 22:24 au pied du lit Aedan, recharge passive, réserve inconnue. Hypothèse espèce automate non démontrée. Jour 2 — Bilan.md (archive historique).
+## 16 Doréal 1842 TC (historique) terrain et soir
+Compact bracelet09:05–13:31, réactivation réussie, pas signal dedans. Reconnaissance N1, quatre signatures entrepôt, cavité4m. Repousse jeune rongeur par esquive/patte, griffes rétractables observées ; aucune compétence combat ni dégâts chiffrés. Aedan priorité reconnaissance. Intact. Vidéo1min24 envoyée Alyssa21:38, compactage/réactivation. Eryan tentative donner patte échouée. 22:24 au pied du lit Aedan, recharge passive, réserve inconnue. Hypothèse espèce automate non démontrée. 16 Doréal 1842 TC (historique) — Bilan.md (archive historique).
 
 
-## J3
-Reconnaissance N2, leurre deux scolopendres sur ordre, aucune compétence combat. Traduction partielle plaques Seravhen : matrice adaptative, mémoire, extension fonctionnelle/interfaces auxiliaires, fonctions non confirmées.18:50–19:08 250 MP infernaux (10+240), pas fuite/échauffement/perturbation détectés, yeux bleus, nuances violettes runes, signature infernale persistante.19:08–22 captation ambiante continue, coexistence affinités, pas amélioration prouvée à faible réserve, capacité inconnue. Contrôle demain proposé. Intact, lit Aedan21:56. Jour 3 — Bilan.md (archive historique)
+## 17 Doréal 1842 TC (historique)
+Reconnaissance N2, leurre deux scolopendres sur ordre, aucune compétence combat. Traduction partielle plaques Seravhen : matrice adaptative, mémoire, extension fonctionnelle/interfaces auxiliaires, fonctions non confirmées.18:50–19:08 250 MP infernaux (10+240), pas fuite/échauffement/perturbation détectés, yeux bleus, nuances violettes runes, signature infernale persistante.19:08–22 captation ambiante continue, coexistence affinités, pas amélioration prouvée à faible réserve, capacité inconnue. Contrôle demain proposé. Intact, lit Aedan21:56. 17 Doréal 1842 TC (historique) — Bilan.md (archive historique)
 
-## J4 — documentation
-Les études N2 apportent des correspondances documentaires Seravhen–ORION et des informations sur les matrices adaptatives. Aucune nouvelle fonction, transformation, réserve chiffrée, acquisition ou dépense établie dans le bilan disponible. État mécanique exact et détail du contrôle de signature non retrouvés ; conserver les résultats J3 comme dernière mesure vérifiée. Jour 4 — Bilan.md (archive historique)
+## 18 Doréal 1842 TC (historique) — documentation
+Les études N2 apportent des correspondances documentaires Seravhen–ORION et des informations sur les matrices adaptatives. Aucune nouvelle fonction, transformation, réserve chiffrée, acquisition ou dépense établie dans le bilan disponible. État mécanique exact et détail du contrôle de signature non retrouvés ; conserver les résultats 17 Doréal 1842 TC (historique) comme dernière mesure vérifiée. 18 Doréal 1842 TC (historique) — Bilan.md (archive historique)
 
-## Fin J5 — 19 Doréal
+## Fin 19 Doréal 1842 TC (historique) — 19 Doréal
 Bon état apparent, comportement ludique avec cartes et queue Aedan, repos sur genoux puis au pied du lit. Aucun nouveau test ou changement mécanique.
-Jour 5 — Bilan.md (archive historique)
 
-## J6
+## 20 Doréal 1842 TC (historique)
 Reconnaissance N2-06 (trois passages étroits documentés avec cartographie Aedan), aucun nouveau pouvoir démontré. Présenté à Maël par terminal, Maël souhaite examiner avec permission. ORION intact, au pied du lit21:55, prévu ouverture N3 demain. Aucun coût ni EXP ajouté.
-Jour 6 — Bilan.md (archive historique)
 
+## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
+21 Doréal 1842 TC (historique) reconnaissance N3 sans menace, retour ville, intact. 21:22 emblème commun plaque II/châssis flanc gauche, fabricant non identifié. 21:22–30 injection1000 MP infernaux, cumul historique1250 (pas réserve), aucune saturation, fuite ou dommage détectés, anneau violet yeux, runes bleu/violet, redistribution active. 21:41 inspection convertisseur, mélange non exclu ;21:49 hochement oui appris, affirmatif convertisseur et module synchro, absence confirmation noyau/matrice. 22:01 conversion autonome partielle de mana ambiant vers infernal démontrée expérimentalement sans injection ; débit/rendement/capacité inconnus. Initiation volontaire transmission sensorielle vers utilisateur démontrée, acceptée Aedan22:04, vision/audition stable courte distance, aucun coût personnel détecté ; aucune synchronisation externe prouvée. Rareté A inchangée, aucun rang/EXP/bonus. Quatre artefacts jamais connectés ni activés, rendus Victor. Aedan refuse en privé accès Maël (non informé). Socialise Alyssa sur genoux avec autorisation, dort contre Aedan00:14. Forme déployée, illustrations antérieures restent références morphologiques, variations lumineuses documentées.
 
-## J7 — 21 Doréal 1842 TC
-J7 reconnaissance N3 sans menace, retour ville, intact. 21:22 emblème commun plaque II/châssis flanc gauche, fabricant non identifié. 21:22–30 injection1000 MP infernaux, cumul historique1250 (pas réserve), aucune saturation, fuite ou dommage détectés, anneau violet yeux, runes bleu/violet, redistribution active. 21:41 inspection convertisseur, mélange non exclu ;21:49 hochement oui appris, affirmatif convertisseur et module synchro, absence confirmation noyau/matrice. 22:01 conversion autonome partielle de mana ambiant vers infernal démontrée expérimentalement sans injection ; débit/rendement/capacité inconnus. Initiation volontaire transmission sensorielle vers utilisateur démontrée, acceptée Aedan22:04, vision/audition stable courte distance, aucun coût personnel détecté ; aucune synchronisation externe prouvée. Rareté A inchangée, aucun rang/EXP/bonus. Quatre artefacts jamais connectés ni activés, rendus Victor. Aedan refuse en privé accès Maël (non informé). Socialise Alyssa sur genoux avec autorisation, dort contre Aedan00:14. Forme déployée, illustrations antérieures restent références morphologiques, variations lumineuses documentées.
-Jour 7 — Bilan.md (archive historique)
-
-## J8 — statut de familier et capacités observées
+## 22 Doréal 1842 TC (historique) — statut de familier et capacités observées
 07:35–41 petite injection infernale non quantifiée, cumul historique antérieur1250 MP (non réserve) ; 07:45 familier reconnu sur décision Fondateur, lien volontaire et réciproque, reconnaissance signatures neutre/infernale, transfert volontaire ; aucune lecture de pensée ni contrôle imposé.08:14 perception passive continue exacte position, actions, regard, environnement, sans concentration ni coût personnel détecté ; portée maximale inconnue.08:18 Identification Aedan complète, Alyssa partielle « entité liée », rareté A inchangée, pas de rang personnel ni stats/EXP.09:12 rangement compact bracelet : perception interrompue mais lien maintenu ; libéré09:27, perception revient.09:38–46 réponse intention simple, représentation mentale cohérente des espaces visités, signatures distinctes sans identification universelle, conversion ambiant→infernal autonome, trois griffes rétractiles, compaction et déploiement.09:59 choisit accompagner Aedan même stockage temporaire. Pas de transformation bijou, attaque nouvelle ou conscience confirmée.14:26 déployé canapé appartement, intact. Alyssa recherche anonyme autorisée, hors travail ; Elena/Eryan témoins, Victor/Maël non informés par Aedan.
-Jour 8 — Bilan intermédiaire.md (archive historique)
 
-
-## Fin J8 — 22 Doréal 1842 TC
+## Fin 22 Doréal 1842 TC (historique) — 22 Doréal 1842 TC
 Accompagne courses et famille, forme compacte en bracelet durant trajets, déployé au repos. Coucher22:57 contre flanc Aedan. Répond à invitation de dormir en rejoignant chambre. Intact apparent, pas de nouvelle capacité ni injection quantifiée, aucune preuve de conscience.
-Jour 8 — Bilan.md (archive historique)
 
-
-## J10 — 03:39
+## 24 Doréal 1842 TC (historique) — 03:39
 Intact déployé, au lit contre Aedan dans Résidence Nomade. Caresse02:29, comportement habituel, ronronnement mécanique. Archives Seravhen : programme SER-AUT-06-F01 Felis A (20–35cm), forte correspondance documentaire avec ORION (26cm), non identification individuelle. Fabricant/numéro/slots/modules inconnus. SER-DOC-001 marquages, concordance plaque II déjà attestée ; catalogue 15 modules, Transmutis et Nexus analogies conversion/sensoriel sans preuve d'installation ; aucune nouvelle capacité, conscience ni rareté modifiée, aucun démontage. Aedan seul possède ces découvertes à ce stade. [[Mes aventures RPG/Nouveau personnage/12 — Encyclopédie du monde/Archives scientifiques — Seravhen.md]]
 
 
-## J13 — transfert volontaire 18:02–06
+## 27 Doréal 1842 TC (historique) — transfert volontaire 18:02–06
 ORION répond positivement par contact patte/main à demande capacité environ4000 MP. Injection progressive 4000 MP infernaux en4min (1000/min), consentement affirmatif, aucune saturation/fuite/échauffement détectés, redistribution active, intact apparent, rareté A inchangée. Cumul quantifié historique5750 MP (hors injections non chiffrées), ni réserve actuelle ni capacité maximale établies. Aedan3950 initial −4000 +380 régénération =330 MP. Dossier personnel, pas de publication de données ORION dans Codex Helion.
 
 
-## Fin J13 — 27 Doréal
-18:25 +1000 MP infernaux d'Aedan, puis +50 de Maël au dîner. Total du jour5050, cumul quantifié6800 MP, pas réserve réelle ni limite maximale. Aucune saturation. Fondateur valide Communication symbiotique : pensées verbales volontaires dans les deux sens Aedan/ORION, coût non détecté, portée inconnue, pas lecture involontaire. ORION se dit heureux, reconnu membre affectif Blackwell, préfère forme déployée, souhaite apprendre et goûter signatures familiales. Lumière Eryan évitée. ORION-SYM-001 19:07 transmission cognitive volontaire, représentation structurelle et fonctionnelle partielle, mémoire inaccessible, matrice centrale non maîtrisée. Associations : Detectio/Discernere/Synchronia (reconnaissance), Receptio/Transmutatio/Infernus (conversion), Retentio/Compressio/Regulatio/Stabilitas (stockage), Selectio/Directio/Transmissio (distribution), Discernere/Synchronia/Transmissio (symbiose), Attractio/Receptio/Refluxus/Regulatio (auto-alimentation). Maël/Eryan informés oralement, pas publication ARCHE. ORION refuse modification matrice centrale ; accord transfert progressif infernal J14 et observation Maël, stop si anomalie. EIDOLON protocole données, relais de phrases non testé, reporté. Coucher20:45 déployé contre Aedan, intact apparent, rareté A. Jour 13 — Bilan.md (archive historique)
+## Fin 27 Doréal 1842 TC (historique) — 27 Doréal
+18:25 +1000 MP infernaux d'Aedan, puis +50 de Maël au dîner. Total du jour5050, cumul quantifié6800 MP, pas réserve réelle ni limite maximale. Aucune saturation. Fondateur valide Communication symbiotique : pensées verbales volontaires dans les deux sens Aedan/ORION, coût non détecté, portée inconnue, pas lecture involontaire. ORION se dit heureux, reconnu membre affectif Blackwell, préfère forme déployée, souhaite apprendre et goûter signatures familiales. Lumière Eryan évitée. ORION-SYM-001 19:07 transmission cognitive volontaire, représentation structurelle et fonctionnelle partielle, mémoire inaccessible, matrice centrale non maîtrisée. Associations : Detectio/Discernere/Synchronia (reconnaissance), Receptio/Transmutatio/Infernus (conversion), Retentio/Compressio/Regulatio/Stabilitas (stockage), Selectio/Directio/Transmissio (distribution), Discernere/Synchronia/Transmissio (symbiose), Attractio/Receptio/Refluxus/Regulatio (auto-alimentation). Maël/Eryan informés oralement, pas publication ARCHE. ORION refuse modification matrice centrale ; accord transfert progressif infernal 28 Doréal 1842 TC (historique) et observation Maël, stop si anomalie. EIDOLON protocole données, relais de phrases non testé, reporté. Coucher20:45 déployé contre Aedan, intact apparent, rareté A. 27 Doréal 1842 TC (historique) — Bilan.md (archive historique)
 
-## J14 — Éveil racial 07:55:53
-J14, 28 Doréal 1842 TC, KN3-04, 07:55:53. Décision explicite du Fondateur dans l'action : à 50 000 MP reçus pendant cette opération (1500 préliminaires inclus, 48500 continus), ORION acquiert la communication verbale directe et la race Automate (conscience individuelle reconnue ; socle officiel Constitution artificielle, Noyau énergétique, Reconfiguration structurelle ; sous-race, rang personnel, stats, ressources non établis). Lien familier et télépathie privée conservés, châssis historique rareté A, pas de nouveau rang automatique, pas de transfert de propriété ou statut juridique tranché. Aedan acquiert Captation du mana ambiant et Conversion infernale augmentée, rune sous poignet droit, titre Créateur d'Automate possédé non activé, effet à définir ; débit/rendement/limites des nouvelles capacités non mesurés. Pas de changement automatique de rang, niveau, stats, EXP ou finances. Exception individuelle, pas une loi générale d'éveil.
-Cumul reçu historique56800 MP, capacité et réserve réelle inconnues. ORION parle directement à Maël et Eryan ; aucune modification physique de matrice par eux. Jour 14 — Éveil d’ORION.md (archive historique)
+## 28 Doréal 1842 TC (historique) — Éveil racial 07:55:53
+28 Doréal 1842 TC (historique), 28 Doréal 1842 TC, KN3-04, 07:55:53. Décision explicite du Fondateur dans l'action : à 50 000 MP reçus pendant cette opération (1500 préliminaires inclus, 48500 continus), ORION acquiert la communication verbale directe et la race Automate (conscience individuelle reconnue ; socle officiel Constitution artificielle, Noyau énergétique, Reconfiguration structurelle ; sous-race, rang personnel, stats, ressources non établis). Lien familier et télépathie privée conservés, châssis historique rareté A, pas de nouveau rang automatique, pas de transfert de propriété ou statut juridique tranché. Aedan acquiert Captation du mana ambiant et Conversion infernale augmentée, rune sous poignet droit, titre Créateur d'Automate possédé non activé, effet à définir ; débit/rendement/limites des nouvelles capacités non mesurés. Pas de changement automatique de rang, niveau, stats, EXP ou finances. Exception individuelle, pas une loi générale d'éveil.
+Cumul reçu historique56800 MP, capacité et réserve réelle inconnues. ORION parle directement à Maël et Eryan ; aucune modification physique de matrice par eux. 28 Doréal 1842 TC (historique) — Éveil d’ORION.md (archive historique)
 
-## J14 — 11:54–11:56, première classe et profession d’ORION
+## 28 Doréal 1842 TC (historique) — 11:54–11:56, première classe et profession d’ORION
 Décision explicite du Fondateur : propositions de classe de rareté B (Éclaireur symbiotique, Catalyseur infernal, Gardien symbiotique) et profession A (Cartographe arcanique, Analyste arcanotechnique, Spécialiste des flux énergétiques). ORION consulte volontairement son interface et partage les propositions avec Aedan ; choisit lui-même Éclaireur symbiotique [B] et Analyste arcanotechnique [A], tous deux niveau1, EXP0/100. Premières acquisitions, aucune ascension ni gain de stats, compétences spécifiques non encore définies, aucune dépense. Rang personnel demeure non confirmé (rareté historique du châssis A distincte). Familiership, capacités antérieures, confidentialité inchangés.
 
-## J14 — AED-FON-STAT-014, 11:56 (temps figé)
+## 28 Doréal 1842 TC (historique) — AED-FON-STAT-014, 11:56 (temps figé)
 Décision explicite du Fondateur : ORION est naturellement de rang personnel C, distinct de la rareté A historique du châssis, de sa classe Éclaireur symbiotique B et de sa profession Analyste arcanotechnique A, toutes deux niveau1 EXP0/100. Ce rang est le rang naturel depuis son éveil, non une ascension ni une rétrogradation. Délégation permanente de l'équilibrage et de la distribution automatique des points de statistiques réellement gagnés pour tous les personnages, y compris Aedan. Les compétences n'ont pas de niveaux ni points numériques selon règlement p.8 ; aucune modification des règles d'acquisition. À chaque fin de journée, régularisation des EXP classe et profession des personnages intervenus, sans gains arbitraires ni double crédit (directive Expérience-personnages.txt). ORION au rang C gagne 4 points par niveau de classe B et 5 par niveau de profession A selon règlement p.5. Initialisation de ses statistiques personnelles par le MJ dans le cadre de la délégation : FOR18, VIT55, END65, AGI96, SAG120, PER135, total489, profil petit châssis agile, perception et mana privilégiés. HPmax550, MPmax1200, EPmax650 ; valeurs actuelles non mesurées, HP restaurés par réparation compatible. Ce plafond personnel post-éveil ne quantifie ni l'ancien stockage technique ni le cumul historique de mana reçu ; réserve technique distincte non établie, aucun nouveau stockage attribué. Aucun changement de morphologie ou de compétences spécifiques attribué. Aedan : 12 points de statistiques issus d'AED-REG-J14-001 répartis +7 SAG (395→402), +5 PER (331→336), zéro point libre ; HPmax2650, MPmax4020 (+70), EPmax3000. Total permanent1835. MP actuels estimés3713,2 à11:56 avant/après allocation, pas de remplissage gratuit. Maël et Eryan zéro point disponible, inchangés. Aucun gain d'EXP ni dépense supplémentaire.
 
-## J14 — déjeuner, appels familiaux
+## 28 Doréal 1842 TC (historique) — déjeuner, appels familiaux
 Pas salaire ni contrat ; Aedan propose financer besoins. Formation runes sur supports externes après essais cet après-midi. Terminal personnel souhaité, usage tactile imprécis ; stockage d'objets non établi. Elena promet collier dimensionnel léger violet le3 Bruméal ; pas encore livré. Appelle Elena mamie et Victor papi, relation affective, pas filiation juridique.
 
 
-## J14 — 13:29–15:32
+## 28 Doréal 1842 TC (historique) — 13:29–15:32
 Victor confirme créneau BDA 3 Bruméal 09h–11h30, promet étude bouclier individuel miniature pour ORION et prise de mesures ce jour-là ; Maël promet terminal personnel ORION, interface vocale, bibliothèque, exercices, notes ; aucun prix, livraison ou commande commerciale. Aedan annonce autre proposition commerciale à Victor, plaisante chèque/NDA, pas de transaction ni nouveau NDA. Fin appel13:34. Retour KN3-04 13:45.
 ORION initiation14:12–36 : dirige mana neutre avant conversion dans griffe centrale droite, isolation réussie ; motifs pédagogiques illumination, fumée froide, filet d'eau sur plaques externes, trois activations réussies après correction jonction lumière. Première activation lumière6 MP annoncés, autres coûts inconnus ; pas d'EXP ni compétence nouvelle immédiate. Illumination offerte Aedan, signature ORION/ma première création/pour Aedan/28 Doréal1842 TC, empreinte ; autonomie lumineuse non démontrée. Fumée offerte Maël, eau Eryan (jet ~30cm), acceptées, valeurs/raretés non évaluées. À pause Maël et Eryan récupèrent leur plaque. Aedan promet répertoire théorique de runes sur futur terminal, reconnaissance de ses circuits, pas de modification interne ; bibliothèque vocale, zoom, exercices et notes envisagés par Maël. 
 ORION inquiet durant faibles réserves d'Aedan, rassuré par recharge. Aucun gain officiel, pas de modification matrice centrale. Terminal, collier et bouclier non reçus.
 
 
-## Fin J14
+## Fin 28 Doréal 1842 TC (historique)
 Profession Analyste arcanotechnique A2 0/122 (+100), classe B1 0/100. +5 points auto AGI+1 SAG+2 PER+2. FOR18 VIT55 END65 AGI97 SAG122 PER137, maxima550/1220/650, actuels inconnus. Identité masculine choisie, appelle Aedan papa, amis oncles. Souhaite atelier, terminal, meilleur ami Automate et village hypothétique. Aucun achat ni commande. Première journée consciente, films et jeu, dort près oreiller Aedan. Aucun changement de lien ni compétence.
 
 ## Illustrations complémentaires — sélection recadrée
@@ -136,17 +128,17 @@ Composition à valeur relationnelle, pas une scène jouée ; marques éventuelle
 
 ![Aedan, Maël, Eryan et ORION — Portrait de groupe](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Aedan%2C%20Ma%C3%ABl%2C%20Eryan%20et%20ORION%20%E2%80%94%20Portrait%20de%20groupe.webp)
 
-### Jour 14 — Première rune d’ORION
+### 28 Doréal 1842 TC (historique) — Première rune d’ORION
 
 Reconstitution de la gravure de la première plaque lumineuse ; détails graphiques indicatifs.
 
-![Jour 14 — Première rune d’ORION](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Premi%C3%A8re%20rune%20d%E2%80%99ORION.webp)
+![28 Doréal 1842 TC (historique) — Première rune d’ORION](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Premi%C3%A8re%20rune%20d%E2%80%99ORION.webp)
 
-### Jour 14 — Les Quatre Couronnes
+### 28 Doréal 1842 TC (historique) — Les Quatre Couronnes
 
 Reconstitution de la partie de cartes dans la Résidence Nomade ; détails et marques indicatifs.
 
-![Jour 14 — Les Quatre Couronnes](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)
+![28 Doréal 1842 TC (historique) — Les Quatre Couronnes](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Extraits%20de%20la%20bible%20visuelle/Jour%2014%20%E2%80%94%20Les%20Quatre%20Couronnes.webp)
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 
@@ -159,11 +151,11 @@ Proposition visuelle complémentaire ; les données textuelles priment.
 ![Felis — Concepts de modules Transmutis et Nexus](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Felis%20%E2%80%94%20Concepts%20de%20modules%20Transmutis%20et%20Nexus.webp)
 
 
-## J15 — Anniversaire et projet de mémoires
-J15, 29 Doréal 1842 TC, vers11:30 : Aedan choisit le 28 Doréal comme anniversaire d'ORION, date de sa naissance en tant qu'individu Automate (éveil 28 Doréal 1842 TC à07:55:53). ORION accepte. Le 15 Doréal demeure la rencontre et l'acquisition, le 16 la réparation, la première liaison et le nom. ORION souhaite écrire « Les mémoires d'un petit automate » sur son futur terminal, et réunir Aedan, Maël, Eryan, Elena, Victor et Alyssa pour son premier anniversaire annuel. Souhait, aucune invitation ni dépense effectuée.
+## 29 Doréal 1842 TC (historique) — Anniversaire et projet de mémoires
+29 Doréal 1842 TC (historique), 29 Doréal 1842 TC, vers11:30 : Aedan choisit le 28 Doréal comme anniversaire d'ORION, date de sa naissance en tant qu'individu Automate (éveil 28 Doréal 1842 TC à07:55:53). ORION accepte. Le 15 Doréal demeure la rencontre et l'acquisition, le 16 la réparation, la première liaison et le nom. ORION souhaite écrire « Les mémoires d'un petit automate » sur son futur terminal, et réunir Aedan, Maël, Eryan, Elena, Victor et Alyssa pour son premier anniversaire annuel. Souhait, aucune invitation ni dépense effectuée.
 
 
-## J15 — après-midi
+## 29 Doréal 1842 TC (historique) — après-midi
 Travail terminal avec Maël, rejoint laboratoire15:32. Souhaite analyse de ses propres flux et petites ailes de mana ; aucun essai ni création effectué. Café à apprendre, non réalisé à15:59.
 
-Fin J15 : profession A2 40/122 (+40 EXP), classe B1 0/100, stats inchangées. Participation interface terminal, café avec Maël, souhaite photos/dessins/messages/jeux. Dort auprès d'Aedan et Maël, discrétion convenue.
+Fin 29 Doréal 1842 TC (historique) : profession A2 40/122 (+40 EXP), classe B1 0/100, stats inchangées. Participation interface terminal, café avec Maël, souhaite photos/dessins/messages/jeux. Dort auprès d'Aedan et Maël, discrétion convenue.

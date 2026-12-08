@@ -9,12 +9,12 @@ id: PNJ-AED-VALMONT
 date_univers: "1842 TC — 15 Doréal"
 derniere_validation: null
 sources:
-  - "Scènes jouées du jour 1 ; bilan AED-J1-002"
+  - "Scènes jouées du 15 Doréal 1842 TC (historique) ; bilan AED-J1-002"
 ---
 
 # Edric Valmont
 
-Marchand retraité, collectionneur depuis près d'un siècle. A acheté l'automate en 1795 TC. A cédé l'automate et deux plaques à Aedan pour 32 000 P sans garantie ni retour. A transmis rapport, photos, historique ; plaques originales à récupérer par Alyssa. Contact téléphonique indirect au J1. Race, âge et rang inconnus.
+Marchand retraité, collectionneur depuis près d'un siècle. A acheté l'automate en 1795 TC. A cédé l'automate et deux plaques à Aedan pour 32 000 P sans garantie ni retour. A transmis rapport, photos, historique ; plaques originales à récupérer par Alyssa. Contact téléphonique indirect au 15 Doréal 1842 TC (historique). Race, âge et rang inconnus.
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

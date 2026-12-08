@@ -9,7 +9,7 @@ id: FAM-AED-VARYN
 date_univers: "1842 TC — 28 Doréal"
 derniere_validation: "2026-12-04"
 sources:
-  - "Demande du joueur : actualiser Maël et inventer les éléments nécessaires, après J14 ; compléments biographiques délégués."
+  - "Demande du joueur : actualiser Maël et inventer les éléments nécessaires, après 28 Doréal 1842 TC (historique) ; compléments biographiques délégués."
 ---
 
 # Famille Varyn

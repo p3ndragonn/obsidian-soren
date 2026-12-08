@@ -9,12 +9,12 @@ id: PNJ-AED-LENA
 date_univers: "1842 TC — 16 Doréal"
 derniere_validation: null
 sources:
-  - "Scènes jouées J2"
+  - "Scènes jouées 16 Doréal 1842 TC (historique)"
 ---
 
 # Léna Arven
 
-Humaine, apparence ~30 ans, chignon châtain, lunettes, gilet bordeaux, chemise crème. Réceptionniste Guilde des Aventuriers aux Portes d'Orion. J2 09:23–39 traite l'éligibilité Or/Bronze et permis EXP-KH-1842-016. Rang, classe, profession, âge exact et vie privée inconnus. Jour 2 — Bilan.md (archive historique).
+Humaine, apparence ~30 ans, chignon châtain, lunettes, gilet bordeaux, chemise crème. Réceptionniste Guilde des Aventuriers aux Portes d'Orion. 16 Doréal 1842 TC (historique) 09:23–39 traite l'éligibilité Or/Bronze et permis EXP-KH-1842-016. Rang, classe, profession, âge exact et vie privée inconnus. 16 Doréal 1842 TC (historique) — Bilan.md (archive historique).
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

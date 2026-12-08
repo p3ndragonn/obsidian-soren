@@ -60,18 +60,14 @@ Révision initiale explicite : âge et rang modifiés avant toute scène ; long�
 ![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Elena Blackwell — Portrait officiel.webp]]
 
 
-## J7 — 21 Doréal 1842 TC
-J7 reçoit Eryan pour dîner19:30, accueille chaleureusement, propose fournisseurs meubles et introduction conseiller bancaire connu de longue date, conseille propriété personnelle Kharvoss et usage contractuel par société. Chambre amis pour Eryan, soirée anecdotes, invite à revenir. Aucun achat/financement.
-Jour 7 — Bilan.md (archive historique)
+## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
+21 Doréal 1842 TC (historique) reçoit Eryan pour dîner19:30, accueille chaleureusement, propose fournisseurs meubles et introduction conseiller bancaire connu de longue date, conseille propriété personnelle Kharvoss et usage contractuel par société. Chambre amis pour Eryan, soirée anecdotes, invite à revenir. Aucun achat/financement.
 
-## J8
+## 22 Doréal 1842 TC (historique)
 Petit-déjeuner Aedan/Eryan/Alyssa, informée familier ORION.11:31–38 facilite rendez-vous bancaire Gabriel Veldran qu'elle connaît depuis30 ans, conseille négocier. Aucun prêt ni garantie parentale.
-Jour 8 — Bilan intermédiaire.md (archive historique)
 
-
-## Fin J8 — 22 Doréal 1842 TC
+## Fin 22 Doréal 1842 TC (historique) — 22 Doréal 1842 TC
 Dîner familial, fière de création Arche, évoque canal vente Écrin d'Éther sans accord ; apprécie Eryan, invite à sortie commune. Visite famille Kharvoss semaine suivante à convenir.
-Jour 8 — Bilan.md (archive historique)
 
-## J14 — appel familial après déjeuner
+## 28 Doréal 1842 TC (historique) — appel familial après déjeuner
 Apprend éveil racial ORION et titre Créateur d'Automate (pas détails confidentiels). ORION l'appelle mamie ; promet collier dimensionnel léger pierre violette pour3 Bruméal, cadeau personnel non acquis, prix/capacité inconnus.

@@ -9,7 +9,7 @@ id: PNJ-AED-LYDIA
 date_univers: "1842 TC — 15 Doréal"
 derniere_validation: null
 sources:
-  - "Scènes jouées du jour 1 ; bilan AED-J1-002"
+  - "Scènes jouées du 15 Doréal 1842 TC (historique) ; bilan AED-J1-002"
 ---
 
 # Lydia

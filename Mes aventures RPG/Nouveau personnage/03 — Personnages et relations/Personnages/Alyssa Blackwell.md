@@ -60,25 +60,21 @@ Révision initiale explicite : âge et rang modifiés avant toute scène ; long�
 ![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Alyssa Blackwell — Portrait officiel.webp]]
 
 
-## J7 — 21 Doréal 1842 TC
-Récupère deux plaques originales J6, relevés3D J7, compléments traduction21:04 (matrice progressive, signature référence, mémoire indépendante énergie, extensions/interfaces, remplacement périphérique, préserver matrice, retour atelier pour modifications majeures).21:22 emblème commun plaqueII/châssis ORION, périphérie distincte, fabricant inconnu, restitue originaux sans frais, conserve relevés et recherche. Observe injection1000MP et conversion/initiation sensorielle, aucun démontage. Expertise indépendante future entreprise de principe, souhaite liberté clientèle, aucun tarif ni contrat. Propose expertise patrimoniale avant prêt.
-Jour 7 — Bilan.md (archive historique)
+## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
+Récupère deux plaques originales 20 Doréal 1842 TC (historique), relevés3D 21 Doréal 1842 TC (historique), compléments traduction21:04 (matrice progressive, signature référence, mémoire indépendante énergie, extensions/interfaces, remplacement périphérique, préserver matrice, retour atelier pour modifications majeures).21:22 emblème commun plaqueII/châssis ORION, périphérie distincte, fabricant inconnu, restitue originaux sans frais, conserve relevés et recherche. Observe injection1000MP et conversion/initiation sensorielle, aucun démontage. Expertise indépendante future entreprise de principe, souhaite liberté clientèle, aucun tarif ni contrat. Propose expertise patrimoniale avant prêt.
 
-
-## J8 — Recherche confiée (22 Doréal, 08:10–08:18)
+## 22 Doréal 1842 TC (historique) — Recherche confiée (22 Doréal, 08:10–08:18)
 Aedan autorise Alyssa à étudier anonymement les précédents de reconnaissance des constructs comme familiers et les mécanismes historiques d'éveil des Automates conscients, sans divulguer ORION ni l'identité d'Aedan. Elle a vu la notification et comparé les Identifications ; aucun résultat d'archives encore acquis. Aucun délai, rémunération ou commande externe convenu. Les découvertes seront rapportées en jeu.
 
 
-## Fin J8 — 22 Doréal 1842 TC
+## Fin 22 Doréal 1842 TC (historique) — 22 Doréal 1842 TC
 Partenariat AI-PART-1842-001 — Alyssa Blackwell.md (archive historique) signé, 30j à première entrée professionnelle KN3, visite familiale exclue, 5 rapports Aedan dus,0 réalisés, confidentialité renforcée, activité indépendante conservée, aucune dépense. Propose soirée quatre avec Maël/Eryan, date non fixée. Aedan décrit Eryan comme ami, sans détails intimes.
-Jour 8 — Bilan.md (archive historique)
 
-
-## J10 — Accréditation
+## 24 Doréal 1842 TC (historique) — Accréditation
 02:29 III permanente validée par Aedan, profil administratif ; cristal personnel non remis, authentification physique en attente. Aucun accès physique joué ni notification attestée, archives professionnelles autorisées selon droits, confinements interdits. AI-PART-1842-001 non déclenché, aucun paiement ni rapport nouveau.
 
-## J14 — 08:30–08:35, appel Alyssa
+## 28 Doréal 1842 TC (historique) — 08:30–08:35, appel Alyssa
 08:14–16 Aedan révèle impossibilité actuelle d'éveil EIDOLON et rassure ORION, lui promet la possibilité de chercher d'autres automates évolutifs sans engagement d'achat. Autorise ORION à ouvrir la conversation avec Alyssa ; demande à Maël/Eryan de faire ranger EIDOLON, autorisation ponctuelle de rangement ordinaire KN3-04 sans manipulation des artefacts protégés, Eryan transmet demande, EIDOLON accepte. 08:30 appel vidéo, ORION parle et annonce race Automate/interface personnelle à Alyssa, qui est stupéfaite. Aedan révèle son titre Créateur d'Automate et son effet général. 08:32–35 transmet l'engagement complémentaire de confidentialité AI-NDA-1842-001 — Alyssa Blackwell.md (archive historique), signé par Alyssa à08:35 après lecture. Aucune révélation du protocole détaillé, aucune publication, aucun frais, partenariat préexistant inchangé, appel en cours. Aedan décide de la suite.
 
-## J14 — fin appel Alyssa 08:35–09:00
+## 28 Doréal 1842 TC (historique) — fin appel Alyssa 08:35–09:00
 Sous NDA, Aedan communique oralement recherches Helion/Primordia, 144 combinaisons, transfert50000 à ORION, éveil, titre, rune et premier résultat311 MP/min. Alyssa propose examen visuel/énergétique sans prélèvement le3 Bruméal matin, Aedan accepte, rendez-vous BDA sans heure exacte. Autorise Alyssa à informer Victor uniquement de sa venue pour voir Aedan ; message prévu après appel, pas encore attesté. Alyssa rapporte notices de maintenance, emblèmes secondaires non identifiés, recherche archives ordinaires : essaimage conscient par germe volontaire sur matrice vierge compatible, références à Ilyr, demande fonds spécialisés en cours, pas de vérification de son récit ni de genèse matricielle. Aedan envisage Seravhen mois prochain (Bruméal), Alyssa propose participer selon disponibilité ; dates/équipe/modalités non fixées, Aedan lui redira. Appel terminé09:00. Aucun frais ni publication.

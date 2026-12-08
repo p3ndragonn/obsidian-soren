@@ -1,8 +1,6 @@
 # Helga Dornel
 
-Naine, employée Chambre Guildes et Entreprises Portes d'Orion, veste marine brodée argent, lunettes rondes. Rencontre J8 10:24–11:29, présente formes juridiques, reçoit statuts et frais, transmet attestation provisoire AI-1842-001. Grade et rang inconnus.
-
-Source : Jour 8 — Bilan intermédiaire.md (archive historique).
+Naine, employée Chambre Guildes et Entreprises Portes d'Orion, veste marine brodée argent, lunettes rondes. Rencontre 22 Doréal 1842 TC (historique) 10:24–11:29, présente formes juridiques, reçoit statuts et frais, transmet attestation provisoire AI-1842-001. Grade et rang inconnus.
 
 ## Illustrations complémentaires — sélection recadrée
 
