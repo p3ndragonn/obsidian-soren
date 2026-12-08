@@ -1,6 +1,6 @@
 ---
 type: mortalite
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: a_definir
 visibilite: fondateur

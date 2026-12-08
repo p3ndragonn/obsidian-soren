@@ -1,14 +1,14 @@
 ---
 type: referentiel_complementaire
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide_par_delegation_fondateur
 visibilite: fondateur
 id: AED-FON-AUT-001
-date_univers: "1842 TC — 22 Doréal, J8, 08:18"
+date_univers: "1842 TC — 22 Doréal, 22 Doréal 1842 TC (historique), 08:18"
 sources:
   - "Codex universel des races, pp. 77–79, race 25 — Automates"
-  - "Demande explicite du Fondateur J8 : créer une histoire et 2–3 méthodes d'obtention d'un Automate conscient, à découvrir ultérieurement par Alyssa"
+  - "Demande explicite du Fondateur 22 Doréal 1842 TC (historique) : créer une histoire et 2–3 méthodes d'obtention d'un Automate conscient, à découvrir ultérieurement par Alyssa"
 ---
 # Automates conscients — Origines et voies d’éveil
 
@@ -33,7 +33,7 @@ Procédé historiquement attesté mais presque perdu : un noyau de genèse inéd
 
 ## Pistes de recherches d'Alyssa (déblocage narratif)
 
-Le 22 Doréal J8, Aedan a autorisé une recherche confidentielle sur les précédents de familiers artificiels et l'éveil conscient. Alyssa connaît la notification de familier d'ORION, le partage passif et les deux Identifications, non le contenu de cette fiche. Elle n'a pas encore consulté de résultat.
+Le 22 Doréal 22 Doréal 1842 TC (historique), Aedan a autorisé une recherche confidentielle sur les précédents de familiers artificiels et l'éveil conscient. Alyssa connaît la notification de familier d'ORION, le partage passif et les deux Identifications, non le contenu de cette fiche. Elle n'a pas encore consulté de résultat.
 - Première étape, archives ordinaires de l'Ordre des Experts : registre historique d'une filiation par essaimage et distinction châssis/individu, avec témoignages contemporains anonymisés. Permet de confirmer la méthode traditionnelle et ses limites ; ne pas annoncer d'exclusivité.
 - Deuxième étape, fonds historiques spécialisés : copies fragmentaires des Annales du Premier Éveil, recoupements indépendants du cas Ilyr. Permet d'établir la réalité de l'éveil endogène et les limites des preuves historiques.
 - Troisième étape, fonds techniques rares : inventaires et comptes rendus anciens de genèse matricielle, incomplets quant aux procédés. Peut nécessiter accès, demandes et travail supplémentaire ; aucune recette immédiatement utilisable. Les documents n'établissent pas que Kharvoss ou Seravhen possédaient cette technologie.

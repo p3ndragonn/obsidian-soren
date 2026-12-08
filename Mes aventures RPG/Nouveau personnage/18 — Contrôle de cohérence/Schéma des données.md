@@ -1,6 +1,6 @@
 ---
 type: schema
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: protocole
 visibilite: joueur
