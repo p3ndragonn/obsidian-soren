@@ -1,6 +1,6 @@
 ---
 type: economie
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,30 +14,32 @@ sources:
 
 # Commerce entre les royaumes
 
+> Référence du monde : les événements, prix constatés, engagements et chiffres de l’ancienne campagne sont historiques ; ils ne constituent ni un état comptable actuel ni une transaction du nouveau personnage.
+
 Paix et complémentarité commerciale : Eldoria fournit artisanat, agriculture, minerais et enchantements ; Nexaris fournit composants, connaissances, machines et énergie ; Valthéria combine négoce, produits hybrides et investissements, importe composants et enchantements spécialisés. Chaque royaume conserve réglementation commerciale, fiscalité et contrôles frontaliers. Artefacts anciens, matériaux exceptionnellement rares et certains équipements militaires peuvent être soumis à autorisations d'exportation ; règles précises non définies. Aucun contrat ni flux chiffré établi.
 
 ## Grandes entreprises
 ### Eldoria
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Les Forges Dornheim|Les Forges Dornheim]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Les Distilleries d'Argent|Les Distilleries d'Argent]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Compagnie maritime Montclair|Compagnie maritime Montclair]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Les Domaines Bellecombe|Les Domaines Bellecombe]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Les Forges Dornheim|Les Forges Dornheim]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Les Distilleries d'Argent|Les Distilleries d'Argent]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Compagnie maritime Montclair|Compagnie maritime Montclair]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Les Domaines Bellecombe|Les Domaines Bellecombe]]
 
 ### Nexaris
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Ironfeld Industries|Ironfeld Industries]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Noctarys Technologies|Noctarys Technologies]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Solvex Énergie|Solvex Énergie]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Westhaven Transport|Westhaven Transport]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Axiome Mécanique|Axiome Mécanique]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Ironfeld Industries|Ironfeld Industries]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Noctarys Technologies|Noctarys Technologies]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Solvex Énergie|Solvex Énergie]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Westhaven Transport|Westhaven Transport]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Axiome Mécanique|Axiome Mécanique]]
 
 ### Valthéria
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Grimforge Manufacture|Grimforge Manufacture]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Aetheron Aéronautique|Aetheron Aéronautique]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Azarion Innovations|Azarion Innovations]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Consortium Marélys|Consortium Marélys]]
-- [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Riverwell Gastronomie|Riverwell Gastronomie]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Grimforge Manufacture|Grimforge Manufacture]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Aetheron Aéronautique|Aetheron Aéronautique]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Azarion Innovations|Azarion Innovations]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Consortium Marélys|Consortium Marélys]]
+- [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Riverwell Gastronomie|Riverwell Gastronomie]]
 Guildes professionnelles distinctes des entreprises productrices. Millions de petits commerces, ateliers et exploitations ; pas de monopole présumé.
 
 
-## Entreprise créée J8
-[[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/Arche Industries.md]] — Valthéria, Portes d'Orion, société indépendante en phase de démarrage ; aucun flux commercial encore réalisé.
+## Entreprise créée 22 Doréal 1842 TC (historique)
+[[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/Arche Industries.md]] — Valthéria, Portes d'Orion, société indépendante en phase de démarrage ; aucun flux commercial encore réalisé.

@@ -1,6 +1,6 @@
 ---
 type: exploration
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur

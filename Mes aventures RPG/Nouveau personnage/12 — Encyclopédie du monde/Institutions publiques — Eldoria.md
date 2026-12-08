@@ -1,6 +1,6 @@
 ---
 type: institutions
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -16,7 +16,7 @@ sources:
 
 Administration traditionnelle hiérarchisée, décentralisée entre couronne et ducs. Les ducs restent soumis aux lois ; procédure royale possible en cas de manquement grave.
 
-Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]].
+Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]].
 
 | Institution | Fonction |
 |---|---|
@@ -30,4 +30,4 @@ Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|El
 | Chambre des Guildes | Représentation économique |
 | Archives royales | Documents historiques et administratifs |
 
-Dirigeants individuels et procédures précises à définir. [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/Convention des Trois Couronnes et justice|Convention des Trois Couronnes et justice]] · [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/Forces de sécurité|Forces de sécurité]].
+Dirigeants individuels et procédures précises à définir. [[Mes aventures RPG/Nouveau personnage/12 — Encyclopédie du monde/Convention des Trois Couronnes et justice|Convention des Trois Couronnes et justice]] · [[Mes aventures RPG/Nouveau personnage/12 — Encyclopédie du monde/Forces de sécurité|Forces de sécurité]].

@@ -1,6 +1,6 @@
 ---
 type: entreprise
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -14,8 +14,8 @@ sources:
 
 # Compagnie maritime Montclair
 
-- Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
-- Implantation : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Port-Lysandre|Port-Lysandre]]
+- Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Eldoria|Eldoria]]
+- Implantation : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Port-Lysandre|Port-Lysandre]]
 - Activité : Transport maritime, import-export et entrepôts portuaires
-- Famille associée : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Montclair|Maison Montclair]]
+- Famille associée : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Montclair|Maison Montclair]]
 Propriétaire juridique, dirigeants, capitaux, chiffre d'affaires, bénéfices, effectifs, contrats et patrimoine non définis. Comptes distincts des finances personnelles. Aucune transaction jouée.

@@ -1,6 +1,6 @@
 ---
 type: modele
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: modele
 visibilite: joueur

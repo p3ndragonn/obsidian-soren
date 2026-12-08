@@ -1,6 +1,6 @@
 ---
 type: institutions
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -16,7 +16,7 @@ sources:
 
 Constitution, institutions représentatives et services publics développés. Les technologies n'accèdent pas automatiquement aux statistiques privées ni à l'interface mentale.
 
-Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Nexaris|Nexaris]].
+Royaume : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Nexaris|Nexaris]].
 
 | Institution | Fonction |
 |---|---|
@@ -30,4 +30,4 @@ Royaume : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Nexaris|Ne
 | Institut national de recherche | Coordination scientifique |
 | Autorité financière | Contrôle banques et entreprises |
 
-Dirigeants individuels et procédures précises à définir. [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/Convention des Trois Couronnes et justice|Convention des Trois Couronnes et justice]] · [[Mes aventures RPG/Aeden/12 — Encyclopédie du monde/Forces de sécurité|Forces de sécurité]].
+Dirigeants individuels et procédures précises à définir. [[Mes aventures RPG/Nouveau personnage/12 — Encyclopédie du monde/Convention des Trois Couronnes et justice|Convention des Trois Couronnes et justice]] · [[Mes aventures RPG/Nouveau personnage/12 — Encyclopédie du monde/Forces de sécurité|Forces de sécurité]].

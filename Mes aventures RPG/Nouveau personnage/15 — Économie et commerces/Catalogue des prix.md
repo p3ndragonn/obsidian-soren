@@ -1,6 +1,6 @@
 ---
 type: prix
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -12,6 +12,8 @@ sources: []
 ---
 
 # Catalogue des prix
+
+> Référence du monde : les événements, prix constatés, engagements et chiffres de l’ancienne campagne sont historiques ; ils ne constituent ni un état comptable actuel ni une transaction du nouveau personnage.
 
 | ID | Date | Lieu/commerçant | Produit/service | Rareté si applicable | Quantité/unité | Prix en P | Offre ou paiement | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,8 +34,8 @@ Prix en P, non constatés lors d'une transaction, pas de tarifs garantis.
 | Loyer mensuel confortable | 700 | 1500 | 1100 |
 | Coupe de cheveux | 15 | 30 | 20 |
 
-Téléportation entre les trois capitales : environ 10 000 P par personne et trajet (voir [[Mes aventures RPG/Aeden/04 — Monde et lieux/Réseaux de transport|Réseaux de transport]]).
+Téléportation entre les trois capitales : environ 10 000 P par personne et trajet (voir [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Réseaux de transport|Réseaux de transport]]).
 
-## Prix constatés J8
+## Prix constatés 22 Doréal 1842 TC (historique)
 Constitution SPA3000 P payé ; tenue compte Arche60 P/mois non prélevée ; international0,05% négocié. Le Chêne d'Argent cerf38, eau0, crème brûlée10 ; total48 payé. Contrat spectres9680 P payé. Prix spécifiques non barèmes universels.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+Jour 8 — Bilan intermédiaire.md (archive historique d’Aeden)

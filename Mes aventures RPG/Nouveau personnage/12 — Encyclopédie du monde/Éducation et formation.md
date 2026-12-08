@@ -1,6 +1,6 @@
 ---
 type: education
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -20,12 +20,12 @@ Eldoria : écoles locales, apprentissage, académies. Nexaris : enseignement pub
 
 | Établissement | Ville | Spécialité |
 |---|---|---|
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Académie royale d'Auréval|Académie royale d'Auréval]] | Auréval | Diplomatie et administration |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Académie supérieure des Arcanes|Académie supérieure des Arcanes]] | Arcanélys | Magie et enchantement |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Institut des Maîtres Forgerons|Institut des Maîtres Forgerons]] | Khazdûren | Forge et métallurgie |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Université nationale de Néopolis|Université nationale de Néopolis]] | Néopolis | Sciences et économie |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Institut supérieur de Magitech|Institut supérieur de Magitech]] | Luméra | Recherche et ingénierie |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Académie mécanique d'Automéria|Académie mécanique d'Automéria]] | Automéria | Mécanique et corps artificiels |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Université royale d'Astréval|Université royale d'Astréval]] | Astréval | Enseignement multidisciplinaire |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Institut d'Innovation de Novaréa|Institut d'Innovation de Novaréa]] | Novaréa | Technologies hybrides |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Académie aéronautique d'Éther|Académie aéronautique d'Éther]] | Aetheris | Ingénierie et navigation aérienne |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Académie royale d'Auréval|Académie royale d'Auréval]] | Auréval | Diplomatie et administration |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Académie supérieure des Arcanes|Académie supérieure des Arcanes]] | Arcanélys | Magie et enchantement |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Institut des Maîtres Forgerons|Institut des Maîtres Forgerons]] | Khazdûren | Forge et métallurgie |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Université nationale de Néopolis|Université nationale de Néopolis]] | Néopolis | Sciences et économie |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Institut supérieur de Magitech|Institut supérieur de Magitech]] | Luméra | Recherche et ingénierie |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Académie mécanique d'Automéria|Académie mécanique d'Automéria]] | Automéria | Mécanique et corps artificiels |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Université royale d'Astréval|Université royale d'Astréval]] | Astréval | Enseignement multidisciplinaire |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Institut d'Innovation de Novaréa|Institut d'Innovation de Novaréa]] | Novaréa | Technologies hybrides |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Académie aéronautique d'Éther|Académie aéronautique d'Éther]] | Aetheris | Ingénierie et navigation aérienne |
