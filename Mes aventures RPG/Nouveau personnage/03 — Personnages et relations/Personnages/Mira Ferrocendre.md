@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -18,7 +18,7 @@ Naine adulte, cheveux châtains attachés, veste de protection grise et lunettes
 
 ## J6
 Message J5 21:12 lu05:21 : transmet KH-TR-001 (trois traductions presque complètes, une partielle), analyse autres documents en cours. Destinataire KH-00517:43, réception non vérifiée. Quatre S à analyser après transfert prévu J7, protocole passif puis faibles essais individuels sûrs ; pas interconnexion avant retour. Pas de résultat expérimental nouveau.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 6 — Bilan.md]]
+Jour 6 — Bilan.md (archive historique)
 
 ## Illustrations complémentaires — sélection recadrée
 

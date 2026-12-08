@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -38,7 +38,7 @@ Membre de la famille Azarion de Novaréa ; connaît Aedan par études et présen
 ## 6 — Particularités et évolution
 Identité et relation validées ; statut, compétences et équipement ordinaire complétés par délégation. Aucun secret majeur, paiement, EXP ou événement joué ajouté. Statut détaillé non automatiquement connu d’Aedan.
 
-![[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Darius Azarion — Portrait officiel.webp]]
+![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Darius Azarion — Portrait officiel.webp]]
 
 ## J14 — précisions biographiques de la rivalité
 Selon Aedan et Maël, leur rivalité initiale s'est transformée en coopération contre Darius pendant le double cursus. Ils reconnaissent ses talents tout en jugeant son attitude condescendante. Darius a joué indirectement un rôle dans leur amitié ; aucune connaissance de cette conversation par lui. Aedan suppose qu'il a rejoint l'entreprise familiale à Novaréa : hypothèse non vérifiée, ni emploi ni entreprise précisément établis. Aucun contact ou événement actuel avec Darius.

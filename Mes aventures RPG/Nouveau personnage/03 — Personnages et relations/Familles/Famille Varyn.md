@@ -1,6 +1,6 @@
 ---
 type: famille
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -18,11 +18,11 @@ Famille tiefling de Novaréa, milieu artisanal et technique stable, non noble, s
 
 | Membre | Parenté avec Maël | Âge | Activité |
 |---|---|---:|---|
-| [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Rhovan Varyn|Rhovan Varyn]] | Père | 246 | Maintenance d'infrastructures |
-| [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Sélène Varyn|Sélène Varyn]] | Mère | 238 | Formation professionnelle |
-| [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Nahla Varyn|Nahla Varyn]] | Sœur aînée | 101 | Ingénierie de réseaux civils |
-| [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Kaelis Varyn|Kaelis Varyn]] | Frère cadet | 49 | Instrumentation de mesure |
-| [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] | Fils cadet des deux aînés, frère aîné de Kaelis | 67 | Conception d'automates / exploration |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Rhovan Varyn|Rhovan Varyn]] | Père | 246 | Maintenance d'infrastructures |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Sélène Varyn|Sélène Varyn]] | Mère | 238 | Formation professionnelle |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Nahla Varyn|Nahla Varyn]] | Sœur aînée | 101 | Ingénierie de réseaux civils |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Kaelis Varyn|Kaelis Varyn]] | Frère cadet | 49 | Instrumentation de mesure |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] | Fils cadet des deux aînés, frère aîné de Kaelis | 67 | Conception d'automates / exploration |
 
 ## Histoire familiale
 Rhovan et Sélène ont choisi de transmettre une culture de l'apprentissage plutôt que d'imposer une profession. Les enfants ont grandi au contact des outils, des livres et des discussions de métier. Maël a particulièrement apprécié les mécanismes capables d'assister les personnes dans les tâches dangereuses. Il a reçu un soutien affectif pour son cursus avancé ; aucune bourse, somme ou dette historique inventée. Les parents respectent ses choix sentimentaux et son indépendance. Les échanges familiaux continuent lorsque les contraintes de chacun le permettent, surtout à distance pendant les expéditions.

@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur

@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -29,7 +29,7 @@ Chaleureuse, directe, expressive, dotée d'un humour taquin. N'apprécie pas que
 Mère de Maël. A favorisé son goût pour la transmission et sa manière de manifester l'affection par les gestes ordinaires. L'encourage à tenir ses engagements sans faire de son travail toute sa vie. Vit avec Rhovan. Aime les repas familiaux, les livres d'aventure et les jardins intérieurs. Prépare ses cours et organise des repas quand les enfants peuvent venir ; aucun rôle dans ARCHE.
 
 ## Suivi
-[[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
+[[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -29,7 +29,7 @@ Organisée, indépendante, protectrice sans être maternelle. Aime contredire Ma
 Sœur aînée de Maël. Elle lui a appris à présenter un projet devant un comité et à budgéter un prototype. Rivalité fraternelle bon enfant ; elle est une interlocutrice naturelle pour discuter des contraintes de l'atelier. Réside dans son propre logement à Novaréa ; dispose d'une vie professionnelle et sociale indépendante. Aime les randonnées et les jeux de stratégie. Aucun mariage, enfant ou projet entrepreneurial fixé à ce stade.
 
 ## Suivi
-[[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
+[[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

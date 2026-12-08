@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -38,40 +38,40 @@ Natif de Novaréa ; rencontre Aedan pendant les préparatifs d’admission, mêm
 ## 6 — Particularités et évolution
 Identité et relation validées ; statut, compétences et équipement ordinaire complétés par délégation. Aucun secret majeur, paiement, EXP ou événement joué ajouté. Statut détaillé non automatiquement connu d’Aedan.
 
-![[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Maël Varyn — Portrait officiel.webp]]
+![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Maël Varyn — Portrait officiel.webp]]
 
 
 ## 7 — Identité détaillée, habitudes et entourage (complément délégué J14)
 - Morphologie : 86 kg approximatifs, physique athlétique, queue tiefling préhensile déjà attestée ; pilosité et traits du portrait officiel priment, aucune retouche physique. Voix plutôt grave, chaleureuse, débit calme sauf enthousiasme technique. Droitier ; soigne ses cornes et outils. Tenue de travail pratique, vêtements souples hors atelier ; short de nuit au coucher J14.
 - Caractère : sociable, affectueux envers les proches consentants, humour sec, pragmatique et prudent en exploration, capable de persévérer excessivement sur un échec technique. Fierté de ses propres inventions, autonomie ; refuse d'être seulement le faire-valoir d'Aedan. Aime voyages, motos, cuisine, cartes, films, repos entre amis ; préfère outils réparables et interfaces lisibles. Inquiet des automatismes opaques et des accidents évitables. Peut refuser une mission ou contredire un ami.
-- Famille : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]], parents Rhovan (246 ans) et Sélène (238), sœur aînée Nahla (101), frère cadet Kaelis (49), tous à Novaréa ; milieu artisanal technique stable, indépendant des Blackwell. Aucun contact familial joué depuis arrivée Kharvoss.
-- Formation et souvenirs : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn — Parcours et souvenirs|Parcours et souvenirs]]. Double cursus avec Aedan, rivalité puis amitié grâce à leur concurrence commune avec Darius. Aucun nouveau gain rétroactif.
-- Relations : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Relations/Aedan et Maël Varyn|Aedan et Maël]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Relations/Maël Varyn et Eryan Valeris|Maël et Eryan]]. Darius : rival intellectuel du cursus, talent reconnu, pas d'hostilité criminelle ; position actuelle inconnue. ORION : affection, le traite comme personne autonome, promet terminal adapté ; n'est ni son propriétaire ni administrateur. Victor/Elena/Alyssa : entourage familial d'Aedan, relation ancienne par l'amitié, aucune procuration. 
+- Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]], parents Rhovan (246 ans) et Sélène (238), sœur aînée Nahla (101), frère cadet Kaelis (49), tous à Novaréa ; milieu artisanal technique stable, indépendant des Blackwell. Aucun contact familial joué depuis arrivée Kharvoss.
+- Formation et souvenirs : Parcours et souvenirs (archive historique). Double cursus avec Aedan, rivalité puis amitié grâce à leur concurrence commune avec Darius. Aucun nouveau gain rétroactif.
+- Relations : Aedan et Maël (archive historique) ; Maël et Eryan (archive historique). Darius : rival intellectuel du cursus, talent reconnu, pas d'hostilité criminelle ; position actuelle inconnue. ORION : affection, le traite comme personne autonome, promet terminal adapté ; n'est ni son propriétaire ni administrateur. Victor/Elena/Alyssa : entourage familial d'Aedan, relation ancienne par l'amitié, aucune procuration. 
 - Métier : conception d'automates, reconnaissance et soutien technique, maintenance ; privilégie modularité, retours d'état, arrêt sûr et réparation de terrain. Compétences déjà acquises uniquement ; J14 Captation du mana ambiant et Conversion infernale augmentée reconnues, rune violette sous poignet droit, régénération naturelle80 MP/min, capacités mesurées MAE-RUN-002 (280/560/850 MP/min incidents, 94/91/89 % assimilés). Débit total stabilisé maximum testé836,5 MP/min en ambiance x2 ; limite réelle inconnue. 
 - Projets : terminal ORION, miniaturisation, seconde unité EIDOLON, atelier/apport à négocier3 Bruméal, voyages et expéditions. Aucun transfert, aucune fabrication acquise. 
 - Dossier privé et motivations réservées : registre Fondateur ; connaissances non automatiquement accessibles au joueur. Les grades administratifs précis, niveau d'Identification, ressources financières et propriétés restent non vérifiés, ne pas inventer une habilitation ou un solde.
 
 ## Premier contact joué J6
 Appel21:02–21:29, rencontre à distance Eryan. Intéressé association, souhaite discuter financement, propriété intellectuelle, responsabilité et partage ; difficultés miniaturisation commande automates, souhaite examiner ORION avec permission. Retour annoncé24 Doréal Portes d'Orion ; organise déjeuner3 Bruméal12:00 et salon privé après-midi, réservation à faire. Amitié Aedan : admiration initiale puis affinité, nombreux donjons, quatre situations où au moins un risquait de ne pas revenir, Aedan dit avoir principalement protégé Maël ; anecdote vague >100 monstres/4 automates, issue inconnue. Maël rappelle repas/hygiène/loisirs à Aedan, réciproquement travail. Protocole de confiance confirmé, détails réservés, aucun accès transmis. Aucun changement stats/fortune connu.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 6 — Bilan.md]]
+Jour 6 — Bilan.md (archive historique)
 
 
 ## J7 — 21 Doréal 1842 TC
 J7 05:08 réservation demandée3 Bruméal midi–18h, non confirmée. 17:17 message Aedan,17:24 réponse, appel17:34 confirme retour Aedan, protocole non-retour levé, aucun accès transmis. Photos N3 et titre envoyés ; enthousiasme, retour24 maintenu, souhaite visite avant3 Bruméal, propose automates sécurité/maintenance. Aucun engagement d'association. Ne sait pas qu'Aedan refuse son accès ORION.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md]]
+Jour 7 — Bilan.md (archive historique)
 
 ## J8
 07:02 confirme table trois le3 Bruméal12h et salon privé jusqu'à18h, restaurant et prix inconnus. Retour annoncé24 Doréal. Aucun engagement associé ni accès ORION.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+Jour 8 — Bilan intermédiaire.md (archive historique)
 
 
 ## Fin J8 — 22 Doréal 1842 TC
 Dossier Arche reçu, discussion apports financiers/matériels/IP, propositions3 Bruméal, localisation privée Kharvoss reçue, visite25 matin avec diagnostics, boissons envisagées. Retour24 maintenu. Aucun engagement capital ou salaire.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+Jour 8 — Bilan.md (archive historique)
 
 
 ## J9
-Dossier EIDOLON reçu17:48, confirme25 Doréal09:00 Kharvoss avec instruments de diagnostic,2 bouteilles et snacks ; retour ville24. Rapport stocks18:14, intéressé matrices S. ARCHE distant19:41, espace privé et brouillon automates.20:19 IV documentaire actif, physique préconfiguré, cristal à attribuer25. Aucun accès ORION personnel. Association1+2 conditions distinctes à préciser, aucune action transférée. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+Dossier EIDOLON reçu17:48, confirme25 Doréal09:00 Kharvoss avec instruments de diagnostic,2 bouteilles et snacks ; retour ville24. Rapport stocks18:14, intéressé matrices S. ARCHE distant19:41, espace privé et brouillon automates.20:19 IV documentaire actif, physique préconfiguré, cristal à attribuer25. Aucun accès ORION personnel. Association1+2 conditions distinctes à préciser, aucune action transférée. Jour 9 — Bilan.md (archive historique)
 
 
 ## J10 — Accréditation
@@ -95,7 +95,7 @@ Demande explicite du joueur. Règlement p.5–6 et Annexe C art.C.2–4. Même a
 | Maël | 28 750/2098 → 28 940/2098 | 190 | 29 850/2228 → 29 1850/2228 | 1000 | 0 |
 | Eryan | 22 680/1402 → 22 870/1402 | 190 | 46 3980/5050 → 46 4800/5050 | 820 | 0 |
 
-Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressources maximales inchangés. Tous gains de ce registre liquidés, ne pas recréditer. Voir [[Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md]].
+Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressources maximales inchangés. Tous gains de ce registre liquidés, ne pas recréditer. Voir Registre de progression.md (archive historique).
 
 
 ## Fin J14

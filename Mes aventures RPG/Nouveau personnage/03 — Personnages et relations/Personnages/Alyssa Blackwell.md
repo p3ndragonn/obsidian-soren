@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -21,7 +21,7 @@ sources:
 - Âge : environ 100 ans au cadre initial 1842 TC ; date de naissance exacte à fixer avec la date initiale. Aînée d'Aedan ; Aedan devra être plus jeune.
 - Sexe : Féminin ; race/sous-race : Tiefling cendré
 - Apparence : 1,77 m, silhouette athlétique élancée, peau gris cendré, cornes fines dirigées vers l'arrière, yeux dorés, cheveux noirs mi-longs souvent attachés. Tenue pratique et élégante, manteau à poches, gants d'examen.
-- Résidence : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Résidence Blackwell|Résidence Blackwell]]. Portrait officiel : [[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Alyssa Blackwell — Portrait officiel.webp|Alyssa Blackwell]].
+- Résidence : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Résidence Blackwell|Résidence Blackwell]]. Portrait officiel : [[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Alyssa Blackwell — Portrait officiel.webp|Alyssa Blackwell]].
 
 ## 2 — Statut du SYSTÈME
 Rang personnel C. Classe **Éclaireuse arcanique [D]**, niveau 25, EXP 430/1732. Profession **Experte en artefacts anciens [C]**, niveau 34, EXP 1800/2938. Grade administratif : Argent — Ordre des Experts. Titres SYSTÈME : aucun actif établi. Statistiques permanentes initiales, déterminées selon parcours (pas de barème fixe par rang) :
@@ -49,7 +49,7 @@ Croyance validée : Cercle de la Raison ; étudie le Culte des Anciens sans l’
 
 Née aux Portes d'Orion, études à l'Université royale d'Astréval puis formation pratique auprès de l'Ordre des Experts. Exerce des expertises rémunérées à titre indépendant, notamment pour les maisons de vente, marchands et chercheurs, sans obligation de travailler pour sa mère. Ambitieuse, protectrice et taquine ; rigoureuse face aux affirmations non prouvées, peut être impatiente. Souhaite développer sa réputation personnelle en étudiant les objets anciens et conserver son indépendance professionnelle.
 Rendez-vous d'expertise, recherches et déplacements ponctuels ; partage la résidence familiale. Fille aînée de Victor et Elena, sœur aînée d'Aedan ; affection et taquineries, refuse de cautionner une imprudence.
-Famille : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Blackwell|Famille Blackwell]].
+Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Famille Blackwell|Famille Blackwell]].
 
 ## 6 — Particularités et évolution
 État initial créé par délégation explicite ; aucune scène jouée, aucune récompense ou progression en jeu. Pas de secret majeur ni particularité exceptionnelle attribuée. Les capacités et objectifs évolueront indépendamment d'Aedan. Les dates, futurs contrats et équipements détaillés seront fixés si nécessaires, pas de faux événements joués.
@@ -57,12 +57,12 @@ Famille : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Fam
 Révision initiale explicite : âge et rang modifiés avant toute scène ; longévité locale d'environ 500 ans. Classes, professions, niveaux, EXP, compétences, statistiques et patrimoine antérieurs conservés : pas de recalcul automatique des points acquis ni d'ascension jouée. Chronologie détaillée et éventuelle révision des caractéristiques selon parcours restent à valider si nécessaire.
 
 ## Portrait officiel
-![[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Alyssa Blackwell — Portrait officiel.webp]]
+![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Alyssa Blackwell — Portrait officiel.webp]]
 
 
 ## J7 — 21 Doréal 1842 TC
 Récupère deux plaques originales J6, relevés3D J7, compléments traduction21:04 (matrice progressive, signature référence, mémoire indépendante énergie, extensions/interfaces, remplacement périphérique, préserver matrice, retour atelier pour modifications majeures).21:22 emblème commun plaqueII/châssis ORION, périphérie distincte, fabricant inconnu, restitue originaux sans frais, conserve relevés et recherche. Observe injection1000MP et conversion/initiation sensorielle, aucun démontage. Expertise indépendante future entreprise de principe, souhaite liberté clientèle, aucun tarif ni contrat. Propose expertise patrimoniale avant prêt.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md]]
+Jour 7 — Bilan.md (archive historique)
 
 
 ## J8 — Recherche confiée (22 Doréal, 08:10–08:18)
@@ -70,15 +70,15 @@ Aedan autorise Alyssa à étudier anonymement les précédents de reconnaissance
 
 
 ## Fin J8 — 22 Doréal 1842 TC
-Partenariat [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Contrats/AI-PART-1842-001 — Alyssa Blackwell.md]] signé, 30j à première entrée professionnelle KN3, visite familiale exclue, 5 rapports Aedan dus,0 réalisés, confidentialité renforcée, activité indépendante conservée, aucune dépense. Propose soirée quatre avec Maël/Eryan, date non fixée. Aedan décrit Eryan comme ami, sans détails intimes.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+Partenariat AI-PART-1842-001 — Alyssa Blackwell.md (archive historique) signé, 30j à première entrée professionnelle KN3, visite familiale exclue, 5 rapports Aedan dus,0 réalisés, confidentialité renforcée, activité indépendante conservée, aucune dépense. Propose soirée quatre avec Maël/Eryan, date non fixée. Aedan décrit Eryan comme ami, sans détails intimes.
+Jour 8 — Bilan.md (archive historique)
 
 
 ## J10 — Accréditation
 02:29 III permanente validée par Aedan, profil administratif ; cristal personnel non remis, authentification physique en attente. Aucun accès physique joué ni notification attestée, archives professionnelles autorisées selon droits, confinements interdits. AI-PART-1842-001 non déclenché, aucun paiement ni rapport nouveau.
 
 ## J14 — 08:30–08:35, appel Alyssa
-08:14–16 Aedan révèle impossibilité actuelle d'éveil EIDOLON et rassure ORION, lui promet la possibilité de chercher d'autres automates évolutifs sans engagement d'achat. Autorise ORION à ouvrir la conversation avec Alyssa ; demande à Maël/Eryan de faire ranger EIDOLON, autorisation ponctuelle de rangement ordinaire KN3-04 sans manipulation des artefacts protégés, Eryan transmet demande, EIDOLON accepte. 08:30 appel vidéo, ORION parle et annonce race Automate/interface personnelle à Alyssa, qui est stupéfaite. Aedan révèle son titre Créateur d'Automate et son effet général. 08:32–35 transmet l'engagement complémentaire de confidentialité [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Contrats/AI-NDA-1842-001 — Alyssa Blackwell.md]], signé par Alyssa à08:35 après lecture. Aucune révélation du protocole détaillé, aucune publication, aucun frais, partenariat préexistant inchangé, appel en cours. Aedan décide de la suite.
+08:14–16 Aedan révèle impossibilité actuelle d'éveil EIDOLON et rassure ORION, lui promet la possibilité de chercher d'autres automates évolutifs sans engagement d'achat. Autorise ORION à ouvrir la conversation avec Alyssa ; demande à Maël/Eryan de faire ranger EIDOLON, autorisation ponctuelle de rangement ordinaire KN3-04 sans manipulation des artefacts protégés, Eryan transmet demande, EIDOLON accepte. 08:30 appel vidéo, ORION parle et annonce race Automate/interface personnelle à Alyssa, qui est stupéfaite. Aedan révèle son titre Créateur d'Automate et son effet général. 08:32–35 transmet l'engagement complémentaire de confidentialité AI-NDA-1842-001 — Alyssa Blackwell.md (archive historique), signé par Alyssa à08:35 après lecture. Aucune révélation du protocole détaillé, aucune publication, aucun frais, partenariat préexistant inchangé, appel en cours. Aedan décide de la suite.
 
 ## J14 — fin appel Alyssa 08:35–09:00
 Sous NDA, Aedan communique oralement recherches Helion/Primordia, 144 combinaisons, transfert50000 à ORION, éveil, titre, rune et premier résultat311 MP/min. Alyssa propose examen visuel/énergétique sans prélèvement le3 Bruméal matin, Aedan accepte, rendez-vous BDA sans heure exacte. Autorise Alyssa à informer Victor uniquement de sa venue pour voir Aedan ; message prévu après appel, pas encore attesté. Alyssa rapporte notices de maintenance, emblèmes secondaires non identifiés, recherche archives ordinaires : essaimage conscient par germe volontaire sur matrice vierge compatible, références à Ilyr, demande fonds spécialisés en cours, pas de vérification de son récit ni de genèse matricielle. Aedan envisage Seravhen mois prochain (Bruméal), Alyssa propose participer selon disponibilité ; dates/équipe/modalités non fixées, Aedan lui redira. Appel terminé09:00. Aucun frais ni publication.

@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -33,7 +33,7 @@ Rang réel inconnu (minimum racial F). Classe, Profession, niveaux, statistiques
 
 ## 5 — Histoire et personnalité
 Préfère l'ingénierie à la politique ; carrière dans la recherche magitech.
-Famille : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Veyron|Maison Veyron]]. [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Adrian Veyron|Adrian Veyron]] (Roi) ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Victoria Veyron|Victoria Veyron]] (Reine) ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Alexander Veyron|Alexander Veyron]] (Prince héritier).
+Famille : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Veyron|Maison Veyron]]. [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Adrian Veyron|Adrian Veyron]] (Roi) ; [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Victoria Veyron|Victoria Veyron]] (Reine) ; [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Alexander Veyron|Alexander Veyron]] (Prince héritier).
 
 ## 6 — Particularités et évolution
 Aucune rencontre jouée. Localisation individuelle, naissance précise et motivations cachées non définies. Fiche encyclopédique.

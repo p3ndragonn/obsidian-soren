@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -29,7 +29,7 @@ Patient, pragmatique, peu démonstratif en public ; aime réparer plutôt que re
 Père de Maël. Lui a transmis les gestes de maintenance, le goût des mécanismes démontables et l'habitude de tenir un carnet de pannes. Fier de son diplôme, parfois frustré de ne pas recevoir de nouvelles régulières. Vit avec son épouse Sélène à Novaréa ; passion pour les petits moteurs, la cuisine au feu et les promenades. Projet de restaurer un ancien cycle mécanique pour son usage personnel ; aucun contrat avec ARCHE.
 
 ## Suivi
-[[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
+[[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

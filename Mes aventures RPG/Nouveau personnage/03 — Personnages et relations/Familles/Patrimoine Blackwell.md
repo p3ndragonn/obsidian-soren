@@ -1,6 +1,6 @@
 ---
 type: patrimoine
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -28,4 +28,4 @@ sources:
 | **Patrimoine net estimé des parents** | Victor et Elena | **9 180 000** |
 | Épargne personnelle séparée | Alyssa | 185 000 |
 
-Aucune dette parentale ou dette d'Alyssa au départ. Les valeurs des sociétés incluent leurs actifs et leur trésorerie, ne pas additionner ces derniers au patrimoine parental. Trésoreries propres : voir fiches sociétés. Revenus personnels parentaux habituels estimés sur une moyenne de 12 mois : Victor 45 000 P/mois nets, Elena 30 000 P/mois nets (rémunérations et distributions variables, pas de garantie, pas d'encaissement automatique). Alyssa : revenus nets irréguliers d'expertise, moyenne indicative 8 000 P/mois. Aucun revenu effectivement encaissé pendant la campagne. Solde initial d'Aedan : 350 000 P, distinct des comptes parentaux. Aide familiale antérieure validée : 150 000 P compris dans le solde personnel, bracelet cadeau de diplôme, soutien à l'acquisition de moto et immobilier, autres contributions possibles en nature. Patrimoine parental de 9 180 000 P considéré après aides historiques ; pas de double déduction. Dette d'Aedan 0 P. Aucun transfert joué. [[Mes aventures RPG/Aeden/05 — Inventaire et finances/Possessions/Patrimoine personnel d’Aedan|Patrimoine personnel d’Aedan]].
+Aucune dette parentale ou dette d'Alyssa au départ. Les valeurs des sociétés incluent leurs actifs et leur trésorerie, ne pas additionner ces derniers au patrimoine parental. Trésoreries propres : voir fiches sociétés. Revenus personnels parentaux habituels estimés sur une moyenne de 12 mois : Victor 45 000 P/mois nets, Elena 30 000 P/mois nets (rémunérations et distributions variables, pas de garantie, pas d'encaissement automatique). Alyssa : revenus nets irréguliers d'expertise, moyenne indicative 8 000 P/mois. Aucun revenu effectivement encaissé pendant la campagne. Solde initial d'Aedan : 350 000 P, distinct des comptes parentaux. Aide familiale antérieure validée : 150 000 P compris dans le solde personnel, bracelet cadeau de diplôme, soutien à l'acquisition de moto et immobilier, autres contributions possibles en nature. Patrimoine parental de 9 180 000 P considéré après aides historiques ; pas de double déduction. Dette d'Aedan 0 P. Aucun transfert joué. Patrimoine personnel d’Aedan (archive historique).

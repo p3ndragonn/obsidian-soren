@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -21,7 +21,7 @@ sources:
 - Âge : environ 255 ans au cadre initial 1842 TC ; date de naissance exacte à fixer avec la date initiale. 
 - Sexe : Féminin ; race/sous-race : Tiefling ombreux
 - Apparence : 1,73 m, silhouette élancée, peau brun sombre aux nuances violacées, petites cornes lisses arquées, yeux cuivre, longs cheveux noirs ondulés. Porte vêtements élégants de qualité, manteaux structurés et bijoux sobres.
-- Résidence : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Résidence Blackwell|Résidence Blackwell]]. Portrait officiel : [[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Elena Blackwell — Portrait officiel.webp|Elena Blackwell]].
+- Résidence : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Résidence Blackwell|Résidence Blackwell]]. Portrait officiel : [[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Elena Blackwell — Portrait officiel.webp|Elena Blackwell]].
 
 ## 2 — Statut du SYSTÈME
 Rang personnel B. Classe **Mage des braises [D]**, niveau 29, EXP 650/2228. Profession **Négociante en objets enchantés [C]**, niveau 57, EXP 3900/7492. Grade administratif : Or — Guilde des Marchands. Titres SYSTÈME : aucun actif établi. Statistiques permanentes initiales, déterminées selon parcours (pas de barème fixe par rang) :
@@ -42,14 +42,14 @@ Les trois raciales : Sang infernal, Affinité infernale, Manifestation infernale
 Aucun niveau numérique de compétence ; aucun pouvoir de police.
 
 ## 4 — Équipement et possessions
-Tenues de qualité, terminal magitech, nécessaire de tenue de comptes ; objets du magasin appartiennent au commerce, pas automatiquement à Elena personnellement. Propriétaire de L'Écrin d'Éther ; voir [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Patrimoine Blackwell|Patrimoine Blackwell]].
+Tenues de qualité, terminal magitech, nécessaire de tenue de comptes ; objets du magasin appartiennent au commerce, pas automatiquement à Elena personnellement. Propriétaire de L'Écrin d'Éther ; voir [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Patrimoine Blackwell|Patrimoine Blackwell]].
 
 ## 5 — Histoire et personnalité
 Croyance validée : Ordre des Astres, pratique modérée. Aucun bonus mécanique.
 
 Originaire de Port-Azur, formée au négoce et aux contrats auprès de la Guilde des Marchands. S'est installée aux Portes d'Orion et a ouvert L'Écrin d'Éther, développant un réseau de fournisseurs dans les trois royaumes. Sociable, perspicace, négociatrice, attentive ; sait refuser des demandes déraisonnables, souhaite développer les commandes personnalisées sans compromettre réputation et trésorerie. Encourage l'indépendance de ses enfants.
-Gère [[Mes aventures RPG/Aeden/15 — Économie et commerces/Entreprises/L'Écrin d'Éther|L'Écrin d'Éther]] ; achats, rendez-vous, négociations et contrôle des stocks. Épouse de Victor, mère d'Alyssa et Aedan.
-Famille : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Blackwell|Famille Blackwell]].
+Gère [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Entreprises/L'Écrin d'Éther|L'Écrin d'Éther]] ; achats, rendez-vous, négociations et contrôle des stocks. Épouse de Victor, mère d'Alyssa et Aedan.
+Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Famille Blackwell|Famille Blackwell]].
 
 ## 6 — Particularités et évolution
 État initial créé par délégation explicite ; aucune scène jouée, aucune récompense ou progression en jeu. Pas de secret majeur ni particularité exceptionnelle attribuée. Les capacités et objectifs évolueront indépendamment d'Aedan. Les dates, futurs contrats et équipements détaillés seront fixés si nécessaires, pas de faux événements joués.
@@ -57,21 +57,21 @@ Famille : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Fam
 Révision initiale explicite : âge et rang modifiés avant toute scène ; longévité locale d'environ 500 ans. Classes, professions, niveaux, EXP, compétences, statistiques et patrimoine antérieurs conservés : pas de recalcul automatique des points acquis ni d'ascension jouée. Chronologie détaillée et éventuelle révision des caractéristiques selon parcours restent à valider si nécessaire.
 
 ## Portrait officiel
-![[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Elena Blackwell — Portrait officiel.webp]]
+![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Elena Blackwell — Portrait officiel.webp]]
 
 
 ## J7 — 21 Doréal 1842 TC
 J7 reçoit Eryan pour dîner19:30, accueille chaleureusement, propose fournisseurs meubles et introduction conseiller bancaire connu de longue date, conseille propriété personnelle Kharvoss et usage contractuel par société. Chambre amis pour Eryan, soirée anecdotes, invite à revenir. Aucun achat/financement.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md]]
+Jour 7 — Bilan.md (archive historique)
 
 ## J8
 Petit-déjeuner Aedan/Eryan/Alyssa, informée familier ORION.11:31–38 facilite rendez-vous bancaire Gabriel Veldran qu'elle connaît depuis30 ans, conseille négocier. Aucun prêt ni garantie parentale.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+Jour 8 — Bilan intermédiaire.md (archive historique)
 
 
 ## Fin J8 — 22 Doréal 1842 TC
 Dîner familial, fière de création Arche, évoque canal vente Écrin d'Éther sans accord ; apprécie Eryan, invite à sortie commune. Visite famille Kharvoss semaine suivante à convenir.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+Jour 8 — Bilan.md (archive historique)
 
 ## J14 — appel familial après déjeuner
 Apprend éveil racial ORION et titre Créateur d'Automate (pas détails confidentiels). ORION l'appelle mamie ; promet collier dimensionnel léger pierre violette pour3 Bruméal, cadeau personnel non acquis, prix/capacité inconnus.

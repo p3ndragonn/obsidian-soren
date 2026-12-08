@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -29,7 +29,7 @@ Curieux, bavard, optimiste, plus sociable que méthodique. Aime demander conseil
 Frère cadet de Maël. Admire ses automates et a longtemps voulu suivre la même voie ; a finalement préféré l'instrumentation civile, moins exposée aux donjons. Vit à Novaréa, logement indépendant de Maël ; passionné de musique et de cuisine. Souhaite améliorer son savoir-faire et économiser pour ses outils. Aucun emploi ARCHE, prêt ou don prévu.
 
 ## Suivi
-[[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
+[[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 

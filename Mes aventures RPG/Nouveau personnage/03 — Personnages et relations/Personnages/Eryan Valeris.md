@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: joueur
@@ -25,7 +25,7 @@ sources:
 - Voix douce et claire, débit plus rapide lorsqu'il s'enthousiasme. Droitier, habile de ses deux mains pour la microgravure. Pas de tatouage ni de modification corporelle.
 - Tenue habituelle : uniforme d'ingénieur bleu marine avec manches ajustées ; hors travail chemise de lin claire, pantalon sombre, bottines. Tenue actuelle : manteau d'exploration bleu sombre, protections légères en cuir renforcé, bottes de marche, bâton arcanique court dans le dos.
 - Résidence : appartement loué de 42 m² dans un quartier mixte résidentiel et artisanal des Portes d'Orion (adresse exacte non fixée). Un bureau de microgravure domestique, une chambre, séjour/cuisine et salle d'eau ; aucune entreprise propre.
-- Portrait officiel : [[Mes aventures RPG/Aeden/08 — Illustrations/Personnages/Eryan Valeris — Portrait officiel.webp|Eryan Valeris — portrait officiel]], version 1, tenue d'exploration du J2.
+- Portrait officiel : [[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Eryan Valeris — Portrait officiel.webp|Eryan Valeris — portrait officiel]], version 1, tenue d'exploration du J2.
 
 ## 2 — Statut du SYSTÈME
 **Rang personnel B** (minimum racial officiel, né B ; l'ancien C est une erreur documentaire corrigée, pas une ascension). Classe **Tisseur de liens protecteurs [C]**, niveau 22, EXP 870/1402. Profession **Micrograveur de circuits arcaniques [B]**, niveau 47, EXP 360/5252. Deux voies distinctes, niveau initial de référence à J2 ; aucun gain de jeu imputé. Aucun point libre ; aucun titre actif ou possédé. La faible expérience du combat reste un fait et ne découle pas du rang.
@@ -116,7 +116,7 @@ Devenir autonome dans la conception de circuits compacts et fiables, financer se
 - J1 : rencontre au laboratoire de Blackwell Défense Arcanotech vers 09:09–09:18 ; tri avec Thoren, deux connecteurs compatibles utilisés dans la restauration. Déjeuner avec Aedan et collègues ; étude du module S, café, discussion sur projets et échange de contacts ; accepte expédition sous réserve administrative, congé de mission et salaire maintenu confirmés.
 - J2 07:38 : confirme disponibilité ; 09:23 : retrouve Aedan devant la Guilde, tenue d'exploration, carte et certifications apportées ; aucune autorisation définitive encore obtenue.
 - Dernière position : devant l'antenne de la Guilde des Aventuriers aux Portes d'Orion, J2 09:23.
-- Relations : [[Mes aventures RPG/Aeden/03 — Personnages et relations/Relations/Aedan et Eryan Valeris]].
+- Relations : Aedan et Eryan Valeris (archive historique).
 - Prochaines échéances : permis commun, récupération du matériel dès 10:30, départ prévu 12:00, expédition 16–22 Doréal conditionnelle.
 - Connaissances d'Eryan : données techniques J1, organisation générale de l'expédition, invitations professionnelles. Il ne connaît pas automatiquement ORION, sa réparation, les finances d'Aedan, ses pensées ou sa vie privée.
 - Aucun gain d'EXP, changement de rang joué, contrat définitif, découverte de ruine ou blessure inventés. Le rang C antérieur est conservé dans l'historique comme erreur de fiche corrigée par conformité au Codex ; pas de mensonge diégétique ajouté.
@@ -132,21 +132,21 @@ Génération originale du 25 novembre 2026, WebP 1024 × 1536, version 1. Réfé
 
 
 ## Fin J2 22:24
-État09:23 historique. Permis signé, première ruine réelle, collaboration N1 et rapport. 14 P café payé09:45, solde49586 P. Débits MP55 (15 éclairage,15 machine,25 coffret), récupération/EP inconnus, pas blessure ; tenue détente. Niveaux/EXP derniers validés, gains profession à arbitrer. Réveil06:30 inventaire07:20, demande nouvelles Aedan, étude artefacts complexes ensemble. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 2 — Bilan.md]].
+État09:23 historique. Permis signé, première ruine réelle, collaboration N1 et rapport. 14 P café payé09:45, solde49586 P. Débits MP55 (15 éclairage,15 machine,25 coffret), récupération/EP inconnus, pas blessure ; tenue détente. Niveaux/EXP derniers validés, gains profession à arbitrer. Réveil06:30 inventaire07:20, demande nouvelles Aedan, étude artefacts complexes ensemble. Jour 2 — Bilan.md (archive historique).
 
 
 ## Fin J3
-Inventaire et démontages N1, relevés quatre S sans connexion, tests passifs ORION. Fatigue normale, pas de blessure persistante, aucune dépense MP J3 chiffrée. Souhaite expéditions de tête et entraînement avec Aedan, accord de principe sans date, congés et équipe à trouver. Propose aide couteau secondaire et contrôle ORION J4. Coucher21:56, réveil06:30. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 3 — Bilan.md]]
+Inventaire et démontages N1, relevés quatre S sans connexion, tests passifs ORION. Fatigue normale, pas de blessure persistante, aucune dépense MP J3 chiffrée. Souhaite expéditions de tête et entraînement avec Aedan, accord de principe sans date, congés et équipe à trouver. Propose aide couteau secondaire et contrôle ORION J4. Coucher21:56, réveil06:30. Jour 3 — Bilan.md (archive historique)
 
 ## Fin J4
-Campement Kharvoss, coucher vers21:15, réveil convenu05:30 J5. Participe à la mission ; prépare le repas du soir. Intéressé par une future compagnie d'exploration, souhaite terrain et recherches personnelles ; engagements Victor/Mira maintenus. Proposition conditionnelle station S, aucun don ni contrat. Classe/profession, ressources et fortune : pas de nouveau changement chiffré vérifié. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 4 — Bilan.md]]
+Campement Kharvoss, coucher vers21:15, réveil convenu05:30 J5. Participe à la mission ; prépare le repas du soir. Intéressé par une future compagnie d'exploration, souhaite terrain et recherches personnelles ; engagements Victor/Mira maintenus. Proposition conditionnelle station S, aucun don ni contrat. Classe/profession, ressources et fortune : pas de nouveau changement chiffré vérifié. Jour 4 — Bilan.md (archive historique)
 
 ## Fin J5 — 19 Doréal
-Collaboration démontages N2, repas et soirée cartes/vérité. Dit trouver Aedan séduisant sans relation établie ; préfère relation avec nouvelles régulières, domiciles distincts possibles ; ancien intérêt Haut-Elfe librairie sans suite. Grand-père maternel mort paisiblement en sa présence à52 ans ; jamais témoin décès violent, jamais tué personne ni connu situation crue fatale. Connaît confidences privées [[Mes aventures RPG/Aeden/07 — Règles et secrets/Registre réservé au Fondateur/Secret racial Tiefling — confidence J5.md]], promet discrétion. Accord aucun accès ruines de nuit. Coucher chambre camp vers22:00, réveil prévu05:30. Gains EXP à arbitrer, derniers chiffres et solde49586 P conservés ; aucune blessure rapportée.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 5 — Bilan.md]]
+Collaboration démontages N2, repas et soirée cartes/vérité. Dit trouver Aedan séduisant sans relation établie ; préfère relation avec nouvelles régulières, domiciles distincts possibles ; ancien intérêt Haut-Elfe librairie sans suite. Grand-père maternel mort paisiblement en sa présence à52 ans ; jamais témoin décès violent, jamais tué personne ni connu situation crue fatale. Connaît confidences privées Secret racial Tiefling — confidence J5.md (archive historique), promet discrétion. Accord aucun accès ruines de nuit. Coucher chambre camp vers22:00, réveil prévu05:30. Gains EXP à arbitrer, derniers chiffres et solde49586 P conservés ; aucune blessure rapportée.
+Jour 5 — Bilan.md (archive historique)
 
 ## AED-REG-J5-001 — état régularisé, prime sur chiffres historiques incomplets
-Eryan rang B, classe C22 680/1402 inchangée (aucun combat/entraînement défensif éligible). Profession B46 2370/5050 référence J2 → +230 J2 → +250 J3 → +270 J4 → +320 J5 = +1070, 3440/5050, reste1610, aucun niveau ni point libre. J1 inclus dans référence, aucun recrédit. Règlement p.6, annexe C art.C.4, arbitrage D/Q/N/A 0–3,10 EXP/point ; pas de barème universel. Seuls travaux techniques attestés, pas de gains routine. J4 études documentaires, pas de fabrication matérielle supposée. [[Mes aventures RPG/Aeden/99 — Archives/États de reprise/Régularisation AED-REG-J5-001.md]]
+Eryan rang B, classe C22 680/1402 inchangée (aucun combat/entraînement défensif éligible). Profession B46 2370/5050 référence J2 → +230 J2 → +250 J3 → +270 J4 → +320 J5 = +1070, 3440/5050, reste1610, aucun niveau ni point libre. J1 inclus dans référence, aucun recrédit. Règlement p.6, annexe C art.C.4, arbitrage D/Q/N/A 0–3,10 EXP/point ; pas de barème universel. Seuls travaux techniques attestés, pas de gains routine. J4 études documentaires, pas de fabrication matérielle supposée. Régularisation AED-REG-J5-001.md (archive historique)
 | ID | Jour | Activité | D/Q/N/A | EXP |
 |---|---:|---|---|---:|
 | ERY-PRO-001 | 2 | Diagnostic énergétique | 2/2/1/1 | 60 |
@@ -165,29 +165,29 @@ Eryan rang B, classe C22 680/1402 inchangée (aucun combat/entraînement défens
 | ERY-PRO-014 | 5 | Démontage chambre | 2/3/1/2 | 80 |
 | ERY-PRO-015 | 5 | Récupération propulseur | 1/2/0/1 | 40 |
 | ERY-PRO-016 | 5 | Démontage et analyse hydraulique | 2/3/2/2 | 90 |
-[[Mes aventures RPG/Aeden/99 — Archives/États de reprise/Régularisation AED-REG-J5-001.md]]
+Régularisation AED-REG-J5-001.md (archive historique)
 
 ## Fin J6
 Profession B46 3890/5050 (+450 :180 petites salles,90 diagnostic/cartographie énergie,100 G2/G3,80 A3/A4/P3/P4), classe C22 680/1402 inchangée ; 30MP diagnostic confirmés, ressources exactes coucher non mesurées, aucune blessure. Solde49586 P inchangé. Accord prolongation conditionnel, ouverture N3 ensemble, repli archives et Communication après vérification verrou intérieur. Présent au premier appel Maël, intérêt réel association autonome, rendez-vous3 Bruméal midi. Projet matrice miniaturisée non fonctionnel (interférences/précision). Meilleure amie d'enfance Lïanna Merivel, Haute-Elfe restauratrice instruments anciens Novaréa, connue depuis ~20 ans d'âge, familles voisines, soutien après Térian, appels2–3/mois, sait expédition avec Aedan. Souhait éventuel adoption chat, aucune adoption. Coucher21:55, réveil05:30.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 6 — Bilan.md]]
+Jour 6 — Bilan.md (archive historique)
 
 
 ## J7 — 21 Doréal 1842 TC
 J7 N3 G1 réactivé, +90 EXP profession B46 3980/5050, classe C22 680/1402 inchangée,45 MP diagnostics confirmés, coucher sans blessure, ressources non mesurées. Témoin acquisition Kharvoss/exclusivité Seravhen, discrétion promise. Congé22–24 Doréal (22 spécifiquement accordé), mise à disposition15j début25, fin9 Bruméal si calendaires,9600 P payé entreprise par Aedan, convention tripartite à signer. Aucun transfert salaire ni démission. Achète5 pâtisseries amandes60P, solde49526. Visite atelier/appartement et famille, emprunte pantalon noir et chemise crème, équipement combat chez Aedan. A apprécié compagnie au-delà du travail, aucune relation sentimentale établie. Chambre d'amis résidence Blackwell, retour domicile prévu matin. ORION expériences passives, deux fonctions confirmées. Rendez-vous Maël3 Bruméal midi ; aucun contrat association.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 7 — Bilan.md]]
+Jour 7 — Bilan.md (archive historique)
 
 ## J8 — 22 Doréal
-Repos22–24, convention tripartite signée08:40, mission25 Doréal–9 Bruméal,9600 P payés J7 par Aedan. [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Contrats/BDA-MAD-1842-027 — Mise à disposition Eryan.md]]. Petit-déjeuner famille, témoin familier ORION/perception passive.09:38 quitte appartement Aedan, matériel récupéré, emprunte chemise crème/pantalon noir à rendre lavés, courses et marche prévues. Amitié affirmée, Aedan autorise à le tirer de ses recherches pour sorties comme Maël. Visite famille évoquée sans réservation, disponible demain si sollicité sans confirmation. Lïanna amie d'enfance ; pas d'association ni couple.14:05 [[Mes aventures RPG/Aeden/06 — Quêtes et projets/Missions/Propositions de missions — Eryan J8.md]] transmises par Guilde, choix libre non reçu. Grade Bronze, classe C22 680/1402, profession B46 3980/5050, solde49526 P, aucune variation J8 confirmée.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan intermédiaire.md]]
+Repos22–24, convention tripartite signée08:40, mission25 Doréal–9 Bruméal,9600 P payés J7 par Aedan. BDA-MAD-1842-027 — Mise à disposition Eryan.md (archive historique). Petit-déjeuner famille, témoin familier ORION/perception passive.09:38 quitte appartement Aedan, matériel récupéré, emprunte chemise crème/pantalon noir à rendre lavés, courses et marche prévues. Amitié affirmée, Aedan autorise à le tirer de ses recherches pour sorties comme Maël. Visite famille évoquée sans réservation, disponible demain si sollicité sans confirmation. Lïanna amie d'enfance ; pas d'association ni couple.14:05 Propositions de missions — Eryan J8.md (archive historique) transmises par Guilde, choix libre non reçu. Grade Bronze, classe C22 680/1402, profession B46 3980/5050, solde49526 P, aucune variation J8 confirmée.
+Jour 8 — Bilan intermédiaire.md (archive historique)
 
 
 ## Fin J8 — 22 Doréal 1842 TC
 Appel vidéo14:34–15:24, dossier Arche reçu, propositions apports/IP à préparer3 Bruméal ; pas associé ni démission. Val-Cendre/Merath intéressants mais aucun choix. Accompagne Aedan volontairement23, rendez-vous06:20 café, départ06:30, retour fin après-midi, repos24. KH-006 reçu, confirme22:46, vêtements empruntés lavés à rendre, solitude inhabituelle après semaine ensemble. Aucun gain EXP ni dépense.
-[[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 8 — Bilan.md]]
+Jour 8 — Bilan.md (archive historique)
 
 
 ## J9
-Accompagne Aedan à Kharvoss, accréditation III08:21 puis IV15:29 ; documentation micrograveuses S reçue, apprentissage nécessaire. Déjeuner préparé ensemble. Accord de principe association progressive :1 B à signature3 Bruméal, jusqu'à50% convenu après mission indépendante, solde après7j camp donjon C avancé minimum sans Aedan/Maël, sortie libre1h minimum ; première action comprise, pourcentage final non arrêté, aucune action transférée. Val-Cendre envisagé non réservé. Domicile16:46 ; repos/courses24, bracelet dimensionnel argent envisagé, non acheté ; solde49526 P. Rapport stocks18:14 ; réseau ARCHE connecté19:39, programme15j préparé. Rendez-vous25 08:00 domicile. Classe et métier inchangés, EXP technique J9 non arbitrée. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 9 — Bilan.md]]
+Accompagne Aedan à Kharvoss, accréditation III08:21 puis IV15:29 ; documentation micrograveuses S reçue, apprentissage nécessaire. Déjeuner préparé ensemble. Accord de principe association progressive :1 B à signature3 Bruméal, jusqu'à50% convenu après mission indépendante, solde après7j camp donjon C avancé minimum sans Aedan/Maël, sortie libre1h minimum ; première action comprise, pourcentage final non arrêté, aucune action transférée. Val-Cendre envisagé non réservé. Domicile16:46 ; repos/courses24, bracelet dimensionnel argent envisagé, non acheté ; solde49526 P. Rapport stocks18:14 ; réseau ARCHE connecté19:39, programme15j préparé. Rendez-vous25 08:00 domicile. Classe et métier inchangés, EXP technique J9 non arbitrée. Jour 9 — Bilan.md (archive historique)
 
 
 ## J10 — Accréditation
@@ -211,7 +211,7 @@ Demande explicite du joueur. Règlement p.5–6 et Annexe C art.C.2–4. Même a
 | Maël | 28 750/2098 → 28 940/2098 | 190 | 29 850/2228 → 29 1850/2228 | 1000 | 0 |
 | Eryan | 22 680/1402 → 22 870/1402 | 190 | 46 3980/5050 → 46 4800/5050 | 820 | 0 |
 
-Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressources maximales inchangés. Tous gains de ce registre liquidés, ne pas recréditer. Voir [[Mes aventures RPG/Aeden/01 — Personnage principal/Registre de progression.md]].
+Points libres d'Aedan conservés non distribués. Statistiques, rangs et ressources maximales inchangés. Tous gains de ce registre liquidés, ne pas recréditer. Voir Registre de progression.md (archive historique).
 
 ## J14 — déjeuner
 Envisage départ BDA après association, entretien privé Victor à solliciter après signature3 Bruméal ; veut terminer expertise Mira si accord. Aedan ne souhaite pas interférer. Date départ et prolongation non confirmées. Seravhen mi-Bruméal envisagé.

@@ -1,6 +1,6 @@
 ---
 type: personnage
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
@@ -33,7 +33,7 @@ Rang réel inconnu (minimum racial B). Classe, Profession, niveaux, statistiques
 
 ## 5 — Histoire et personnalité
 Passionnée d'histoire ancienne et d'archéologie ; soutient des programmes de recherche.
-Famille : [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Maison Aurelian|Maison Aurelian]]. [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Aldérion Aurelian|Aldérion Aurelian]] (Roi) ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Élyssia Aurelian|Élyssia Aurelian]] (Reine) ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Caëlan Aurelian|Caëlan Aurelian]] (Prince héritier).
+Famille : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Aurelian|Maison Aurelian]]. [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Aldérion Aurelian|Aldérion Aurelian]] (Roi) ; [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Élyssia Aurelian|Élyssia Aurelian]] (Reine) ; [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Caëlan Aurelian|Caëlan Aurelian]] (Prince héritier).
 
 ## 6 — Particularités et évolution
 Aucune rencontre jouée. Localisation individuelle, naissance précise et motivations cachées non définies. Fiche encyclopédique.
