@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 46 (adultes 33–60). Variation individuelle possible.
 - **Type de mana / affinité :** Ombre/lumière.
-- **Biotope :** Forêts crépusculaires ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Sylve Occidentale|Sylve Occidentale]], Valthéria. Présence précise non attestée.
+- **Biotope :** Forêts crépusculaires ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Sylve Occidentale|Sylve Occidentale]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 1,4 m hors queue, 48 kg, queue noire à pointes blanches.
 - **Régime, comportement, reproduction et fréquence :** Omnivore rusé, solitaire, portée en terrier; rare.
 

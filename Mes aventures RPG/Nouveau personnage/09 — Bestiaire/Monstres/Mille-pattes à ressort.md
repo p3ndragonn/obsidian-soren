@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 20 (adultes 12–29). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun usage volontaire.
-- **Biotope :** Jardins et sous-sols humides ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Domaine d'Astrée|Domaine d'Astrée]], Valthéria. Présence précise non attestée.
+- **Biotope :** Jardins et sous-sols humides ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Domaine d'Astrée|Domaine d'Astrée]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 1,2 m, 14 kg, segments à ressort naturels.
 - **Régime, comportement, reproduction et fréquence :** Détritivore, ponte en terre, se défend si dérangé; localisé.
 

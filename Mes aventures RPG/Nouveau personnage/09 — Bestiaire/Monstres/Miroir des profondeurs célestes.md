@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** EX ; **niveau de combat :** 98 (adultes envisagés 85–100). Variation individuelle possible.
 - **Type de mana / affinité :** Lumière/ombre, distorsion optique locale.
-- **Biotope proposé :** Habitat hypothétique à forte concentration de mana ; **zone potentielle :** Zones inexplorées, localisation entièrement inconnue, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Habitat hypothétique à forte concentration de mana ; **zone potentielle :** Zones inexplorées, localisation entièrement inconnue, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** Disque vivant non humanoïde de 12 m, masse indéterminée, filaments argentés.
 - **Régime, comportement, reproduction et fréquence :** Entité non biologique, comportement et cycle inconnus; hypothèse exceptionnelle, aucun témoignage canonique.
 

@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 43 (adultes 30–57). Variation individuelle possible.
 - **Type de mana / affinité :** Terre, texture.
-- **Biotope :** Entrepôts abandonnés ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Région d'Automéris|Région d'Automéris]], Nexaris. Présence précise non attestée.
+- **Biotope :** Entrepôts abandonnés ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Région d'Automéris|Région d'Automéris]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 1,3 m, 95 kg, masse métallique souple.
 - **Régime, comportement, reproduction et fréquence :** Affût, division après croissance; rare.
 

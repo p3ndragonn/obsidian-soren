@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** C ; **niveau de combat de référence :** 48 (adultes typiques 34–62). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Glace.
-- **Biotope :** Landes et vallées froides ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Marche du Nord|Marche du Nord]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Landes et vallées froides ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Marche du Nord|Marche du Nord]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 1,6 m au garrot, 160 kg, poil blanc et croûtes de givre.
 - **Écologie, régime, activité et fréquence :** Carnivore, petits groupes familiaux, évite chaleur; rare.
 

@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** B ; **niveau de combat :** 65 (adultes 48–81). Variation individuelle possible.
 - **Type de mana / affinité :** Foudre/air.
-- **Biotope :** Eaux côtières ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Côte Orientale|Côte Orientale]], Nexaris. Présence précise non attestée.
+- **Biotope :** Eaux côtières ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Côte Orientale|Côte Orientale]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 9 m d'envergure, 2,2 t, dos bleu.
 - **Régime, comportement, reproduction et fréquence :** Piscivore migrateur, ovovivipare; rare.
 

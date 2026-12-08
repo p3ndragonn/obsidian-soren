@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** D ; **niveau de combat de référence :** 33 (adultes typiques 23–46). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Nature, spores.
-- **Biotope :** Sols riches en champignons ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Sols riches en champignons ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 1,6 m, 75 kg, masse quadrupède fibreuse.
 - **Écologie, régime, activité et fréquence :** Décomposeur mobile, croissance par fragments viables; localisé.
 

@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** S ; **niveau de combat :** 89 (adultes envisagés 67–100). Variation individuelle possible.
 - **Type de mana / affinité :** Feu/lumière.
-- **Biotope proposé :** Régions géothermales hypothétiques ; **zone potentielle :** Marges sauvages de la chaîne, habitat potentiel, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Régions géothermales hypothétiques ; **zone potentielle :** Marges sauvages de la chaîne, habitat potentiel, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 14 m d'envergure, 1,2 t, plumage orange blanc.
 - **Régime, comportement, reproduction et fréquence :** Omnivore, solitaire, nichées rares; fréquence inconnue.
 

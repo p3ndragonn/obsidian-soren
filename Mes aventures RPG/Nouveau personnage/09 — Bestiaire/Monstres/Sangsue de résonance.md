@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 19 (adultes 10–28). Variation individuelle possible.
 - **Type de mana / affinité :** Absorption limitée.
-- **Biotope :** Canaux stagnants ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/District royal central|District royal central]], Nexaris. Présence précise non attestée.
+- **Biotope :** Canaux stagnants ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/District royal central|District royal central]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 60 cm, 2 kg, anneaux violets.
 - **Régime, comportement, reproduction et fréquence :** Parasite animal, ponte dans vase; localisé.
 

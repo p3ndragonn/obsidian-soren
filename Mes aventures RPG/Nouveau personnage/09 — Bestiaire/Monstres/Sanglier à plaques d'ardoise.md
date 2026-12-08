@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** D ; **niveau de combat de référence :** 28 (adultes typiques 18–40). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Terre, minéralisation superficielle.
-- **Biotope :** Chênaies et lisières ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Marche du Nord|Marche du Nord]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Chênaies et lisières ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Marche du Nord|Marche du Nord]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 1,2 m au garrot, 320 kg, plaques dorsales sombres.
 - **Écologie, régime, activité et fréquence :** Omnivore, groupes maternels, mâles solitaires; localisé.
 

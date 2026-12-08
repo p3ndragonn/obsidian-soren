@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** D ; **niveau de combat de référence :** 31 (adultes typiques 21–44). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Terre, minéralisation.
-- **Biotope :** Éboulis ferrugineux ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Éboulis ferrugineux ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 1,8 m, 82 kg, pinces cuivrées.
 - **Écologie, régime, activité et fréquence :** Carnivore nocturne, portée protégée sur dos; localisé.
 

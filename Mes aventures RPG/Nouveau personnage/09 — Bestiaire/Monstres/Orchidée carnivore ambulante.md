@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** D ; **niveau de combat :** 31 (adultes 20–44). Variation individuelle possible.
 - **Type de mana / affinité :** Nature.
-- **Biotope :** Clairières humides ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Sylve Occidentale|Sylve Occidentale]], Valthéria. Présence précise non attestée.
+- **Biotope :** Clairières humides ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Sylve Occidentale|Sylve Occidentale]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 1,9 m, 55 kg, racines mobiles et fleur mauve.
 - **Régime, comportement, reproduction et fréquence :** Plante mobile, insectivore et petits vertébrés, graines; localisée.
 

@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** B ; **niveau de combat :** 60 (adultes 45–76). Variation individuelle possible.
 - **Type de mana / affinité :** Eau/ombre.
-- **Biotope :** Pentes sous-marines ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Côte d'Azur|Côte d'Azur]], Valthéria. Présence précise non attestée.
+- **Biotope :** Pentes sous-marines ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Côte d'Azur|Côte d'Azur]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 7 m, 1,5 t, dos noir et ventre gris.
 - **Régime, comportement, reproduction et fréquence :** Prédateur solitaire, petits vivipares; rare.
 

@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** D ; **niveau de combat :** 36 (adultes 24–48). Variation individuelle possible.
 - **Type de mana / affinité :** Ombre.
-- **Biotope :** Prairies et haies ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Domaine d'Astrée|Domaine d'Astrée]], Valthéria. Présence précise non attestée.
+- **Biotope :** Prairies et haies ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Domaine d'Astrée|Domaine d'Astrée]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 3,4 m, 38 kg, anneaux métalliques.
 - **Régime, comportement, reproduction et fréquence :** Carnivore nocturne, ponte en terrier; localisé.
 

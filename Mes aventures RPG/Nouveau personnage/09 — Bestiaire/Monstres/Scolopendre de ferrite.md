@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** D ; **niveau de combat :** 32 (adultes 21–43). Variation individuelle possible.
 - **Type de mana / affinité :** Terre, magnétisme descriptif.
-- **Biotope :** Mines et éboulis ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Ferron|Bassin de Ferron]], Nexaris. Présence précise non attestée.
+- **Biotope :** Mines et éboulis ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Ferron|Bassin de Ferron]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 2,5 m, 75 kg, segments rouges.
 - **Régime, comportement, reproduction et fréquence :** Prédateur nocturne, œufs sous roche; localisé.
 

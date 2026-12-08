@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 18 (adultes 11–27). Variation individuelle possible.
 - **Type de mana / affinité :** Nature, résine.
-- **Biotope :** Canopée ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Sylve Occidentale|Sylve Occidentale]], Valthéria. Présence précise non attestée.
+- **Biotope :** Canopée ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Sylve Occidentale|Sylve Occidentale]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 25 cm, 300 g, abdomen ambré.
 - **Régime, comportement, reproduction et fréquence :** Nectarivore, larves dans bois mort; localisée.
 

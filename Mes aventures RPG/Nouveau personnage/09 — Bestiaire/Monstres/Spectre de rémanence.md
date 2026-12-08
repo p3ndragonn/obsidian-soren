@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** C ; **niveau de combat de référence :** 50 (adultes typiques 36–66). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Ombre, rémanence.
-- **Biotope :** Ruines physiques chargées de mana ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres arcanes|Hautes-Terres arcanes]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Ruines physiques chargées de mana ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres arcanes|Hautes-Terres arcanes]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** Silhouette flottante translucide de 2 m, masse non mesurable.
 - **Écologie, régime, activité et fréquence :** Entité non biologique liée à une trace locale, formation non reproductrice; rare.
 
