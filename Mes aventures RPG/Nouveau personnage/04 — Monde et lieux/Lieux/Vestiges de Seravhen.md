@@ -1,7 +1,7 @@
 ---
 type: lieu
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 2
@@ -14,6 +14,8 @@ sources:
 
 # Vestiges de Seravhen
 
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
+
 Localisation rapportée : environ 85 km ouest de Novaréa. Rapport de découverte 1794 TC, ancien atelier présumé, 18 photos. Provenance rapportée de l'automate félin. Aucune visite d'Aedan, état actuel inconnu.
 
 
@@ -21,7 +23,7 @@ Localisation rapportée : environ 85 km ouest de Novaréa. Rapport de découvert
 Lecture rapport et historique, traduction partielle photos deux plaques : unité auxiliaire exploration, matrice adaptative, mémoire, lien utilisateur, extension fonctionnelle/interfaces auxiliaires, préservation matrice, retour atelier (contexte incomplet). Originaux à récupérer, hypothèses non prouvées. 17 Doréal 1842 TC (historique) — Bilan.md (archive historique)
 
 
-## 21 Doréal 1842 TC (historique) — 21 Doréal 1842 TC
+## 21 Doréal 1842 TC (historique)
 Rapports complets remis gratuitement16:56 : découverte1794, seconde expédition1798, passages obstrués1812, inspection1836, deux passages jamais dégagés, danger C provisoire. Exclusivité exploration Aedan C07-SER-1842-001 à17:09, gratuite, accompagnants choisis, durée indéfinie jusqu'à restitution, aucun permis concurrent, public temporairement indisponible. Aucun titre de propriété ni visite. Origine du privilège confidentielle. Plaques originales restituées21:22 par Alyssa, emblème commun plaque II et châssis ORION, fabricant non identifié.
 21 Doréal 1842 TC (historique) — Bilan.md (archive historique)
 

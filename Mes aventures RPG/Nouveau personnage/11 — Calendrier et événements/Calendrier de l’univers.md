@@ -13,7 +13,7 @@ sources: []
 
 # Calendrier de l’univers
 
-Calendrier commun des trois royaumes, Âge des Trois Couronnes (TC), origine : fondation du premier royaume actuel. Année actuelle 1842 TC ; départ Aquaris 15 Doréal à 08 h 00. 24 h/jour, 360 jours/an, 12 mois de 30 jours, 6 jours/semaine, 60 semaines/an. Les mois débutent par Primis. Saisons tempérées septentrionales de référence, 90 jours chacune ; climat selon latitude.
+Calendrier commun des trois royaumes, Âge des Trois Couronnes (TC), origine : fondation du premier royaume actuel. Dernière année historique documentée : 1842 TC. Départ historique de la campagne Aeden : Aquaris 15 Doréal, 08 h 00. La date de départ du nouveau personnage reste à définir. 24 h/jour, 360 jours/an, 12 mois de 30 jours, 6 jours/semaine, 60 semaines/an. Les mois débutent par Primis. Saisons tempérées septentrionales de référence, 90 jours chacune ; climat selon latitude.
 
 | Saison | Mois dans l'ordre |
 |---|---|

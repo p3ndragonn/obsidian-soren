@@ -1,7 +1,7 @@
 ---
 type: referentiel_complementaire
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide_par_delegation_fondateur
 visibilite: fondateur
 id: AED-FON-AUT-001
@@ -11,6 +11,8 @@ sources:
   - "Demande explicite du Fondateur 22 Doréal 1842 TC (historique) : créer une histoire et 2–3 méthodes d'obtention d'un Automate conscient, à découvrir ultérieurement par Alyssa"
 ---
 # Automates conscients — Origines et voies d’éveil
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 ## Statut et invariants
 

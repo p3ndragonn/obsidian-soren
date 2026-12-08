@@ -1,7 +1,7 @@
 ---
 type: lieu
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 3
@@ -14,6 +14,8 @@ sources:
 ---
 
 # KN3 — Laboratoire de Kharvoss
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Galerie documentaire de [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Complexe souterrain de Kharvoss|Kharvoss]], non constitutive de nouveaux événements. Propriété personnelle d’Aedan ; accès d’usage d’ARCHE Industries selon convention. KN3 rouvert au 23 Doréal 1842 TC (historique) ; énergie de conservation et surveillance. Accréditation V locale d’Aedan active à 14:11 ; Eryan et ORION accrédités III. Diagnostic passif terminé à 09:28, rapport conforme lu à 14:02–14:09. Aucun essai expérimental ni prélèvement.
 

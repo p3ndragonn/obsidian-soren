@@ -1,6 +1,6 @@
 ---
 type: index_illustrations
-campagne: Aeden
+campagne: Nouveau personnage
 statut_documentaire: valide
 visibilite: fondateur
 version: 2
@@ -11,7 +11,7 @@ derniere_validation: "2026-11-28"
 
 Validation visuelle explicite du joueur — 28 novembre 2026 : tous les fichiers visuels existants d’Aeden sont approuvés. Les descriptions et données canoniques priment ; aucune découverte, rencontre ou modification mécanique n’en découle. Les variantes historiques sont approuvées sans remplacer les références principales.
 
-Périmètre : 131 fichiers existants au moment de la décision. Les fichiers futurs et espèces sans image ne sont pas approuvés par anticipation. Confidentialité inchangée.
+Périmètre historique : 131 fichiers existants dans Aeden au moment de la décision. Les entrées non transférées restent mentionnées comme archives et ne sont pas des liens actifs. Les fichiers futurs et espèces sans image ne sont pas approuvés par anticipation. Confidentialité inchangée.
 
 | Catégorie | Fichiers |
 | --- | ---: |
@@ -96,8 +96,8 @@ Périmètre : 131 fichiers existants au moment de la décision. Les fichiers fut
 | [Créatures/Variantes approuvées/Monstres/Wyverne écarlate.webp](Cr%C3%A9atures/Variantes%20approuv%C3%A9es/Monstres/Wyverne%20%C3%A9carlate.webp) | `cedfb077c59876d58f3d031ca7f3ffdc7aec2c44` | Variante historique approuvée |
 | [Créatures/Variantes approuvées/Monstres/Élan des vents hauts.webp](Cr%C3%A9atures/Variantes%20approuv%C3%A9es/Monstres/%C3%89lan%20des%20vents%20hauts.webp) | `4fde6e1d4d62b4999de608a823ada07911a9902a` | Variante historique approuvée |
 | [Entreprises/Arche Industries — Logo officiel.webp](Entreprises/Arche%20Industries%20%E2%80%94%20Logo%20officiel.webp) | `90616ee067f6e8e21eab70cc9848e295bd5e77da` | Approuvé |
-| [Lieux/Appartement d’Aedan — Intérieur officiel.webp](Lieux/Appartement%20d%E2%80%99Aedan%20%E2%80%94%20Int%C3%A9rieur%20officiel.webp) | `769ef66d18c329460bddab0a3e2c9658ac41fefc` | Approuvé |
-| [Lieux/Atelier d’Aedan — Intérieur officiel.webp](Lieux/Atelier%20d%E2%80%99Aedan%20%E2%80%94%20Int%C3%A9rieur%20officiel.webp) | `00b8fb3af6ae93faf6e561fc0ea1c722d2b7ba28` | Approuvé |
+| Lieux/Appartement d’Aedan — Intérieur officiel.webp *(archive historique d’Aeden ; fichier non transféré)* | `769ef66d18c329460bddab0a3e2c9658ac41fefc` | Approuvé |
+| Lieux/Atelier d’Aedan — Intérieur officiel.webp *(archive historique d’Aeden ; fichier non transféré)* | `00b8fb3af6ae93faf6e561fc0ea1c722d2b7ba28` | Approuvé |
 | [Lieux/KN3/KN3 - Planche des 14 salles.webp](Lieux/KN3/KN3%20-%20Planche%20des%2014%20salles.webp) | `69e0d8b26caa94779df899136434fd2b0a690939` | Approuvé |
 | [Lieux/KN3/KN3 - Vue d’ensemble isométrique.webp](Lieux/KN3/KN3%20-%20Vue%20d%E2%80%99ensemble%20isom%C3%A9trique.webp) | `23fb2f7c3e493aacd4d87f4380f0eb6e54072f58` | Approuvé |
 | [Lieux/KN3/KN3-01 - Hall sécurisé.webp](Lieux/KN3/KN3-01%20-%20Hall%20s%C3%A9curis%C3%A9.webp) | `9d6bfccb0ee41a5a4febcd76788ca38de36a17ef` | Approuvé |
@@ -163,12 +163,12 @@ Ces deux fichiers postérieurs à l'approbation générale du 28 novembre ne son
 | Fichier | Empreinte Git | Statut |
 | --- | --- | --- |
 | [Personnages/Dorgan Pierrevoûte — Portrait.webp](Personnages/Dorgan%20Pierrevo%C3%BBte%20%E2%80%94%20Portrait.webp) | `23a3f00afe5fbe86243896ef6bbd9022835fcadb` | Archivé, validation visuelle à confirmer |
-| [Scènes/Jour 12 — Petit-déjeuner à la Résidence Nomade.png](Sc%C3%A8nes/Jour%2012%20%E2%80%94%20Petit-d%C3%A9jeuner%20%C3%A0%20la%20R%C3%A9sidence%20Nomade.png) | `42ae76308e4244c65a6ff6dc3518daa6cf305741` | Scène archivée, validation visuelle à confirmer |
+| Scènes/Jour 12 — Petit-déjeuner à la Résidence Nomade.png *(archive historique d’Aeden ; fichier non transféré)* | `42ae76308e4244c65a6ff6dc3518daa6cf305741` | Scène archivée, validation visuelle à confirmer |
 
 ## Ajout du 6 décembre 2026 — NX-04 (Fondateur)
 
 | Fichier | Empreinte Git | Statut |
 | --- | --- | --- |
-| [Lieux/Pièce secrète Nexum pour Aeden.webp](Lieux/Pi%C3%A8ce%20secr%C3%A8te%20Nexum%20pour%20Aeden.webp) | `ea82022afab5d9371655f054a36dc86adb468a06` | Archivé, référence demandée par le joueur ; secret narratif |
+| Lieux/Pièce secrète Nexum pour Aeden.webp *(archive historique d’Aeden ; fichier non transféré)* | `ea82022afab5d9371655f054a36dc86adb468a06` | Archivé, référence demandée par le joueur ; secret narratif |
 
-Origine : génération originale du 6 décembre 2026, deuxième rendu, WebP 1672 × 941 px, fichier fourni par le joueur. Description et historique dans le [registre réservé au Fondateur](../07%20%E2%80%94%20R%C3%A8gles%20et%20secrets/Registre%20r%C3%A9serv%C3%A9%20au%20Fondateur/Nexum%20%E2%80%94%20NX-04%20et%20d%C3%A9rogation%20personnelle.md). Aucun changement du périmètre historique de validation du 28 novembre.
+Origine : génération originale du 6 décembre 2026, deuxième rendu, WebP 1672 × 941 px, fichier fourni par le joueur. Description et historique dans le registre réservé au Fondateur *(archive historique d’Aeden ; fichier non transféré)*. Aucun changement du périmètre historique de validation du 28 novembre.

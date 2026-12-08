@@ -15,14 +15,14 @@ Utiliser le motif de l’emblème proposé de la planche 26 comme référence ; 
 
 | Organisation | Direction artistique proposée | État |
 |---|---|---|
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Aventuriers|Guilde des Aventuriers]] | Deux épées croisées sur étoile-compas, émail bordeaux ; écusson pointu. | Intégré |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Artisans|Guilde des Artisans]] | Marteau et burin croisés, émail bleu-vert ; médaillon hexagonal forgé. | Intégré |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Marchands|Guilde des Marchands]] | Balance et pièce au navire, émail bleu royal ; sceau arrondi. | Intégré |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Guilde des Explorateurs|Guilde des Explorateurs]] | Rose des vents et carte, émail bleu pétrole ; médaillon circulaire. | Intégré |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Banque continentale|Banque continentale]] | Clé de coffre et pièces, émail ardoise ; badge octogonal. | Intégré |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Académie des Savoirs|Académie des Savoirs]] | Livre ouvert et étoile, émail bleu nuit ; silhouette de livre. | Intégré |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Ordre des Experts|Ordre des Experts]] | Loupe et gemme, émail violet ; insigne losange. | Intégré |
-| [[Mes aventures RPG/Aeden/04 — Monde et lieux/Factions/Ordre des Soigneurs|Ordre des Soigneurs]] | Plantes médicinales et goutte, émail vert profond ; broche ovale. | Intégré |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Aventuriers|Guilde des Aventuriers]] | Deux épées croisées sur étoile-compas, émail bordeaux ; écusson pointu. | Intégré |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Artisans|Guilde des Artisans]] | Marteau et burin croisés, émail bleu-vert ; médaillon hexagonal forgé. | Intégré |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Marchands|Guilde des Marchands]] | Balance et pièce au navire, émail bleu royal ; sceau arrondi. | Intégré |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Guilde des Explorateurs|Guilde des Explorateurs]] | Rose des vents et carte, émail bleu pétrole ; médaillon circulaire. | Intégré |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Banque continentale|Banque continentale]] | Clé de coffre et pièces, émail ardoise ; badge octogonal. | Intégré |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Académie des Savoirs|Académie des Savoirs]] | Livre ouvert et étoile, émail bleu nuit ; silhouette de livre. | Intégré |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Ordre des Experts|Ordre des Experts]] | Loupe et gemme, émail violet ; insigne losange. | Intégré |
+| [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Ordre des Soigneurs|Ordre des Soigneurs]] | Plantes médicinales et goutte, émail vert profond ; broche ovale. | Intégré |
 
 ## Traitement prévu
 

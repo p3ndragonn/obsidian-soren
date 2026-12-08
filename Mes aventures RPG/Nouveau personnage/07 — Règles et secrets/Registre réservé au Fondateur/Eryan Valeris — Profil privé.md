@@ -1,7 +1,7 @@
 ---
 type: complement_pnj
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: fondateur
 version: 2
@@ -12,6 +12,8 @@ sources:
 ---
 
 # Eryan Valeris — Profil privé
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Eryan Valeris]]. Données réservées au Fondateur/SYSTÈME ; jamais connaissance automatique d'Aedan. Aucun secret du monde ni intrigue garantie.
 

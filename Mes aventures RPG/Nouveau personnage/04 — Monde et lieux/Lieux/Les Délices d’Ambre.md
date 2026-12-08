@@ -1,7 +1,7 @@
 ---
 type: lieu
 campagne: Nouveau personnage
-branche_narrative: principale
+branche_narrative: null
 statut_documentaire: valide
 visibilite: joueur
 version: 1
@@ -13,6 +13,8 @@ sources:
 ---
 
 # Les Délices d’Ambre
+
+> Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 Pâtisserie artisanale des Portes d'Orion, quartier commerçant près de L'Écrin d'Éther. Propriétaire Marielle Doucesève. Visite 15 Doréal 1842 TC (historique) 16:24–32, achat Cœur rubis 68 P. Autres produits proposés : tarte baies écarlates 48 P, Obsidienne 62 P, coffret huit gourmandises 76 P. Aucun autre achat.
 

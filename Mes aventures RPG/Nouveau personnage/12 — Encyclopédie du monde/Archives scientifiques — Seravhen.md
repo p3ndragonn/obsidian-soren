@@ -1,6 +1,8 @@
 # Archives scientifiques — Seravhen
 
-Découvertes jouées J10 02:29–03:39 ; copies partielles locales de Kharvoss, pas de visite physique de Seravhen. Illustrations de recherche web indicatives non validées, non archivées comme références officielles.
+> Référence du monde : les événements, prix constatés, engagements et chiffres de l’ancienne campagne sont historiques ; ils ne constituent ni un état comptable actuel ni une transaction du nouveau personnage.
+
+Découvertes jouées 24 Doréal 1842 TC (historique) 02:29–03:39 ; copies partielles locales de Kharvoss, pas de visite physique de Seravhen. Illustrations de recherche web indicatives non validées, non archivées comme références officielles.
 
 ## Direction historique de Kharvoss
 
@@ -87,7 +89,7 @@ Felis : châssis miniature, matrice adaptative, cristaux sensoriels, conducteurs
 
 Aucun module physique localisé, ni plans détaillés disponibles, quantités/coûts/compatibilité/slots inconnus. Transmutis et Nexus ressemblent aux fonctions déjà observées chez ORION sans preuve d'installation. Rareté de l'unité non automatiquement augmentée. Ressources Kharvoss potentiellement utiles : bronze318kg, mithril209,5kg, argent éthérique144,5kg,120 cristaux perception,64 mémoire,24 convertisseurs A,8 matrices adaptatives vierges S,4 modules synchronisation SS. Deux micrograveuses S ; aucune fabrication. Suite possible : plans, interfaces sans démontage, dossiers Transmutis/Evolutis/Arcanum, Aeltheris, concepteurs, annexes, transferts, correspondances. Aucune recherche supplémentaire jouée.
 
-[[Mes aventures RPG/Aeden/04 — Monde et lieux/Lieux/Vestiges de Seravhen.md]] · [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familiers/ORION.md]] · [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 10 — Bilan intermédiaire.md]]
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Lieux/Vestiges de Seravhen.md]] · [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familiers/ORION.md]] · Jour 10 — Bilan intermédiaire.md (archive historique d’Aeden)
 
 ## Bible visuelle — deuxième série (6 décembre 2026)
 
