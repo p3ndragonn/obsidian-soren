@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** F ; **niveau de combat de référence :** 6 (adultes typiques 2–11). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Feu passif, tolérance à chaleur modérée.
-- **Biotope :** Suintements tièdes ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Suintements tièdes ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Montagnes Écarlates|Montagnes Écarlates]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 28 cm, 0,2 kg, peau noire ponctuée rouge.
 - **Écologie, régime, activité et fréquence :** Insectivore nocturne, larves aquatiques; localisé.
 

@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 5 (adultes 2–10). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Plateaux et bâtis ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Technopole septentrionale|Technopole septentrionale]], Nexaris. Présence précise non attestée.
+- **Biotope :** Plateaux et bâtis ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Technopole septentrionale|Technopole septentrionale]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 20 cm, 65 g, ailes grises.
 - **Régime, comportement, reproduction et fréquence :** Insectivore aérien, colonies nicheuses; fréquent.
 

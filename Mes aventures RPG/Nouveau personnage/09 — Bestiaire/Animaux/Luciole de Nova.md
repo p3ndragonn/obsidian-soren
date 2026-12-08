@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 2 (adultes 1–4). Variation individuelle possible.
 - **Type de mana / affinité :** Lumière, bioluminescence.
-- **Biotope :** Prairies humides ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux de Nova|Plateaux de Nova]], Valthéria. Présence précise non attestée.
+- **Biotope :** Prairies humides ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux de Nova|Plateaux de Nova]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 4 cm, 1 g, abdomen vert or.
 - **Régime, comportement, reproduction et fréquence :** Insecte crépusculaire, larves prédatrices; saisonnière.
 

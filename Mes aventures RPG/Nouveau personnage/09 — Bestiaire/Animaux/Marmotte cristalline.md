@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 9 (adultes 4–15). Variation individuelle possible.
 - **Type de mana / affinité :** Terre passive, incisives.
-- **Biotope :** Alpages ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Massif Cristallin|Massif Cristallin]], Nexaris. Présence précise non attestée.
+- **Biotope :** Alpages ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Massif Cristallin|Massif Cristallin]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 55 cm, 6 kg, incisives translucides.
 - **Régime, comportement, reproduction et fréquence :** Herbivore, familles, hibernation; fréquent.
 

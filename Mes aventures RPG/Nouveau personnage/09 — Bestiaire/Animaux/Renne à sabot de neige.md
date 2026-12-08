@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 17 (adultes envisagés 10–25). Variation individuelle possible.
 - **Type de mana / affinité :** Glace passive.
-- **Biotope proposé :** Toundra et landes froides ; **zone potentielle :** Marges septentrionales connues, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Toundra et landes froides ; **zone potentielle :** Marges septentrionales connues, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 1,4 m au garrot, 180 kg, sabots larges et pelage blanc brun.
 - **Régime, comportement, reproduction et fréquence :** Herbivore migrateur, troupeaux, rut et vêlage saisonniers; présence possible localement.
 

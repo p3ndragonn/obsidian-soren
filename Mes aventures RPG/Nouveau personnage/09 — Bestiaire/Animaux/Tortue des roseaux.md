@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 11 (adultes 6–18). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Mares et bras morts ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Vallée des Rivières|Vallée des Rivières]], Valthéria. Présence précise non attestée.
+- **Biotope :** Mares et bras morts ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Vallée des Rivières|Vallée des Rivières]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 50 cm, 14 kg, carapace olive.
 - **Régime, comportement, reproduction et fréquence :** Omnivore, ponte en sable humide; fréquente.
 

@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 8 (adultes 4–14). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Rivières et berges ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Vallée des Rivières|Vallée des Rivières]], Valthéria. Présence précise non attestée.
+- **Biotope :** Rivières et berges ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Vallée des Rivières|Vallée des Rivières]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 1,15 m, 12 kg, collier bleu gris.
 - **Régime, comportement, reproduction et fréquence :** Piscivore, couples et portées en terrier; fréquente.
 

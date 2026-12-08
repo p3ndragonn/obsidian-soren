@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 4 (adultes envisagés 2–8). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope proposé :** Éboulis ensoleillés ; **zone potentielle :** Marges sauvages de la chaîne continentale, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Éboulis ensoleillés ; **zone potentielle :** Marges sauvages de la chaîne continentale, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 35 cm, 2,3 kg, pelage sable.
 - **Régime, comportement, reproduction et fréquence :** Herbivore, terriers collectifs, portées multiples; plausible.
 

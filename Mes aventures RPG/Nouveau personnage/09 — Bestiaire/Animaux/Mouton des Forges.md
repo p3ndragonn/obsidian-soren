@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** E ; **niveau de combat :** 14 (adultes 8–20). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Pâturages de Forgeval ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Hautes-Forges|Hautes-Forges]], Valthéria. Présence précise non attestée.
+- **Biotope :** Pâturages de Forgeval ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Hautes-Forges|Hautes-Forges]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 85 cm au garrot, 85 kg, laine gris foncé.
 - **Régime, comportement, reproduction et fréquence :** Herbivore domestique, troupeau, agnelage; commun.
 

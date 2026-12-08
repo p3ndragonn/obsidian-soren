@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 4 (adultes 1–8). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Égouts ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/District royal central|District royal central]], Nexaris. Présence précise non attestée.
+- **Biotope :** Égouts ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/District royal central|District royal central]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 35 cm, 600 g, pelage anthracite.
 - **Régime, comportement, reproduction et fréquence :** Omnivore nocturne, colonies à portées nombreuses; commun.
 

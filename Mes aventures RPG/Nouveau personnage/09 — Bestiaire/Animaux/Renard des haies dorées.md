@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** F ; **niveau de combat de référence :** 5 (adultes typiques 2–10). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Bocage et champs ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Plaines Dorées|Plaines Dorées]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Bocage et champs ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Plaines Dorées|Plaines Dorées]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 65 cm hors queue, 8 kg, pelage ocre et bout de queue blanc.
 - **Écologie, régime, activité et fréquence :** Omnivore nocturne, couple territorial, terrier; commun.
 

@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 4 (adultes 1–8). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Jardins et campagnes ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Domaine d'Astrée|Domaine d'Astrée]], Valthéria. Présence précise non attestée.
+- **Biotope :** Jardins et campagnes ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Domaine d'Astrée|Domaine d'Astrée]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 30 cm, 270 g, plumage rose gris.
 - **Régime, comportement, reproduction et fréquence :** Granivore, couples, nids arboricoles; commune.
 

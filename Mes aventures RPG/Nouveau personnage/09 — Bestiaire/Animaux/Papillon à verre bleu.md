@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 2 (adultes 1–4). Variation individuelle possible.
 - **Type de mana / affinité :** Lumière passive.
-- **Biotope :** Prairies ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Massif Cristallin|Massif Cristallin]], Nexaris. Présence précise non attestée.
+- **Biotope :** Prairies ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Massif Cristallin|Massif Cristallin]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 12 cm d'envergure, 5 g, ailes transparentes.
 - **Régime, comportement, reproduction et fréquence :** Nectarivore, chenille herbivore; saisonnier.
 

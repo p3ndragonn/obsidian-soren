@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** F ; **niveau de combat :** 6 (adultes 3–11). Variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Rochers ensoleillés ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Marche d'Orion|Marche d'Orion]], Valthéria. Présence précise non attestée.
+- **Biotope :** Rochers ensoleillés ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Marche d'Orion|Marche d'Orion]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 38 cm, 350 g, gorge bleue.
 - **Régime, comportement, reproduction et fréquence :** Insectivore diurne, ponte en crevasse; fréquent.
 

@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** E ; **niveau de combat de référence :** 16 (adultes typiques 10–23). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Terre passive, consolidation locale des cornes.
-- **Biotope :** Rochers alpins ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Forges|Hautes-Forges]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Rochers alpins ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Forges|Hautes-Forges]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 1,1 m au garrot, 95 kg, cornes rouge fer.
 - **Écologie, régime, activité et fréquence :** Brouteur grégaire, rut sur les crêtes; fréquent.
 

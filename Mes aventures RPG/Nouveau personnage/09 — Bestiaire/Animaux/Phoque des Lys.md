@@ -1,6 +1,6 @@
 ---
 type: animal
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** E ; **niveau de combat de référence :** 13 (adultes typiques 7–20). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Aucun.
-- **Biotope :** Estrans rocheux ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Côte des Lys|Côte des Lys]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Estrans rocheux ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Côte des Lys|Côte des Lys]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 2,1 m, 180 kg, robe tachetée grise.
 - **Écologie, régime, activité et fréquence :** Piscivore colonial, mise bas sur rochers; fréquent.
 
