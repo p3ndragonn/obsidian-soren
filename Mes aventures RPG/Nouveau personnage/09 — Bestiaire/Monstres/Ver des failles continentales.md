@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** S ; **niveau de combat :** 87 (adultes envisagés 65–100). Variation individuelle possible.
 - **Type de mana / affinité :** Terre.
-- **Biotope proposé :** Sous-sol profond ; **zone potentielle :** Chaîne continentale sauvage, emplacement inconnu, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Sous-sol profond ; **zone potentielle :** Chaîne continentale sauvage, emplacement inconnu, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 28 m, 35 t, segments noirs et mâchoire circulaire.
 - **Régime, comportement, reproduction et fréquence :** Géophage et prédateur opportuniste, ponte en profondeur inconnue; exceptionnel proposé.
 

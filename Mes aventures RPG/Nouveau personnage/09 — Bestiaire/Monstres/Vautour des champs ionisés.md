@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 44 (adultes 30–60). Variation individuelle possible.
 - **Type de mana / affinité :** Foudre.
-- **Biotope :** Landes exposées ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/District frontalier|District frontalier]], Nexaris. Présence précise non attestée.
+- **Biotope :** Landes exposées ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/District frontalier|District frontalier]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 5 m d'envergure, 52 kg, collerette blanche.
 - **Régime, comportement, reproduction et fréquence :** Charognard, groupes lâches; localisé.
 

@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 52 (adultes 38–68). Variation individuelle possible.
 - **Type de mana / affinité :** Nature/terre.
-- **Biotope :** Forêt marécageuse ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Sylve Occidentale|Sylve Occidentale]], Valthéria. Présence précise non attestée.
+- **Biotope :** Forêt marécageuse ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Sylve Occidentale|Sylve Occidentale]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 2,6 m, 540 kg, quadrupède végétal à dos moussu.
 - **Régime, comportement, reproduction et fréquence :** Symbiose fongique et végétale, détritivore, fragmentation rare; rare.
 

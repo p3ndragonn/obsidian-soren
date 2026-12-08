@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 45 (adultes 32–59). Variation individuelle possible.
 - **Type de mana / affinité :** Terre.
-- **Biotope :** Galeries ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Massif Cristallin|Massif Cristallin]], Nexaris. Présence précise non attestée.
+- **Biotope :** Galeries ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Massif Cristallin|Massif Cristallin]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 5 m, 600 kg, anneaux transparents.
 - **Régime, comportement, reproduction et fréquence :** Géophage, larves en sédiments, solitaire; rare.
 
