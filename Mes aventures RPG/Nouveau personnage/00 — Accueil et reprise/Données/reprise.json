@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "campagne": "Nouveau personnage",
+  "univers": 827,
+  "branche": "principale",
+  "sauvegarde_id": null,
+  "ordre": null,
+  "date_univers": null,
+  "heure": null,
+  "lieu": null,
+  "source_scene": null,
+  "point_majeur": null,
+  "phase": "creation",
+  "source_historique": "b9ce91db7da77b28cc0bf7944f56462e3836772c"
+}

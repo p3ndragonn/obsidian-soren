@@ -1,0 +1,3 @@
+KN3 — Kharvoss, illustrations approuvées — 28 novembre 2026
+Destination : Mes aventures RPG/Aeden/08 — Illustrations/Lieux/
+14 salles + planche générale + vue isométrique. KN3-01 et KN3-04 : illustrations individuelles originales (1672 × 941). Les 12 autres sont des recadrages de la planche, à résolution inférieure, sans agrandissement artificiel. Tous les fichiers sont des références artistiques approuvées, non des plans techniques. Les descriptions et le plan GitHub priment. KN3-10 et KN3-11 : reconstitutions documentaires, salles non visitées ; KN3-12 : contenu des six cellules scellées inconnu. Les éclairages ou équipements représentés ne prouvent aucune activation ni découverte. Archivées et approuvées sur GitHub le 28 novembre 2026.

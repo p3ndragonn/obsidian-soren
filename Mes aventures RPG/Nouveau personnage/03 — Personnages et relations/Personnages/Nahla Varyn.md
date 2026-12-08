@@ -1,0 +1,42 @@
+---
+type: personnage
+campagne: Aeden
+branche_narrative: principale
+statut_documentaire: valide
+visibilite: joueur
+version: 1
+id: PNJ-AED-NAHLA-V
+date_univers: "1842 TC — 28 Doréal"
+derniere_validation: "2026-12-04"
+sources:
+  - "Demande du joueur : actualiser Maël et inventer les éléments nécessaires, après J14 ; compléments biographiques délégués."
+---
+
+# Nahla Varyn
+
+> Nouveau PNJ biographique défini par délégation ; non rencontré en scène. Les informations privées et le statut du SYSTÈME ne sont pas automatiquement connus d'Aedan.
+
+## Identité
+Tiefling cornu, féminin, 101 ans au 28 Doréal 1842 TC, né(e) le 23 Soléor 1741 TC à Novaréa. 1,79 m, silhouette tonique, peau ardoise, yeux dorés, cheveux bruns coupés aux épaules, cornes asymétriques naturellement marquées. Vestes techniques sobres.
+
+## Activité et SYSTÈME
+Rang personnel C, défini biographiquement ; profession Ingénieure de réseaux de distribution arcanique [B], employée sur des installations civiles à Novaréa ; contrôle et dimensionnement de réseaux de bâtiments, pas de maîtrise d'artefacts anciens. Classe, niveaux, statistiques, ressources actuelles, grades et fortune non mesurés. Pas de capacité de combat présumée, aucun gain ou ascension rétroactive.
+
+## Caractère
+Organisée, indépendante, protectrice sans être maternelle. Aime contredire Maël lorsqu'il confond rapidité et efficacité. N'hésite pas à refuser une demande qui compromet ses propres obligations.
+
+## Relations et vie personnelle
+Sœur aînée de Maël. Elle lui a appris à présenter un projet devant un comité et à budgéter un prototype. Rivalité fraternelle bon enfant ; elle est une interlocutrice naturelle pour discuter des contraintes de l'atelier. Réside dans son propre logement à Novaréa ; dispose d'une vie professionnelle et sociale indépendante. Aime les randonnées et les jeux de stratégie. Aucun mariage, enfant ou projet entrepreneurial fixé à ce stade.
+
+## Suivi
+[[Mes aventures RPG/Aeden/03 — Personnages et relations/Personnages/Maël Varyn|Maël Varyn]] ; [[Mes aventures RPG/Aeden/03 — Personnages et relations/Familles/Famille Varyn|Famille Varyn]]. Pas de rencontre jouée, pas de paiement, contrat, accès, illustration officielle ou engagement actuel supplémentaire. La fiche ne détermine pas les décisions futures du personnage.
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Nahla Varyn — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Nahla Varyn — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/Nahla%20Varyn%20%E2%80%94%20Portrait%20propos%C3%A9.webp)

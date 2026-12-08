@@ -1,0 +1,27 @@
+---
+type: personnage
+campagne: Aeden
+branche_narrative: principale
+statut_documentaire: valide
+visibilite: joueur
+version: 1
+id: PNJ-AED-LENA
+date_univers: "1842 TC — 16 Doréal"
+derniere_validation: null
+sources:
+  - "Scènes jouées J2"
+---
+
+# Léna Arven
+
+Humaine, apparence ~30 ans, chignon châtain, lunettes, gilet bordeaux, chemise crème. Réceptionniste Guilde des Aventuriers aux Portes d'Orion. J2 09:23–39 traite l'éligibilité Or/Bronze et permis EXP-KH-1842-016. Rang, classe, profession, âge exact et vie privée inconnus. [[Mes aventures RPG/Aeden/02 — Journal et chronologie/Récits/Jour 2 — Bilan.md]].
+
+## Bible visuelle — deuxième série (6 décembre 2026)
+
+Extraits des planches 11 à 20. Propositions visuelles complémentaires, en attente de validation. Les fiches canoniques et les illustrations officielles priment ; aucune rencontre, acquisition, activation, modification de patrimoine ou découverte nouvelle n’en découle. Les caractères physiques non établis, détails d’architecture, décorations et emblèmes sont indicatifs.
+
+### Léna Arven — Portrait proposé
+
+Proposition visuelle complémentaire ; les données textuelles priment.
+
+![Léna Arven — Portrait proposé](../../08%20%E2%80%94%20Illustrations/Personnages/Extraits%20de%20la%20bible%20visuelle/L%C3%A9na%20Arven%20%E2%80%94%20Portrait%20propos%C3%A9.webp)
