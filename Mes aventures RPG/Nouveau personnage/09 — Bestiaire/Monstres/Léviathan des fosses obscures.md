@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** SSS ; **niveau de combat :** 96 (adultes envisagés 80–100). Variation individuelle possible.
 - **Type de mana / affinité :** Eau/ombre, pression.
-- **Biotope proposé :** Fosses abyssales ; **zone potentielle :** Océans inexplorés, zone non localisée, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Fosses abyssales ; **zone potentielle :** Océans inexplorés, zone non localisée, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 60 m, masse estimée 280 t, silhouette anguilliforme noire.
 - **Régime, comportement, reproduction et fréquence :** Prédateur abyssal solitaire, reproduction inconnue; existence non attestée en jeu.
 

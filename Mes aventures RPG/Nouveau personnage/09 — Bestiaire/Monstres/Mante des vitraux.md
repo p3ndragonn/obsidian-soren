@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** E ; **niveau de combat de référence :** 19 (adultes typiques 12–27). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Lumière, réfraction.
-- **Biotope :** Prairies à cristaux ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres arcanes|Hautes-Terres arcanes]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Prairies à cristaux ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres arcanes|Hautes-Terres arcanes]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 75 cm, 6 kg, ailes translucides prismatiques.
 - **Écologie, régime, activité et fréquence :** Prédateur d'insectes, solitaire, oothèques sur pierres; localisé.
 

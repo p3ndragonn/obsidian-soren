@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** B ; **niveau de combat de référence :** 58 (adultes typiques 44–74). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Air, propulsion.
-- **Biotope :** Crêtes et falaises ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Forges|Hautes-Forges]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Crêtes et falaises ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Forges|Hautes-Forges]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 4,8 m d'envergure, 260 kg, tête d'aigle et arrière-train félin.
 - **Écologie, régime, activité et fréquence :** Prédateur diurne en couple, nid sur corniche, évite villes; rare.
 

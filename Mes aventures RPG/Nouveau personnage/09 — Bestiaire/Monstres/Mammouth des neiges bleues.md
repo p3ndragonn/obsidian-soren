@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** B ; **niveau de combat :** 66 (adultes envisagés 49–83). Variation individuelle possible.
 - **Type de mana / affinité :** Glace/terre.
-- **Biotope proposé :** Steppe froide ; **zone potentielle :** Nord inexploré, habitat potentiel, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Steppe froide ; **zone potentielle :** Nord inexploré, habitat potentiel, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 4,5 m au garrot, 11 t, laine blanche bleutée.
 - **Régime, comportement, reproduction et fréquence :** Herbivore, clans matriarcaux, reproduction lente; fréquence inconnue.
 

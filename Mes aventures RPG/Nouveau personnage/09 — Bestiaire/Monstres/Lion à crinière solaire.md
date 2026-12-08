@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** B ; **niveau de combat :** 64 (adultes 47–80). Variation individuelle possible.
 - **Type de mana / affinité :** Feu/lumière.
-- **Biotope :** Savanes sèches proposées ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux de Nova|Plateaux de Nova]], Valthéria. Présence précise non attestée.
+- **Biotope :** Savanes sèches proposées ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux de Nova|Plateaux de Nova]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 1,5 m au garrot, 310 kg, crinière dorée.
 - **Régime, comportement, reproduction et fréquence :** Carnivore, groupes familiaux, chasse à l'aube; rare.
 

@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** C ; **niveau de combat de référence :** 42 (adultes typiques 30–55). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Air, cri résonnant.
-- **Biotope :** Falaises maritimes ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Côte des Lys|Côte des Lys]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Falaises maritimes ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Côte des Lys|Côte des Lys]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 3,8 m d'envergure, 58 kg, rapace à face simiesque non humanoïde.
 - **Écologie, régime, activité et fréquence :** Piscivore opportuniste, colonies bruyantes; localisé.
 

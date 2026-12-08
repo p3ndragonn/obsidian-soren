@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 49 (adultes 35–65). Variation individuelle possible.
 - **Type de mana / affinité :** Feu/terre.
-- **Biotope :** Décharges minérales chaudes ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Région d'Automéris|Région d'Automéris]], Nexaris. Présence précise non attestée.
+- **Biotope :** Décharges minérales chaudes ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Région d'Automéris|Région d'Automéris]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 2,8 m, 1,2 t, noyau rouge.
 - **Régime, comportement, reproduction et fréquence :** Entité minérale non biologique, agrégation; rare.
 

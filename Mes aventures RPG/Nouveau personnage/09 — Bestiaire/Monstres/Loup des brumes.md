@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** D ; **niveau de combat de référence :** 32 (adultes typiques 22–45). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Eau/ombre, brume locale.
-- **Biotope :** Forêts humides ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Forêts humides ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Forêts d'Argent|Forêts d'Argent]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 1,15 m au garrot, 95 kg, pelage gris et crinière blanche.
 - **Écologie, régime, activité et fréquence :** Carnivore, meutes de 3–9, élevage des petits collectif; peu commun.
 

@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** A ; **niveau de combat :** 78 (adultes 60–93). Variation individuelle possible.
 - **Type de mana / affinité :** Eau/acide.
-- **Biotope :** Grands marais ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Verdan|Bassin de Verdan]], Nexaris. Présence précise non attestée.
+- **Biotope :** Grands marais ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Verdan|Bassin de Verdan]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 8 m, 3,7 t, quatre têtes.
 - **Régime, comportement, reproduction et fréquence :** Carnivore solitaire, ponte rare; très rare.
 

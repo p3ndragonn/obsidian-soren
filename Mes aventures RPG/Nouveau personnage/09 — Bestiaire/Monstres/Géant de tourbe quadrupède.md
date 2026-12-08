@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** B ; **niveau de combat :** 57 (adultes envisagés 42–74). Variation individuelle possible.
 - **Type de mana / affinité :** Nature/eau.
-- **Biotope proposé :** Marais profonds ; **zone potentielle :** Territoires sauvages intermédiaires, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Marais profonds ; **zone potentielle :** Territoires sauvages intermédiaires, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 4 m, 1,7 t, corps fibreux noir couvert de mousse.
 - **Régime, comportement, reproduction et fréquence :** Décomposeur lent, bourgeonnement; fréquence inconnue.
 

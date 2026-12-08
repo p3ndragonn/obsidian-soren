@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 48 (adultes 35–63). Variation individuelle possible.
 - **Type de mana / affinité :** Terre.
-- **Biotope :** Carrières et grottes ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Hautes-Forges|Hautes-Forges]], Valthéria. Présence précise non attestée.
+- **Biotope :** Carrières et grottes ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Hautes-Forges|Hautes-Forges]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 2,2 m, 1 t, corps sphérique de roche à quatre pattes.
 - **Régime, comportement, reproduction et fréquence :** Entité minérale non biologique, accrétion lente; rare.
 

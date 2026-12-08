@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 42 (adultes 29–56). Variation individuelle possible.
 - **Type de mana / affinité :** Eau/lumière.
-- **Biotope :** Eaux profondes ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Côte Orientale|Côte Orientale]], Nexaris. Présence précise non attestée.
+- **Biotope :** Eaux profondes ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Côte Orientale|Côte Orientale]], Nexaris. Présence précise non attestée.
 - **Morphologie :** Cloche 2,4 m, 75 kg, filaments transparents.
 - **Régime, comportement, reproduction et fréquence :** Prédatrice planctonique, cycle polype/méduse; rare.
 

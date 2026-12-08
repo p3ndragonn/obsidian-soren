@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** A ; **niveau de combat de référence :** 82 (adultes typiques 65–96). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Eau, pression.
-- **Biotope :** Fosses proches du littoral ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Côte des Lys|Côte des Lys]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Fosses proches du littoral ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Côte des Lys|Côte des Lys]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 18 m tentacules compris, 9 t, peau pourpre.
 - **Écologie, régime, activité et fréquence :** Céphalopode solitaire, chasse poissons et grands crustacés; très rare.
 

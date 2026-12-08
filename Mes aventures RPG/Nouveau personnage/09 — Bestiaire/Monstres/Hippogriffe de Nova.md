@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** B ; **niveau de combat :** 62 (adultes 46–79). Variation individuelle possible.
 - **Type de mana / affinité :** Air.
-- **Biotope :** Plateaux et corniches ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux de Nova|Plateaux de Nova]], Valthéria. Présence précise non attestée.
+- **Biotope :** Plateaux et corniches ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Plateaux de Nova|Plateaux de Nova]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 7,5 m d'envergure, 390 kg, avant rapace arrière équin.
 - **Régime, comportement, reproduction et fréquence :** Omnivore territorial, couples; rare.
 

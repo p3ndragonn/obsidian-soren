@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** D ; **niveau de combat :** 27 (adultes 18–39). Variation individuelle possible.
 - **Type de mana / affinité :** Foudre passive.
-- **Biotope :** Sous-sols et friches ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/District royal central|District royal central]], Nexaris. Présence précise non attestée.
+- **Biotope :** Sous-sols et friches ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/District royal central|District royal central]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 1,8 m, 95 kg, incisives isolantes.
 - **Régime, comportement, reproduction et fréquence :** Omnivore attiré par chaleur, couples; localisé.
 

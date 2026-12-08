@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** C ; **niveau de combat :** 42 (adultes 29–57). Variation individuelle possible.
 - **Type de mana / affinité :** Eau.
-- **Biotope :** Herbiers marins ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Valthéria/Côte d'Azur|Côte d'Azur]], Valthéria. Présence précise non attestée.
+- **Biotope :** Herbiers marins ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Valthéria/Côte d'Azur|Côte d'Azur]], Valthéria. Présence précise non attestée.
 - **Morphologie :** 3,2 m, 180 kg, plaques bleues.
 - **Régime, comportement, reproduction et fréquence :** Crustacivore, mâle porte œufs, couples; rare.
 

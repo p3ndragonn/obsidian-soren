@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -24,7 +24,7 @@ sources:
 ## Identification et répartition
 - **Rang personnel indicatif :** C ; **niveau de combat de référence :** 43 (adultes typiques 31–57). Ni rareté d'objet ni grade de guilde ; variation individuelle possible.
 - **Type de mana / affinité :** Air, bond amplifié.
-- **Biotope :** Plateaux herbeux ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres arcanes|Hautes-Terres arcanes]], Eldoria, Aethranea. Présence précise non attestée.
+- **Biotope :** Plateaux herbeux ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres arcanes|Hautes-Terres arcanes]], Eldoria, Aethranea. Présence précise non attestée.
 - **Morphologie :** 2,2 m au garrot, 620 kg, bois aplatis blancs.
 - **Écologie, régime, activité et fréquence :** Herbivore migrateur, petits groupes, rut saisonnier; rare.
 

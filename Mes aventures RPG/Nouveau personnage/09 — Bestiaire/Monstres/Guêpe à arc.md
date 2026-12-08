@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** D ; **niveau de combat :** 30 (adultes 20–42). Variation individuelle possible.
 - **Type de mana / affinité :** Foudre.
-- **Biotope :** Lisières agricoles ; **localisation proposée :** [[Mes aventures RPG/Aeden/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Verdan|Bassin de Verdan]], Nexaris. Présence précise non attestée.
+- **Biotope :** Lisières agricoles ; **localisation proposée :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Nexaris/Bassin de Verdan|Bassin de Verdan]], Nexaris. Présence précise non attestée.
 - **Morphologie :** 22 cm, 400 g, abdomen jaune.
 - **Régime, comportement, reproduction et fréquence :** Insectivore social, nids souterrains; localisé.
 

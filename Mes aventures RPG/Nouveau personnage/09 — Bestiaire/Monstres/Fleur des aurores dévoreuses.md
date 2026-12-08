@@ -1,6 +1,6 @@
 ---
 type: monstre
-campagne: Aeden
+campagne: Nouveau personnage
 branche_narrative: null
 statut_documentaire: propose
 visibilite: fondateur
@@ -19,7 +19,7 @@ sources:
 ## Identification et écologie
 - **Rang indicatif :** A ; **niveau de combat :** 79 (adultes envisagés 60–94). Variation individuelle possible.
 - **Type de mana / affinité :** Lumière/nature.
-- **Biotope proposé :** Tourbières lumineuses ; **zone potentielle :** Nord inexploré, habitat potentiel, [[Mes aventures RPG/Aeden/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
+- **Biotope proposé :** Tourbières lumineuses ; **zone potentielle :** Nord inexploré, habitat potentiel, [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Aethranea|Aethranea]] et mers adjacentes. Aucun emplacement précis confirmé.
 - **Morphologie :** 6 m, 2,8 t, pétales pâles et longues racines.
 - **Régime, comportement, reproduction et fréquence :** Végétal prédateur, photosynthèse et capture, graines rares; fréquence inconnue.
 
