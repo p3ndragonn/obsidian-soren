@@ -61,3 +61,6 @@ Le barème ci-dessus reste la base. Récupération effective 88 HP, 150 MP, 75 E
 
 ## Modificateurs d'équipement
 Gantelets du Flux : Manipulation du mana ×0,95 ; Bottes : Esquive ×0,9 ; Marteau : Forge arcanique ×0,9 ; Coffret : Structuration arcanique ×0,9. Arrondi supérieur final, uniquement si utilisés. Vesper 60 MP/min tranchant, 120 MP projection ; Égide 400 MP déclenchement, délai 10 min ; Réservoir transfert volontaire 300 MP/min recharge, 1000 MP/min restitution. Voir [[Équipements de Kael]].
+
+## Accès au domaine personnel — validés
+Entrée et sortie personnelles 100 MP chacune, multiplicateur de masse existant ; sortie vers autre destination connue ajoute coût géographique. Portail 2 m : 300 MP ouverture, 60 MP/min maintien, multiplicateur (diamètre/2)^2 ; fermeture gratuite. Alerte structurelle passive et consultation gratuites. Voir [[Référentiel du domaine dimensionnel de Kael]]. Autres coûts inchangés.
