@@ -384,3 +384,7 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 Réserve cervicale observée, transfert sortant30MP au toucher nuque puis Trame protectrice45MP, transfert entrant30MP converti en lumière par Aedan. Aucune lésion. Connaît découvertes après-midi, discrétion maintenue.
 
 Fin 29 Doréal 1842 TC (historique) : profession B47 360/5252 (+430 EXP), +3 SAG +2 PER, MPmax1610 (1710 bâton), total645. Classe inchangée. Rapport en cours, dort dans sa chambre.
+
+
+## Situation actuelle — 30 Cendréor 1843 TC (prime sur les sections historiques)
+95 ans, rang B ; associé et directeur scientifique d'ARCHE Laboratories,13,75 % du capital, ancien salarié BDA après départ régulier, expérience indépendante d'exploration acquise. Classe C34 720/2938, profession B61 1600/8500, +118 points affectés ; FOR237 VIT313 END333 AGI442 SAG603 PER484, total2412, HP3130 MP6030 EP3330 base, zéro libre. Ressources actuelles non mesurées. Aucun couple ou lien de dépendance imposé ; liens amicaux étroits avec Aedan/Maël. Aucun contact Kael. Voir [[Mes aventures RPG/Nouveau personnage/07 — Règles et secrets/Registre réservé au Fondateur/ARCHE — Situation au 30 Cendréor 1843 TC]].
