@@ -22,3 +22,7 @@
 
 
 PNJ : Aedan Blackwell, Tiefling écarlate né le 12 Sylvéor 1777 TC aux Portes d’Orion. 187 cm, 88 kg, peau rouge sombre, cheveux noirs, yeux ambrés, cornes noires et queue. Rang B, Combattant runo-arcanique A, Architecte runo-arcanique S. Explorateur, inventeur, fondateur d’Arche Industries et propriétaire de Kharvoss selon le dernier état historique. Liens avec Maël, Eryan et ORION. Aucun décès établi. Capacités privées et état précis à vérifier dans les archives uniquement en cas d’interaction pertinente. ![[Mes aventures RPG/Nouveau personnage/08 — Illustrations/Personnages/Aedan Blackwell — Portrait officiel.webp]]
+
+
+## Situation actuelle — 30 Cendréor 1843 TC
+66 ans, rang personnel B. Président-fondateur ARCHE, dirige stratégie, expéditions complexes et ingénierie. Classe Combattant runo-arcanique A42 (900/4282), profession Architecte runo-arcanique S51 (1200/6100) ; 176 points libres, allocation réservée au Fondateur. Tableau de référence permanent ci-dessus inchangé ; ressources actuelles non mesurées. Maël frère de cœur (aucun couple), Eryan ami proche et associé autonome, ORION familier conscient autonome. Aucun contact avec Kael établi. Voir [[Mes aventures RPG/Nouveau personnage/12 — Encyclopédie du monde/Histoire contemporaine — Kharvoss et Arche Industries]] ; données administratives privées [[Mes aventures RPG/Nouveau personnage/07 — Règles et secrets/Registre réservé au Fondateur/ARCHE — Situation au 30 Cendréor 1843 TC]].
