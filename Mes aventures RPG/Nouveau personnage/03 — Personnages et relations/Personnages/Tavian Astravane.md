@@ -111,3 +111,6 @@ Entraînement, inspections accompagnées, exercices de commandement, études jur
 
 **Maxima de base :** HP 5490 ; MP 5210 ; EP 5180. Ressources courantes non déduites ; équipement et effets temporaires à part. 
 
+
+## Patrimoine privé proposé — à confirmer
+Liquidités 3200000000 P ; immobilier 1400000000 ; participations 1800000000 ; mobilier et équipements 600000000 ; total 7000000000 ; revenus mensuels 18000000 ; dépenses 6000000.  Voir [[Patrimoine de la maison Astravane]].

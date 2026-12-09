@@ -36,3 +36,6 @@ Indépendants, aventuriers, chefs d'entreprise et artisans : revenus irrégulier
 Pas de seuil fixe ; noble peut être endetté, artisan peut être riche ; rang personnel indépendant. Pièce virtuelle ; barème officiel p. 8 du règlement, prix locaux et contrats distincts.
 
 Simulation indicative personne seule sans dette, logement modeste (revenu/logement/alimentation/transport/autres en P) : Eldoria 1200/250/360/35/150 ; Nexaris 2200/650/540/100/280 ; Valthéria 1700/450/450/70/220. Ce ne sont pas des dépenses jouées.
+
+## Références Eldoria validées le 9 décembre 2026
+Domestique 30000–60000 P/mois ; artisan qualifié 80000–250000 ; spécialisé 300000–1500000 ; majordome 250000–600000. Anciennes références contradictoires conservées à titre historique et remplacées pour catégories identiques. Autres catégories/pays inchangés. Bénéfices artisanaux indicatifs non garantis : occasionnel 1–5 M/mois ; établi 5–20 M ; haut de gamme 20–60 M.

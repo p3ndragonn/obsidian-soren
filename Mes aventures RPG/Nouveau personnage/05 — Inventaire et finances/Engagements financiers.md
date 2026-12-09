@@ -14,3 +14,5 @@ sources: []
 # Engagements financiers
 
 Non défini pour le nouveau personnage. Aucun objet, paiement, solde, dette ou droit de propriété transféré. Aucun mouvement enregistré.
+
+Allocation paternelle validée : 21 M P/mois ×120, 2,52 milliards prévus, aucun versement enregistré, date initiale à fixer.

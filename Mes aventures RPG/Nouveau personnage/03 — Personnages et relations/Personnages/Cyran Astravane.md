@@ -112,3 +112,6 @@ Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations
 
 **Maxima de base :** HP 4740 ; MP 7480 ; EP 5110. Ressources courantes non déduites ; équipement et effets temporaires à part. 
 
+
+## Patrimoine privé proposé — à confirmer
+Liquidités 3800000000 P ; immobilier 2000000000 ; participations 1200000000 ; mobilier et équipements 1000000000 ; total 8000000000 ; revenus mensuels 22000000 ; dépenses 8000000.  Voir [[Patrimoine de la maison Astravane]].

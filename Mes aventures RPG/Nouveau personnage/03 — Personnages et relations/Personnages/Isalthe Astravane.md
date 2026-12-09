@@ -112,3 +112,6 @@ Coordonne le personnel de résidence, les réceptions, les dépenses du foyer re
 
 **Maxima de base :** HP 7750 ; MP 11450 ; EP 7080. Ressources courantes non déduites ; équipement et effets temporaires à part. 
 
+
+## Patrimoine privé proposé — à confirmer
+Liquidités 18000000000 P ; immobilier 9000000000 ; participations 12000000000 ; mobilier et équipements 6000000000 ; total 45000000000 ; revenus mensuels 210000000 ; dépenses 70000000.  Voir [[Patrimoine de la maison Astravane]].

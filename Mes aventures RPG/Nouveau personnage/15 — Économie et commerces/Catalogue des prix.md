@@ -39,3 +39,6 @@ Téléportation entre les trois capitales : environ 10 000 P par personne et tra
 ## Prix constatés 22 Doréal 1842 TC (historique)
 Constitution SPA3000 P payé ; tenue compte Arche60 P/mois non prélevée ; international0,05% négocié. Le Chêne d'Argent cerf38, eau0, crème brûlée10 ; total48 payé. Contrat spectres9680 P payé. Prix spécifiques non barèmes universels.
 Jour 8 — Bilan intermédiaire.md (archive historique d’Aeden)
+
+## Références locales validées par le Fondateur le 9 décembre 2026
+Les nouvelles références Eldoria priment sur les anciennes pour catégories identiques ; anciennes valeurs conservées historiquement. Repas simple 100–250 ; gastronomique 1500–5000 ; auberge ordinaire 500–1500 ; luxueuse 10000–35000 ; maison ville 2–8 M ; résidence luxueuse 15–50 M ; manoir 80–250 M ; palais 400–1200 M ; atelier 10–40 M ; complexe forge 100–350 M. Autres pays et prix non modifiés.
