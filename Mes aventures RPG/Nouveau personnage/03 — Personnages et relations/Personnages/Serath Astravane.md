@@ -42,9 +42,9 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 
 | FOR | VIT | END | AGI | SAG | PER |
 |---:|---:|---:|---:|---:|---:|
-| 385 | 370 | 345 | 260 | 500 | 315 |
+| 873 | 839 | 783 | 590 | 1134 | 714 |
 
-- **Ressources maximales :** HP 3700 ; MP 5000 ; EP 3450.
+- **Ressources maximales :** HP 8390 ; MP 11340 ; EP 7830.
 - **État des ressources :** Valeurs initiales au repos : maximales, sous réserve de la scène de départ. Aucune blessure persistante établie.
 - Aucun bonus chiffré d'équipement établi ; les compétences ne possèdent pas de niveau numérique.
 
@@ -92,3 +92,7 @@ Préside le conseil ducal, examine budgets et audiences, arbitre les litiges rel
 - Aucune interaction jouée ; les relations présentes sont des fondations proposées, pas des événements.
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
+
+
+## Révision statistique — règle du Fondateur du 9 décembre 2026
+Capital de naissance A retenu : 2772. Total recalculé : 4933. Répartition proportionnelle aux anciennes orientations, arrondi au plus fort reste : 873, 839, 783, 590, 1134, 714 (FOR, VIT, END, AGI, SAG, PER). Raretés actuelles retenues pour l'ascension A vers S, faute d'historique de rareté distinct ; hypothèse révisable. Aucun gain joué ni changement de rang ou niveau.

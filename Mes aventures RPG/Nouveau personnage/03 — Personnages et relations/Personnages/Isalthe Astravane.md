@@ -42,9 +42,9 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 
 | FOR | VIT | END | AGI | SAG | PER |
 |---:|---:|---:|---:|---:|---:|
-| 230 | 345 | 315 | 285 | 510 | 420 |
+| 517 | 775 | 708 | 640 | 1145 | 943 |
 
-- **Ressources maximales :** HP 3450 ; MP 5100 ; EP 3150.
+- **Ressources maximales :** HP 7750 ; MP 11450 ; EP 7080.
 - **État des ressources :** Valeurs initiales au repos : maximales, sous réserve de la scène de départ. Aucune blessure persistante établie.
 - Aucun bonus chiffré d'équipement établi ; les compétences ne possèdent pas de niveau numérique.
 
@@ -92,3 +92,7 @@ Coordonne le personnel de résidence, les réceptions, les dépenses du foyer re
 - Aucune interaction jouée ; les relations présentes sont des fondations proposées, pas des événements.
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
+
+
+## Révision statistique — règle du Fondateur du 9 décembre 2026
+Capital de naissance A retenu : 2772. Total recalculé : 4728. Répartition proportionnelle aux anciennes orientations, arrondi au plus fort reste : 517, 775, 708, 640, 1145, 943 (FOR, VIT, END, AGI, SAG, PER). Raretés actuelles retenues pour l'ascension A vers S, faute d'historique de rareté distinct ; hypothèse révisable. Aucun gain joué ni changement de rang ou niveau.

@@ -90,3 +90,7 @@ Au cours de sa vie : préparation et rangement des pièces, entretien du linge, 
 - Aucune rencontre vivante possible ; souvenirs et archives à découvrir.
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
+
+
+## Révision statistique — règle du Fondateur du 9 décembre 2026
+Rang F : aucun capital de naissance supérieur. Gains documentés : 16 + 28 = 44 points. Anciennes statistiques historiques conservées provisoirement : capital de base F non défini et règle de naissance supérieure non applicable. Aucun gain joué.

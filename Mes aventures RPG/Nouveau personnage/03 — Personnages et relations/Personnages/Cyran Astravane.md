@@ -42,9 +42,9 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 
 | FOR | VIT | END | AGI | SAG | PER |
 |---:|---:|---:|---:|---:|---:|
-| 110 | 140 | 151 | 121 | 221 | 202 |
+| 372 | 474 | 511 | 409 | 748 | 683 |
 
-- **Ressources maximales :** HP 1400 ; MP 2210 ; EP 1510.
+- **Ressources maximales :** HP 4740 ; MP 7480 ; EP 5110.
 - **État des ressources :** Valeurs initiales au repos : maximales, sous réserve de la scène de départ. Aucune blessure persistante établie.
 - Aucun bonus chiffré d'équipement établi ; les compétences ne possèdent pas de niveau numérique.
 
@@ -92,3 +92,7 @@ Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations
 - Aucune interaction jouée ; les relations présentes sont des fondations proposées, pas des événements.
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
+
+
+## Révision statistique — règle du Fondateur du 9 décembre 2026
+Capital de naissance A retenu : 2772. Total recalculé : 3197. Répartition proportionnelle aux anciennes orientations, arrondi au plus fort reste : 372, 474, 511, 409, 748, 683 (FOR, VIT, END, AGI, SAG, PER).  Aucun gain joué ni changement de rang ou niveau.

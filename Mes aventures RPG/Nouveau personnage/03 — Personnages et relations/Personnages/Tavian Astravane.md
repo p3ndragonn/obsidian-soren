@@ -42,9 +42,9 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 
 | FOR | VIT | END | AGI | SAG | PER |
 |---:|---:|---:|---:|---:|---:|
-| 184 | 161 | 152 | 146 | 153 | 129 |
+| 627 | 549 | 518 | 497 | 521 | 440 |
 
-- **Ressources maximales :** HP 1610 ; MP 1530 ; EP 1520.
+- **Ressources maximales :** HP 5490 ; MP 5210 ; EP 5180.
 - **État des ressources :** Valeurs initiales au repos : maximales, sous réserve de la scène de départ. Aucune blessure persistante établie.
 - Aucun bonus chiffré d'équipement établi ; les compétences ne possèdent pas de niveau numérique.
 
@@ -91,3 +91,7 @@ Entraînement, inspections accompagnées, exercices de commandement, études jur
 - Aucune interaction jouée ; les relations présentes sont des fondations proposées, pas des événements.
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
+
+
+## Révision statistique — règle du Fondateur du 9 décembre 2026
+Capital de naissance A retenu : 2772. Total recalculé : 3152. Répartition proportionnelle aux anciennes orientations, arrondi au plus fort reste : 627, 549, 518, 497, 521, 440 (FOR, VIT, END, AGI, SAG, PER).  Aucun gain joué ni changement de rang ou niveau.
