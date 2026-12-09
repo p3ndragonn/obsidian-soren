@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 14
+version: 15
 id: null
 date_univers: null
 derniere_validation: null
@@ -45,7 +45,7 @@ Cette planche sans équipement est la référence officielle de morphologie pour
 ## 2 — Statut du SYSTÈME
 Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour tout l'entourage. Profession publique : [[Forgeron arcanique]] [S], niveau 37. EXP, titres et états à définir. Statistiques initiales validées : FOR 550, VIT 480, END 600, AGI 420, SAG 850, PER 424. HP max 4800, MP max 8500, EP max 6000. Capital 3324, points disponibles 0. Voir [[Statistiques initiales de Kael]].
 ## 3 — Compétences et capacités
-32 aptitudes naturelles, cinq compétences raciales validées ; 16 compétences de classe acquises (8 actives, 8 passives), voir [[Souverain des Dimensions]]. 12 compétences professionnelles acquises (6 passives, 6 actives), voir [[Forgeron arcanique]]. Autres compétences à définir.
+32 aptitudes naturelles, cinq compétences raciales validées ; 16 compétences de classe acquises (8 actives, 8 passives), voir [[Souverain des Dimensions]]. 12 compétences professionnelles acquises (6 passives, 6 actives), voir [[Forgeron arcanique]]. 5 compétences universelles et 25 complémentaires validées, voir [[Compétences universelles et complémentaires de Kael]]. Total : 63 compétences et 32 aptitudes naturelles distinctes.
 ## 4 — Équipement et possessions
 Non définis ; aucun transfert depuis Aedan.
 ## 5 — Histoire et personnalité
