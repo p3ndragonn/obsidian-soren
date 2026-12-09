@@ -1,0 +1,23 @@
+# Statistiques initiales de Kael
+
+Validation du Fondateur : 2026-12-09. Rang personnel A, classe Souverain des Dimensions [MY] niveau 21 (secrète), profession Forgeron arcanique [S] niveau 37 (publique).
+
+## Capital validé
+Capital de naissance : 2772 points. Convention du Fondateur : simulation de classe et profession fictives D, 99 gains par voie à chaque rang inférieur au rang de naissance. Calcul validé pour Kael : F 396, E 396, D 594, C 594, B 792. Classe réelle : 300 ; profession réelle : 252. Total validé : 3324. Cette simulation ne confère ni EXP, ni classes fictives, ni titres, ni quêtes. Barème général et PDF à réviser séparément ; les chiffres ci-dessus constituent la décision explicite du Fondateur pour Kael.
+
+## Répartition définitive
+| Statistique | Valeur |
+|---|---:|
+| FOR | 550 |
+| VIT | 480 |
+| END | 600 |
+| AGI | 420 |
+| SAG | 850 |
+| PER | 424 |
+| Total | 3324 |
+
+Points non attribués : 0.
+
+## Ressources maximales
+HP = VIT × 10 = 4800 ; MP = SAG × 10 = 8500 ; EP = END × 10 = 6000.
+Ressources courantes au point de départ à établir selon la situation initiale. Aucun bonus d'équipement, dépense, blessure ou gain supplémentaire attribué.
