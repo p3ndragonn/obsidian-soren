@@ -27,7 +27,7 @@ sources:
 - **Maison royale :** [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Aurelian|Maison Aurelian]].
 - **Devise :** L'honneur, le savoir et l'héritage.
 - **Emblème :** Griffon doré sur fond vert émeraude.
-- **Organisation administrative :** Monarchie héréditaire ; domaine royal direct et sept maisons ducales ; marquis, comtes, vicomtes, barons. Couronne, guildes et institutions magiques influentes.
+- **Organisation administrative :** Monarchie héréditaire ; domaine royal direct et huit maisons ducales ; marquis, comtes, vicomtes, barons. Couronne, guildes et institutions magiques influentes.
 - **Ressources détaillées et noms des dirigeants provinciaux :** À définir.
 - **Rang de danger et progression territoriale SYSTÈME :** À définir, ne pas confondre avec le développement politique ou la puissance individuelle.
 
@@ -73,3 +73,7 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Eldoria — Emblème proposé
 
 ![Eldoria — Emblème proposé](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Eldoria%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+## Décision du Fondateur — 9 décembre 2026
+Huit maisons ducales et neuf provinces en Eldoria, 25 provinces continentales. Astravane gouverne les [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres astrales|Hautes-Terres astrales]], chef-lieu Astravelle. Population et superficie nationales inchangées. Les anciennes cartes à 24 cités restent des références historiques non métriques.

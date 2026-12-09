@@ -74,3 +74,6 @@ Allocation de Kael validée : 5 M/mois pendant 5 ans sur fonds privés de Serath
 
 ## Validation financière du Fondateur — 9 décembre 2026
 Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavian et Cyran intégralement validés sans modification. Aucun mouvement financier joué. Les biens précis et leurs localisations restent à détailler. Informations privées réservées au Fondateur ; aucune connaissance automatique pour Kael.
+
+
+Fondations territoriales intégralement validées : [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres astrales|Hautes-Terres astrales]]. Voir [[Palais des Deux Lunes]] et [[Propriétés privées des Astravane]].

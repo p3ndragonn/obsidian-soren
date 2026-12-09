@@ -35,7 +35,7 @@ Trois royaumes, voies de développement médiévale magique, magitech et hybride
 [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Histoire ancienne et époque actuelle|Histoire ancienne et époque actuelle]] · [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Institutions communes|Institutions communes]].
 
 ## À définir
-[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Peuples et démographie|Peuples et démographie]] · [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]]. Huit races confirmées ; Gnomes exclus, démographie recalculée. 1,5 milliard d'habitants recensés dans les trois royaumes, 24 provinces, 24 grandes cités, trois familles royales validées. Frontières précises, géographie détaillée, dirigeants individuels, institutions détaillées, distances et prix locaux effectivement observés à définir.
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Peuples et démographie|Peuples et démographie]] · [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Cartes/Carte schématique des 24 cités|Carte schématique des 24 cités]]. Huit races confirmées ; Gnomes exclus, démographie recalculée. 1,5 milliard d'habitants recensés dans les trois royaumes, 25 provinces, 25 grandes cités, trois familles royales validées. Frontières précises, géographie détaillée, dirigeants individuels, institutions détaillées, distances et prix locaux effectivement observés à définir.
 
 [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Noblesse et familles influentes|Noblesse et familles influentes]] · [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Réseaux de transport|Réseaux de transport]] · [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Revenus et niveaux de vie|Revenus et niveaux de vie]] · [[Mes aventures RPG/Nouveau personnage/15 — Économie et commerces/Commerce entre les royaumes|Commerce entre les royaumes]]
 
@@ -131,3 +131,7 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Donjon — Seuil générique (concept)
 
 ![Donjon — Seuil générique (concept)](../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20de%20la%20bible%20visuelle/Donjon%20%E2%80%94%20Seuil%20g%C3%A9n%C3%A9rique%20(concept).webp)
+
+
+## Décision du Fondateur — 9 décembre 2026
+Huit maisons ducales et neuf provinces en Eldoria, 25 provinces continentales. Astravane gouverne les [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres astrales|Hautes-Terres astrales]], chef-lieu Astravelle. Population et superficie nationales inchangées. Les anciennes cartes à 24 cités restent des références historiques non métriques.

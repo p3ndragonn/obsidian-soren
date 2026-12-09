@@ -16,3 +16,6 @@ statut_documentaire: index
 - [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Réseaux de transport|Réseaux de transport]]
 
 Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.
+
+
+[[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres astrales|Hautes-Terres astrales]]

@@ -17,3 +17,6 @@ Correction du Fondateur : capital Kael 1,5 milliard, allocation 5 millions ×60.
 
 ## Validation financière du Fondateur — 9 décembre 2026
 Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavian et Cyran intégralement validés sans modification. Aucun mouvement financier joué. Les biens précis et leurs localisations restent à détailler. Informations privées réservées au Fondateur ; aucune connaissance automatique pour Kael.
+
+
+Ventilation immobilière validée : [[Propriétés privées des Astravane]]. Budget détaillé : [[Économie et institutions des Hautes-Terres astrales]].

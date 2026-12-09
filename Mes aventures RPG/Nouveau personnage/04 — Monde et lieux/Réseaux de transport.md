@@ -100,3 +100,6 @@ Proposition visuelle complémentaire ; les données textuelles priment.
 Proposition visuelle complémentaire ; les données textuelles priment.
 
 ![Calèche traditionnelle](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Cal%C3%A8che%20traditionnelle.webp)
+
+
+Voir [[Distances et itinéraires des Hautes-Terres astrales]].

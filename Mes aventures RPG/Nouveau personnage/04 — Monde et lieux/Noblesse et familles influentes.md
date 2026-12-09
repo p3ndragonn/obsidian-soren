@@ -15,7 +15,7 @@ sources:
 # Noblesse et familles influentes
 
 ## Eldoria
-Roi > duc > marquis > comte > vicomte > baron. Chevalier : distinction supplémentaire, pas nécessairement héréditaire ni foncière. Les titres sociaux sont distincts des Titres du SYSTÈME. Domaine royal sous Maison Aurelian. Sept ducs gouvernent leurs provinces, prêtent allégeance et ont responsabilités administratives, sécurité et entretien ; certains impôts provinciaux et forces autorisées par la couronne.
+Roi > duc > marquis > comte > vicomte > baron. Chevalier : distinction supplémentaire, pas nécessairement héréditaire ni foncière. Les titres sociaux sont distincts des Titres du SYSTÈME. Domaine royal sous Maison Aurelian. Huit ducs gouvernent leurs provinces, prêtent allégeance et ont responsabilités administratives, sécurité et entretien ; certains impôts provinciaux et forces autorisées par la couronne.
 - [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Dornheim|Maison Dornheim]] — Hautes-Forges
 - [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Sylvandor|Maison Sylvandor]] — Forêts d'Argent
 - [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Factions/Maison Montclair|Maison Montclair]] — Côte des Lys
@@ -77,3 +77,7 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 ### Maison Elarion — Emblème proposé
 
 ![Maison Elarion — Emblème proposé](../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Maison%20Elarion%20%E2%80%94%20Embl%C3%A8me%20propos%C3%A9.webp)
+
+
+## Décision du Fondateur — 9 décembre 2026
+Huit maisons ducales et neuf provinces en Eldoria, 25 provinces continentales. Astravane gouverne les [[Mes aventures RPG/Nouveau personnage/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres astrales|Hautes-Terres astrales]], chef-lieu Astravelle. Population et superficie nationales inchangées. Les anciennes cartes à 24 cités restent des références historiques non métriques.
