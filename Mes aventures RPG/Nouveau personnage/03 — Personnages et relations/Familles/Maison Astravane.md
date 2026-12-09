@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: proposition
 visibilite: fondateur
-version: 1
+version: 2
 id: FAM-KAEL-ASTRAVANE
 date_univers: null
 derniere_validation: null
@@ -39,7 +39,27 @@ Le duc reconnaît son fils mais garde une distance affective. La duchesse distin
 
 ## Illustrations
 
-Cinq portraits distincts à créer à partir des morphologies validées, après confirmation des propositions. Aucun portrait existant d'une autre famille ne doit être réutilisé. Portrait de la mère en archive, pas une scène actuelle. Jumeaux : identité du visage à préserver ; seuls coiffure, cicatrice et vêtements les distinguent.
+Cinq références originales intégrées à la demande du joueur le 2026-12-09. Le portrait d'Élise est une représentation d'archive ; aucune réunion familiale ni rencontre jouée. Les données textuelles priment sur les inscriptions graphiques et détails non validés. Pour les jumeaux, conserver leur identité de visage canonique.
+
+### Serath Astravane
+
+![Serath Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Serath%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+
+### Tavian Astravane
+
+![Tavian Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Tavian%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+
+### Isalthe Astravane
+
+![Isalthe Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Isalthe%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+
+### Cyran Astravane
+
+![Cyran Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Cyran%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+
+### Élise Maren
+
+![Élise Maren — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/%C3%89lise%20Maren%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
 
 ## État de validation
 

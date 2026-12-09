@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: proposition
 visibilite: fondateur
-version: 1
+version: 2
 id: PNJ-KAEL-AST-004
 date_univers: null
 derniere_validation: null
@@ -26,7 +26,11 @@ sources:
 - **Race :** Draconoïde spatial.
 - **État :** Vivant au cadre initial.
 - **Apparence :** 1,98 m ; 109 kg ; même visage, peau, iris, cornes et queue de 185 cm que Tavian. Cheveux noirs bleutés légèrement plus longs et souples ; sans cicatrice au sourcil, écailles de même distribution, sans ailes. Porte des vêtements de travail élégants, veste à poches et accessoires d'instrumentation.
-- **Portrait :** à produire après validation de la morphologie ; aucune illustration existante attribuée.
+- **Portrait :** référence visuelle intégrée à la demande du joueur (2026-12-09).
+
+![Cyran Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Cyran%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+
+Les données textuelles du SYSTÈME et la morphologie validée priment sur les détails ou inscriptions de l'illustration ; aucun équipement, titre, chiffre ni emblème supplémentaire n'est acquis par l'image.
 
 ## 2 — Statut du SYSTÈME 
 

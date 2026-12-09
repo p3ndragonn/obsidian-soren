@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: proposition
 visibilite: fondateur
-version: 1
+version: 2
 id: PNJ-KAEL-AST-005
 date_univers: null
 derniere_validation: null
@@ -26,7 +26,11 @@ sources:
 - **Race :** Humaine commune.
 - **État :** Décédée lors de la naissance de Kael.
 - **Apparence :** 1,67 m ; environ 60 kg hors grossesse, peau claire, cheveux châtain foncé légèrement ondulés attachés en service, grands yeux gris-bleu, visage doux et expressif, mains marquées par le travail. Tenue de servante sobre : robe de travail, tablier, chaussures pratiques. Aucune parure noble. Portrait d'archive, à 29 ans avant l'accouchement.
-- **Portrait :** à produire après validation de la morphologie ; aucune illustration existante attribuée.
+- **Portrait :** référence visuelle intégrée à la demande du joueur (2026-12-09).
+
+![Élise Maren — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/%C3%89lise%20Maren%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+
+Les données textuelles du SYSTÈME et la morphologie validée priment sur les détails ou inscriptions de l'illustration ; aucun équipement, titre, chiffre ni emblème supplémentaire n'est acquis par l'image.
 
 ## 2 — Statut du SYSTÈME (état historique avant décès)
 
