@@ -114,4 +114,4 @@ Préside le conseil ducal, examine budgets et audiences, arbitre les litiges rel
 
 
 ## Patrimoine privé proposé — à confirmer
-Liquidités 42000000000 P ; immobilier 18000000000 ; participations 24000000000 ; mobilier et équipements 16000000000 ; total 100000000000 ; revenus mensuels 600000000 ; dépenses 180000000. Engagement canonique : allocation Kael 21 M/mois pendant 120 mois, incluse dans dépenses proposées. Voir [[Patrimoine de la maison Astravane]].
+Liquidités 42000000000 P ; immobilier 18000000000 ; participations 24000000000 ; mobilier et équipements 16000000000 ; total 100000000000 ; revenus mensuels 600000000 ; dépenses 164000000. Engagement canonique : allocation Kael 5 M/mois pendant 60 mois, incluse dans dépenses proposées. Voir [[Patrimoine de la maison Astravane]].

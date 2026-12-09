@@ -70,4 +70,4 @@ Les faits déjà donnés par le Fondateur sont canoniques. Noms, âges exacts, a
 Maison originaire d'Eldoria. Kael est définitivement exclu des titres nobiliaires et de la succession. Serath lui accorde davantage de liberté et de soutien matériel et financier personnel qu'aux jumeaux pour préparer son indépendance. Cyran et Kael sont très proches depuis l'enfance. Tavian et Kael s'entendent bien ; Isalthe demeure cordiale.
 
 ## Finances
-Allocation de Kael validée : 21 M/mois pendant 10 ans sur fonds privés de Serath. Voir [[Patrimoine de la maison Astravane]] (autres montants proposés).
+Allocation de Kael validée : 5 M/mois pendant 5 ans sur fonds privés de Serath. Voir [[Patrimoine de la maison Astravane]] (autres montants proposés).

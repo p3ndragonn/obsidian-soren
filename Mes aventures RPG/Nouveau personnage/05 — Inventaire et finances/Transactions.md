@@ -16,4 +16,4 @@ sources: []
 Non défini pour le nouveau personnage. Aucun objet, paiement, solde, dette ou droit de propriété transféré. Aucun mouvement enregistré.
 
 ## Ouverture comptable
-Solde initial validé 5 600 000 000 P ; report de fondation, non transaction jouée. Aucun autre mouvement.
+Solde initial validé 1 500 000 000 P ; report de fondation, non transaction jouée. Aucun autre mouvement.

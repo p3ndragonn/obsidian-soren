@@ -2,11 +2,11 @@
   "schema_version": 1,
   "comptes": [],
   "transactions": [],
-  "solde_personnel": 5600000000,
+  "solde_personnel": 1500000000,
   "dettes": 0,
   "patrimoine_materiel": 870424450,
-  "allocation_mensuelle": 21000000,
-  "allocation_nombre_versements": 120,
+  "allocation_mensuelle": 5000000,
+  "allocation_nombre_versements": 60,
   "allocation_encaissee": 0,
   "allocation_premiere_echeance": null
 }

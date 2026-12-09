@@ -7,8 +7,10 @@ Trésorerie 120 milliards ; terres et bâtiments administratifs/résidence ducal
 ## Patrimoines privés
 | Membre | Liquidités | Immobilier privé | Participations | Biens mobiliers et équipements | Total | Revenus mensuels | Dépenses mensuelles |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Serath | 42000000000 | 18000000000 | 24000000000 | 16000000000 | 100000000000 | 600000000 | 180000000 |
+| Serath | 42000000000 | 18000000000 | 24000000000 | 16000000000 | 100000000000 | 600000000 | 164000000 |
 | Isalthe | 18000000000 | 9000000000 | 12000000000 | 6000000000 | 45000000000 | 210000000 | 70000000 |
 | Tavian | 3200000000 | 1400000000 | 1800000000 | 600000000 | 7000000000 | 18000000 | 6000000 |
 | Cyran | 3800000000 | 2000000000 | 1200000000 | 1000000000 | 8000000000 | 22000000 | 8000000 |
-Serath : revenus privés de propriétés et participations, dépenses incluent allocation Kael 21 millions. Isalthe : patrimoine propre issu de dot et placements, gestion distincte. Tavian : résidence privée et équipements militaires personnels, revenus de placements et service. Cyran : résidence privée, instruments, matériaux et laboratoire privé, revenus de placements et expertise. Aucune dette privée proposée. Détail des actifs et revenus à confirmer ; aucun équipement de fonction compté comme privé. Aucun droit de Kael sur ces patrimoines.
+Serath : revenus privés de propriétés et participations, dépenses incluent allocation Kael 5 millions. Isalthe : patrimoine propre issu de dot et placements, gestion distincte. Tavian : résidence privée et équipements militaires personnels, revenus de placements et service. Cyran : résidence privée, instruments, matériaux et laboratoire privé, revenus de placements et expertise. Aucune dette privée proposée. Détail des actifs et revenus à confirmer ; aucun équipement de fonction compté comme privé. Aucun droit de Kael sur ces patrimoines.
+
+Correction du Fondateur : capital Kael 1,5 milliard, allocation 5 millions ×60. Les patrimoines privés et institutionnels restent des propositions de fondation indépendantes, non des transactions ; aucune restitution fictive. Dépenses Serath ajustées de 16 millions/mois, autres hypothèses inchangées.
