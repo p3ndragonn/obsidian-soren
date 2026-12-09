@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 12
+version: 13
 id: null
 date_univers: null
 derniere_validation: null
@@ -43,9 +43,9 @@ Sexe : masculin. Origine : Eldoria.
 Cette planche sans équipement est la référence officielle de morphologie pour les futures illustrations. Elle ne fixe pas de tenue ou d'équipement de départ.
 
 ## 2 — Statut du SYSTÈME
-Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour tout l'entourage. Profession, niveau de profession, EXP, FOR, VIT, END, AGI, SAG, PER, HP, MP, EP, titres et états à définir.
+Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour tout l'entourage. Profession publique : [[Forgeron arcanique]] [S], niveau 37. EXP, FOR, VIT, END, AGI, SAG, PER, HP, MP, EP, titres et états à définir.
 ## 3 — Compétences et capacités
-32 aptitudes naturelles, cinq compétences raciales validées ; 16 compétences de classe acquises (8 actives, 8 passives), voir [[Souverain des Dimensions]]. Autres compétences à définir.
+32 aptitudes naturelles, cinq compétences raciales validées ; 16 compétences de classe acquises (8 actives, 8 passives), voir [[Souverain des Dimensions]]. 12 compétences professionnelles acquises (6 passives, 6 actives), voir [[Forgeron arcanique]]. Autres compétences à définir.
 ## 4 — Équipement et possessions
 Non définis ; aucun transfert depuis Aedan.
 ## 5 — Histoire et personnalité
