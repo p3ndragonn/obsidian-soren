@@ -1,0 +1,46 @@
+---
+type: famille
+campagne: Nouveau personnage
+branche_narrative: principale
+statut_documentaire: proposition
+visibilite: fondateur
+version: 1
+id: FAM-KAEL-ASTRAVANE
+date_univers: null
+derniere_validation: null
+sources:
+  - "Décisions du joueur : Kael vel Astravane, père duc, mère humaine décédée, deux demi-frères jumeaux de 50 à 75 ans ; création complémentaire déléguée."
+---
+
+# Maison ducale Astravane
+
+## Membres
+
+| Membre | Parenté avec Kael | Âge | Rang personnel |
+|---|---|---:|---|
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Serath Astravane|Serath Astravane]] | Père, duc | 286 ans | S |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Isalthe Astravane|Isalthe Astravane]] | Épouse du père, duchesse | 259 ans | S |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Tavian Astravane|Tavian Astravane]] | Demi-frère aîné, premier jumeau | 64 ans | A |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Cyran Astravane|Cyran Astravane]] | Demi-frère aîné, second jumeau | 64 ans | A |
+| [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Personnages/Élise Maren|Élise Maren]] | Mère biologique, servante | 29 ans au décès | F (historique) |
+| [[Mes aventures RPG/Nouveau personnage/01 — Personnage principal/Fiche du personnage principal|Kael vel Astravane]] | Fils naturel reconnu | 20 ans | A |
+
+## Histoire familiale
+
+Les origines validées priment : le duc draconoïde spatial a trompé son épouse draconoïde avec une servante humaine, morte en donnant naissance à Kael. Le duc a officiellement reconnu Kael comme fils bâtard. Les jumeaux sont de même lignée spatiale, nés à douze minutes d'intervalle, quarante-quatre ans avant Kael. La lignée maternelle dorée est une proposition ; la transmission de la lignée paternelle aux jumeaux n'implique pas deux affinités.
+
+## Statut et fonctionnement (proposition)
+
+Maison ancienne de très haute noblesse dont le siège, l'étendue territoriale, les institutions, les obligations et les finances seront fixés avec le monde et son droit. Serath dirige les affaires ducales ; Isalthe gère la résidence, le protocole et les affaires relevant de son mandat. Tavian est formé comme héritier présomptif, sans préjuger de la loi de succession ; Cyran poursuit une voie technique. La particule « vel » signale la filiation reconnue hors mariage : elle ne crée ni titre, ni rang, ni droit patrimonial automatique. Aucun compte bancaire, domaine, dot, dotation, allocation ou possession de Kael n'est établi à ce stade.
+
+## Dynamique
+
+Le duc reconnaît son fils mais garde une distance affective. La duchesse distingue l'infidélité de son mari de la responsabilité de l'enfant ; elle demeure formelle et protège les intérêts dynastiques de ses jumeaux. Tavian est rigoureux et institutionnel, Cyran curieux et plus accessible. Les jumeaux se respectent malgré leurs désaccords ; aucun complot, rivalité violente, humiliation, maltraitance ni affection réciproque n'est présumé. L'enfance de Kael, le lieu où il a grandi, ses privilèges, sa formation, le personnel qui s'est occupé de lui et ses connaissances familiales seront décidés séparément.
+
+## Illustrations
+
+Cinq portraits distincts à créer à partir des morphologies validées, après confirmation des propositions. Aucun portrait existant d'une autre famille ne doit être réutilisé. Portrait de la mère en archive, pas une scène actuelle. Jumeaux : identité du visage à préserver ; seuls coiffure, cicatrice et vêtements les distinguent.
+
+## État de validation
+
+Les faits déjà donnés par le Fondateur sont canoniques. Noms, âges exacts, apparences, classes, professions, rangs et dynamique proposés ici attendent validation des fondations ; aucune rencontre ou évolution jouée.

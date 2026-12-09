@@ -1,0 +1,90 @@
+---
+type: personnage
+campagne: Nouveau personnage
+branche_narrative: principale
+statut_documentaire: proposition
+visibilite: fondateur
+version: 1
+id: PNJ-KAEL-AST-001
+date_univers: null
+derniere_validation: null
+sources:
+  - "Création familiale déléguée par le joueur, 2026-12-09 ; faits déjà validés et propositions à confirmer."
+  - "SYSTEME — Codex universel des races ; SYSTEME — Règlement universel et protocoles."
+---
+
+# Serath Astravane
+
+> Dossier de fondation proposé au Fondateur. Aucun événement joué. Les éléments nouveaux sont à confirmer ; les faits déjà validés restent canoniques. Les caractéristiques du SYSTÈME ne sont pas automatiquement connues de Kael.
+
+## 1 — Identité et apparence
+
+- **Nom :** Serath Astravane
+- **Statut social :** Père de Kael ; duc régnant de la maison Astravane.
+- **Âge :** 286 ans. Date de naissance à fixer avec le calendrier.
+- **Sexe :** Masculin.
+- **Race :** Draconoïde spatial.
+- **État :** Vivant au cadre initial.
+- **Apparence :** 2,03 m ; 128 kg ; très large et athlétique, peau claire, cheveux bleu nuit grisonnant aux tempes, yeux argentés froids, cornes incurvées bleu noir veinées d'argent, écailles bleu cosmique sur la nuque, les avant-bras et le dos, queue de 195 cm. Sans ailes. Mains griffues, visage anguleux, barbe courte. Porte un habit ducal bleu encre et argent, manteau sobre et chevalière.
+- **Portrait :** à produire après validation de la morphologie ; aucune illustration existante attribuée.
+
+## 2 — Statut du SYSTÈME 
+
+- **Rang personnel :** S.
+- **Classe :** Stratège des lames stellaires [A] — niveau 67, EXP 3100/10132.
+- **Profession :** Gouverneur territorial [A] — niveau 74, EXP 5400/12218.
+- **Titres SYSTÈME actifs :** aucun établi ; titre social distinct.
+- **Statistiques permanentes initiales proposées** (pas de barème fixe racial ; aucune récompense jouée) :
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 385 | 370 | 345 | 260 | 500 | 315 |
+
+- **Ressources maximales :** HP 3700 ; MP 5000 ; EP 3450.
+- **État des ressources :** Valeurs initiales au repos : maximales, sous réserve de la scène de départ. Aucune blessure persistante établie.
+- Aucun bonus chiffré d'équipement établi ; les compétences ne possèdent pas de niveau numérique.
+
+## 3 — Compétences, capacités et limites
+
+**Compétences raciales :** Écailles draconiques ; Souffle draconique (spatial, selon l'exception de lignée déjà validée ; pas d'usage illimité ni de téléportation automatique) ; Éveil draconique (temporaire, sans changement de rang).
+
+**Seize aptitudes naturelles (Codex) :** Constitution draconique ; Écailles draconiques ; Griffes draconiques ; Crocs draconiques ; Queue draconique ; Longévité draconique ; Vitalité draconique ; Régénération naturelle ; Endurance draconique ; Sens draconiques ; Volonté draconique ; Instinct draconique ; Langue draconique ; Affinité au mana ; Souffle draconique ; Résistance élémentaire. Les aptitudes sont contextuelles et ne confèrent pas un bonus numérique automatique.
+
+**Compétences universelles :** Identification, Traduction ; Communication et Cartographie acquises pendant sa carrière ; Méditation acquise en entraînement. Seuil d'Identification individuel à établir avant usage chiffré.
+
+| Compétence | Origine / type | Effet et limites |
+|---|---|---|
+| Ancrage spatial | Classe, active | Stabilise sa position ou celle de sa garde dans un espace immédiat ; coûte du mana, ne rend pas invulnérable. |
+| Déviation de trajectoire | Classe, active | Infléchit une attaque détectée sur une courte distance ; exige concentration, opposition de puissance et angle compatible. |
+| Fente stellaire | Classe, active | Projette une coupure spatiale très localisée depuis une lame, avec portée et coût bornés ; ne traverse pas toute défense. |
+| Lecture tactique | Classe, passive | Analyse positions, menaces et ouvertures à partir d'indices visibles. |
+| Arbitrage territorial | Profession, passive | Structure les décisions à partir du droit, des témoignages et des obligations ; aucun contrôle mental. |
+| Planification des ressources | Profession, passive | Évalue logistique, priorités et contraintes ; n'invente aucune ressource. |
+| Négociation de traité | Profession, active | Prépare arguments et clauses ; résultat dépend des interlocuteurs. |
+
+## 4 — Équipement et patrimoine
+
+Épée de fonction [A] ; manteau ducal [B] ; chevalière personnelle, sceau d'autorité distinct ; archives et bureau d'usage professionnel. Aucun bonus chiffré fixé. Les terres, recettes et bâtiments ducaux relèvent du patrimoine à définir séparément ; aucune somme attribuée.
+
+## 5 — Histoire et personnalité
+
+Élevé pour administrer un territoire et commander des forces, il a servi sur le terrain avant d'assumer la charge ducale. Son ascension vers S est antérieure au cadre de départ : classe et profession ont toutes deux atteint 100 au rang A, quêtes réussies puis ascension acceptée. Son mariage avec Isalthe précède la naissance des jumeaux, puis sa liaison avec Élise, vingt ans auparavant. Il a reconnu Kael après la mort d'Élise, sans effacer la distinction de naissance. Les circonstances précises de la liaison et de la reconnaissance ne sont pas arrêtées.
+
+Discipliné, calculateur, autoritaire sans éclats faciles. Il préfère une négociation ferme à une humiliation publique. Assume certaines responsabilités, mais cloisonne ses sentiments ; sa parole est précise, ses silences pesants. Peu patient face au gaspillage ou à une promesse imprudente.
+
+## 6 — Famille et rapport à Kael
+
+Il considère Kael comme son fils et refuse de nier sa paternité. Il se montre exigeant et distant, accorde plus de valeur à la conduite et à l'autonomie qu'à une demande affective. Il traite les obligations liées à sa paternité séparément du statut dynastique. Aucun effet de faveur, de dotation, de succession ou de logement n'est automatiquement acquis.
+
+Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Maison Astravane|Maison Astravane]]. Les points de vue de Kael ne sont jamais décidés à sa place.
+
+## 7 — Responsabilités et objectifs
+
+Préside le conseil ducal, examine budgets et audiences, arbitre les litiges relevant de sa compétence, supervise sécurité et diplomatie, réserve du temps à l'entraînement. Souhaite préserver la stabilité de la maison, préparer une transmission ordonnée et maintenir son autorité sans guerre inutile.
+
+## 8 — Suivi, connaissances et limites
+
+- Localisation effective, calendrier et échéances : non fixés avant la construction du monde.
+- Aucune interaction jouée ; les relations présentes sont des fondations proposées, pas des événements.
+- Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
+- Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.

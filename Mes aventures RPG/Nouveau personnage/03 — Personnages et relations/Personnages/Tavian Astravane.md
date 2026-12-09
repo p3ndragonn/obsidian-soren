@@ -1,0 +1,89 @@
+---
+type: personnage
+campagne: Nouveau personnage
+branche_narrative: principale
+statut_documentaire: proposition
+visibilite: fondateur
+version: 1
+id: PNJ-KAEL-AST-003
+date_univers: null
+derniere_validation: null
+sources:
+  - "Création familiale déléguée par le joueur, 2026-12-09 ; faits déjà validés et propositions à confirmer."
+  - "SYSTEME — Codex universel des races ; SYSTEME — Règlement universel et protocoles."
+---
+
+# Tavian Astravane
+
+> Dossier de fondation proposé au Fondateur. Aucun événement joué. Les éléments nouveaux sont à confirmer ; les faits déjà validés restent canoniques. Les caractéristiques du SYSTÈME ne sont pas automatiquement connues de Kael.
+
+## 1 — Identité et apparence
+
+- **Nom :** Tavian Astravane
+- **Statut social :** Premier jumeau, demi-frère paternel aîné de Kael ; héritier présomptif selon la proposition familiale.
+- **Âge :** 64 ans (né 12 minutes avant Cyran). Date de naissance à fixer avec le calendrier.
+- **Sexe :** Masculin.
+- **Race :** Draconoïde spatial.
+- **État :** Vivant au cadre initial.
+- **Apparence :** 1,98 m ; 113 kg ; peau claire, cheveux noirs bleutés courts et peignés vers l'arrière, yeux argent clair, cornes bleu nuit incurvées aux reflets argentés, queue de 185 cm, écailles bleu cosmique sur épaule, avant-bras et dos, sans ailes. Visage identique à Cyran ; cicatrice fine au-dessus du sourcil droit issue d'un entraînement, tenue ajustée de commandement, gants de cuir.
+- **Portrait :** à produire après validation de la morphologie ; aucune illustration existante attribuée.
+
+## 2 — Statut du SYSTÈME 
+
+- **Rang personnel :** A.
+- **Classe :** Chevalier de la frontière astrale [B] — niveau 46, EXP 1250/5050.
+- **Profession :** Officier de défense territoriale [C] — niveau 32, EXP 900/2642.
+- **Titres SYSTÈME actifs :** aucun établi ; titre social distinct.
+- **Statistiques permanentes initiales proposées** (pas de barème fixe racial ; aucune récompense jouée) :
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 184 | 161 | 152 | 146 | 153 | 129 |
+
+- **Ressources maximales :** HP 1610 ; MP 1530 ; EP 1520.
+- **État des ressources :** Valeurs initiales au repos : maximales, sous réserve de la scène de départ. Aucune blessure persistante établie.
+- Aucun bonus chiffré d'équipement établi ; les compétences ne possèdent pas de niveau numérique.
+
+## 3 — Compétences, capacités et limites
+
+**Compétences raciales :** Écailles draconiques ; Souffle draconique (spatial, selon l'exception de lignée déjà validée ; pas d'usage illimité ni de téléportation automatique) ; Éveil draconique (temporaire, sans changement de rang).
+
+**Seize aptitudes naturelles (Codex) :** Constitution draconique ; Écailles draconiques ; Griffes draconiques ; Crocs draconiques ; Queue draconique ; Longévité draconique ; Vitalité draconique ; Régénération naturelle ; Endurance draconique ; Sens draconiques ; Volonté draconique ; Instinct draconique ; Langue draconique ; Affinité au mana ; Souffle draconique ; Résistance élémentaire. Les aptitudes sont contextuelles et ne confèrent pas un bonus numérique automatique.
+
+**Compétences universelles :** Identification, Traduction, Cartographie et Communication acquises pendant la formation ; Méditation acquise. Seuil d'Identification individuel à établir avant usage chiffré.
+
+| Compétence | Origine / type | Effet et limites |
+|---|---|---|
+| Garde mobile | Classe, active | Combine déplacement et parade en consommant de l'EP. |
+| Pas de distorsion | Classe, active | Correction spatiale brève sur trajectoire courte et visible ; collision et résistance possibles. |
+| Riposte mesurée | Classe, active | Contre-attaque si une ouverture réelle se présente, sans garantie. |
+| Formation défensive | Profession, passive | Coordonne des unités entraînées et leurs consignes. |
+| Reconnaissance de terrain | Profession, active | Analyse obstacles et lignes d'approche sur place. |
+| Transmission d'ordres | Profession, active | Donne des instructions claires dans une chaîne de commandement effective. |
+
+## 4 — Équipement et patrimoine
+
+Épée longue [B], armure d'entraînement et de patrouille [C], vêtements de service, matériel de terrain. Aucun bonus numérique fixé ; droits d'accès aux équipements collectifs sous autorisation.
+
+## 5 — Histoire et personnalité
+
+A reçu la même éducation générale que Cyran, puis a choisi le maniement des armes, la stratégie et les patrouilles encadrées. A développé ses compétences à la suite d'exercices et de responsabilités réelles durant sa formation, sans ascension personnelle. Premier jumeau à naître, il est préparé à succéder au duc, sous réserve du droit du futur univers.
+
+Réservé, volontaire, loyal à ses engagements. Ambitieux mais pas cruel ; il redoute les erreurs publiques et prend très au sérieux son rôle. Peut paraître arrogant en exigeant des efforts qu'il juge élémentaires. Parle directement et demande des preuves concrètes.
+
+## 6 — Famille et rapport à Kael
+
+Ne conteste pas que Kael soit son demi-frère. Il considère la différence de statut comme un fait social plutôt que comme une raison de mépris. Exige de Kael qu'il tienne ses engagements et n'utilise pas le nom Astravane comme raccourci vers le pouvoir. Peut l'aider ou le contredire selon les circonstances. Aucun sentiment réciproque de Kael n'est présumé.
+
+Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Maison Astravane|Maison Astravane]]. Les points de vue de Kael ne sont jamais décidés à sa place.
+
+## 7 — Responsabilités et objectifs
+
+Entraînement, inspections accompagnées, exercices de commandement, études juridiques et réunions de succession. Souhaite devenir un commandant crédible indépendamment de son nom et apprendre à négocier avec des responsables civils.
+
+## 8 — Suivi, connaissances et limites
+
+- Localisation effective, calendrier et échéances : non fixés avant la construction du monde.
+- Aucune interaction jouée ; les relations présentes sont des fondations proposées, pas des événements.
+- Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
+- Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
