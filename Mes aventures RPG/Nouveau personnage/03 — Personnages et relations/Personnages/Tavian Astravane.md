@@ -77,7 +77,7 @@ Réservé, volontaire, loyal à ses engagements. Ambitieux mais pas cruel ; il r
 
 ## 6 — Famille et rapport à Kael
 
-Ne conteste pas que Kael soit son demi-frère. Il considère la différence de statut comme un fait social plutôt que comme une raison de mépris. Exige de Kael qu'il tienne ses engagements et n'utilise pas le nom Astravane comme raccourci vers le pouvoir. Peut l'aider ou le contredire selon les circonstances. Aucun sentiment réciproque de Kael n'est présumé.
+Bonne entente fraternelle avec Kael, entraînement occasionnel rigoureux et juste, aucune rivalité successorale.
 
 Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Maison Astravane|Maison Astravane]]. Les points de vue de Kael ne sont jamais décidés à sa place.
 

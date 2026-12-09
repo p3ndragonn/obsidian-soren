@@ -78,7 +78,7 @@ Discipliné, calculateur, autoritaire sans éclats faciles. Il préfère une né
 
 ## 6 — Famille et rapport à Kael
 
-Il considère Kael comme son fils et refuse de nier sa paternité. Il se montre exigeant et distant, accorde plus de valeur à la conduite et à l'autonomie qu'à une demande affective. Il traite les obligations liées à sa paternité séparément du statut dynastique. Aucun effet de faveur, de dotation, de succession ou de logement n'est automatiquement acquis.
+Serath accorde à Kael davantage de liberté et de soutien matériel et financier personnel qu'aux jumeaux pour préparer son indépendance sans titre ni succession. Affection réservée, exprimée par ses actes.
 
 Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Maison Astravane|Maison Astravane]]. Les points de vue de Kael ne sont jamais décidés à sa place.
 

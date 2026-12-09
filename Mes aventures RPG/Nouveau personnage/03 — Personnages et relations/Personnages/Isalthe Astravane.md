@@ -78,7 +78,7 @@ Intelligente, méthodique, diplomate et très attentive aux conventions. Ne conf
 
 ## 6 — Famille et rapport à Kael
 
-Polie et formelle envers Kael ; ne revendique pas le rôle de mère biologique ni adoptive. Peut défendre son traitement digne tout en refusant tout changement de statut au détriment de ses fils ; n'accorde pas automatiquement son affection. Les actes concrets de son enfance et leur degré de proximité restent à établir avec le joueur.
+Relation cordiale avec Kael, traitement digne sans rôle maternel. Kael ne peut prétendre à aucun titre ni à la succession.
 
 Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Maison Astravane|Maison Astravane]]. Les points de vue de Kael ne sont jamais décidés à sa place.
 

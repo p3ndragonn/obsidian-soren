@@ -78,7 +78,7 @@ Curieux, sociable, moqueur avec tact, plus souple que son jumeau. Apprécie les 
 
 ## 6 — Famille et rapport à Kael
 
-Plus disposé à discuter avec Kael sans insister sur la particule vel. Peut manifester curiosité ou sollicitude, mais n'est pas automatiquement son confident et respecte ses refus. Il n'est pas disposé à risquer sa carrière ou les autres pour lui sans raison. Leur proximité, souvenirs partagés et confiance effective restent à établir.
+Cyran et Kael se sont toujours très bien entendus. Forte affection fraternelle réciproque, complicité, confiance et aide régulière dans ses apprentissages et projets. Cyran partage ses connaissances spatiales et lui consacre du temps.
 
 Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Maison Astravane|Maison Astravane]]. Les points de vue de Kael ne sont jamais décidés à sa place.
 

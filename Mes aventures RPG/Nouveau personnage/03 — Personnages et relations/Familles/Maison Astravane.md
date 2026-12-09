@@ -64,3 +64,7 @@ Serath et les jumeaux sont des draconoïdes spatiaux purs, Isalthe une draconoï
 ## État de validation
 
 Les faits déjà donnés par le Fondateur sont canoniques. Noms, âges exacts, apparences, classes, professions, rangs et dynamique proposés ici attendent validation des fondations ; aucune rencontre ou évolution jouée.
+
+## Mise à jour canonique — 2026-12-09
+
+Maison originaire d'Eldoria. Kael est définitivement exclu des titres nobiliaires et de la succession. Serath lui accorde davantage de liberté et de soutien matériel et financier personnel qu'aux jumeaux pour préparer son indépendance. Cyran et Kael sont très proches depuis l'enfance. Tavian et Kael s'entendent bien ; Isalthe demeure cordiale.

@@ -20,7 +20,7 @@ sources: []
 - **Nom complet :** Kael vel Astravane.
 - **Particule :** vel — marque de descendance illégitime de sang noble reconnue par le père.
 
-Sexe et origine précise : à définir.
+Sexe : masculin. Origine : Eldoria.
 
 ### Apparence morphologique validée
 
@@ -43,7 +43,7 @@ Sexe et origine précise : à définir.
 Cette planche sans équipement est la référence officielle de morphologie pour les futures illustrations. Elle ne fixe pas de tenue ou d'équipement de départ.
 
 ## 2 — Statut du SYSTÈME
-Non défini : rang, classe, profession, niveaux, EXP, FOR, VIT, END, AGI, SAG, PER, HP, MP, EP, titres, états.
+Rang personnel initial : A. Non définis : classe, profession, niveaux, EXP, FOR, VIT, END, AGI, SAG, PER, HP, MP, EP, titres, états.
 ## 3 — Compétences et capacités
 Non définies ; attribution après validation raciale et mécanique.
 ## 4 — Équipement et possessions
@@ -57,7 +57,7 @@ Non définis ; aucun transfert depuis Aedan.
 - Fratrie : deux demi-frères aînés draconoïdes jumeaux du côté paternel, âgés de 50 à 75 ans (âge exact proposé : 64 ans).
 - Épouse du père : draconoïde ; identité, lignée précise et relation avec Kael à définir.
 
-Identités, rangs, nom du duché, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Aucun droit successoral n'est présumé. Le nom officiel est Kael vel Astravane ; la particule « vel » distingue sa naissance hors mariage et sa filiation noble reconnue. Elle ne présume aucun droit successoral.
+Identités, rangs, nom du duché, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Kael est exclu de la succession ducale. Le nom officiel est Kael vel Astravane ; la particule « vel » distingue sa naissance hors mariage et sa filiation noble reconnue. Elle ne présume aucun droit successoral.
 
 [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Maison Astravane|Maison ducale Astravane — dossier proposé]]. Noms, statuts et profils proposés à confirmer.
 
@@ -74,3 +74,7 @@ Personnalité et parcours : à définir.
 Particularité biologique de cet hybride, validée par le Fondateur le 2026-12-09.
 
 Autres particularités et évolutions : à définir.
+
+## Mise à jour canonique — 2026-12-09
+
+Originaire d'Eldoria. Rang personnel A. 32 aptitudes naturelles (16 humaines et 16 draconoïdes), cinq compétences raciales : Stockage, Adaptabilité, Écailles draconiques, Souffle draconique spatial, Éveil draconique. Aucun titre de noblesse ni possibilité d'y prétendre, aucune succession ducale. Voir [[Mes aventures RPG/Nouveau personnage/01 — Personnage principal/Enfance et éducation de Kael|Enfance et éducation de Kael]].
