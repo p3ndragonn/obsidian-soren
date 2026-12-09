@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 10
+version: 11
 id: null
 date_univers: null
 derniere_validation: null
@@ -61,7 +61,7 @@ Identités, rangs, nom du duché, règles successorales, conditions de vie de Ka
 
 [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations/Familles/Maison Astravane|Maison ducale Astravane — dossier proposé]]. Noms, statuts et profils proposés à confirmer.
 
-Personnalité et parcours : à définir.
+Personnalité : [[Personnalité de Kael|Profil validé]]. Parcours : [[Enfance et éducation de Kael]].
 ## 6 — Particularités et évolution
 ### Longévité et maturation — validées
 
@@ -78,3 +78,7 @@ Autres particularités et évolutions : à définir.
 ## Mise à jour canonique — 2026-12-09
 
 Originaire d'Eldoria. Rang personnel A. 32 aptitudes naturelles (16 humaines et 16 draconoïdes), cinq compétences raciales : Stockage, Adaptabilité, Écailles draconiques, Souffle draconique spatial, Éveil draconique. Aucun titre de noblesse ni possibilité d'y prétendre, aucune succession ducale. Voir [[Mes aventures RPG/Nouveau personnage/01 — Personnage principal/Enfance et éducation de Kael|Enfance et éducation de Kael]].
+
+## Personnalité — validée le 2026-12-09
+
+Curieux, ambitieux, pragmatique, loyal et indépendant. Maturité humaine de 20 ans, supérieure à celle d'un draconoïde pur du même âge. Attaché à ses possessions et peu enclin à les prêter. Recherche une indépendance toujours plus grande. Profil complet : [[Personnalité de Kael]].
