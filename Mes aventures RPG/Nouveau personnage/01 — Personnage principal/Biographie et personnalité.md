@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 4
+version: 5
 id: null
 date_univers: null
 derniere_validation: null
@@ -23,4 +23,4 @@ sources: []
 - Fratrie : deux demi-frères aînés draconoïdes du côté paternel.
 - Épouse du père : draconoïde ; identité, lignée précise et relation avec Kael à définir.
 
-Identités, rangs, nom du duché, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Aucun droit successoral n'est présumé. Le nom de Kael portera une distinction marquant sa naissance hors mariage ; forme exacte à définir.
+Identités, rangs, nom du duché, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Aucun droit successoral n'est présumé. Le nom officiel est Kael vel Astravane ; la particule « vel » distingue sa naissance hors mariage et sa filiation noble reconnue. Elle ne présume aucun droit successoral.

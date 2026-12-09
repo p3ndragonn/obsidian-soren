@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 8
+version: 9
 id: null
 date_univers: null
 derniere_validation: null
@@ -17,7 +17,10 @@ sources: []
 **Prénom :** Kael.
 - **Âge au début de l'aventure :** 20 ans.
 
-Nom de famille, sexe et origine précise : à définir.
+- **Nom complet :** Kael vel Astravane.
+- **Particule :** vel — marque de descendance illégitime de sang noble reconnue par le père.
+
+Sexe et origine précise : à définir.
 
 ### Apparence morphologique validée
 
@@ -54,7 +57,7 @@ Non définis ; aucun transfert depuis Aedan.
 - Fratrie : deux demi-frères aînés draconoïdes du côté paternel.
 - Épouse du père : draconoïde ; identité, lignée précise et relation avec Kael à définir.
 
-Identités, rangs, nom du duché, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Aucun droit successoral n'est présumé. Le nom de Kael portera une distinction marquant sa naissance hors mariage ; forme exacte à définir.
+Identités, rangs, nom du duché, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Aucun droit successoral n'est présumé. Le nom officiel est Kael vel Astravane ; la particule « vel » distingue sa naissance hors mariage et sa filiation noble reconnue. Elle ne présume aucun droit successoral.
 
 Personnalité et parcours : à définir.
 ## 6 — Particularités et évolution
