@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 3
+version: 4
 id: null
 date_univers: null
 derniere_validation: null
@@ -15,8 +15,9 @@ sources: []
 
 ## 1 — Identité générale
 **Prénom :** Kael.
+- **Âge au début de l'aventure :** 20 ans.
 
-Nom de famille, âge, sexe et origine précise : à définir.
+Nom de famille, sexe et origine précise : à définir.
 
 ### Apparence morphologique validée
 
