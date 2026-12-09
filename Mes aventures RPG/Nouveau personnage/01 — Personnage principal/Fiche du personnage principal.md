@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 16
+version: 17
 id: null
 date_univers: null
 derniere_validation: null
@@ -43,7 +43,7 @@ Sexe : masculin. Origine : Eldoria.
 Cette planche sans équipement est la référence officielle de morphologie pour les futures illustrations. Elle ne fixe pas de tenue ou d'équipement de départ.
 
 ## 2 — Statut du SYSTÈME
-Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour tout l'entourage. Profession publique : [[Forgeron arcanique]] [S], niveau 37. EXP, titres et états à définir. Statistiques initiales validées : FOR 550, VIT 480, END 600, AGI 420, SAG 850, PER 424. HP max 4800, MP max 8500, EP max 6000. Capital 3324, points disponibles 0. Voir [[Statistiques initiales de Kael]].
+Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour tout l'entourage. Profession publique : [[Forgeron arcanique]] [S], niveau 37. EXP et états courants à définir ; titres validés dans [[Titres de Kael]]. Statistiques initiales validées : FOR 550, VIT 480, END 600, AGI 420, SAG 850, PER 424. HP max 4800, MP max 8500, EP max 6000. Capital 3324, points disponibles 0. Voir [[Statistiques initiales de Kael]].
 ## 3 — Compétences et capacités
 32 aptitudes naturelles, cinq compétences raciales validées ; 16 compétences de classe acquises (8 actives, 8 passives), voir [[Souverain des Dimensions]]. 12 compétences professionnelles acquises (6 passives, 6 actives), voir [[Forgeron arcanique]]. 5 compétences universelles et 25 complémentaires validées, voir [[Compétences universelles et complémentaires de Kael]]. Total : 63 compétences et 32 aptitudes naturelles distinctes.
 ## 4 — Équipement et possessions
@@ -85,3 +85,6 @@ Curieux, ambitieux, pragmatique, loyal et indépendant. Maturité humaine de 20 
 
 ## Barème énergétique validé
 Récupération naturelle : 80 HP, 120 MP, 60 EP/min ; Méditation : 80 HP, 240 MP, 90 EP/min. Identification gratuite. Les 63 compétences et 32 aptitudes sont couvertes par [[Barème énergétique de Kael]].
+
+## Titres et état effectif
+Trois titres actifs : L'Héritier des Deux Natures [SSS], La Source Intérieure [A], Celui qui se cache [EX] (secret). FOR 577, VIT 504, END 630, AGI 441, SAG 892, PER 445 ; HP 5040, MP 8920, EP 6300 maximum. Récupération 88/150/75 HP/MP/EP par minute. Voir [[Titres de Kael]].

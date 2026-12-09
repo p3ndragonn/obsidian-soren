@@ -55,3 +55,6 @@ Autonomie : Premiers secours 5 EP/intervention avec fournitures ; Survie en mili
 Toutes gratuites directement. Effort physique distinct ; aptitude de souffle ne contourne pas le coût racial.
 ## Suivi
 Dépenses simultanées additionnées, récupération déduite selon temps réel et conditions. Aucun gain d'EXP, de statistiques, d'objet ou de domaine attribué. Classe secrète. Paramètres non chiffrés (opposition, intensité supérieure, effets précis) restent à déterminer selon circonstances, sans prétendre à un tarif fixe validé.
+
+## Modificateurs des titres actifs
+Le barème ci-dessus reste la base. Récupération effective 88 HP, 150 MP, 75 EP/min ; Méditation 88/300/112,5. Coûts raciaux ×0,85, arrondi supérieur final ; tableau effectif dans [[Titres de Kael]].

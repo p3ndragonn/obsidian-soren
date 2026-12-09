@@ -42,3 +42,6 @@ Kael cache sa classe à tout son entourage, y compris famille et Cyran. Personne
 
 ## Coûts validés
 Les huit passives sont gratuites. Les huit actives suivent les tarifs, portées et conditions de [[Barème énergétique de Kael]]. Le sort du domaine à la mort reste à définir.
+
+## Protection du secret
+Titre actif secret Celui qui se cache [EX], gratuit, masque classe et grande partie des manifestations de classe aux non-autorisés ; conséquences physiques perceptibles. Voir [[Titres de Kael]].

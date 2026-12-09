@@ -24,3 +24,6 @@ Ressources courantes au point de départ à établir selon la situation initiale
 
 ## Récupération validée
 80 HP, 120 MP, 60 EP/min ; sous Méditation 80 HP, 240 MP, 90 EP/min. Voir [[Barème énergétique de Kael]].
+
+## Bonus conditionnels des titres
+FOR 577, VIT 504, END 630, AGI 441, SAG 892, PER 445 ; total 3489. HP 5040, MP 8920, EP 6300 maximum. Capital permanent inchangé. Voir [[Titres de Kael]].
