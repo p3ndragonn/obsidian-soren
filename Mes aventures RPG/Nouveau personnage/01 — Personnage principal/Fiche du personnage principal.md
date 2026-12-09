@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 4
+version: 5
 id: null
 date_univers: null
 derniere_validation: null
@@ -48,4 +48,14 @@ Non définis ; aucun transfert depuis Aedan.
 ## 5 — Histoire et personnalité
 Non définies.
 ## 6 — Particularités et évolution
-Non définies.
+### Longévité et maturation — validées
+
+- Longévité : 1 500 ans.
+- Croissance physique identique à celle d'un humain jusqu'à 25 ans.
+- Vieillissement considérablement ralenti après la maturité physique.
+- Maturité intellectuelle identique à celle d'un humain du même âge.
+- À 20 ans, Kael est un jeune adulte.
+
+Particularité biologique de cet hybride, validée par le Fondateur le 2026-12-09.
+
+Autres particularités et évolutions : à définir.
