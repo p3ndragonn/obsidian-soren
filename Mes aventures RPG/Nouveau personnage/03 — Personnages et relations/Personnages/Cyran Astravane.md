@@ -35,6 +35,7 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 ## 2 — Statut du SYSTÈME 
 
 - **Rang personnel :** A.
+- **Rang personnel de naissance :** A.
 - **Classe :** Tisseur des passages [B] — niveau 38, EXP 880/3578.
 - **Profession :** Architecte des réseaux spatiaux [B] — niveau 49, EXP 1700/5668.
 - **Titres SYSTÈME actifs :** aucun établi ; titre social distinct.
@@ -93,6 +94,21 @@ Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
 
-## Révision statistique — règle du Fondateur du 9 décembre 2026
-Capital de naissance A retenu : 2772. Total recalculé : 3197. Répartition proportionnelle aux anciennes orientations, arrondi au plus fort reste : 372, 474, 511, 409, 748, 683 (FOR, VIT, END, AGI, SAG, PER).  Aucun gain joué ni changement de rang ou niveau.
+> Valeurs de fondation déjà établies ou proposées ; aucun changement de rang, de niveau ou de biographie.  
+
+- **Rang de naissance :** A ; **rang personnel de référence :** A.
+- **Classe :** Tisseur des passages [B], niveau 38 ; **Profession :** Architecte des réseaux spatiaux [B], niveau 49.
+- **Capital initial :** 2772 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang A :** classe (38 − 1) × 5 = 185 ; profession (49 − 1) × 5 = 240.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 2772 + 0 + 185 + 240 + 0 = **3197 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 372 | 474 | 511 | 409 | 748 | 683 |
+
+**Maxima de base :** HP 4740 ; MP 7480 ; EP 5110. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+

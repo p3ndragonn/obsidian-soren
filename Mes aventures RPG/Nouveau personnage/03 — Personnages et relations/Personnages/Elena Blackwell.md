@@ -16,6 +16,27 @@ sources:
 
 # Elena Blackwell
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** E ; **rang personnel de référence :** B.
+- **Classe :** Mage des braises [D], niveau 29 ; **Profession :** Négociante en objets enchantés [C], niveau 57.
+- **Capital initial :** 396 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 1782 ; E→D : 99 × (2 + 3) = 495 [raretés D/C] ; D→C : 99 × (3 + 3) = 594 [raretés D/C] ; C→B : 99 × (3 + 4) = 693 [raretés D/C].
+- **Gains au rang B :** classe (29 − 1) × 4 = 112 ; profession (57 − 1) × 4 = 224.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 396 + 1782 + 112 + 224 + 0 = **2514 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 265 | 376 | 416 | 372 | 522 | 563 |
+
+**Maxima de base :** HP 3760 ; MP 5220 ; EP 4160. Ressources courantes non déduites ; équipement et effets temporaires à part. Raretés de référence utilisées pour les ascensions non documentées ; hypothèse calculatoire, pas un événement joué.
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Elena Blackwell
 - Âge : environ 255 ans au cadre initial 1842 TC ; date de naissance exacte à fixer avec la date initiale. 

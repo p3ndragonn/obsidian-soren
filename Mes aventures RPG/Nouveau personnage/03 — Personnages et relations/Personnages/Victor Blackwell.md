@@ -16,6 +16,27 @@ sources:
 
 # Victor Blackwell
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** E ; **rang personnel de référence :** A.
+- **Classe :** Gardien de bastion [C], niveau 46 ; **Profession :** Ingénieur des remparts runiques [B], niveau 63.
+- **Capital initial :** 396 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 2970 ; E→D : 99 × (3 + 3) = 594 [raretés C/B] ; D→C : 99 × (3 + 4) = 693 [raretés C/B] ; C→B : 99 × (4 + 4) = 792 [raretés C/B] ; B→A : 99 × (4 + 5) = 891 [raretés C/B].
+- **Gains au rang A :** classe (46 − 1) × 5 = 225 ; profession (63 − 1) × 5 = 310.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 396 + 2970 + 225 + 310 + 0 = **3901 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 564 | 670 | 642 | 430 | 869 | 726 |
+
+**Maxima de base :** HP 6700 ; MP 8690 ; EP 6420. Ressources courantes non déduites ; équipement et effets temporaires à part. Raretés de référence utilisées pour les ascensions non documentées ; hypothèse calculatoire, pas un événement joué.
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Victor Blackwell
 - Âge : environ 265 ans au cadre initial 1842 TC ; date de naissance exacte à fixer avec la date initiale. 

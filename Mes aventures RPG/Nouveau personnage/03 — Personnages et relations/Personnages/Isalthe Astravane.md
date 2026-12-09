@@ -35,6 +35,7 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 ## 2 — Statut du SYSTÈME 
 
 - **Rang personnel :** S.
+- **Rang personnel de naissance :** A.
 - **Classe :** Sentinelle de l'Aurore [B] — niveau 51, EXP 2400/6100.
 - **Profession :** Intendante des grandes maisons [A] — niveau 82, EXP 4300/14842.
 - **Titres SYSTÈME actifs :** aucun établi ; titre social distinct.
@@ -93,6 +94,21 @@ Coordonne le personnel de résidence, les réceptions, les dépenses du foyer re
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
 
-## Révision statistique — règle du Fondateur du 9 décembre 2026
-Capital de naissance A retenu : 2772. Total recalculé : 4728. Répartition proportionnelle aux anciennes orientations, arrondi au plus fort reste : 517, 775, 708, 640, 1145, 943 (FOR, VIT, END, AGI, SAG, PER). Raretés actuelles retenues pour l'ascension A vers S, faute d'historique de rareté distinct ; hypothèse révisable. Aucun gain joué ni changement de rang ou niveau.
+> Valeurs de fondation déjà établies ou proposées ; aucun changement de rang, de niveau ou de biographie.  
+
+- **Rang de naissance :** A ; **rang personnel de référence :** S.
+- **Classe :** Sentinelle de l’Aurore [B], niveau 51 ; **Profession :** Intendante des grandes maisons [A], niveau 82.
+- **Capital initial :** 2772 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 1089 ; A→S : 99 × (5 + 6) = 1089 [raretés B/A].
+- **Gains au rang S :** classe (51 − 1) × 6 = 300 ; profession (82 − 1) × 7 = 567.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 2772 + 1089 + 300 + 567 + 0 = **4728 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 517 | 775 | 708 | 640 | 1145 | 943 |
+
+**Maxima de base :** HP 7750 ; MP 11450 ; EP 7080. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+

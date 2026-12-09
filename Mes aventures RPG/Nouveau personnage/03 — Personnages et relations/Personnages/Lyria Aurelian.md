@@ -14,6 +14,27 @@ sources:
 
 # Lyria Aurelian
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** B ; **rang personnel de référence :** B.
+- **Classe :** Veilleuse des vestiges [C], niveau 37 ; **Profession :** Chercheuse en archéologie [B], niveau 52.
+- **Capital initial :** 1980 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang B :** classe (37 − 1) × 4 = 144 ; profession (52 − 1) × 5 = 255.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 1980 + 0 + 144 + 255 + 0 = **2379 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 215 | 333 | 333 | 404 | 571 | 523 |
+
+**Maxima de base :** HP 3330 ; MP 5710 ; EP 3330. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Lyria Aurelian
 - Titre social : Princesse de Eldoria

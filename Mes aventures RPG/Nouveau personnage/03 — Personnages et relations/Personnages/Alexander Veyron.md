@@ -14,6 +14,27 @@ sources:
 
 # Alexander Veyron
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** F ; **rang personnel de référence :** F.
+- **Classe :** Défenseur civil [E], niveau 38 ; **Profession :** Administrateur public [B], niveau 48.
+- **Capital initial :** 6 points. Six points, soit un par statistique à la naissance.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang F :** classe (38 − 1) × 1 = 37 ; profession (48 − 1) × 3 = 141.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 6 + 0 + 37 + 141 + 0 = **184 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 21 | 29 | 28 | 22 | 46 | 38 |
+
+**Maxima de base :** HP 290 ; MP 460 ; EP 280. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Alexander Veyron
 - Titre social : Prince héritier de Nexaris

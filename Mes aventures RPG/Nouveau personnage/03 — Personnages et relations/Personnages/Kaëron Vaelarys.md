@@ -14,6 +14,27 @@ sources:
 
 # Kaëron Vaelarys
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** A ; **rang personnel de référence :** S.
+- **Classe :** Champion solaire [A], niveau 88 ; **Profession :** Souverain territorial [A], niveau 93.
+- **Capital initial :** 2772 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 1188 ; A→S : 99 × (6 + 6) = 1188 [raretés A/A].
+- **Gains au rang S :** classe (88 − 1) × 7 = 609 ; profession (93 − 1) × 7 = 644.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 2772 + 1188 + 609 + 644 + 0 = **5213 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 1095 | 1042 | 938 | 678 | 834 | 626 |
+
+**Maxima de base :** HP 10420 ; MP 8340 ; EP 9380. Ressources courantes non déduites ; équipement et effets temporaires à part. Raretés de référence utilisées pour les ascensions non documentées ; hypothèse calculatoire, pas un événement joué.
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Kaëron Vaelarys
 - Titre social : Roi de Valthéria

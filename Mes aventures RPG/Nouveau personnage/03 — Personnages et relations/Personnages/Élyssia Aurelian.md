@@ -14,6 +14,27 @@ sources:
 
 # Élyssia Aurelian
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** B ; **rang personnel de référence :** A.
+- **Classe :** Gardienne de la vie [B], niveau 68 ; **Profession :** Médiatrice des institutions culturelles [A], niveau 79.
+- **Capital initial :** 1980 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 990 ; B→A : 99 × (5 + 5) = 990 [raretés B/A].
+- **Gains au rang A :** classe (68 − 1) × 5 = 335 ; profession (79 − 1) × 6 = 468.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 1980 + 990 + 335 + 468 + 0 = **3773 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 340 | 604 | 566 | 491 | 980 | 792 |
+
+**Maxima de base :** HP 6040 ; MP 9800 ; EP 5660. Ressources courantes non déduites ; équipement et effets temporaires à part. Raretés de référence utilisées pour les ascensions non documentées ; hypothèse calculatoire, pas un événement joué.
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Élyssia Aurelian
 - Titre social : Reine de Eldoria

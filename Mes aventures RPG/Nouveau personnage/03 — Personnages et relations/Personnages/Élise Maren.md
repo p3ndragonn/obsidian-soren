@@ -35,6 +35,7 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 ## 2 — Statut du SYSTÈME (état historique avant décès)
 
 - **Rang personnel :** F.
+- **Rang personnel de naissance :** F.
 - **Classe :** Gardien [F] — niveau 17, EXP 140/932.
 - **Profession :** Employée de maison [E] — niveau 29, EXP 320/2228.
 - **Titres SYSTÈME actifs :** aucun établi ; titre social distinct.
@@ -42,9 +43,9 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 
 | FOR | VIT | END | AGI | SAG | PER |
 |---:|---:|---:|---:|---:|---:|
-| 23 | 28 | 30 | 26 | 34 | 31 |
+| 7 | 8 | 9 | 7 | 10 | 9 |
 
-- **Ressources maximales :** HP 280 ; MP 340 ; EP 300.
+- **Ressources maximales :** HP 80 ; MP 100 ; EP 90.
 - **État des ressources :** N/A actuellement (décès) ; valeurs ci-dessus strictement historiques.
 - Aucun bonus chiffré d'équipement établi ; les compétences ne possèdent pas de niveau numérique.
 
@@ -91,6 +92,21 @@ Au cours de sa vie : préparation et rangement des pièces, entretien du linge, 
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
 
-## Révision statistique — règle du Fondateur du 9 décembre 2026
-Rang F : aucun capital de naissance supérieur. Gains documentés : 16 + 28 = 44 points. Anciennes statistiques historiques conservées provisoirement : capital de base F non défini et règle de naissance supérieure non applicable. Aucun gain joué.
+> Valeurs de fondation déjà établies ou proposées ; aucun changement de rang, de niveau ou de biographie.  
+
+- **Rang de naissance :** F ; **rang personnel de référence :** F.
+- **Classe :** Gardien [F], niveau 17 ; **Profession :** Employée de maison [E], niveau 29.
+- **Capital initial :** 6 points. Six points, soit un par statistique à la naissance.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang F :** classe (17 − 1) × 1 = 16 ; profession (29 − 1) × 1 = 28.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 6 + 0 + 16 + 28 + 0 = **50 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 7 | 8 | 9 | 7 | 10 | 9 |
+
+**Maxima de base :** HP 80 ; MP 100 ; EP 90. État strictement antérieur au décès ; ressources actuelles non applicables. 
+

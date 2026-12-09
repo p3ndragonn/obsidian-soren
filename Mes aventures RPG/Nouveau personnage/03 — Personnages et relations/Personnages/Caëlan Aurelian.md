@@ -14,6 +14,27 @@ sources:
 
 # Caëlan Aurelian
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** B ; **rang personnel de référence :** B.
+- **Classe :** Lame de garde elfique [B], niveau 65 ; **Profession :** Diplomate territorial [B], niveau 61.
+- **Capital initial :** 1980 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang B :** classe (65 − 1) × 5 = 320 ; profession (61 − 1) × 5 = 300.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 1980 + 0 + 320 + 300 + 0 = **2600 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 364 | 390 | 364 | 494 | 520 | 468 |
+
+**Maxima de base :** HP 3900 ; MP 5200 ; EP 3640. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Caëlan Aurelian
 - Titre social : Prince héritier de Eldoria

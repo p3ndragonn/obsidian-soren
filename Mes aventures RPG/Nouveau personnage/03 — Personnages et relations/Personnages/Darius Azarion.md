@@ -14,6 +14,27 @@ sources:
 
 # Darius Azarion
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** E ; **rang personnel de référence :** B.
+- **Classe :** Duelliste arcanique [B], niveau 25 ; **Profession :** Ingénieur des systèmes enchantés [A], niveau 34.
+- **Capital initial :** 396 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 2376 ; E→D : 99 × (3 + 4) = 693 [raretés B/A] ; D→C : 99 × (4 + 4) = 792 [raretés B/A] ; C→B : 99 × (4 + 5) = 891 [raretés B/A].
+- **Gains au rang B :** classe (25 − 1) × 5 = 120 ; profession (34 − 1) × 5 = 165.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 396 + 2376 + 120 + 165 + 0 = **3057 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 425 | 434 | 461 | 552 | 660 | 525 |
+
+**Maxima de base :** HP 4340 ; MP 6600 ; EP 4610. Ressources courantes non déduites ; équipement et effets temporaires à part. Raretés de référence utilisées pour les ascensions non documentées ; hypothèse calculatoire, pas un événement joué.
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 > Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 ## 1 — Identité générale

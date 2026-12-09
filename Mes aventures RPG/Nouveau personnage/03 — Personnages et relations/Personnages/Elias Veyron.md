@@ -14,6 +14,27 @@ sources:
 
 # Elias Veyron
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** F ; **rang personnel de référence :** F.
+- **Classe :** Protecteur technique [E], niveau 23 ; **Profession :** Chercheur magitech [B], niveau 39.
+- **Capital initial :** 6 points. Six points, soit un par statistique à la naissance.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang F :** classe (23 − 1) × 1 = 22 ; profession (39 − 1) × 3 = 114.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 6 + 0 + 22 + 114 + 0 = **142 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 12 | 20 | 23 | 14 | 42 | 31 |
+
+**Maxima de base :** HP 200 ; MP 420 ; EP 230. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Elias Veyron
 - Titre social : Prince de Nexaris

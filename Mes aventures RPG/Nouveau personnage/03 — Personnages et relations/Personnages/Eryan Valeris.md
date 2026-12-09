@@ -15,6 +15,27 @@ sources:
 
 # Eryan Valeris
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Rang de naissance, rang actuel, voies et niveaux documentés ; nouvelle allocation statistique de référence pour Kael, sans modifier l’archive d’Aeden.  Rang B à la naissance établi ; progression jouée +3 SAG et +2 PER préservée. Le tableau historique mélange des états (total 640/645) ; les niveaux 22/47 du dernier bilan priment. Les bonus d’équipement restent distincts.
+
+- **Rang de naissance :** B ; **rang personnel de référence :** B.
+- **Classe :** Tisseur de liens protecteurs [C], niveau 22 ; **Profession :** Micrograveur de circuits arcaniques [B], niveau 47.
+- **Capital initial :** 1980 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang B :** classe (22 − 1) × 4 = 84 ; profession (47 − 1) × 5 = 230.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 1980 + 0 + 84 + 230 + 0 = **2294 points** ; répartition selon le profil individuel et les gains joués conservés.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 229 | 301 | 315 | 422 | 568 | 459 |
+
+**Maxima de base :** HP 3010 ; MP 5680 ; EP 3150. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 > Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 > Fiche canonique de référence administrative. Les données chiffrées et les éléments biographiques non communiqués ne sont pas des connaissances automatiques d'Aedan. Vie privée et motivations non révélées dans le complément Fondateur.

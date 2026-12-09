@@ -14,6 +14,27 @@ sources:
 
 # Vaëlan Vaelarys
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** A ; **rang personnel de référence :** A.
+- **Classe :** Éclaireur des courants [B], niveau 48 ; **Profession :** Explorateur des vestiges [B], niveau 43.
+- **Capital initial :** 2772 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang A :** classe (48 − 1) × 5 = 235 ; profession (43 − 1) × 5 = 210.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 2772 + 0 + 235 + 210 + 0 = **3217 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 515 | 515 | 579 | 611 | 450 | 547 |
+
+**Maxima de base :** HP 5150 ; MP 4500 ; EP 5790. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Vaëlan Vaelarys
 - Titre social : Prince de Valthéria

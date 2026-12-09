@@ -35,6 +35,7 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 ## 2 — Statut du SYSTÈME 
 
 - **Rang personnel :** S.
+- **Rang personnel de naissance :** A.
 - **Classe :** Stratège des lames stellaires [A] — niveau 67, EXP 3100/10132.
 - **Profession :** Gouverneur territorial [A] — niveau 74, EXP 5400/12218.
 - **Titres SYSTÈME actifs :** aucun établi ; titre social distinct.
@@ -93,6 +94,21 @@ Préside le conseil ducal, examine budgets et audiences, arbitre les litiges rel
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
 
-## Révision statistique — règle du Fondateur du 9 décembre 2026
-Capital de naissance A retenu : 2772. Total recalculé : 4933. Répartition proportionnelle aux anciennes orientations, arrondi au plus fort reste : 873, 839, 783, 590, 1134, 714 (FOR, VIT, END, AGI, SAG, PER). Raretés actuelles retenues pour l'ascension A vers S, faute d'historique de rareté distinct ; hypothèse révisable. Aucun gain joué ni changement de rang ou niveau.
+> Valeurs de fondation déjà établies ou proposées ; aucun changement de rang, de niveau ou de biographie.  
+
+- **Rang de naissance :** A ; **rang personnel de référence :** S.
+- **Classe :** Stratège des lames stellaires [A], niveau 67 ; **Profession :** Gouverneur territorial [A], niveau 74.
+- **Capital initial :** 2772 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 1188 ; A→S : 99 × (6 + 6) = 1188 [raretés A/A].
+- **Gains au rang S :** classe (67 − 1) × 7 = 462 ; profession (74 − 1) × 7 = 511.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 2772 + 1188 + 462 + 511 + 0 = **4933 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 873 | 839 | 783 | 590 | 1134 | 714 |
+
+**Maxima de base :** HP 8390 ; MP 11340 ; EP 7830. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+

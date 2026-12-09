@@ -16,6 +16,27 @@ sources:
 
 # Alyssa Blackwell
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** E ; **rang personnel de référence :** C.
+- **Classe :** Éclaireuse arcanique [D], niveau 25 ; **Profession :** Experte en artefacts anciens [C], niveau 34.
+- **Capital initial :** 396 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 1089 ; E→D : 99 × (2 + 3) = 495 [raretés D/C] ; D→C : 99 × (3 + 3) = 594 [raretés D/C].
+- **Gains au rang C :** classe (25 − 1) × 3 = 72 ; profession (34 − 1) × 4 = 132.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 396 + 1089 + 72 + 132 + 0 = **1689 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 191 | 237 | 257 | 298 | 328 | 378 |
+
+**Maxima de base :** HP 2370 ; MP 3280 ; EP 2570. Ressources courantes non déduites ; équipement et effets temporaires à part. Raretés de référence utilisées pour les ascensions non documentées ; hypothèse calculatoire, pas un événement joué.
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Alyssa Blackwell
 - Âge : environ 100 ans au cadre initial 1842 TC ; date de naissance exacte à fixer avec la date initiale. Aînée d'Aedan ; Aedan devra être plus jeune.

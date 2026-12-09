@@ -14,6 +14,27 @@ sources:
 
 # Aerion Vaelarys
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** A ; **rang personnel de référence :** A.
+- **Classe :** Chevalier solaire [B], niveau 76 ; **Profession :** Administrateur territorial [B], niveau 68.
+- **Capital initial :** 2772 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang A :** classe (76 − 1) × 5 = 375 ; profession (68 − 1) × 5 = 335.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 2772 + 0 + 375 + 335 + 0 = **3482 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 696 | 661 | 592 | 488 | 557 | 488 |
+
+**Maxima de base :** HP 6610 ; MP 5570 ; EP 5920. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 ## 1 — Identité générale
 - Nom : Aerion Vaelarys
 - Titre social : Prince héritier de Valthéria

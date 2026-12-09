@@ -35,6 +35,7 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 ## 2 — Statut du SYSTÈME 
 
 - **Rang personnel :** A.
+- **Rang personnel de naissance :** A.
 - **Classe :** Chevalier de la frontière astrale [B] — niveau 46, EXP 1250/5050.
 - **Profession :** Officier de défense territoriale [C] — niveau 32, EXP 900/2642.
 - **Titres SYSTÈME actifs :** aucun établi ; titre social distinct.
@@ -92,6 +93,21 @@ Entraînement, inspections accompagnées, exercices de commandement, études jur
 - Informations privées du personnage, chiffres du SYSTÈME et connaissances non communiquées restent réservés au Fondateur.
 - Aucun paiement, avantage, promesse, gain d'expérience, acquisition, transfert ou mission ne résulte de cette fiche.
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
 
-## Révision statistique — règle du Fondateur du 9 décembre 2026
-Capital de naissance A retenu : 2772. Total recalculé : 3152. Répartition proportionnelle aux anciennes orientations, arrondi au plus fort reste : 627, 549, 518, 497, 521, 440 (FOR, VIT, END, AGI, SAG, PER).  Aucun gain joué ni changement de rang ou niveau.
+> Valeurs de fondation déjà établies ou proposées ; aucun changement de rang, de niveau ou de biographie.  
+
+- **Rang de naissance :** A ; **rang personnel de référence :** A.
+- **Classe :** Chevalier de la frontière astrale [B], niveau 46 ; **Profession :** Officier de défense territoriale [C], niveau 32.
+- **Capital initial :** 2772 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang A :** classe (46 − 1) × 5 = 225 ; profession (32 − 1) × 5 = 155.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 2772 + 0 + 225 + 155 + 0 = **3152 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 627 | 549 | 518 | 497 | 521 | 440 |
+
+**Maxima de base :** HP 5490 ; MP 5210 ; EP 5180. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+

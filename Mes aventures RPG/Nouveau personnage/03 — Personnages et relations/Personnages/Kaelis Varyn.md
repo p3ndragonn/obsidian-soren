@@ -14,6 +14,27 @@ sources:
 
 # Kaelis Varyn
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  
+
+- **Rang de naissance :** D ; **rang personnel de référence :** D.
+- **Classe :** Veilleur civil [F], niveau 17 ; **Profession :** Technicien en instruments de mesure [C], niveau 31.
+- **Capital initial :** 792 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 0 (aucune ascension nécessaire pour cette référence).
+- **Gains au rang D :** classe (17 − 1) × 2 = 32 ; profession (31 − 1) × 3 = 90.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 792 + 0 + 32 + 90 + 0 = **914 points** ; répartition selon le profil individuel.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 101 | 137 | 183 | 110 | 201 | 182 |
+
+**Maxima de base :** HP 1370 ; MP 2010 ; EP 1830. Ressources courantes non déduites ; équipement et effets temporaires à part. 
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 > Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 > Nouveau PNJ biographique défini par délégation ; non rencontré en scène. Les informations privées et le statut du SYSTÈME ne sont pas automatiquement connus d'Aedan.

@@ -14,6 +14,27 @@ sources:
 
 # Maël Varyn
 
+## Capital statistique — référence de la campagne Kael (9 décembre 2026)
+
+> Projection de référence pour la campagne Kael : toute donnée auparavant inconnue (rang de naissance, rang actuel, rareté, niveau, vocation ou parcours) reste une hypothèse non validée. Les faits historiques et leurs valeurs d’époque restent inchangés. Aucun événement, compétence, titre ni EXP attribué par cette projection.  Dernière progression jouée conservée (+1 AGI, +2 SAG, +2 PER au passage profession 29→30).
+
+- **Rang de naissance :** E ; **rang personnel de référence :** B.
+- **Classe :** Technicien de combat arcanotech [A], niveau 28 ; **Profession :** Concepteur d’automates [A], niveau 30.
+- **Capital initial :** 396 points.
+- **Gains des rangs antérieurs réels ou hypothétiques :** 2574 ; E→D : 99 × (4 + 4) = 792 [raretés A/A] ; D→C : 99 × (4 + 4) = 792 [raretés A/A] ; C→B : 99 × (5 + 5) = 990 [raretés A/A].
+- **Gains au rang B :** classe (28 − 1) × 5 = 135 ; profession (30 − 1) × 5 = 145.
+- **Gains distincts documentés hors niveaux :** 0.
+- **Total permanent :** 396 + 2574 + 135 + 145 + 0 = **3250 points** ; répartition selon le profil individuel et les gains joués conservés.
+
+| FOR | VIT | END | AGI | SAG | PER |
+|---:|---:|---:|---:|---:|---:|
+| 432 | 460 | 525 | 507 | 658 | 668 |
+
+**Maxima de base :** HP 4600 ; MP 6580 ; EP 5250. Ressources courantes non déduites ; équipement et effets temporaires à part. Raretés de référence utilisées pour les ascensions non documentées ; hypothèse calculatoire, pas un événement joué.
+
+> Les sections préexistantes ci-dessous conservent les données canoniques et historiques antérieures ; les anciennes valeurs statistiques ne constituent pas une seconde allocation applicable à Kael.
+
+
 > Référence historique de l’univers 827 issue de la campagne Aeden. La date et les valeurs décrivent le dernier état documenté, non la situation actuelle du nouveau personnage. Aucune rencontre, acquisition ou connaissance de sa part n’est établie.
 
 ## 1 — Identité générale
