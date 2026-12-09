@@ -28,3 +28,6 @@ Serath souhaite préparer un capital personnel conséquent, équipements adapté
 
 ## À 20 ans
 Éducation générale, aristocratique, martiale et magique approfondie ; conditions très privilégiées, grande liberté, soutien paternel important. Personnalité, ambitions, classe, profession, statistiques, compétences acquises, fortune et départ restent à définir. Aucun sentiment de vengeance ou ambition imposé.
+
+## Dixième anniversaire — souvenir maternel
+Serath remet à Kael le pendentif d'Élise Maren, conservé depuis son décès, et lui raconte quelques souvenirs de sa mère. Unique objet maternel possédé par Kael. Voir [[Inventaire/Possessions personnelles/Pendentif d'Élise]].

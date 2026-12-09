@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 19
+version: 20
 id: null
 date_univers: null
 derniere_validation: null
@@ -94,4 +94,6 @@ Configuration de référence (non imposée au lancement) : trois titres actifs, 
 Voir [[Équipements de Kael]].
 
 ## Inventaire validé
-102 références, 662023700 Pièces, 4475.1000 kg, 10.152000 m³. Voir [[Inventaire initial et registre du Stockage]]. Patrimoine matériel total 870423700 Pièces, hors liquidités.
+103 références, 662024450 Pièces, 4475.1180 kg, 10.152015 m³. Voir [[Inventaire initial et registre du Stockage]]. Patrimoine matériel total 870424450 Pièces, hors liquidités.
+
+Unique héritage maternel : [[Inventaire/Possessions personnelles/Pendentif d'Élise]], remis par Serath à dix ans, conservé dans le coffret de souvenirs.

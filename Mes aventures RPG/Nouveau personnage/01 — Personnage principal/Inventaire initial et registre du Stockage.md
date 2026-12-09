@@ -155,7 +155,9 @@ Sous-total : 17207500 P ; 82.0000 kg ; 0.212000 m³.
 | [[Inventaire/Possessions personnelles/Coffret de thé|Coffret de thé]] | B | 1 | 4 | 0.025 | 180000 | 180000 |
 | [[Inventaire/Possessions personnelles/Coffre personnel|Coffre personnel]] | A | 1 | 40 | 0.35 | 3200000 | 3200000 |
 
-Sous-total : 3696500 P ; 61.5000 kg ; 0.462000 m³.
+| [[Inventaire/Possessions personnelles/Pendentif d'Élise|Pendentif d'Élise]] | F | 1 | 0.018 | 0.000015 | 750 | 750 |
+
+Sous-total : 3697250 P ; 61.5180 kg ; 0.462015 m³.
 
 ## Bilan
-102 références ; 662023700 Pièces ; 4475.1000 kg ; 10.152000 m³ ; volume restant théorique 227.348000 m³ avant équipements. Somme conservatrice contenants et contenu. Patrimoine matériel avec équipements : 870423700 Pièces. Fortune liquide inconnue. Aucun domaine créé. Coût chauffage Vulcanis à définir. Aucun gain EXP.
+103 références ; 662024450 Pièces ; 4475.1180 kg ; 10.152015 m³ ; volume restant théorique 227.347985 m³ avant équipements. Somme conservatrice contenants et contenu. Patrimoine matériel avec équipements : 870424450 Pièces. Fortune liquide inconnue. Aucun domaine créé. Coût chauffage Vulcanis à définir. Aucun gain EXP.
