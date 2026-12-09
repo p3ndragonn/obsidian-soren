@@ -113,5 +113,8 @@ Famille : [[Mes aventures RPG/Nouveau personnage/03 — Personnages et relations
 **Maxima de base :** HP 4740 ; MP 7480 ; EP 5110. Ressources courantes non déduites ; équipement et effets temporaires à part. 
 
 
-## Patrimoine privé proposé — à confirmer
+## Patrimoine privé validé par le Fondateur
 Liquidités 3800000000 P ; immobilier 2000000000 ; participations 1200000000 ; mobilier et équipements 1000000000 ; total 8000000000 ; revenus mensuels 22000000 ; dépenses 8000000.  Voir [[Patrimoine de la maison Astravane]].
+
+## Validation financière du Fondateur — 9 décembre 2026
+Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavian et Cyran intégralement validés sans modification. Aucun mouvement financier joué. Les biens précis et leurs localisations restent à détailler. Informations privées réservées au Fondateur ; aucune connaissance automatique pour Kael.

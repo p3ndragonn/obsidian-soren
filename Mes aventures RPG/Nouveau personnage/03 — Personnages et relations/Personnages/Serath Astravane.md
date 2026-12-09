@@ -113,5 +113,8 @@ Préside le conseil ducal, examine budgets et audiences, arbitre les litiges rel
 **Maxima de base :** HP 8390 ; MP 11340 ; EP 7830. Ressources courantes non déduites ; équipement et effets temporaires à part. 
 
 
-## Patrimoine privé proposé — à confirmer
-Liquidités 42000000000 P ; immobilier 18000000000 ; participations 24000000000 ; mobilier et équipements 16000000000 ; total 100000000000 ; revenus mensuels 600000000 ; dépenses 164000000. Engagement canonique : allocation Kael 5 M/mois pendant 60 mois, incluse dans dépenses proposées. Voir [[Patrimoine de la maison Astravane]].
+## Patrimoine privé validé par le Fondateur
+Liquidités 42000000000 P ; immobilier 18000000000 ; participations 24000000000 ; mobilier et équipements 16000000000 ; total 100000000000 ; revenus mensuels 600000000 ; dépenses 164000000. Engagement canonique : allocation Kael 5 M/mois pendant 60 mois, incluse dans dépenses validées. Voir [[Patrimoine de la maison Astravane]].
+
+## Validation financière du Fondateur — 9 décembre 2026
+Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavian et Cyran intégralement validés sans modification. Aucun mouvement financier joué. Les biens précis et leurs localisations restent à détailler. Informations privées réservées au Fondateur ; aucune connaissance automatique pour Kael.
