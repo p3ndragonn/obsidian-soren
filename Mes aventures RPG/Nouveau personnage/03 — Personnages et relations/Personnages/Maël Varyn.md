@@ -237,3 +237,7 @@ Fin 29 Doréal 1842 TC (historique) : profession A30 22/2362 (+240 EXP), +2 SAG 
 
 ## AED-FON-REL-021 — Décision prioritaire du Fondateur, 30 Doréal 1842 TC (historique) 06:09
 Aedan et Maël restent des amis de très longue date, frères de cœur, avec des moments intimes consentis. Ils ne sont pas amoureux l'un de l'autre et ne forment pas un couple amoureux. Les gestes tendres, nuits partagées et paroles historiques restent joués ; toute qualification romantique antérieure est corrigée et non canonique. Aucun engagement ou exclusivité sentimentale implicite. Cette décision prime sur les descriptions antérieures. Aucun changement de chronologie, EXP ou finances.
+
+
+## Situation actuelle — 30 Cendréor 1843 TC (prime sur les sections historiques)
+68 ans, rang B ; associé et directeur d'ARCHE Technologies, 27,5 % du capital. Missions de qualification et seconde unité auxiliaire réalisées pendant l'ellipse. Classe A39 850/3748, profession A49 1000/5668, +150 points affectés ; FOR447 VIT475 END545 AGI532 SAG698 PER703, total3400, HP4750 MP6980 EP5450 base, zéro libre. Ressources courantes non mesurées. Aedan frère de cœur et non partenaire amoureux ; Eryan ami et collègue autonome. Référence statistique de départ reste une projection de son parcours ancien. Aucun contact Kael. Voir [[Mes aventures RPG/Nouveau personnage/07 — Règles et secrets/Registre réservé au Fondateur/ARCHE — Situation au 30 Cendréor 1843 TC]].
