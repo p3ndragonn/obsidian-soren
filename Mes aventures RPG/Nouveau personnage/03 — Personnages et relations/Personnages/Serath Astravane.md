@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: proposition
 visibilite: fondateur
-version: 2
+version: 3
 id: PNJ-KAEL-AST-001
 date_univers: null
 derniere_validation: null
@@ -25,10 +25,10 @@ sources:
 - **Sexe :** Masculin.
 - **Race :** Draconoïde spatial.
 - **État :** Vivant au cadre initial.
-- **Apparence :** 2,03 m ; 128 kg ; très large et athlétique, peau claire, cheveux bleu nuit grisonnant aux tempes, yeux argentés froids, cornes incurvées bleu noir veinées d'argent, écailles bleu cosmique sur la nuque, les avant-bras et le dos, queue de 195 cm. Sans ailes. Mains griffues, visage anguleux, barbe courte. Porte un habit ducal bleu encre et argent, manteau sobre et chevalière.
-- **Portrait :** référence visuelle intégrée à la demande du joueur (2026-12-09).
+- **Apparence :** 2,03 m ; 128 kg ; carrure très large et athlétique. Draconoïde spatial pur, tête de dragon au museau allongé et anguleux, écailles bleu nuit cosmique couvrant tout le corps avec fines mouchetures bleues et argentées, yeux argentés froids, deux grandes cornes incurvées bleu noir veinées d'argent, queue de 195 cm. Sans ailes, cheveux, barbe ni peau humaine. Mains et pieds draconiques griffus. Habit ducal bleu encre et argent, manteau sobre et chevalière.
+- **Portrait :** nouvelle proposition visuelle v2, conforme à la morphologie raciale pure décidée par le Fondateur ; illustration à valider.
 
-![Serath Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Serath%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+![Serath Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Serath%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 
 Les données textuelles du SYSTÈME et la morphologie validée priment sur les détails ou inscriptions de l'illustration ; aucun équipement, titre, chiffre ni emblème supplémentaire n'est acquis par l'image.
 

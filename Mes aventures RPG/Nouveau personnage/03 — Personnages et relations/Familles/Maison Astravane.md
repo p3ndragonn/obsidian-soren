@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: proposition
 visibilite: fondateur
-version: 2
+version: 3
 id: FAM-KAEL-ASTRAVANE
 date_univers: null
 derniere_validation: null
@@ -27,7 +27,7 @@ sources:
 
 ## Histoire familiale
 
-Les origines validées priment : le duc draconoïde spatial a trompé son épouse draconoïde avec une servante humaine, morte en donnant naissance à Kael. Le duc a officiellement reconnu Kael comme fils bâtard. Les jumeaux sont de même lignée spatiale, nés à douze minutes d'intervalle, quarante-quatre ans avant Kael. La lignée maternelle dorée est une proposition ; la transmission de la lignée paternelle aux jumeaux n'implique pas deux affinités.
+Les origines validées priment : le duc draconoïde spatial a trompé son épouse draconoïde avec une servante humaine, morte en donnant naissance à Kael. Le duc a officiellement reconnu Kael comme fils bâtard. Les jumeaux sont de même lignée spatiale, nés à douze minutes d'intervalle, quarante-quatre ans avant Kael. Isalthe est une draconoïde dorée pure de lumière, conformément à la décision du Fondateur ; la transmission de la lignée paternelle aux jumeaux n'implique pas deux affinités.
 
 ## Statut et fonctionnement (proposition)
 
@@ -39,23 +39,23 @@ Le duc reconnaît son fils mais garde une distance affective. La duchesse distin
 
 ## Illustrations
 
-Cinq références originales intégrées à la demande du joueur le 2026-12-09. Le portrait d'Élise est une représentation d'archive ; aucune réunion familiale ni rencontre jouée. Les données textuelles priment sur les inscriptions graphiques et détails non validés. Pour les jumeaux, conserver leur identité de visage canonique.
+Serath et les jumeaux sont des draconoïdes spatiaux purs, Isalthe une draconoïde dorée de lumière pure. Aucun des quatre ne présente de peau, de cheveux ni de visage humains. Les quatre portraits v2 sont des propositions visuelles à valider ; Élise conserve sa référence d'archive humaine. Le portrait d'Élise est une représentation d'archive ; aucune réunion familiale ni rencontre jouée. Les données textuelles priment sur les inscriptions graphiques et détails non validés. Pour les jumeaux, conserver leur identité de visage canonique.
 
 ### Serath Astravane
 
-![Serath Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Serath%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+![Serath Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Serath%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 
 ### Tavian Astravane
 
-![Tavian Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Tavian%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+![Tavian Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Tavian%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 
 ### Isalthe Astravane
 
-![Isalthe Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Isalthe%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+![Isalthe Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Isalthe%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 
 ### Cyran Astravane
 
-![Cyran Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Cyran%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+![Cyran Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Cyran%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 
 ### Élise Maren
 

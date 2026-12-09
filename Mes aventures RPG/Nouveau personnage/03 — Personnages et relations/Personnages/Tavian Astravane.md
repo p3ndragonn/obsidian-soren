@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: proposition
 visibilite: fondateur
-version: 2
+version: 3
 id: PNJ-KAEL-AST-003
 date_univers: null
 derniere_validation: null
@@ -25,10 +25,10 @@ sources:
 - **Sexe :** Masculin.
 - **Race :** Draconoïde spatial.
 - **État :** Vivant au cadre initial.
-- **Apparence :** 1,98 m ; 113 kg ; peau claire, cheveux noirs bleutés courts et peignés vers l'arrière, yeux argent clair, cornes bleu nuit incurvées aux reflets argentés, queue de 185 cm, écailles bleu cosmique sur épaule, avant-bras et dos, sans ailes. Visage identique à Cyran ; cicatrice fine au-dessus du sourcil droit issue d'un entraînement, tenue ajustée de commandement, gants de cuir.
-- **Portrait :** référence visuelle intégrée à la demande du joueur (2026-12-09).
+- **Apparence :** 1,98 m ; 113 kg ; carrure athlétique et musclée. Draconoïde spatial pur, tête de dragon au museau allongé et anguleux, iris argent clair, deux cornes bleu nuit incurvées aux reflets argentés, écailles bleu cosmique sur tout le corps finement mouchetées de bleu et d'argent, queue de 185 cm. Mains et pieds draconiques griffus ; sans ailes, cheveux ni peau humaine. Visage identique à Cyran ; cicatrice fine au-dessus de l'œil droit issue d'un entraînement, tenue ajustée de commandement.
+- **Portrait :** nouvelle proposition visuelle v2, conforme à la morphologie raciale pure décidée par le Fondateur ; illustration à valider.
 
-![Tavian Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Tavian%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+![Tavian Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Tavian%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 
 Les données textuelles du SYSTÈME et la morphologie validée priment sur les détails ou inscriptions de l'illustration ; aucun équipement, titre, chiffre ni emblème supplémentaire n'est acquis par l'image.
 

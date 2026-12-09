@@ -4,44 +4,44 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: valide
 visibilite: fondateur
-version: 1
+version: 2
 ---
 
 # Registre — Références visuelles Astravane
 
-Images originales générées dans la conversation de création de Kael le 9 décembre 2026, intégrées à la demande du joueur. PNG originaux, conservés sans retouche ni compression. Version visuelle 1. Les fiches textuelles sont la source mécanique et biographique prioritaire ; les inscriptions, accessoires, emblèmes et écarts graphiques non validés ne font pas canon automatiquement. Aucun événement joué. Les propositions de fondation restent à confirmer indépendamment du transfert des images.
+Portraits v2 générés le 2026-12-09 : propositions visuelles à valider. Les anciennes illustrations des quatre draconoïdes ont été rejetées par le joueur et ne sont plus des références actives. Les règles morphologiques fixées par le Fondateur priment. Aucun événement joué.
 
 ## Serath Astravane
 
-- Fichier : [Serath Astravane — Référence visuelle.png](Serath%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+- Fichier : [Serath Astravane — Portrait draconoïde v2.webp](Serath%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 - Sujet : [fiche individuelle](../../03%20%E2%80%94%20Personnages%20et%20relations/Personnages/Serath%20Astravane.md)
-- Description : Portrait rapproché du duc draconoïde spatial en tenue bleu nuit et argent, cornes sombres et reflets argentés.
-- Origine : génération originale, 2026-12-09 ; aucune source Internet.
-- Version : 1 ; poids : 3053156 octets ; empreinte Git : `428aa77210deed90cae4fa1fcbca2b65ed9bc681`.
-
-## Tavian Astravane
-
-- Fichier : [Tavian Astravane — Référence visuelle.png](Tavian%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
-- Sujet : [fiche individuelle](../../03%20%E2%80%94%20Personnages%20et%20relations/Personnages/Tavian%20Astravane.md)
-- Description : Planche visuelle du premier jumeau, draconoïde spatial en tenue de commandement, cicatrice au sourcil.
-- Origine : génération originale, 2026-12-09 ; aucune source Internet.
-- Version : 1 ; poids : 2815179 octets ; empreinte Git : `a9c1436d24a3f6313a853226d2aee28362333ad3`.
+- Description : 2,03 m ; 128 kg ; carrure très large et athlétique. Draconoïde spatial pur, tête de dragon au museau allongé et anguleux, écailles bleu nuit cosmique couvrant tout le corps avec fines mouchetures bleues et argentées, yeux argentés froids, deux grandes cornes incurvées bleu noir veinées d'argent, queue de 195 cm. Sans ailes, cheveux, barbe ni peau humaine. Mains et pieds draconiques griffus. Habit ducal bleu encre et argent, manteau sobre et chevalière.
+- Origine : génération originale, 2026-12-09 ; WebP ; aucune source Internet.
+- Version : 2, proposition ; poids : 257000 octets ; empreinte Git : `6e0d863a46734298e846f6b627e59a8db450d7dd`.
 
 ## Isalthe Astravane
 
-- Fichier : [Isalthe Astravane — Référence visuelle.png](Isalthe%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+- Fichier : [Isalthe Astravane — Portrait draconoïde v2.webp](Isalthe%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 - Sujet : [fiche individuelle](../../03%20%E2%80%94%20Personnages%20et%20relations/Personnages/Isalthe%20Astravane.md)
-- Description : Planche visuelle de la duchesse draconoïde dorée, lignée lumière.
-- Origine : génération originale, 2026-12-09 ; aucune source Internet.
-- Version : 1 ; poids : 2986633 octets ; empreinte Git : `eb5e84bd4669f20c1b462353f8f350432eb6062f`.
+- Description : 1,88 m ; 86 kg ; silhouette élancée et athlétique. Draconoïde dorée pure, lignée lumière ; tête de dragon au museau élégant, écailles champagne et or pâle sur l'intégralité du corps, iris or pâle, deux cornes dorées lisses, queue fine de 160 cm, mains et pieds griffus. Sans ailes, cheveux ni peau humaine. Robes structurées crème et or, bijoux discrets, maintien impeccable.
+- Origine : génération originale, 2026-12-09 ; WebP ; aucune source Internet.
+- Version : 2, proposition ; poids : 312152 octets ; empreinte Git : `2cc534be38914821e0a0ad50bbe9714928b29849`.
+
+## Tavian Astravane
+
+- Fichier : [Tavian Astravane — Portrait draconoïde v2.webp](Tavian%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
+- Sujet : [fiche individuelle](../../03%20%E2%80%94%20Personnages%20et%20relations/Personnages/Tavian%20Astravane.md)
+- Description : 1,98 m ; 113 kg ; carrure athlétique et musclée. Draconoïde spatial pur, tête de dragon au museau allongé et anguleux, iris argent clair, deux cornes bleu nuit incurvées aux reflets argentés, écailles bleu cosmique sur tout le corps finement mouchetées de bleu et d'argent, queue de 185 cm. Mains et pieds draconiques griffus ; sans ailes, cheveux ni peau humaine. Visage identique à Cyran ; cicatrice fine au-dessus de l'œil droit issue d'un entraînement, tenue ajustée de commandement.
+- Origine : génération originale, 2026-12-09 ; WebP ; aucune source Internet.
+- Version : 2, proposition ; poids : 241398 octets ; empreinte Git : `3e809109e29209f32783ec46d163ad6e7ec1b104`.
 
 ## Cyran Astravane
 
-- Fichier : [Cyran Astravane — Référence visuelle.png](Cyran%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+- Fichier : [Cyran Astravane — Portrait draconoïde v2.webp](Cyran%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 - Sujet : [fiche individuelle](../../03%20%E2%80%94%20Personnages%20et%20relations/Personnages/Cyran%20Astravane.md)
-- Description : Planche visuelle du second jumeau, draconoïde spatial, tenue liée aux recherches et à l'architecture spatiale.
-- Origine : génération originale, 2026-12-09 ; aucune source Internet.
-- Version : 1 ; poids : 2775750 octets ; empreinte Git : `6a3c9560243451759fadad443f0eaf078471df03`.
+- Description : 1,98 m ; 109 kg ; carrure athlétique, légèrement moins massive que Tavian. Draconoïde spatial pur, même tête de dragon, museau, iris argentés, cornes bleu nuit incurvées, écailles bleu cosmique intégrales finement mouchetées de bleu et d'argent, queue de 185 cm et mains et pieds draconiques griffus que Tavian ; sans ailes, cheveux ni peau humaine. Sans cicatrice au-dessus de l'œil. Vêtements de travail élégants, veste à poches et accessoires d'instrumentation.
+- Origine : génération originale, 2026-12-09 ; WebP ; aucune source Internet.
+- Version : 2, proposition ; poids : 300144 octets ; empreinte Git : `8e3e10ea3c9449bbf78018aa55b506db04f4e489`.
 
 ## Élise Maren
 

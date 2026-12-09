@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: proposition
 visibilite: fondateur
-version: 2
+version: 3
 id: PNJ-KAEL-AST-002
 date_univers: null
 derniere_validation: null
@@ -25,10 +25,10 @@ sources:
 - **Sexe :** Féminin.
 - **Race :** Draconoïde dorée (lignée lumière).
 - **État :** Vivant au cadre initial.
-- **Apparence :** 1,88 m ; 86 kg ; silhouette élancée et athlétique, teint ivoire, longs cheveux blond platine, iris or pâle, deux cornes dorées lisses, écailles champagne sur tempes, épaules et hanches, queue fine de 160 cm, sans ailes. Robes structurées crème et or, bijoux discrets, maintien impeccable.
-- **Portrait :** référence visuelle intégrée à la demande du joueur (2026-12-09).
+- **Apparence :** 1,88 m ; 86 kg ; silhouette élancée et athlétique. Draconoïde dorée pure, lignée lumière ; tête de dragon au museau élégant, écailles champagne et or pâle sur l'intégralité du corps, iris or pâle, deux cornes dorées lisses, queue fine de 160 cm, mains et pieds griffus. Sans ailes, cheveux ni peau humaine. Robes structurées crème et or, bijoux discrets, maintien impeccable.
+- **Portrait :** nouvelle proposition visuelle v2, conforme à la morphologie raciale pure décidée par le Fondateur ; illustration à valider.
 
-![Isalthe Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Isalthe%20Astravane%20%E2%80%94%20R%C3%A9f%C3%A9rence%20visuelle.png)
+![Isalthe Astravane — Référence visuelle](../../08%20%E2%80%94%20Illustrations/Personnages/Isalthe%20Astravane%20%E2%80%94%20Portrait%20dracono%C3%AFde%20v2.webp)
 
 Les données textuelles du SYSTÈME et la morphologie validée priment sur les détails ou inscriptions de l'illustration ; aucun équipement, titre, chiffre ni emblème supplémentaire n'est acquis par l'image.
 
