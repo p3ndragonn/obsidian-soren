@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 7
+version: 8
 id: null
 date_univers: null
 derniere_validation: null
@@ -48,13 +48,13 @@ Non définis ; aucun transfert depuis Aedan.
 ## 5 — Histoire et personnalité
 ### Ascendance et situation familiale — validées
 
-- Père : duc, aristocrate draconoïde de lignée spatiale, marié à une femme draconoïde. Il a trompé son épouse avec une servante humaine, mère de Kael.
+- Père : duc de la maison Astravane, aristocrate draconoïde de lignée spatiale, marié à une femme draconoïde. Il a trompé son épouse avec une servante humaine, mère de Kael.
 - Mère biologique : servante humaine, décédée lors de l'accouchement de Kael.
 - Kael : enfant né hors mariage, officiellement reconnu comme bâtard par son père.
 - Fratrie : deux demi-frères aînés draconoïdes du côté paternel.
 - Épouse du père : draconoïde ; identité, lignée précise et relation avec Kael à définir.
 
-Identités, rangs, nom du duché et de la maison, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Aucun droit successoral n'est présumé.
+Identités, rangs, nom du duché, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Aucun droit successoral n'est présumé. Le nom de Kael portera une distinction marquant sa naissance hors mariage ; forme exacte à définir.
 
 Personnalité et parcours : à définir.
 ## 6 — Particularités et évolution
