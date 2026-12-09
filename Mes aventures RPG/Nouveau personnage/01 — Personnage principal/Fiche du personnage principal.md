@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 5
+version: 6
 id: null
 date_univers: null
 derniere_validation: null
@@ -46,7 +46,17 @@ Non définies ; attribution après validation raciale et mécanique.
 ## 4 — Équipement et possessions
 Non définis ; aucun transfert depuis Aedan.
 ## 5 — Histoire et personnalité
-Non définies.
+### Ascendance et situation familiale — validées
+
+- Père : aristocrate draconoïde de lignée spatiale, marié à une femme draconoïde. Il a trompé son épouse avec une servante humaine, mère de Kael.
+- Mère biologique : servante humaine, décédée lors de l'accouchement de Kael.
+- Kael : enfant né hors mariage, officiellement reconnu comme bâtard par son père.
+- Fratrie : deux demi-frères aînés draconoïdes du côté paternel.
+- Épouse du père : draconoïde ; identité, lignée précise et relation avec Kael à définir.
+
+Identités, rangs, titre aristocratique, règles successorales, conditions de vie de Kael et relations familiales restent à définir. Aucun droit successoral n'est présumé.
+
+Personnalité et parcours : à définir.
 ## 6 — Particularités et évolution
 ### Longévité et maturation — validées
 
