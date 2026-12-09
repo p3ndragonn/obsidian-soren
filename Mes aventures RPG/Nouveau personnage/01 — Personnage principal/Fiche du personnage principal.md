@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 1
+version: 2
 id: null
 date_univers: null
 derniere_validation: null
@@ -14,7 +14,28 @@ sources: []
 # Fiche du personnage principal
 
 ## 1 — Identité générale
-Non définie (nom, âge, sexe, race, sous-race, origine, apparence).
+Nom, âge, sexe et origine précise : à définir.
+
+### Apparence morphologique validée
+
+- **Race :** hybride humain–draconoïde ; mère humaine, père draconoïde de lignée spatiale.
+- **Taille et poids :** 195 cm, 105 kg.
+- **Musculature :** entre athlétique et très musclée.
+- **Peau :** claire.
+- **Cheveux :** courts, bleu nuit.
+- **Yeux :** argentés.
+- **Écailles :** bleu cosmique, couverture discrète ; le long de la colonne vertébrale jusqu'à la queue, avec quelques écailles harmonieuses sur les jambes.
+- **Cornes :** deux cornes incurvées, bleu nuit foncé aux reflets argentés.
+- **Queue :** longue, écailleuse, 180 cm.
+- **Ailes :** absentes.
+- **Pieds :** humains avec griffes.
+
+![Référence morphologique 360° officielle](../08%20%E2%80%94%20Illustrations/Personnages/Reference%20morphologique%20360.png)
+
+[Registre de la référence visuelle](../08%20%E2%80%94%20Illustrations/Personnages/R%C3%A9f%C3%A9rence%20morphologique%20360%20%E2%80%94%20Personnage%20principal.md)
+
+Cette planche sans équipement est la référence officielle de morphologie pour les futures illustrations. Elle ne fixe pas de tenue ou d'équipement de départ.
+
 ## 2 — Statut du SYSTÈME
 Non défini : rang, classe, profession, niveaux, EXP, FOR, VIT, END, AGI, SAG, PER, HP, MP, EP, titres, états.
 ## 3 — Compétences et capacités
