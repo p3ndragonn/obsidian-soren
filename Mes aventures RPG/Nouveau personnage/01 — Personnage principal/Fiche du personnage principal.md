@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 18
+version: 19
 id: null
 date_univers: null
 derniere_validation: null
@@ -92,3 +92,6 @@ Trois titres actifs : L'Héritier des Deux Natures [SSS], La Source Intérieure 
 ## Équipement validé
 Configuration de référence (non imposée au lancement) : trois titres actifs, six pièces aventurier, Vesper maniée, pendentif et bracelet. FOR 627, VIT 539, END 675, AGI 486, SAG 932, PER 480 ; total 3739 (3324 permanents +165 titres +250 équipement). HP 5390, MP 9320, EP 6750 maximum ; récupération 88/150/75 par minute, Méditation 88/300/112,5. Plafonds équipement 12 % base permanente respectés. Réserves courantes inconnues.
 Voir [[Équipements de Kael]].
+
+## Inventaire validé
+102 références, 662023700 Pièces, 4475.1000 kg, 10.152000 m³. Voir [[Inventaire initial et registre du Stockage]]. Patrimoine matériel total 870423700 Pièces, hors liquidités.

@@ -1,0 +1,161 @@
+# Inventaire initial et registre du Stockage de Kael
+Validé intégralement par le Fondateur le 9 décembre 2026. Propriété personnelle, provenance mixte (Serath, Cyran, Kael), attribution individuelle non précisée. Aucun débit financier. Capacité de référence 237,5 m³. Pas de vivant ni conservation temporelle supposée. Monnaie virtuelle sans volume. Les équipements déjà validés sont distincts et leur emplacement reste à préciser.
+
+## Consommables médicaux
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Consommables médicaux/Potion de soin|Potion de soin]] | C | 20 | 0.15 | 0.0002 | 35000 | 700000 |
+| [[Inventaire/Consommables médicaux/Soin supérieur|Soin supérieur]] | B | 10 | 0.2 | 0.0003 | 220000 | 2200000 |
+| [[Inventaire/Consommables médicaux/Soin majeur|Soin majeur]] | A | 3 | 0.25 | 0.0004 | 1800000 | 5400000 |
+| [[Inventaire/Consommables médicaux/Potion de mana|Potion de mana]] | C | 20 | 0.15 | 0.0002 | 30000 | 600000 |
+| [[Inventaire/Consommables médicaux/Mana supérieur|Mana supérieur]] | B | 10 | 0.2 | 0.0003 | 250000 | 2500000 |
+| [[Inventaire/Consommables médicaux/Mana majeur|Mana majeur]] | A | 3 | 0.25 | 0.0004 | 2000000 | 6000000 |
+| [[Inventaire/Consommables médicaux/Potion d'endurance|Potion d'endurance]] | C | 15 | 0.15 | 0.0002 | 25000 | 375000 |
+| [[Inventaire/Consommables médicaux/Endurance supérieure|Endurance supérieure]] | B | 5 | 0.2 | 0.0003 | 180000 | 900000 |
+| [[Inventaire/Consommables médicaux/Antidote|Antidote]] | B | 10 | 0.1 | 0.00015 | 150000 | 1500000 |
+| [[Inventaire/Consommables médicaux/Élixir de purification|Élixir de purification]] | A | 3 | 0.15 | 0.0002 | 1500000 | 4500000 |
+| [[Inventaire/Consommables médicaux/Onguent|Onguent]] | C | 10 | 0.1 | 0.00015 | 15000 | 150000 |
+| [[Inventaire/Consommables médicaux/Bandage|Bandage]] | D | 30 | 0.05 | 0.0002 | 4000 | 120000 |
+| [[Inventaire/Consommables médicaux/Trousse médicale|Trousse médicale]] | B | 2 | 3 | 0.015 | 180000 | 360000 |
+
+Sous-total : 25305000 P ; 24.7000 kg ; 0.060500 m³.
+
+## Alimentation
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Alimentation/Eau potable|Eau potable]] | F | 500 | 1 | 0.001 | 2 | 1000 |
+| [[Inventaire/Alimentation/Rations|Rations]] | E | 120 | 0.7 | 0.001 | 350 | 42000 |
+| [[Inventaire/Alimentation/Viandes séchées|Viandes séchées]] | E | 30 | 1 | 0.002 | 450 | 13500 |
+| [[Inventaire/Alimentation/Féculents|Féculents]] | F | 50 | 1 | 0.0015 | 80 | 4000 |
+| [[Inventaire/Alimentation/Fruits secs|Fruits secs]] | E | 20 | 1 | 0.002 | 250 | 5000 |
+| [[Inventaire/Alimentation/Conserves|Conserves]] | E | 60 | 0.6 | 0.0008 | 300 | 18000 |
+| [[Inventaire/Alimentation/Thé|Thé]] | D | 2 | 1 | 0.004 | 2500 | 5000 |
+| [[Inventaire/Alimentation/Épices|Épices]] | D | 3 | 1 | 0.003 | 3500 | 10500 |
+| [[Inventaire/Alimentation/Jus|Jus]] | E | 40 | 1.1 | 0.0012 | 180 | 7200 |
+| [[Inventaire/Alimentation/Pâtisseries|Pâtisseries]] | E | 30 | 0.3 | 0.001 | 250 | 7500 |
+| [[Inventaire/Alimentation/Coffre de conservation|Coffre de conservation]] | A | 2 | 35 | 0.6 | 2500000 | 5000000 |
+
+Sous-total : 5113700 P ; 848.0000 kg ; 2.138000 m³.
+
+## Exploration
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Exploration/Tente|Tente]] | B | 1 | 12 | 0.09 | 450000 | 450000 |
+| [[Inventaire/Exploration/Lit pliant|Lit pliant]] | C | 1 | 8 | 0.06 | 65000 | 65000 |
+| [[Inventaire/Exploration/Literie|Literie]] | C | 2 | 4 | 0.035 | 35000 | 70000 |
+| [[Inventaire/Exploration/Lanterne|Lanterne]] | B | 3 | 1.2 | 0.004 | 150000 | 450000 |
+| [[Inventaire/Exploration/Corde|Corde]] | C | 2 | 4 | 0.009 | 45000 | 90000 |
+| [[Inventaire/Exploration/Grappin|Grappin]] | C | 2 | 2 | 0.003 | 25000 | 50000 |
+| [[Inventaire/Exploration/Sac|Sac]] | C | 2 | 2 | 0.02 | 55000 | 110000 |
+| [[Inventaire/Exploration/Boussole|Boussole]] | B | 1 | 0.3 | 0.001 | 250000 | 250000 |
+| [[Inventaire/Exploration/Cartes|Cartes]] | D | 10 | 0.1 | 0.0004 | 3500 | 35000 |
+| [[Inventaire/Exploration/Balise|Balise]] | B | 6 | 0.5 | 0.002 | 180000 | 1080000 |
+| [[Inventaire/Exploration/Outils|Outils]] | C | 1 | 6 | 0.025 | 85000 | 85000 |
+| [[Inventaire/Exploration/Filtre à eau|Filtre à eau]] | B | 1 | 2 | 0.008 | 350000 | 350000 |
+| [[Inventaire/Exploration/Réchaud|Réchaud]] | B | 1 | 4 | 0.015 | 300000 | 300000 |
+| [[Inventaire/Exploration/Cuisine|Cuisine]] | C | 1 | 8 | 0.04 | 85000 | 85000 |
+| [[Inventaire/Exploration/Cristal lumineux|Cristal lumineux]] | C | 10 | 0.15 | 0.0004 | 25000 | 250000 |
+
+Sous-total : 3720000 P ; 73.4000 kg ; 0.405000 m³.
+
+## Métaux et minerais
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Métaux et minerais/Fer|Fer]] | F | 500 | 1 | 0.00015 | 80 | 40000 |
+| [[Inventaire/Métaux et minerais/Cuivre|Cuivre]] | E | 200 | 1 | 0.00013 | 180 | 36000 |
+| [[Inventaire/Métaux et minerais/Acier|Acier]] | E | 300 | 1 | 0.00015 | 500 | 150000 |
+| [[Inventaire/Métaux et minerais/Argent|Argent]] | D | 50 | 1 | 0.00012 | 4500 | 225000 |
+| [[Inventaire/Métaux et minerais/Or|Or]] | C | 20 | 1 | 0.00007 | 65000 | 1300000 |
+| [[Inventaire/Métaux et minerais/Mithril|Mithril]] | B | 100 | 1 | 0.00035 | 350000 | 35000000 |
+| [[Inventaire/Métaux et minerais/Adamantite|Adamantite]] | A | 50 | 1 | 0.0001 | 2500000 | 125000000 |
+| [[Inventaire/Métaux et minerais/Acier runique|Acier runique]] | B | 100 | 1 | 0.00015 | 280000 | 28000000 |
+| [[Inventaire/Métaux et minerais/Argent arcanique|Argent arcanique]] | A | 30 | 1 | 0.00012 | 1800000 | 54000000 |
+| [[Inventaire/Métaux et minerais/Obsidienne de mana|Obsidienne de mana]] | B | 80 | 1 | 0.0005 | 180000 | 14400000 |
+| [[Inventaire/Métaux et minerais/Astralite|Astralite]] | S | 5 | 1 | 0.0003 | 15000000 | 75000000 |
+| [[Inventaire/Métaux et minerais/Minerai igné|Minerai igné]] | B | 100 | 1 | 0.0006 | 150000 | 15000000 |
+| [[Inventaire/Métaux et minerais/Minerai cryogénique|Minerai cryogénique]] | B | 100 | 1 | 0.0006 | 160000 | 16000000 |
+| [[Inventaire/Métaux et minerais/Minerai fulgurant|Minerai fulgurant]] | A | 20 | 1 | 0.0005 | 1200000 | 24000000 |
+| [[Inventaire/Métaux et minerais/Minerai brut arcanique|Minerai brut arcanique]] | C | 300 | 1 | 0.0007 | 45000 | 13500000 |
+
+Sous-total : 401651000 P ; 1955.0000 kg ; 0.593500 m³.
+
+## Cristaux et composants
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Cristaux et composants/Cristal de mana|Cristal de mana]] | C | 100 | 0.2 | 0.0002 | 45000 | 4500000 |
+| [[Inventaire/Cristaux et composants/Cristal supérieur|Cristal supérieur]] | B | 30 | 0.4 | 0.0004 | 350000 | 10500000 |
+| [[Inventaire/Cristaux et composants/Cristal majeur|Cristal majeur]] | A | 10 | 0.6 | 0.0006 | 2800000 | 28000000 |
+| [[Inventaire/Cristaux et composants/Cristal spatial|Cristal spatial]] | S | 2 | 0.5 | 0.0005 | 18000000 | 36000000 |
+| [[Inventaire/Cristaux et composants/Cristal thermique|Cristal thermique]] | B | 10 | 0.5 | 0.0005 | 250000 | 2500000 |
+| [[Inventaire/Cristaux et composants/Cristal de stabilisation|Cristal de stabilisation]] | A | 8 | 0.5 | 0.0005 | 1500000 | 12000000 |
+| [[Inventaire/Cristaux et composants/Poudre conductrice|Poudre conductrice]] | B | 20 | 1 | 0.001 | 150000 | 3000000 |
+| [[Inventaire/Cristaux et composants/Fil arcanique|Fil arcanique]] | B | 20 | 0.2 | 0.0004 | 180000 | 3600000 |
+| [[Inventaire/Cristaux et composants/Plaque runique|Plaque runique]] | A | 10 | 0.5 | 0.001 | 1200000 | 12000000 |
+| [[Inventaire/Cristaux et composants/Noyau inerte|Noyau inerte]] | A | 3 | 2 | 0.003 | 3500000 | 10500000 |
+| [[Inventaire/Cristaux et composants/Céramique|Céramique]] | B | 50 | 1 | 0.0006 | 120000 | 6000000 |
+
+Sous-total : 128600000 P ; 133.0000 kg ; 0.125000 m³.
+
+## Matériaux organiques
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Matériaux organiques/Cuir|Cuir]] | C | 30 | 1 | 0.004 | 35000 | 1050000 |
+| [[Inventaire/Matériaux organiques/Cuir supérieur|Cuir supérieur]] | B | 15 | 1 | 0.004 | 250000 | 3750000 |
+| [[Inventaire/Matériaux organiques/Écailles|Écailles]] | A | 20 | 0.4 | 0.0005 | 1500000 | 30000000 |
+| [[Inventaire/Matériaux organiques/Os|Os]] | B | 20 | 1 | 0.002 | 150000 | 3000000 |
+| [[Inventaire/Matériaux organiques/Soie|Soie]] | B | 30 | 0.15 | 0.0006 | 120000 | 3600000 |
+| [[Inventaire/Matériaux organiques/Bois|Bois]] | C | 50 | 1 | 0.003 | 45000 | 2250000 |
+| [[Inventaire/Matériaux organiques/Résine|Résine]] | C | 20 | 1 | 0.0015 | 25000 | 500000 |
+
+Sous-total : 44150000 P ; 147.5000 kg ; 0.428000 m³.
+
+## Réserve d'atelier
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Réserve d'atelier/Enclume|Enclume]] | A | 1 | 120 | 0.05 | 4800000 | 4800000 |
+| [[Inventaire/Réserve d'atelier/Forge portable|Forge portable]] | S | 1 | 85 | 0.5 | 18000000 | 18000000 |
+| [[Inventaire/Réserve d'atelier/Creuset|Creuset]] | B | 4 | 5 | 0.008 | 350000 | 1400000 |
+| [[Inventaire/Réserve d'atelier/Moule|Moule]] | C | 12 | 3 | 0.008 | 45000 | 540000 |
+| [[Inventaire/Réserve d'atelier/Agent de trempe|Agent de trempe]] | C | 100 | 1 | 0.0012 | 25000 | 2500000 |
+| [[Inventaire/Réserve d'atelier/Fondant|Fondant]] | C | 100 | 1 | 0.001 | 18000 | 1800000 |
+| [[Inventaire/Réserve d'atelier/Charbon|Charbon]] | D | 500 | 1 | 0.002 | 3500 | 1750000 |
+| [[Inventaire/Réserve d'atelier/Établi|Établi]] | B | 1 | 65 | 0.8 | 650000 | 650000 |
+| [[Inventaire/Réserve d'atelier/Étau|Étau]] | B | 2 | 12 | 0.015 | 220000 | 440000 |
+| [[Inventaire/Réserve d'atelier/Caisse|Caisse]] | C | 20 | 5 | 0.15 | 35000 | 700000 |
+
+Sous-total : 32580000 P ; 1150.0000 kg ; 5.728000 m³.
+
+## Bibliothèque
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Bibliothèque/Métallurgie|Métallurgie]] | B | 12 | 1.5 | 0.004 | 180000 | 2160000 |
+| [[Inventaire/Bibliothèque/Traité arcanique|Traité arcanique]] | A | 4 | 2 | 0.005 | 1500000 | 6000000 |
+| [[Inventaire/Bibliothèque/Magie spatiale|Magie spatiale]] | A | 3 | 2 | 0.005 | 2200000 | 6600000 |
+| [[Inventaire/Bibliothèque/Histoire|Histoire]] | C | 15 | 1.2 | 0.003 | 35000 | 525000 |
+| [[Inventaire/Bibliothèque/Bestiaire|Bestiaire]] | B | 5 | 2 | 0.005 | 250000 | 1250000 |
+| [[Inventaire/Bibliothèque/Droit|Droit]] | C | 8 | 1 | 0.003 | 45000 | 360000 |
+| [[Inventaire/Bibliothèque/Carnet|Carnet]] | D | 20 | 0.4 | 0.001 | 4500 | 90000 |
+| [[Inventaire/Bibliothèque/Papier|Papier]] | E | 500 | 0.005 | 0.00001 | 15 | 7500 |
+| [[Inventaire/Bibliothèque/Encre|Encre]] | C | 10 | 0.15 | 0.0002 | 15000 | 150000 |
+| [[Inventaire/Bibliothèque/Écritoire|Écritoire]] | C | 1 | 2 | 0.008 | 65000 | 65000 |
+
+Sous-total : 17207500 P ; 82.0000 kg ; 0.212000 m³.
+
+## Possessions personnelles
+| Objet | Rareté | Quantité | kg/unité | m³/unité | P/unité | Valeur lot |
+|---|---|---:|---:|---:|---:|---:|
+| [[Inventaire/Possessions personnelles/Coffret souvenirs|Coffret souvenirs]] | C | 1 | 2 | 0.015 | 45000 | 45000 |
+| [[Inventaire/Possessions personnelles/Portraits|Portraits]] | D | 4 | 0.3 | 0.002 | 6000 | 24000 |
+| [[Inventaire/Possessions personnelles/Brosse griffes et écailles|Brosse griffes et écailles]] | C | 1 | 0.5 | 0.002 | 25000 | 25000 |
+| [[Inventaire/Possessions personnelles/Hygiène|Hygiène]] | D | 12 | 0.5 | 0.002 | 4500 | 54000 |
+| [[Inventaire/Possessions personnelles/Serviette|Serviette]] | C | 4 | 0.7 | 0.004 | 15000 | 60000 |
+| [[Inventaire/Possessions personnelles/Miroir|Miroir]] | C | 1 | 2 | 0.008 | 45000 | 45000 |
+| [[Inventaire/Possessions personnelles/Nécessaire couture|Nécessaire couture]] | D | 1 | 1 | 0.004 | 8500 | 8500 |
+| [[Inventaire/Possessions personnelles/Jeu de stratégie|Jeu de stratégie]] | C | 1 | 2 | 0.01 | 55000 | 55000 |
+| [[Inventaire/Possessions personnelles/Coffret de thé|Coffret de thé]] | B | 1 | 4 | 0.025 | 180000 | 180000 |
+| [[Inventaire/Possessions personnelles/Coffre personnel|Coffre personnel]] | A | 1 | 40 | 0.35 | 3200000 | 3200000 |
+
+Sous-total : 3696500 P ; 61.5000 kg ; 0.462000 m³.
+
+## Bilan
+102 références ; 662023700 Pièces ; 4475.1000 kg ; 10.152000 m³ ; volume restant théorique 227.348000 m³ avant équipements. Somme conservatrice contenants et contenu. Patrimoine matériel avec équipements : 870423700 Pièces. Fortune liquide inconnue. Aucun domaine créé. Coût chauffage Vulcanis à définir. Aucun gain EXP.
