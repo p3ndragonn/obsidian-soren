@@ -60,4 +60,7 @@ Identification : rang personnel A, bonus de pénétration +1 ; objets F à SS in
 | Cuisine [D] | Passive | 17 | Préparation de repas, maîtrise amateur. |
 
 ## Limites et bilan
-Aucune réussite garantie, aucun contrôle des décisions des PNJ, aucun cumul automatique des effets. Coûts numériques MP/EP et portées à définir selon les règles. Classe MY toujours secrète ; aucune divulgation automatique. Total : 5 raciales + 16 de classe + 12 professionnelles + 5 universelles + 25 complémentaires = 63 compétences ; 32 aptitudes naturelles distinctes. Capital permanent 3324, classe niveau 21, profession niveau 37 inchangés. Source : validation du Fondateur, enfance et éducation, règlement universel VIII.
+Aucune réussite garantie, aucun contrôle des décisions des PNJ, aucun cumul automatique des effets. Coûts numériques MP/EP validés dans [[Barème énergétique de Kael]] ; portées selon les paramètres validés et les règles. Classe MY toujours secrète ; aucune divulgation automatique. Total : 5 raciales + 16 de classe + 12 professionnelles + 5 universelles + 25 complémentaires = 63 compétences ; 32 aptitudes naturelles distinctes. Capital permanent 3324, classe niveau 21, profession niveau 37 inchangés. Source : validation du Fondateur, enfance et éducation, règlement universel VIII.
+
+## Coûts validés
+Identification entièrement gratuite, y compris analyses approfondies. Les autres universelles sont gratuites. Méditation double la récupération MP et augmente de 50 % la récupération EP. Coûts des 25 complémentaires : voir [[Barème énergétique de Kael]].

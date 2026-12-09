@@ -35,7 +35,10 @@ Propriété du créateur, accès autorisés individuellement ou collectivement ;
 1–20 éveil : perception, déplacements courts, petits espaces ; 21–40 stabilisation : ancrages, portails fiables, premier domaine habitable ; 41–60 expansion : infrastructures, transport et offense ; 61–80 domination spatiale : territoires, réseau, protections ; 81–100 souveraineté : structures complexes et plusieurs espaces, préparation ascension. Pas de déblocage automatique ; toutes les compétences sont déjà acquises par Kael. Rareté fixe sauf évolution distincte justifiée.
 
 ## Synergies et limites
-Stockage complémentaire ; Adaptabilité facilite apprentissage ; Écailles protection physique ; Souffle spatial combinaison offensive ; Éveil renforce potentiel racial. Aucun cumul automatique. Mana, concentration, préparation, opposition et maîtrise limitent les effets. Aucun soin, résurrection, temps, création de matière, contrôle mental ou amélioration physique automatique. Coûts numériques, portées, volume initial, entretien et sort à la mort restent à définir.
+Stockage complémentaire ; Adaptabilité facilite apprentissage ; Écailles protection physique ; Souffle spatial combinaison offensive ; Éveil renforce potentiel racial. Aucun cumul automatique. Mana, concentration, préparation, opposition et maîtrise limitent les effets. Aucun soin, résurrection, temps, création de matière, contrôle mental ou amélioration physique automatique. Coûts numériques, portées et entretien validés dans [[Barème énergétique de Kael]] ; volume initial et sort à la mort restent à définir.
 
 ## Secret
 Kael cache sa classe à tout son entourage, y compris famille et Cyran. Personne autour de lui ne dépasse la rareté S en classe. Les téléportations sont rares et très coûteuses, habituellement via portails fixes ; révéler ses capacités risquerait de compromettre sa liberté par pressions économiques, politiques et stratégiques. Aucun PNJ ne connaît automatiquement ce secret. Identification ordinaire ne révèle jamais automatiquement classe, profession ou statistiques. Classe de couverture éventuelle non définie.
+
+## Coûts validés
+Les huit passives sont gratuites. Les huit actives suivent les tarifs, portées et conditions de [[Barème énergétique de Kael]]. Le sort du domaine à la mort reste à définir.

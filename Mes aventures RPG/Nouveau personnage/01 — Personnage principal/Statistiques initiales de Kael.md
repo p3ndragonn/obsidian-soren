@@ -21,3 +21,6 @@ Points non attribués : 0.
 ## Ressources maximales
 HP = VIT × 10 = 4800 ; MP = SAG × 10 = 8500 ; EP = END × 10 = 6000.
 Ressources courantes au point de départ à établir selon la situation initiale. Aucun bonus d'équipement, dépense, blessure ou gain supplémentaire attribué.
+
+## Récupération validée
+80 HP, 120 MP, 60 EP/min ; sous Méditation 80 HP, 240 MP, 90 EP/min. Voir [[Barème énergétique de Kael]].

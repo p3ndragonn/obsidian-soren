@@ -38,3 +38,6 @@ Forge arcanique, fours de raffinage et fusion, enclumes spécialisées, bacs de 
 
 ## Prérequis validés
 Rang personnel A minimum, connaissance du mana, formation métallurgique et pratique de forge, connaissance des matériaux arcaniques, réalisation d'un alliage stable et fabrication autonome d'un équipement arcanique, reconnaissance du SYSTÈME. Acquisition validée par Fondateur ; circonstances historiques, maître, dates et réalisations précises non établis. Aucun gain d'EXP, recette précise, atelier ou équipement attribué par cette validation.
+
+## Coûts validés
+Six passives gratuites ; six actives tarifées par kg et coefficient de rareté dans [[Barème énergétique de Kael]].

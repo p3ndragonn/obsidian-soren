@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 15
+version: 16
 id: null
 date_univers: null
 derniere_validation: null
@@ -82,3 +82,6 @@ Originaire d'Eldoria. Rang personnel A. 32 aptitudes naturelles (16 humaines et 
 ## Personnalité — validée le 2026-12-09
 
 Curieux, ambitieux, pragmatique, loyal et indépendant. Maturité humaine de 20 ans, supérieure à celle d'un draconoïde pur du même âge. Attaché à ses possessions et peu enclin à les prêter. Recherche une indépendance toujours plus grande. Profil complet : [[Personnalité de Kael]].
+
+## Barème énergétique validé
+Récupération naturelle : 80 HP, 120 MP, 60 EP/min ; Méditation : 80 HP, 240 MP, 90 EP/min. Identification gratuite. Les 63 compétences et 32 aptitudes sont couvertes par [[Barème énergétique de Kael]].
