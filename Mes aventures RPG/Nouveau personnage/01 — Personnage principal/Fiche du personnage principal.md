@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 17
+version: 18
 id: null
 date_univers: null
 derniere_validation: null
@@ -47,7 +47,7 @@ Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 2
 ## 3 — Compétences et capacités
 32 aptitudes naturelles, cinq compétences raciales validées ; 16 compétences de classe acquises (8 actives, 8 passives), voir [[Souverain des Dimensions]]. 12 compétences professionnelles acquises (6 passives, 6 actives), voir [[Forgeron arcanique]]. 5 compétences universelles et 25 complémentaires validées, voir [[Compétences universelles et complémentaires de Kael]]. Total : 63 compétences et 32 aptitudes naturelles distinctes.
 ## 4 — Équipement et possessions
-Non définis ; aucun transfert depuis Aedan.
+21 lots validés, propriété personnelle de Kael ; voir [[Équipements de Kael]]. Aucun transfert depuis Aedan.
 ## 5 — Histoire et personnalité
 ### Ascendance et situation familiale — validées
 
@@ -88,3 +88,7 @@ Récupération naturelle : 80 HP, 120 MP, 60 EP/min ; Méditation : 80 HP, 240 M
 
 ## Titres et état effectif
 Trois titres actifs : L'Héritier des Deux Natures [SSS], La Source Intérieure [A], Celui qui se cache [EX] (secret). FOR 577, VIT 504, END 630, AGI 441, SAG 892, PER 445 ; HP 5040, MP 8920, EP 6300 maximum. Récupération 88/150/75 HP/MP/EP par minute. Voir [[Titres de Kael]].
+
+## Équipement validé
+Configuration de référence (non imposée au lancement) : trois titres actifs, six pièces aventurier, Vesper maniée, pendentif et bracelet. FOR 627, VIT 539, END 675, AGI 486, SAG 932, PER 480 ; total 3739 (3324 permanents +165 titres +250 équipement). HP 5390, MP 9320, EP 6750 maximum ; récupération 88/150/75 par minute, Méditation 88/300/112,5. Plafonds équipement 12 % base permanente respectés. Réserves courantes inconnues.
+Voir [[Équipements de Kael]].

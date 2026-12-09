@@ -27,3 +27,7 @@ Ressources courantes au point de départ à établir selon la situation initiale
 
 ## Bonus conditionnels des titres
 FOR 577, VIT 504, END 630, AGI 441, SAG 892, PER 445 ; total 3489. HP 5040, MP 8920, EP 6300 maximum. Capital permanent inchangé. Voir [[Titres de Kael]].
+
+## Configuration équipée
+Configuration de référence (non imposée au lancement) : trois titres actifs, six pièces aventurier, Vesper maniée, pendentif et bracelet. FOR 627, VIT 539, END 675, AGI 486, SAG 932, PER 480 ; total 3739 (3324 permanents +165 titres +250 équipement). HP 5390, MP 9320, EP 6750 maximum ; récupération 88/150/75 par minute, Méditation 88/300/112,5. Plafonds équipement 12 % base permanente respectés. Réserves courantes inconnues.
+Voir [[Équipements de Kael]].

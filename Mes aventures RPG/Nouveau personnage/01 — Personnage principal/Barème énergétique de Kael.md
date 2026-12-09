@@ -58,3 +58,6 @@ Dépenses simultanées additionnées, récupération déduite selon temps réel 
 
 ## Modificateurs des titres actifs
 Le barème ci-dessus reste la base. Récupération effective 88 HP, 150 MP, 75 EP/min ; Méditation 88/300/112,5. Coûts raciaux ×0,85, arrondi supérieur final ; tableau effectif dans [[Titres de Kael]].
+
+## Modificateurs d'équipement
+Gantelets du Flux : Manipulation du mana ×0,95 ; Bottes : Esquive ×0,9 ; Marteau : Forge arcanique ×0,9 ; Coffret : Structuration arcanique ×0,9. Arrondi supérieur final, uniquement si utilisés. Vesper 60 MP/min tranchant, 120 MP projection ; Égide 400 MP déclenchement, délai 10 min ; Réservoir transfert volontaire 300 MP/min recharge, 1000 MP/min restitution. Voir [[Équipements de Kael]].

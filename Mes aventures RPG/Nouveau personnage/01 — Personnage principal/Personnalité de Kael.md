@@ -34,3 +34,6 @@ Perdre un proche, dépendre financièrement ou matériellement d'autrui, être r
 
 ## Ambitions
 Accroître encore son indépendance : autonomie financière, matérielle et décisionnelle, patrimoine, revenus et résidence propres. Maîtriser son potentiel spatial, voyager au-delà d'Eldoria, découvrir cultures et technologies, constituer une fortune personnelle et accomplir une création, découverte ou réalisation qui lui appartient. Ne recherche ni duché ni couronne. Conserve ses liens familiaux. La nature précise de ses projets dépendra de sa classe et profession. Aucun achat, départ, compétence ou événement joué n'est impliqué.
+
+## Préférence de détente
+Kael préfère rester torse nu en privé, portant un short Séléné.
