@@ -4,7 +4,7 @@ campagne: Nouveau personnage
 branche_narrative: principale
 statut_documentaire: a_definir
 visibilite: joueur
-version: 2
+version: 3
 id: null
 date_univers: null
 derniere_validation: null
@@ -14,7 +14,9 @@ sources: []
 # Fiche du personnage principal
 
 ## 1 — Identité générale
-Nom, âge, sexe et origine précise : à définir.
+**Prénom :** Kael.
+
+Nom de famille, âge, sexe et origine précise : à définir.
 
 ### Apparence morphologique validée
 
