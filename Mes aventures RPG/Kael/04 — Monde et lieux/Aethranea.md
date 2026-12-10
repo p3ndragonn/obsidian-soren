@@ -141,4 +141,14 @@ Huit maisons ducales et neuf provinces en Eldoria, 25 provinces continentales. A
 
 Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
 
-![Atlas documentaire](../08%20%E2%80%94%20Illustrations/Planches/Kael/08-atlas-cartographique.webp)
+## Illustrations contextuelles — propositions contrôlées
+
+Découpes des planches du 10 décembre 2026 ; les descriptions et références officielles validées priment. Aucun changement de canon, rencontre, acquisition ni événement joué.
+
+### Aethranea – atlas documentaire
+
+![Aethranea – atlas documentaire](../08%20%E2%80%94%20Illustrations/Cartes/Extraits%20Kael/aethranea-atlas-documentaire.webp)
+
+Schéma documentaire non métrique.
+
+[Index des illustrations contextuelles et provenance](../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)

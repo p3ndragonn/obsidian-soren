@@ -136,3 +136,39 @@ Extraits des planches 11 à 20. Propositions visuelles complémentaires, en atte
 Proposition visuelle complémentaire ; les données textuelles priment.
 
 ![Kharvoss — Cristaux d’accréditation](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20de%20la%20bible%20visuelle/Kharvoss%20%E2%80%94%20Cristaux%20d%E2%80%99accr%C3%A9ditation.webp)
+
+## Illustrations contextuelles — propositions contrôlées
+
+Découpes des planches du 10 décembre 2026 ; les descriptions et références officielles validées priment. Aucun changement de canon, rencontre, acquisition ni événement joué.
+
+### Kharvoss – entrée en 1843 TC
+
+![Kharvoss – entrée en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-entree-en-1843-tc.webp)
+
+État public de référence 30 Cendréor 1843 TC ; non scène jouée.
+
+### Kharvoss – KN1 logistique en 1843 TC
+
+![Kharvoss – KN1 logistique en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn1-logistique-en-1843-tc.webp)
+
+État public de référence 30 Cendréor 1843 TC ; non scène jouée.
+
+### Kharvoss – KN2 bureaux souterrains en 1843 TC
+
+![Kharvoss – KN2 bureaux souterrains en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn2-bureaux-souterrains-en-1843-tc.webp)
+
+État public de référence 30 Cendréor 1843 TC ; non scène jouée.
+
+### Kharvoss – KN2 espace commun souterrain en 1843 TC
+
+![Kharvoss – KN2 espace commun souterrain en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn2-espace-commun-souterrain-en-1843-tc.webp)
+
+État public de référence 30 Cendréor 1843 TC ; non scène jouée.
+
+### Kharvoss – KN3 laboratoire public en 1843 TC
+
+![Kharvoss – KN3 laboratoire public en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn3-laboratoire-public-en-1843-tc.webp)
+
+État public de référence 30 Cendréor 1843 TC ; non scène jouée.
+
+[Index des illustrations contextuelles et provenance](../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)

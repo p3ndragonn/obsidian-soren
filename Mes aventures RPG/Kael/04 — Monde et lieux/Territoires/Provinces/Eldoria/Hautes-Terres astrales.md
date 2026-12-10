@@ -10,6 +10,23 @@ Voir [[Économie et institutions des Hautes-Terres astrales]], [[Distances et it
 
 Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
 
-![Villes et paysages](../../../../08%20%E2%80%94%20Illustrations/Planches/Kael/03-villes-et-paysages.webp)
 
-![Atlas documentaire](../../../../08%20%E2%80%94%20Illustrations/Planches/Kael/08-atlas-cartographique.webp)
+![Réseau routier des Hautes-Terres astrales](../../../../08%20%E2%80%94%20Illustrations/Cartes/Extraits%20Kael/hautes-terres-astrales-reseau-routier.webp)
+
+## Illustrations contextuelles — propositions contrôlées
+
+Découpes des planches du 10 décembre 2026 ; les descriptions et références officielles validées priment. Aucun changement de canon, rencontre, acquisition ni événement joué.
+
+### Hautes-Terres astrales – lac et cité
+
+![Hautes-Terres astrales – lac et cité](../../../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/hautes-terres-astrales-lac-et-cite.webp)
+
+### Hautes-Terres astrales – vallée agricole
+
+![Hautes-Terres astrales – vallée agricole](../../../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/hautes-terres-astrales-vallee-agricole.webp)
+
+### Hautes-Terres astrales – cimes enneigées
+
+![Hautes-Terres astrales – cimes enneigées](../../../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/hautes-terres-astrales-cimes-enneigees.webp)
+
+[Index des illustrations contextuelles et provenance](../../../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)

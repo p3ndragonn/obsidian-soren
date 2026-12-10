@@ -11,4 +11,20 @@ Première entreprise connue à industrialiser l'exploitation commerciale des rui
 
 Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
 
-![ARCHE Industries, 1843 TC](../../08%20%E2%80%94%20Illustrations/Planches/Kael/07-arche-industries.webp)
+### Vues individuelles — état public 1843 TC
+
+![Kharvoss – entrée en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-entree-en-1843-tc.webp)
+
+![Kharvoss – KN1 logistique en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn1-logistique-en-1843-tc.webp)
+
+![Kharvoss – KN2 bureaux souterrains en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn2-bureaux-souterrains-en-1843-tc.webp)
+
+![Kharvoss – KN2 espace commun souterrain en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn2-espace-commun-souterrain-en-1843-tc.webp)
+
+![Kharvoss – KN3 laboratoire public en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn3-laboratoire-public-en-1843-tc.webp)
+
+![ARCHE Industries – produits modernes](../../08%20%E2%80%94%20Illustrations/Objets/Extraits%20Kael/arche-industries-produits-modernes.webp)
+
+
+
+[Index — Illustrations contextuelles de Kael](../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md) — 112 extraits, propositions contrôlées ; les références officielles restent prioritaires.

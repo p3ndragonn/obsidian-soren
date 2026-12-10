@@ -42,4 +42,4 @@ Variantes visuelles fournies par le joueur ; les fiches d'équipements restent s
 
 Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
 
-![Équipements de Kael](../08%20%E2%80%94%20Illustrations/Planches/Kael/04-equipements.webp)
+Les illustrations individuelles sont intégrées dans les fiches de chaque objet. [Index des extraits](../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md) (propositions contrôlées ; références officielles prioritaires).

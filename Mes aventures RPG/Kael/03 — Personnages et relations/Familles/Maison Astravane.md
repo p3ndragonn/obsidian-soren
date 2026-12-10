@@ -85,3 +85,13 @@ Fondations territoriales intégralement validées : [[Mes aventures RPG/Kael/04 
 ![Maison Astravane — Portrait ducal](../../08%20%E2%80%94%20Illustrations/Personnages/Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20ducal.png)
 
 Portraits de référence montrant Serath, Isalthe, les jumeaux Tavian et Cyran et Kael ; Élise Maren n'y figure pas. L'ordre des jumeaux n'est pas fixé par les images. Il ne s'agit pas d'événements joués ni d'une modification des portraits individuels.
+
+## Illustrations contextuelles — propositions contrôlées
+
+Découpes des planches du 10 décembre 2026 ; les descriptions et références officielles validées priment. Aucun changement de canon, rencontre, acquisition ni événement joué.
+
+### Maison Astravane – blason
+
+![Maison Astravane – blason](../../08%20%E2%80%94%20Illustrations/Logos/Extraits%20Kael/maison-astravane-blason.webp)
+
+[Index des illustrations contextuelles et provenance](../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)

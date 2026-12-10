@@ -216,3 +216,5 @@ Contrôle des noms de fiches par comparaison avec les fichiers principaux de Cr�
 ## Mise à jour du 10 décembre 2026
 
 [Neuf planches complémentaires et registre](Planches/Kael/Registre%20%E2%80%94%20Planches%20compl%C3%A9mentaires.md). Les cases cochées indiquent production visuelle, pas approbation canonique. Les cartes et le plan coté sont des schémas documentaires, sans frontières ni géométrie architecturale validée. Bestiaire volontairement inchangé.
+
+[Index — Illustrations contextuelles de Kael](Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md) — 112 extraits, propositions contrôlées ; les références officielles restent prioritaires.

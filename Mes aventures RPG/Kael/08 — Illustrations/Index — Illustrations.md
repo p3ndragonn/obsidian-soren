@@ -21,3 +21,7 @@ statut_documentaire: index
 Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.
 
 - [[Mes aventures RPG/Kael/08 — Illustrations/Plan de production — Visuels manquants|Plan de production — Visuels manquants]]
+
+## Extraits individuels pour le récit
+
+[Index — Illustrations contextuelles de Kael](Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md) : 112 découpes, classées et rattachées aux fiches ; plan coté conservé entier. Statut inchangé : propositions contrôlées.

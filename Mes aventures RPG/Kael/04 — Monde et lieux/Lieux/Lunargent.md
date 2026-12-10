@@ -5,4 +5,12 @@ Hautes-Terres astrales, Eldoria. Population 260000. Bijoux, cristaux et équipem
 
 Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
 
-![Villes et paysages](../../08%20%E2%80%94%20Illustrations/Planches/Kael/03-villes-et-paysages.webp)
+## Illustrations contextuelles — propositions contrôlées
+
+Découpes des planches du 10 décembre 2026 ; les descriptions et références officielles validées priment. Aucun changement de canon, rencontre, acquisition ni événement joué.
+
+### Lunargent – panorama
+
+![Lunargent – panorama](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/lunargent-panorama.webp)
+
+[Index des illustrations contextuelles et provenance](../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)

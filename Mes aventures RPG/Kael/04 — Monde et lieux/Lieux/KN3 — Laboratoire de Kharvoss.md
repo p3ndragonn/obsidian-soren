@@ -131,3 +131,15 @@ Aedan V liaison100%, Eryan IV15:29, ORION III, Maël IV documentaire distant20:1
 
 ## 24 Doréal 1842 TC (historique) — état prioritaire 03:39
 G1–G3 KN3 nominaux100% capacité (pas puissance mesurée),8 accum opérationnels,0 fuite ; six étapes restauration100%, contrôles finaux96% (02:04), aucun essai. Cinq cellules scellées,03 vide. IV interdit de confinement artefacts et cellules KN3-12 ; KN3-10 utilisable sans artefact protégé. 4 Veilleurs I présents depuis02:28, restrictions archives/commandes/cellules maintenues. Alyssa III administrative, activation physique en attente ; Maël IV documentaire. KH-INV-002 réconcilié, voir registre. 24 Doréal 1842 TC (historique) — Bilan intermédiaire.md (archive historique).
+
+## Illustrations contextuelles — propositions contrôlées
+
+Découpes des planches du 10 décembre 2026 ; les descriptions et références officielles validées priment. Aucun changement de canon, rencontre, acquisition ni événement joué.
+
+### Kharvoss – KN3 laboratoire public en 1843 TC
+
+![Kharvoss – KN3 laboratoire public en 1843 TC](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/kharvoss-kn3-laboratoire-public-en-1843-tc.webp)
+
+État public de référence 30 Cendréor 1843 TC ; non scène jouée.
+
+[Index des illustrations contextuelles et provenance](../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)

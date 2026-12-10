@@ -58,3 +58,13 @@ Les neuf grades de la fiche sont représentés ci-dessous. Graphismes proposés,
 | Mithril | Adamantite | Hors classe |
 |---|---|---|
 | ![Mithril](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Mithril.webp) | ![Adamantite](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Adamantite.webp) | ![Hors classe](../../08%20%E2%80%94%20Illustrations/Objets/Insignes%20des%20organisations/Guilde%20des%20Artisans/Hors%20classe.webp) |
+
+## Illustrations contextuelles — propositions contrôlées
+
+Découpes des planches du 10 décembre 2026 ; les descriptions et références officielles validées priment. Aucun changement de canon, rencontre, acquisition ni événement joué.
+
+### Astravelle – Guilde des Artisans
+
+![Astravelle – Guilde des Artisans](../../08%20%E2%80%94%20Illustrations/Lieux/Extraits%20Kael/astravelle-guilde-des-artisans.webp)
+
+[Index des illustrations contextuelles et provenance](../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)

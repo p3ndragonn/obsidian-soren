@@ -81,3 +81,7 @@ Origine : schéma documentaire d’après les fiches canoniques. Version 1 ; dat
 1 groupe(s) — Huit espaces, total exact 410 m² ; emprise rectangulaire hypothétique de 20 × 20,5 m, sans préjuger de l'architecture réelle. Aucun transfert de propriété.
 
 Origine : schéma documentaire d’après les fiches canoniques. Version 1 ; date 2026-12-10 ; statut : proposition contrôlée.
+
+## Extraits individuels pour le récit
+
+[Index — Illustrations contextuelles de Kael](../../Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md) : 112 découpes, classées et rattachées aux fiches ; plan coté conservé entier. Statut inchangé : propositions contrôlées.
