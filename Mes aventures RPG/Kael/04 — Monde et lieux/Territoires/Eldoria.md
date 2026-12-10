@@ -77,3 +77,10 @@ Propositions visuelles complémentaires, version 1, générées pour la bible vi
 
 ## Décision du Fondateur — 9 décembre 2026
 Huit maisons ducales et neuf provinces en Eldoria, 25 provinces continentales. Astravane gouverne les [[Mes aventures RPG/Kael/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres astrales|Hautes-Terres astrales]], chef-lieu Astravelle. Population et superficie nationales inchangées. Les anciennes cartes à 24 cités restent des références historiques non métriques.
+
+
+## Planches complémentaires — 10 décembre 2026
+
+Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
+
+![Atlas documentaire](../../08%20%E2%80%94%20Illustrations/Planches/Kael/08-atlas-cartographique.webp)

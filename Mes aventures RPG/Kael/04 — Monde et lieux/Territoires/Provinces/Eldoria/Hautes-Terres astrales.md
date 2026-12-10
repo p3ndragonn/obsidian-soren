@@ -5,3 +5,11 @@ Population : humains 34 %, nains 23 %, elfes 17 %, halfelins 9 %, draconoïdes 7
 Cités : Astravelle 920000, Sideroc 410000, Vaelcrest 285000, Néralys 190000, Valastrane 340000, Lunargent 260000. Total 2405000. Vaelcrest cité distincte de la maison homonyme de Valthéria.
 Histoire TC : 218 fondation maison ; 347 reconnaissance ducale ; 612 construction palais ; 1048 essor métallurgique ; 1375 académie Vaelcrest ; 1694 accession Serath ; 1778 jumeaux ; 1822 Kael et décès Élise ; 1832 pendentif ; 1842 présent. Années de naissance indicatives selon anniversaires.
 Voir [[Économie et institutions des Hautes-Terres astrales]], [[Distances et itinéraires des Hautes-Terres astrales]], [[Astravelle]], [[Palais des Deux Lunes]], [[Propriétés privées des Astravane]]. Aucun événement joué.
+
+## Planches complémentaires — 10 décembre 2026
+
+Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
+
+![Villes et paysages](../../../../08%20%E2%80%94%20Illustrations/Planches/Kael/03-villes-et-paysages.webp)
+
+![Atlas documentaire](../../../../08%20%E2%80%94%20Illustrations/Planches/Kael/08-atlas-cartographique.webp)

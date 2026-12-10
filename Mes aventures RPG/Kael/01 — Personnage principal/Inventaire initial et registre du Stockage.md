@@ -161,3 +161,12 @@ Sous-total : 3697250 P ; 61.5180 kg ; 0.462015 m³.
 
 ## Bilan
 103 références ; 662024450 Pièces ; 4475.1180 kg ; 10.152015 m³ ; volume restant théorique 227.347985 m³ avant équipements. Somme conservatrice contenants et contenu. Patrimoine matériel avec équipements : 870424450 Pièces. Fortune liquide inconnue. Aucun domaine créé. Coût chauffage Vulcanis à définir. Aucun gain EXP.
+
+
+## Planches complémentaires — 10 décembre 2026
+
+Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
+
+![Équipements de Kael](../08%20%E2%80%94%20Illustrations/Planches/Kael/04-equipements.webp)
+
+![Ressources artisanales](../08%20%E2%80%94%20Illustrations/Planches/Kael/05-ressources-artisanales.webp)

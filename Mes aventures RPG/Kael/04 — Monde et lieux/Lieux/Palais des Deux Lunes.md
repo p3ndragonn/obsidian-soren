@@ -9,3 +9,14 @@ Validé 9 décembre 2026.
 ![Kael vel Astravane — Lecture matinale](../../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Kael/Kael%20vel%20Astravane%20%E2%80%94%20Lecture%20matinale.png)
 
 Représentation d'ambiance d'un intérieur aristocratique ; ne fixe ni le plan de la suite ni une scène jouée.
+
+
+## Planches complémentaires — 10 décembre 2026
+
+Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
+
+![Palais des Deux Lunes](../../08%20%E2%80%94%20Illustrations/Planches/Kael/01-palais-deux-lunes.webp)
+
+![Suite privée de Kael](../../08%20%E2%80%94%20Illustrations/Planches/Kael/02-suite-de-kael.webp)
+
+![Suite, plan coté de surfaces](../../08%20%E2%80%94%20Illustrations/Planches/Kael/09-suite-plan-cote.webp)

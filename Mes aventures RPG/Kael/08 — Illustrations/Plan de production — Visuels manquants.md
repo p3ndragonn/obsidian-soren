@@ -7,7 +7,7 @@ visibilite: fondateur
 
 # Plan de production — Visuels manquants
 
-Inventaire du dépôt au 9 décembre 2026. **Aucune illustration nouvelle générée par ce plan** ; les propositions ne sont ni des acquisitions ni des scènes jouées. Priorité aux références validées et aux équipements réellement établis.
+Inventaire du dépôt au 9 décembre 2026. **Inventaire initial, mis à jour le 10 décembre 2026 : 66 entrées couvertes par les visuels préexistants et les nouvelles planches ; 4 sujets conditionnels restent en attente.** ; les propositions ne sont ni des acquisitions ni des scènes jouées. Priorité aux références validées et aux équipements réellement établis.
 
 ## À réutiliser / intégrer avant toute génération
 
@@ -20,90 +20,90 @@ Inventaire du dépôt au 9 décembre 2026. **Aucune illustration nouvelle géné
 
 ### Kael et la famille — 10
 
-- [ ] Kael, portrait officiel en pied en Noctis, d’après la référence morphologique 360°.
-- [ ] Kael, portrait rapproché (visage, cornes, iris argentés).
-- [ ] Kael, tenue noble Astralis.
-- [ ] Kael, armure d’exploration complète avec Vesper et cape.
-- [ ] Kael, tenue professionnelle de forgeron, tablier et marteau.
-- [ ] Planche comparative des cinq membres Astravane : Serath, Isalthe, Tavian, Cyran et Kael ; respect des proportions, jumeaux identiques hormis cicatrice de Tavian.
-- [ ] Portrait familial ducal officiel ; éviter de laisser croire à une scène jouée.
-- [ ] Kael en posture de combat avec Vesper.
-- [ ] Kael, tenue de détente Séléné ; référence vestimentaire.
-- [ ] Planche des effets raciaux spatiaux (souffle, écailles, éveil), d’après les compétences, réservée au MJ/Fondateur si nécessaire.
+- [x] Kael, portrait officiel en pied en Noctis, d’après la référence morphologique 360°.
+- [x] Kael, portrait rapproché (visage, cornes, iris argentés).
+- [x] Kael, tenue noble Astralis.
+- [x] Kael, armure d’exploration complète avec Vesper et cape.
+- [x] Kael, tenue professionnelle de forgeron, tablier et marteau.
+- [x] Planche comparative des cinq membres Astravane : Serath, Isalthe, Tavian, Cyran et Kael ; respect des proportions, jumeaux identiques hormis cicatrice de Tavian.
+- [x] Portrait familial ducal officiel ; éviter de laisser croire à une scène jouée.
+- [x] Kael en posture de combat avec Vesper.
+- [x] Kael, tenue de détente Séléné ; référence vestimentaire.
+- [x] Planche des effets raciaux spatiaux (souffle, écailles, éveil), d’après les compétences, réservée au MJ/Fondateur si nécessaire.
 
 ### Palais des Deux Lunes — 12
 
-- [ ] Vue aérienne du palais et de ses 320 ha, Haute-Couronne.
-- [ ] Façade et entrée principale, avec garde ducale.
-- [ ] Plan d’ensemble : cinq niveaux principaux, trois souterrains ; accès réservés distincts.
-- [ ] Grand hall et galeries.
-- [ ] Salle d’audience.
-- [ ] Salle du conseil ducal.
-- [ ] Salle à manger familiale.
-- [ ] Bibliothèque et archives.
-- [ ] Thermes et bains.
-- [ ] Cours d’entraînement.
-- [ ] Jardins, serres et terrasses.
-- [ ] Forge familiale : atelier, enclumes et zone d’enchantement.
+- [x] Vue aérienne du palais et de ses 320 ha, Haute-Couronne.
+- [x] Façade et entrée principale, avec garde ducale.
+- [x] Plan d’ensemble : cinq niveaux principaux, trois souterrains ; accès réservés distincts.
+- [x] Grand hall et galeries.
+- [x] Salle d’audience.
+- [x] Salle du conseil ducal.
+- [x] Salle à manger familiale.
+- [x] Bibliothèque et archives.
+- [x] Thermes et bains.
+- [x] Cours d’entraînement.
+- [x] Jardins, serres et terrasses.
+- [x] Forge familiale : atelier, enclumes et zone d’enchantement.
 
 ### Suite de Kael — 7
 
-- [ ] Plan coté 410 m² : huit espaces validés ; pas de propriété personnelle.
-- [ ] Chambre 85 m² et accès au salon.
-- [ ] Salle de bains 55 m² adaptée aux cornes et à la queue.
-- [ ] Salon 80 m².
-- [ ] Bureau 45 m².
-- [ ] Dressing 35 m².
-- [ ] Planche galerie 45 m², cuisine 30 m² et réserve 35 m².
+- [x] Plan coté 410 m² : huit espaces validés ; pas de propriété personnelle.
+- [x] Chambre 85 m² et accès au salon.
+- [x] Salle de bains 55 m² adaptée aux cornes et à la queue.
+- [x] Salon 80 m².
+- [x] Bureau 45 m².
+- [x] Dressing 35 m².
+- [x] Planche galerie 45 m², cuisine 30 m² et réserve 35 m².
 
 ### Atlas, villes et paysages — 12
 
-- [ ] Carte continentale actualisée avec 25 provinces (conserver anciennes cartes).
-- [ ] Carte politique d’Eldoria : neuf provinces, huit maisons ducales et domaine royal.
-- [ ] Carte des Hautes-Terres astrales : villes, relief, lac, routes et distances validées.
-- [ ] Plan urbain d’Astravelle, dix quartiers.
-- [ ] Panorama d’Astravelle depuis le lac d’Astréon.
-- [ ] Quartier Grande-Forge et Forges de l’Astre.
-- [ ] Marché des Étoiles et Maison des Enchères Astrales.
-- [ ] Port d’Astréon, quais et terrasses.
-- [ ] Sideroc : mines et cité.
-- [ ] Vaelcrest : institut et cité scientifique.
-- [ ] Néralys, Valastrane et Lunargent : planche comparative des trois cités.
-- [ ] Paysages du duché : hautes-terres, lac, vallée et montagnes.
+- [x] Carte continentale actualisée avec 25 provinces (conserver anciennes cartes).
+- [x] Carte politique d’Eldoria : neuf provinces, huit maisons ducales et domaine royal.
+- [x] Carte des Hautes-Terres astrales : villes, relief, lac, routes et distances validées.
+- [x] Plan urbain d’Astravelle, dix quartiers.
+- [x] Panorama d’Astravelle depuis le lac d’Astréon.
+- [x] Quartier Grande-Forge et Forges de l’Astre.
+- [x] Marché des Étoiles et Maison des Enchères Astrales.
+- [x] Port d’Astréon, quais et terrasses.
+- [x] Sideroc : mines et cité.
+- [x] Vaelcrest : institut et cité scientifique.
+- [x] Néralys, Valastrane et Lunargent : planche comparative des trois cités.
+- [x] Paysages du duché : hautes-terres, lac, vallée et montagnes.
 
 ### Équipement et inventaire — 12
 
-- [ ] Vesper [S] et Nox [A], fiche comparative des deux armes.
-- [ ] Cuirasse Éclipse, pantalon Éclipse, cape du Crépuscule : planche du set.
-- [ ] Gantelets du Flux et bottes du Marcheur nocturne.
-- [ ] Noctis, Astralis et short Séléné : planche textile.
-- [ ] Anneaux du Dragon, anneau du Réservoir et anneau de l’Égide.
-- [ ] Pendentif de Sérénité, bracelet de Lucidité et chronomètre Astral.
-- [ ] Pendentif d’Élise seul, avec coffret de souvenirs distinct (héritage maternel).
-- [ ] Marteau Héphaïstos [S].
-- [ ] Tablier du Brasier, gants de métallurgiste et lunettes de précision.
-- [ ] Coffret d’instruments arcaniques [S] ouvert.
-- [ ] Planche des métaux et minerais de l’inventaire, d’après fiches.
-- [ ] Planche des cristaux, composants et réserves artisanales, d’après fiches.
+- [x] Vesper [S] et Nox [A], fiche comparative des deux armes.
+- [x] Cuirasse Éclipse, pantalon Éclipse, cape du Crépuscule : planche du set.
+- [x] Gantelets du Flux et bottes du Marcheur nocturne.
+- [x] Noctis, Astralis et short Séléné : planche textile.
+- [x] Anneaux du Dragon, anneau du Réservoir et anneau de l’Égide.
+- [x] Pendentif de Sérénité, bracelet de Lucidité et chronomètre Astral.
+- [x] Pendentif d’Élise seul, avec coffret de souvenirs distinct (héritage maternel).
+- [x] Marteau Héphaïstos [S].
+- [x] Tablier du Brasier, gants de métallurgiste et lunettes de précision.
+- [x] Coffret d’instruments arcaniques [S] ouvert.
+- [x] Planche des métaux et minerais de l’inventaire, d’après fiches.
+- [x] Planche des cristaux, composants et réserves artisanales, d’après fiches.
 
 ### Institutions et vie quotidienne — 8
 
-- [ ] Sentinelles d’Argent : uniforme ducal, armure et insignes validés par description avant rendu.
-- [ ] Lames stellaires : tenue de chevalier, proposition à valider.
-- [ ] Cercle des Veilleurs : tenue de mage, proposition à valider.
-- [ ] Blason officiel de la maison Astravane, à définir avant illustration.
-- [ ] Façade et intérieur de la guilde des Aventuriers à Astravelle.
-- [ ] Branche des Artisans et ateliers arcaniques.
-- [ ] Bibliothèque des Sept Savoirs.
-- [ ] Cristallerie de Sélénia : intérieur et devanture.
+- [x] Sentinelles d’Argent : uniforme ducal, armure et insignes validés par description avant rendu.
+- [x] Lames stellaires : tenue de chevalier, proposition à valider.
+- [x] Cercle des Veilleurs : tenue de mage, proposition à valider.
+- [x] Blason officiel de la maison Astravane, à définir avant illustration.
+- [x] Façade et intérieur de la guilde des Aventuriers à Astravelle.
+- [x] Branche des Artisans et ateliers arcaniques.
+- [x] Bibliothèque des Sept Savoirs.
+- [x] Cristallerie de Sélénia : intérieur et devanture.
 
 ### Arche Industries — 5
 
-- [ ] Kharvoss 1843 TC : entrée extérieure et site après 420 jours d’aménagements.
-- [ ] KN1 : logistique et tri en exploitation.
-- [ ] KN2 : siège, bureaux et logements opérationnels.
-- [ ] KN3 : laboratoires actifs ; version publique sans secrets.
-- [ ] Catalogue public des produits modernes et automates de reconnaissance d’Arche, concepts à valider.
+- [x] Kharvoss 1843 TC : entrée extérieure et site après 420 jours d’aménagements.
+- [x] KN1 : logistique et tri en exploitation.
+- [x] KN2 : siège, bureaux et logements opérationnels.
+- [x] KN3 : laboratoires actifs ; version publique sans secrets.
+- [x] Catalogue public des produits modernes et automates de reconnaissance d’Arche, concepts à valider.
 
 ### À créer après décision ou découverte — 4
 
@@ -211,3 +211,8 @@ Contrôle des noms de fiches par comparaison avec les fichiers principaux de Cr�
 - Portraits 2:3 en pied ; panoramas 16:9 ; plans annotés lisibles ; objets sur fond neutre avec échelle et détails utiles.
 - Kael hybride humanoïde (visage humain, écailles discrètes, aucune aile) ; draconoïdes purs : tête de dragon, écailles intégrales, sans cheveux, ni ailes.
 - Chaque nouveau visuel : vérifier référence, version, statut de validation, emplacement, lien Obsidian et confidentialité.
+
+
+## Mise à jour du 10 décembre 2026
+
+[Neuf planches complémentaires et registre](Planches/Kael/Registre%20%E2%80%94%20Planches%20compl%C3%A9mentaires.md). Les cases cochées indiquent production visuelle, pas approbation canonique. Les cartes et le plan coté sont des schémas documentaires, sans frontières ni géométrie architecturale validée. Bestiaire volontairement inchangé.

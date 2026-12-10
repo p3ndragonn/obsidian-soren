@@ -36,3 +36,10 @@ Configuration de référence (non imposée au lancement) : trois titres actifs, 
 ![Kael vel Astravane — Position de combat](../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Kael/Kael%20vel%20Astravane%20%E2%80%94%20Position%20de%20combat.png)
 
 Variantes visuelles fournies par le joueur ; les fiches d'équipements restent seules déterminantes pour identifier les objets, leurs propriétés et leur état réel.
+
+
+## Planches complémentaires — 10 décembre 2026
+
+Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
+
+![Équipements de Kael](../08%20%E2%80%94%20Illustrations/Planches/Kael/04-equipements.webp)

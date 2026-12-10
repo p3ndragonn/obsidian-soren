@@ -20,3 +20,10 @@ ARCHE Industries : siège à Kharvoss (propriété personnelle d'Aedan, mise à 
 - Exploration/Restoration/Commerce : responsables salariés, noms non établis. Alyssa et BDA restent des partenaires indépendants, non intégrés automatiquement. Quatrième associé non recruté.
 Kharvoss : KN1 logistique, réception, tri sécurisé ; KN2 logements des associés, administration et espaces communs ; KN3 laboratoires et ingénierie, accès réglementé ; zones historiques conservées séparément. 
 Le nom ARCHE circule à Valthéria et dans les grands réseaux commerciaux étrangers. Dans Eldoria, des professionnels spécialisés connaissent ses produits et sa réputation ; pas de rencontre ni de contrat Kael/Astravane établi. Kael ne connaît pas automatiquement les données publiques sans exposition plausible. Les données détaillées et réservées au Fondateur figurent dans [[Mes aventures RPG/Kael/07 — Règles et secrets/Registre réservé au Fondateur/ARCHE — Situation au 30 Cendréor 1843 TC]].
+
+
+## Planches complémentaires — 10 décembre 2026
+
+Propositions visuelles contrôlées ; les données et références validées priment. Aucun changement de canon ni événement joué.
+
+![ARCHE Industries, 1843 TC](../08%20%E2%80%94%20Illustrations/Planches/Kael/07-arche-industries.webp)
