@@ -26,3 +26,13 @@ Validés par le Fondateur le 2026-12-09. 21 lots, 24 unités/ensembles comptable
 | [[Équipements/Coffret d'instruments arcaniques|Coffret d'instruments arcaniques]] | S | 1 | 12500000 |
 
 Configuration de référence (non imposée au lancement) : trois titres actifs, six pièces aventurier, Vesper maniée, pendentif et bracelet. FOR 627, VIT 539, END 675, AGI 486, SAG 932, PER 480 ; total 3739 (3324 permanents +165 titres +250 équipement). HP 5390, MP 9320, EP 6750 maximum ; récupération 88/150/75 par minute, Méditation 88/300/112,5. Plafonds équipement 12 % base permanente respectés. Réserves courantes inconnues.
+
+## Références de tenue et de combat — 10 décembre 2026
+
+![Kael vel Astravane — Tenue aristocratique](../08%20%E2%80%94%20Illustrations/Personnages/Kael%20vel%20Astravane/Kael%20vel%20Astravane%20%E2%80%94%20Tenue%20aristocratique.png)
+
+![Kael vel Astravane — Armure d’exploration](../08%20%E2%80%94%20Illustrations/Personnages/Kael%20vel%20Astravane/Kael%20vel%20Astravane%20%E2%80%94%20Armure%20d%E2%80%99exploration.png)
+
+![Kael vel Astravane — Position de combat](../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Kael/Kael%20vel%20Astravane%20%E2%80%94%20Position%20de%20combat.png)
+
+Variantes visuelles fournies par le joueur ; les fiches d'équipements restent seules déterminantes pour identifier les objets, leurs propriétés et leur état réel.

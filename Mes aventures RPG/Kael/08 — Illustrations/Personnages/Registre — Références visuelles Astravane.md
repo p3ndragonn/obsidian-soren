@@ -50,3 +50,22 @@ Portraits v2 générés le 2026-12-09 : propositions visuelles à valider. Les a
 - Description : Planche visuelle d'archive de la mère humaine de Kael, servante avant son décès.
 - Origine : génération originale, 2026-12-09 ; aucune source Internet.
 - Version : 1 ; poids : 2663439 octets ; empreinte Git : `48289acc11b7257d5c1295bb81bdab28126e925d`.
+
+## Ajouts du 10 décembre 2026 — Kael et sa famille
+
+Dix PNG fournis par le joueur via GitHub, examinés visuellement et déplacés sans réencodage. Date de création et origine technique non établies ; date de dépôt : 2026-12-10 ; version 1 de chaque fichier (original fourni). Aucune validation supplémentaire des détails visuels divergents ni événement joué ; les références morphologiques et fiches canoniques priment.
+
+| Illustration | Description | Dimensions | Empreinte Git |
+|---|---|---|---|
+| [Kael vel Astravane — Portrait officiel.png](Kael%20vel%20Astravane/Kael%20vel%20Astravane%20%E2%80%94%20Portrait%20officiel.png) | Portrait en pied, tenue sombre, cornes et queue cosmiques. | 1024 × 1536 | `94835e0e3a40b4d159e40b136f2d923403fd5b49` |
+| [Kael vel Astravane — Portrait rapproché.png](Kael%20vel%20Astravane/Kael%20vel%20Astravane%20%E2%80%94%20Portrait%20rapproch%C3%A9.png) | Visage, regard argenté, chevelure sombre et cornes. | 1122 × 1402 | `4c13a1b172c28c7d6fc3118cc2226d48cca20f81` |
+| [Kael vel Astravane — Tenue aristocratique.png](Kael%20vel%20Astravane/Kael%20vel%20Astravane%20%E2%80%94%20Tenue%20aristocratique.png) | Tenue noble bleu nuit, à une balustrade. | 1024 × 1536 | `b1be74aa5ec7e9ff51d01f00dded94630fbf72fc` |
+| [Kael vel Astravane — Armure d’exploration.png](Kael%20vel%20Astravane/Kael%20vel%20Astravane%20%E2%80%94%20Armure%20d%E2%80%99exploration.png) | Tenue d'exploration et épée, dans un décor de ruines. | 1024 × 1536 | `a9120e9a42f7591a72d9a3fe836acb8f43d72347` |
+| [Kael vel Astravane — Forge arcanique.png](../Sc%C3%A8nes/Kael/Kael%20vel%20Astravane%20%E2%80%94%20Forge%20arcanique.png) | Kael au travail à l'enclume, dans une forge. | 1024 × 1536 | `dbe6e59c24ebf1f56e7f1541b9c3a3dca2be709f` |
+| [Maison Astravane — Portrait familial en pied.png](Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20familial%20en%20pied.png) | Cinq membres de la maison : quatre draconoïdes purs et Kael. | 1536 × 1024 | `e3ce0054326ade959fef8e1945a92769201cc9e0` |
+| [Maison Astravane — Portrait ducal.png](Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20ducal.png) | Portrait collectif des cinq Astravanes en intérieur aristocratique. | 1536 × 1024 | `910bafc51316e488573fc71af5e6dd1490613e6a` |
+| [Kael vel Astravane — Position de combat.png](../Sc%C3%A8nes/Kael/Kael%20vel%20Astravane%20%E2%80%94%20Position%20de%20combat.png) | Kael armé, en garde dans une cour au crépuscule. | 1536 × 1024 | `66966d29147ca215f4e2e2cd8f44d1ca9aafdf2e` |
+| [Kael vel Astravane — Lecture matinale.png](../Sc%C3%A8nes/Kael/Kael%20vel%20Astravane%20%E2%80%94%20Lecture%20matinale.png) | Kael au repos, lisant dans un intérieur aristocratique. | 1199 × 1312 | `872310c37d598df9d977d2a5939a4e2ca54b27b8` |
+| [Kael vel Astravane — Manifestations draconiques (triptyque).png](Kael%20vel%20Astravane/Kael%20vel%20Astravane%20%E2%80%94%20Manifestations%20draconiques%20%28triptyque%29.png) | Trois vues illustratives des manifestations draconiques et de l'apparence de Kael. | 1536 × 1024 | `63856e537a9788a6c0eee6fb83d5085887f2b8bf` |
+
+[Galerie de Kael](Kael%20vel%20Astravane/Galerie%20%E2%80%94%20Kael%20vel%20Astravane.md) · [Maison Astravane](../../03%20%E2%80%94%20Personnages%20et%20relations/Familles/Maison%20Astravane.md)

@@ -77,3 +77,11 @@ Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavi
 
 
 Fondations territoriales intégralement validées : [[Mes aventures RPG/Kael/04 — Monde et lieux/Territoires/Provinces/Eldoria/Hautes-Terres astrales|Hautes-Terres astrales]]. Voir [[Palais des Deux Lunes]] et [[Propriétés privées des Astravane]].
+
+## Portraits collectifs — 10 décembre 2026
+
+![Maison Astravane — Portrait familial en pied](../../08%20%E2%80%94%20Illustrations/Personnages/Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20familial%20en%20pied.png)
+
+![Maison Astravane — Portrait ducal](../../08%20%E2%80%94%20Illustrations/Personnages/Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20ducal.png)
+
+Portraits de référence montrant Serath, Isalthe, les jumeaux Tavian et Cyran et Kael ; Élise Maren n'y figure pas. L'ordre des jumeaux n'est pas fixé par les images. Il ne s'agit pas d'événements joués ni d'une modification des portraits individuels.

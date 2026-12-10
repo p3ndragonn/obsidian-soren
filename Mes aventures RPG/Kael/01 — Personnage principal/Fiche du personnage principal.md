@@ -103,3 +103,11 @@ Solde initial 1 500 000 000 P ; inventaire 662 024 450 P ; équipements 208 400 
 
 ## Domaine dimensionnel — règles validées
 Voir [[Référentiel du domaine dimensionnel de Kael]]. Nom non défini, aucun domaine créé, aucune dépense ni EXP.
+
+## Galerie visuelle de Kael — 10 décembre 2026
+
+![Kael vel Astravane — Portrait officiel](../08%20%E2%80%94%20Illustrations/Personnages/Kael%20vel%20Astravane/Kael%20vel%20Astravane%20%E2%80%94%20Portrait%20officiel.png)
+
+[Galerie complète : visage, tenue aristocratique, exploration, forge, combat, lecture et manifestations draconiques](../08%20%E2%80%94%20Illustrations/Personnages/Kael%20vel%20Astravane/Galerie%20%E2%80%94%20Kael%20vel%20Astravane.md).
+
+Ces visuels fournis par le joueur complètent la référence morphologique 360° ; ils ne changent pas les caractéristiques canoniques ni le statut social, et ne fixent aucune tenue active.

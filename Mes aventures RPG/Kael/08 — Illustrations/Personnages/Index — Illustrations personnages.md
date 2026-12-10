@@ -18,3 +18,10 @@ statut_documentaire: index
 
 
 Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.
+
+## Kael et la maison Astravane — ajouts du 10 décembre 2026
+
+- [Galerie de Kael vel Astravane](Kael%20vel%20Astravane/Galerie%20%E2%80%94%20Kael%20vel%20Astravane.md)
+- [Portrait familial en pied](Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20familial%20en%20pied.png)
+- [Portrait ducal](Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20ducal.png)
+- [Registre des références visuelles Astravane](Registre%20%E2%80%94%20R%C3%A9f%C3%A9rences%20visuelles%20Astravane.md)

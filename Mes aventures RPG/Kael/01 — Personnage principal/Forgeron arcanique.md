@@ -41,3 +41,9 @@ Rang personnel A minimum, connaissance du mana, formation métallurgique et prat
 
 ## Coûts validés
 Six passives gratuites ; six actives tarifées par kg et coefficient de rareté dans [[Barème énergétique de Kael]].
+
+## Illustration de la profession
+
+![Kael vel Astravane — Forge arcanique](../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Kael/Kael%20vel%20Astravane%20%E2%80%94%20Forge%20arcanique.png)
+
+Représentation de Kael à l'enclume. Aucune fabrication, utilisation de compétence ou acquisition n'est enregistrée par cette illustration.
