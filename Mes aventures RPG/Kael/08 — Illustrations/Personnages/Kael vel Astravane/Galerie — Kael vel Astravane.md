@@ -63,3 +63,15 @@ Trois vues illustratives des manifestations draconiques et de l'apparence de Kae
 ![Kael vel Astravane — Tenue de ville J2](Kael%20vel%20Astravane%20%E2%80%94%20Tenue%20de%20ville%20J2.webp)
 
 Génération originale du 12 décembre 2026 ; WebP 1024 × 1536, version 1. Référence de la tenue classique portée le 1 Givréal 1843 TC au matin, avant la Guilde. Les ornements visuels ne constituent pas de nouveaux équipements ni de bonus. La morphologie officielle reste prioritaire.
+
+## Kael vel Astravane — Tenue professionnelle (J3)
+
+![Kael vel Astravane — Tenue professionnelle J3](Kael%20vel%20Astravane%20%E2%80%94%20Tenue%20professionnelle%20J3.webp)
+
+Génération originale du 12 décembre 2026 ; WebP 1024 × 1536, version 1. Tenue portée au matin du 2 Givréal 1843 TC : veste bleu nuit, chemise gris perle, pantalon anthracite, bottines noires. Aucun bonus ou équipement supplémentaire.
+
+## Guerrier draconique en tenue d’apparat — illustration à identifier
+
+![Guerrier draconique en tenue d’apparat](Guerrier%20draconique%20en%20tenue%20d%E2%80%99apparat.png)
+
+Fichier original PNG déplacé depuis la racine de la campagne ; ajout du 12 décembre 2026. Identité précise et statut officiel non confirmés ; ne modifie pas le canon.
