@@ -25,3 +25,7 @@ Les fiches du monde sont des références ; elles ne constituent pas des acquisi
 - [Portrait familial en pied](Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20familial%20en%20pied.png)
 - [Portrait ducal](Maison%20Astravane/Maison%20Astravane%20%E2%80%94%20Portrait%20ducal.png)
 - [Registre des références visuelles Astravane](Registre%20%E2%80%94%20R%C3%A9f%C3%A9rences%20visuelles%20Astravane.md)
+
+## Erwan Lestrel — 12 décembre 2026
+
+- [Erwan Lestrel — Portrait officiel.webp](Erwan%20Lestrel%20%E2%80%94%20Portrait%20officiel.webp) — portrait officiel v1, génération originale, WebP 1000 × 1500. Humain adulte en livrée de majordome dans un intérieur palatial lumineux. Lié à sa fiche individuelle ; aucune illustration précédente remplacée.

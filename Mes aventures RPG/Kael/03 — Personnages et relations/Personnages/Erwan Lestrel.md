@@ -1,11 +1,44 @@
 # Erwan Lestrel
 
+![Portrait officiel d’Erwan Lestrel](../../08%20%E2%80%94%20Illustrations/Personnages/Erwan%20Lestrel%20%E2%80%94%20Portrait%20officiel.webp)
+
 Création déléguée et prévalidée par le Fondateur, J2.
 
 Humain, homme, 26 ans, né le 12 Bruméal 1817 TC à Astravelle. 183 cm, 78 kg, silhouette athlétique élancée, cheveux châtains courts, yeux noisette, peau claire, barbe courte soignée. Livrée bleu nuit, gilet gris argent, chemise blanche, chaussures noires. Majordome personnel choisi par Kael à ses 18 ans, ancien valet formé au service ducal. Logement de fonction au palais, salaire 180000 P/mois payé par intendance ducale, aucune dépense Kael. Épargne personnelle 2,1M P, pas de dette connue. Père relieur, mère couturière, famille à Astravelle.
 
-Rang personnel F ; classe aucune acquise ; profession Majordome [C] niveau 24, EXP 240/1618. Statistiques permanentes proposées dans le cadre délégué : FOR 35 VIT 40 END 48 AGI 45 SAG 58 PER 54 ; maxima HP400 MP580 EP480. Capital à vérifier contre barème de naissance avant usage mécanique. Aptitudes humaines selon Codex, universelles Identification, Traduction, Communication, Cartographie, Méditation selon acquisition ; compétences professionnelles qualitatives : organisation domestique, intendance, protocole, gestion d'agenda, discrétion, coordination du personnel ; aucune capacité de combat spéciale. Raretés et coûts individuels non chiffrés avant vérification. Terminal personnel, clés autorisées, carnet, livrée ; aucun accès automatique au Stockage ni aux secrets de classe.
+## SYSTÈME — État au J2
+
+Décision du Fondateur : rang personnel E et attribution d'une classe. Création déléguée : humain commun né au rang E ; classe Gardien de proximité [D], niveau 18, EXP 0/1018 ; profession Majordome [C], niveau 24, EXP 240/1618, inchangée. Aucun titre actif établi. Ces niveaux sont son état de création, sans événement d'ascension ni récompense jouée.
+
+Classe défensive spécialisée dans la protection rapprochée et l’évacuation de personnes, cohérente avec une formation de sécurité complémentaire au service ducal. Il n'est ni garde du corps officiel de Kael ni combattant de première ligne.
+
+| Statistique | Permanente |
+|---|---:|
+| FOR | 70 |
+| VIT | 80 |
+| END | 93 |
+| AGI | 85 |
+| SAG | 116 |
+| PER | 115 |
+| Total | 559 |
+
+Capital : base individuelle de création 60 points ; capital de naissance E = 99 × 2 (classe fictive D) + 99 × 2 (profession fictive D) = 396 ; gains de classe 17 × 2 = 34 ; gains de profession 23 × 3 = 69. Total 559. Répartition axée sur l'observation, l'endurance et la maîtrise du mana. Les anciennes statistiques proposées au rang F sont remplacées, non cumulées.
+
+Ressources maximales : HP 800 ; MP 1160 ; EP 930. Aucun bonus d'équipement établi.
+
+### Compétences de classe
+
+- Vigilance rapprochée [D], passive : entraînement à repérer les mouvements suspects et les dangers immédiats dans son champ perceptif ; ne révèle ni intentions ni individus dissimulés automatiquement.
+- Égide de proximité [D], active : dépense 30 MP pour former un écran de mana défensif devant lui ou un allié immédiatement adjacent ; absorption limitée par sa maîtrise, sa réserve et le rang de l'attaque ; peut céder.
+- Interposition [E], active : dépense 20 EP pour s'interposer rapidement entre un allié proche et une menace qu'il a perçue ; ne téléporte pas, ne garantit pas l'interception.
+- Retrait protégé [E], passive : facilite la coordination et les déplacements défensifs avec un allié consentant ; n'accorde pas d'invulnérabilité.
+
+### Race, universelles et profession
+
+Humain commun : Stockage (capacité 2 × (1 + 116/100) = 4,32 m³ ; objets non vivants seulement), Adaptabilité, aptitudes humaines selon Codex. Identification et Traduction acquises par intégration ; Communication acquise, utilisée avec le terminal. Cartographie et Méditation non confirmées. Compétences professionnelles qualitatives : organisation domestique, intendance, protocole, gestion d'agenda, discrétion, coordination du personnel. Aucun accès au Stockage de Kael ni à ses secrets de classe.
+
+Terminal personnel, clés autorisées, carnet, livrée.
 
 Personnalité : calme, précis, humour discret, loyal sans servilité, sait contredire Kael en privé, aime la lecture et les promenades. Aspire à diriger un jour une intendance indépendante, conserve vie privée et liberté de refuser. Ami et confident de Kael, tutoiement de Kael envers Erwan, vouvoiement d'Erwan en retour. En privé seulement : intimité physique occasionnelle consensuelle entre adultes, sans amour ni exclusivité, secret absolu ; aucune obligation liée à son emploi. Aucun tiers informé. Ne connaît pas automatiquement la classe MY. Séparer vie professionnelle et privée.
 
-J2 06h03 message Kael réveillé, petit déjeuner, voiture pour Guilde 9h ; 06h04 réponse : voiture prévue 8h15, demande lieu du petit déjeuner. Aucun paiement. Portrait à créer.
+J2 06h03 message Kael réveillé, petit déjeuner, voiture pour Guilde 9h ; 06h04 réponse : voiture prévue 8h15, demande lieu du petit déjeuner. Aucun paiement. Portrait officiel v1 généré et intégré le 12 décembre 2026 ; 1000 × 1500 px, WebP, original issu de la génération du portrait « Majordome noble dans un palais lumineux.png ».
