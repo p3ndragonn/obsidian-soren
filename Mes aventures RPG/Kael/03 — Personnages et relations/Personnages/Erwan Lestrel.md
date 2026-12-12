@@ -42,3 +42,7 @@ Terminal personnel, clés autorisées, carnet, livrée.
 Personnalité : calme, précis, humour discret, loyal sans servilité, sait contredire Kael en privé, aime la lecture et les promenades. Aspire à diriger un jour une intendance indépendante, conserve vie privée et liberté de refuser. Ami et confident de Kael, tutoiement de Kael envers Erwan, vouvoiement d'Erwan en retour. En privé seulement : intimité physique occasionnelle consensuelle entre adultes, sans amour ni exclusivité, secret absolu ; aucune obligation liée à son emploi. Aucun tiers informé. Ne connaît pas automatiquement la classe MY. Séparer vie professionnelle et privée.
 
 J2 06h03 message Kael réveillé, petit déjeuner, voiture pour Guilde 9h ; 06h04 réponse : voiture prévue 8h15, demande lieu du petit déjeuner. Aucun paiement. Portrait officiel v1 généré et intégré le 12 décembre 2026 ; 1000 × 1500 px, WebP, original issu de la génération du portrait « Majordome noble dans un palais lumineux.png ».
+
+
+## Affiliation administrative — J2
+Guilde des Aventuriers : inscription consentie au grade Cuivre (1/9), 1er Givréal 1843 TC, Astravelle, vers 10h40. Souhaite accompagner occasionnellement Kael et acquérir de l'expérience. Aucun contrat accepté ; éventuels frais non établis.
