@@ -43,7 +43,7 @@ Sexe : masculin. Origine : Eldoria.
 Cette planche sans équipement est la référence officielle de morphologie pour les futures illustrations. Elle ne fixe pas de tenue ou d'équipement de départ.
 
 ## 2 — Statut du SYSTÈME
-Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour tout l'entourage. Profession publique : [[Forgeron arcanique]] [S], niveau 37. EXP et états courants à définir ; titres validés dans [[Titres de Kael]]. Statistiques initiales validées : FOR 550, VIT 480, END 600, AGI 420, SAG 850, PER 424. HP max 4800, MP max 8500, EP max 6000. Capital 3324, points disponibles 0. Voir [[Statistiques initiales de Kael]].
+Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour tout l'entourage. Profession publique : [[Forgeron arcanique]] [S], niveau 37. EXP initiale validée : classe 150/1300, profession 350/3412 ; après J1 : 152/1300 et 710/3412 (voir [[Registre de progression]]) ; états courants à définir ; titres validés dans [[Titres de Kael]]. Statistiques initiales validées : FOR 550, VIT 480, END 600, AGI 420, SAG 850, PER 424. HP max 4800, MP max 8500, EP max 6000. Capital 3324, points disponibles 0. Voir [[Statistiques initiales de Kael]].
 ## 3 — Compétences et capacités
 32 aptitudes naturelles, cinq compétences raciales validées ; 16 compétences de classe acquises (8 actives, 8 passives), voir [[Souverain des Dimensions]]. 12 compétences professionnelles acquises (6 passives, 6 actives), voir [[Forgeron arcanique]]. 5 compétences universelles et 25 complémentaires validées, voir [[Compétences universelles et complémentaires de Kael]]. Total : 63 compétences et 32 aptitudes naturelles distinctes.
 ## 4 — Équipement et possessions
