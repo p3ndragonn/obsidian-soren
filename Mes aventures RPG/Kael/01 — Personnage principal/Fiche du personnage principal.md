@@ -111,3 +111,10 @@ Voir [[Référentiel du domaine dimensionnel de Kael]]. Nom non défini, aucun d
 [Galerie complète : visage, tenue aristocratique, exploration, forge, combat, lecture et manifestations draconiques](../08%20%E2%80%94%20Illustrations/Personnages/Kael%20vel%20Astravane/Galerie%20%E2%80%94%20Kael%20vel%20Astravane.md).
 
 Ces visuels fournis par le joueur complètent la référence morphologique 360° ; ils ne changent pas les caractéristiques canoniques ni le statut social, et ne fixent aucune tenue active.
+
+
+## Affiliations administratives — décision du Fondateur J2
+- Guilde des Aventuriers : Fer (3/9).
+- Guilde des Artisans : Fer (3/9).
+- Ordre des Experts : Or (5/9).
+Grades distincts des rangs SYSTÈME ; aucun gain de statistiques.
