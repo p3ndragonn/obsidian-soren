@@ -118,3 +118,6 @@ Liquidités 18000000000 P ; immobilier 9000000000 ; participations 12000000000 ;
 
 ## Validation financière du Fondateur — 9 décembre 2026
 Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavian et Cyran intégralement validés sans modification. Aucun mouvement financier joué. Les biens précis et leurs localisations restent à détailler. Informations privées réservées au Fondateur ; aucune connaissance automatique pour Kael.
+
+## Clôture J2
+Classe B51 2400/6100, profession A82 4300/14842, gains 0/0. Dîner familial, a vu photos des commandes et démonstrations de cristaux ; ignore classe/titre secrets. Déjeuner J3 avec Kael puis couturier avec Erwan. Indépendance résidentielle de Kael non arrêtée. Aucune dépense personnelle attestée.

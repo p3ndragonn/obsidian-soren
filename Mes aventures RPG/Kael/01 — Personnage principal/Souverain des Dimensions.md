@@ -1,6 +1,6 @@
 # Souverain des Dimensions [MY]
 
-Validé par le Fondateur le 2026-12-09. Confidentiel : Kael et SYSTÈME uniquement ; aucun proche informé. Rang personnel A, classe niveau 21, 16 compétences acquises, maîtrise qualitative variable. Rareté MY indépendante de la puissance ; aucune évolution de rareté obligatoire. Ascension A vers S : classe et profession niveau 100, leurs deux quêtes réussies, acceptation en salle blanche ; niveaux réinitialisés selon règlement.
+Validé par le Fondateur le 2026-12-09. Confidentiel : Kael, SYSTÈME et Erwan autorisé depuis J2. Rang personnel A, classe niveau 21, 16 compétences acquises, maîtrise qualitative variable. Rareté MY indépendante de la puissance ; aucune évolution de rareté obligatoire. Ascension A vers S : classe et profession niveau 100, leurs deux quêtes réussies, acceptation en salle blanche ; niveaux réinitialisés selon règlement.
 
 ## Description
 Mage spatial polyvalent, mana (MP). Cinq piliers : manipulation spatiale, déplacement dimensionnel, création dimensionnelle, protection dimensionnelle, combat spatial. Souverain est un nom de classe, aucun titre politique.
@@ -38,7 +38,7 @@ Propriété du créateur, accès autorisés individuellement ou collectivement ;
 Stockage complémentaire ; Adaptabilité facilite apprentissage ; Écailles protection physique ; Souffle spatial combinaison offensive ; Éveil renforce potentiel racial. Aucun cumul automatique. Mana, concentration, préparation, opposition et maîtrise limitent les effets. Aucun soin, résurrection, temps, création de matière, contrôle mental ou amélioration physique automatique. Coûts numériques, portées et entretien validés dans [[Barème énergétique de Kael]] ; volume initial non attribué ; succession définie dans [[Référentiel du domaine dimensionnel de Kael]].
 
 ## Secret
-Kael cache sa classe à tout son entourage, y compris famille et Cyran. Personne autour de lui ne dépasse la rareté S en classe. Les téléportations sont rares et très coûteuses, habituellement via portails fixes ; révéler ses capacités risquerait de compromettre sa liberté par pressions économiques, politiques et stratégiques. Aucun PNJ ne connaît automatiquement ce secret. Identification ordinaire ne révèle jamais automatiquement classe, profession ou statistiques. Classe de couverture éventuelle non définie.
+Kael cache sa classe à son entourage, y compris famille et Cyran ; Erwan est la seule exception depuis J2. Personne autour de lui ne dépasse la rareté S en classe. Les téléportations sont rares et très coûteuses, habituellement via portails fixes ; révéler ses capacités risquerait de compromettre sa liberté par pressions économiques, politiques et stratégiques. Aucun PNJ ne connaît automatiquement ce secret. Identification ordinaire ne révèle jamais automatiquement classe, profession ou statistiques. Classe de couverture éventuelle non définie.
 
 ## Coûts validés
 Les huit passives sont gratuites. Les huit actives suivent les tarifs, portées et conditions de [[Barème énergétique de Kael]]. Le sort du domaine à la mort est défini dans [[Référentiel du domaine dimensionnel de Kael]].
@@ -67,3 +67,7 @@ Verrouillage 50 MP, déverrouillage 20, surveillance active 10/min, réparation 
 Dimension stabilisée survit au créateur ; résidents peuvent subsister selon ressources ; portails fixes opérationnels restent utilisables. Administration personnelle du défunt cesse. Successeur compatible désignable du vivant, droits limités sans transfert de classe ni compétences. Sans successeur, dimension orpheline persistante sans souverain actif. Aucun successeur désigné. Modalités techniques de compatibilité et désignation non chiffrées.
 ## État initial
 Aucun noyau, volume, accès, résident, infrastructure, dépense, consommation de mana ou EXP. Titre Fondateur d'un Monde non acquis. Création exclusivement lors d'une action du joueur.
+
+
+## Clôture J2
+Niveau 21, 154/1300 EXP (+2 translations). Erwan connaît le nom, rang et description générale, pas le détail exhaustif ; pacte signé, titre réactivé avec exception. Aucun nouveau domaine ou compétence.

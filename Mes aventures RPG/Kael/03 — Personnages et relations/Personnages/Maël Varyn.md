@@ -241,3 +241,6 @@ Aedan et Maël restent des amis de très longue date, frères de cœur, avec des
 
 ## Situation actuelle — 30 Cendréor 1843 TC (prime sur les sections historiques)
 68 ans, rang B ; associé et directeur d'ARCHE Technologies, 27,5 % du capital. Missions de qualification et seconde unité auxiliaire réalisées pendant l'ellipse. Classe A39 850/3748, profession A49 1000/5668, +150 points affectés ; FOR447 VIT475 END545 AGI532 SAG698 PER703, total3400, HP4750 MP6980 EP5450 base, zéro libre. Ressources courantes non mesurées. Aedan frère de cœur et non partenaire amoureux ; Eryan ami et collègue autonome. Référence statistique de départ reste une projection de son parcours ancien. Aucun contact Kael. Voir [[Mes aventures RPG/Kael/07 — Règles et secrets/Registre réservé au Fondateur/ARCHE — Situation au 30 Cendréor 1843 TC]].
+
+## 1 Givréal 1843 TC — campagne Kael, J2
+Classe A39 850/3748, profession A49 1000/5668, gains J2 documentés 0/0. Échanges directs avec Kael, tutoiement ; connaît âge 20, hybridation, profession S, portfolio (sept présentations, détails secrets non communiqués), projet atelier hybride manuel 200M installation. Invitation 7–11 Givréal, Kael et Erwan, confirmation administrative et logistique attendue ; Cyran indisponible. Aucune visite réalisée, aucun paiement/commande. Ne connaît ni classe MY, ni titre, ni pacte Erwan.

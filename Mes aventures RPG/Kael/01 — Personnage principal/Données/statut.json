@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "personnage_id": null,
+  "personnage_id": "kael",
   "branche": "principale",
-  "rang_personnel": null,
+  "rang_personnel": "A",
   "classe": {
-    "rarete": null,
-    "niveau": null,
-    "exp": null
+    "rarete": "MY",
+    "niveau": 21,
+    "exp": 154
   },
   "profession": {
-    "rarete": null,
-    "niveau": null,
-    "exp": null
+    "rarete": "S",
+    "niveau": 37,
+    "exp": 870
   },
   "permanentes": {
-    "FOR": null,
-    "VIT": null,
-    "END": null,
-    "AGI": null,
-    "SAG": null,
-    "PER": null
+    "FOR": 550,
+    "VIT": 480,
+    "END": 600,
+    "AGI": 420,
+    "SAG": 850,
+    "PER": 424
   },
   "equipement": {
     "FOR": null,
@@ -32,20 +32,24 @@
   "ressources": {
     "HP": {
       "actuelle": null,
-      "base": null,
-      "maximum": null
+      "base": 4800,
+      "maximum": 5040
     },
     "MP": {
       "actuelle": null,
-      "base": null,
-      "maximum": null
+      "base": 8500,
+      "maximum": 8920
     },
     "EP": {
       "actuelle": null,
-      "base": null,
-      "maximum": null
+      "base": 6000,
+      "maximum": 6300
     }
   },
-  "titres_actifs": [],
-  "points_libres": null
+  "titres_actifs": [
+    "heritier-deux-natures",
+    "source-interieure",
+    "celui-qui-se-cache"
+  ],
+  "points_libres": 0
 }

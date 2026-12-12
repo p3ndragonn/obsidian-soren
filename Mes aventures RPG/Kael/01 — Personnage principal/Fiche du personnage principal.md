@@ -43,7 +43,7 @@ Sexe : masculin. Origine : Eldoria.
 Cette planche sans équipement est la référence officielle de morphologie pour les futures illustrations. Elle ne fixe pas de tenue ou d'équipement de départ.
 
 ## 2 — Statut du SYSTÈME
-Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour tout l'entourage. Profession publique : [[Forgeron arcanique]] [S], niveau 37. EXP initiale validée : classe 150/1300, profession 350/3412 ; après J1 : 152/1300 et 710/3412 (voir [[Registre de progression]]) ; états courants à définir ; titres validés dans [[Titres de Kael]]. Statistiques initiales validées : FOR 550, VIT 480, END 600, AGI 420, SAG 850, PER 424. HP max 4800, MP max 8500, EP max 6000. Capital 3324, points disponibles 0. Voir [[Statistiques initiales de Kael]].
+Rang personnel initial : A. Classe : [[Souverain des Dimensions]] [MY], niveau 21, secrète pour l'entourage sauf Erwan depuis J2. Profession publique : [[Forgeron arcanique]] [S], niveau 37. EXP initiale validée : classe 150/1300, profession 350/3412 ; après J1 : 152/1300 et 710/3412 ; après J2 : 154/1300 et 870/3412 (voir [[Registre de progression]]) ; états courants à définir ; titres validés dans [[Titres de Kael]]. Statistiques initiales validées : FOR 550, VIT 480, END 600, AGI 420, SAG 850, PER 424. HP max 4800, MP max 8500, EP max 6000. Capital 3324, points disponibles 0. Voir [[Statistiques initiales de Kael]].
 ## 3 — Compétences et capacités
 32 aptitudes naturelles, cinq compétences raciales validées ; 16 compétences de classe acquises (8 actives, 8 passives), voir [[Souverain des Dimensions]]. 12 compétences professionnelles acquises (6 passives, 6 actives), voir [[Forgeron arcanique]]. 5 compétences universelles et 25 complémentaires validées, voir [[Compétences universelles et complémentaires de Kael]]. Total : 63 compétences et 32 aptitudes naturelles distinctes.
 ## 4 — Équipement et possessions
@@ -118,3 +118,7 @@ Ces visuels fournis par le joueur complètent la référence morphologique 360°
 - Guilde des Artisans : Fer (3/9).
 - Ordre des Experts : Or (5/9).
 Grades distincts des rangs SYSTÈME ; aucun gain de statistiques.
+
+
+## Clôture J2 — état vivant
+Rang A, classe MY21 154/1300, profession S37 870/3412 ; gains +2/+160, aucun niveau ni point libre ajouté. Statistiques permanentes et titres inchangés. Liquidités 1 503 997 440 P ; deux commandes B livrées, 4 M P encaissés et 200 000 en nature, aucun compte bancaire professionnel distinct. Kael Fer (aventuriers), Fer (artisans), Or (experts). Erwan seul autorisé à connaître classe et titre secret par pacte SYSTÈME ; entourage familial ignore leur nom. Cristaux de mana chargés S ≈176, vrais spatiaux S 2 ; Argentis S en dépôt guilde, reste Kael. Voir [[Sauvegarde — Jour 2]], [[Registre de progression]], [[Comptabilité personnelle]] et [[Inventaire actuel]]. Voyage ARCHE Kharvoss 7–11 Givréal avec Erwan, confirmation administrative attendue ; atelier non décidé.

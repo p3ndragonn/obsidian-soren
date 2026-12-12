@@ -1,16 +1,2 @@
----
-type: registre
-campagne: Kael
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
----
-
-# Classe et Profession
-
-À définir durant la création du nouveau personnage ; aucune valeur ni acquisition de l'ancien PJ n'est transférée.
+# Classe et Profession — état J2
+Rang A ; [[Souverain des Dimensions]] MY niveau 21, 154/1300 EXP (secret, Erwan seul autorisé) ; [[Forgeron arcanique]] S niveau 37, 870/3412 EXP (public). Aucun niveau, rang ou compétence nouveau. Voir [[Registre de progression]].

@@ -5,7 +5,7 @@ Décision du Fondateur du 9 décembre 2026. Trois titres acquis et actifs, deux 
 ## La Source Intérieure [A]
 Évolutif. Récupération naturelle au moins 100 MP et 50 EP/min, Méditation A ou supérieure. Récupération MP et EP +25 %, HP +10 %.
 ## Celui qui se cache [EX]
-Secret. Attribution par le Fondateur pour préserver la confidentialité de la classe exceptionnelle. Passif gratuit. Cache classe et rareté, signatures magiques et grande partie des manifestations visuelles et énergétiques des compétences de classe aux personnes non autorisées ; protège contre analyses visant la classe. Autorisations individuelles révocables à volonté, aucune personne autorisée initialement. Conséquences physiques perceptibles, ni invisibilité corporelle ni modification des souvenirs. Actif par défaut (convention de mise en œuvre du narrateur). Aucun bonus statistique.
+Secret. Attribution par le Fondateur pour préserver la confidentialité de la classe exceptionnelle. Passif gratuit. Cache classe et rareté, signatures magiques et grande partie des manifestations visuelles et énergétiques des compétences de classe aux personnes non autorisées ; protège contre analyses visant la classe. Autorisations individuelles révocables à volonté, aucune personne autorisée initialement ; depuis J2, Erwan Lestrel seul autorisé. Conséquences physiques perceptibles, ni invisibilité corporelle ni modification des souvenirs. Actif par défaut (convention de mise en œuvre du narrateur). Aucun bonus statistique.
 ## Cumul
 Maximum cinq actifs, possession illimitée. Bonus statistiques additifs sur base permanente, arrondi inférieur ; réductions de coûts multiplicatives, arrondi supérieur final. Changement gratuit hors combat, délai 60 secondes entre changements. EXP uniquement future ; hausse des maxima ne remplit pas les jauges. Inactifs sans effet. Secrets non divulgués automatiquement.
 ## État effectif
@@ -19,3 +19,7 @@ Coûts raciaux effectifs MP/EP : Stockage, Adaptabilité, Écailles 0 ; Souffle 
 - Créateur de Merveilles [EX] : concevoir et fabriquer objet Unique.
 - Le Premier Pas vers l'Éternité [S] : réussir première ascension personnelle.
 Bonus futurs non définis. Aucun événement, EXP ou paiement attribué.
+
+
+## J2
+Désactivation privée temporaire, présentation du titre et de la classe à Erwan sous pacte de confidentialité ; réactivation avec Erwan en exception. Trois titres actifs en clôture, effets inchangés.

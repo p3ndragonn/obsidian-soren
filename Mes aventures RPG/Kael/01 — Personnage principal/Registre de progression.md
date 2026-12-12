@@ -6,3 +6,28 @@ Barème officiel : 100 + 20(n−1) + 2(n−1)². Gains arbitrés selon difficult
 - Kael profession S niv.37 : +120 cristal composite, +80 corps du sceptre, +90 Zéphyr, +70 Borée (procédé répété), total +360 EXP ; seuil 3412. Pas de double comptage à la livraison. Solde initial 350 EXP validé par le Fondateur ; solde actuel 710/3412. Aucun passage de niveau.
 - Cyran classe B niv.38 : aucun gain démontré ; 880/3578 inchangé. Profession B niv.49 : +60 EXP pour étude expérimentale préliminaire du cristal spatial, 1760/5668 (seuil historique de fiche conservé, formule officielle donne 5668). Aucun niveau gagné.
 - Autres PNJ : aucun gain quantifiable établi ; activités hors scène inconnues. Pas de points de statistiques attribués sans niveau confirmé. Aucun changement de compétence ou rang.
+
+## Jour 2 — 1 Givréal 1843 TC — clôture
+Arbitrage MJ selon règlement p. 6 et annexe C art. C.2–C.5. Répétitions simples : précédent J1, 1 EXP/translation. Pour les activités techniques non létales, convention historique D/Q/N/A (difficulté, qualité, nouveauté, apprentissage, chacun 0–3 ; 10 EXP/point), sans multiplicateur létal. Aucun crédit pour cadeaux, achat, rendez-vous à venir ou simple présence.
+
+| Personnage | Classe avant → après | Gain | Profession avant → après | Gain |
+|---|---|---:|---|---:|
+| Kael | MY21 152 → 154/1300 | 2 | S37 710 → 870/3412 | 160 |
+| Erwan | D18 0 → 0/1018 | 0 | C24 240 → 270/1618 | 30 |
+| Cyran | B38 880 → 880/3578 | 0 | B49 1760 → 1800/5668 | 40 |
+| Tavian | B46 1250/5050 inchangé | 0 | C32 900/2642 inchangé | 0 |
+| Serath | A67 3100/10132 inchangé | 0 | A74 5400/12218 inchangé | 0 |
+| Isalthe | B51 2400/6100 inchangé | 0 | A82 4300/14842 inchangé | 0 |
+| Maël | A39 850/3748 inchangé | 0 | A49 1000/5668 inchangé | 0 |
+| Elian Voss | +40, niveau et solde inconnus | 40 | inconnue | 0 |
+| Lyssandra Vaelis | +30, niveau et solde inconnus | 30 | inconnue | 0 |
+| Autres intervenants (accueil guilde, librairie, restaurant, personnel, contacts Garrick/Nérissa/Vaeren si réponse) | aucune activité de classe qualifiante documentée | 0 | aucune progression chiffrable, baselines inconnues | 0 |
+
+Détail :
+- Kael classe : +2 pour deux translations personnelles en privé (30 MP chacune) ; cristaux externes exclus de cette voie. Profession : liaison semi-unique, montage final, calibration et essais du sceptre +90 (2/3/2/2) ; contrôle fonctionnel de la paire monobloc et validation en conditions client +30 (0/2/0/1) ; expérimentation du cristal chargé, transfert d'usage à un humain non spatial +40 (1/1/1/1). Les fabrications J1, présentation Argentis, portfolio, prospection seule et dons ne sont pas recrédités.
+- Erwan : +30 profession (1/1/0/1) pour coordination particulière des déplacements, agenda, préparation du voyage et adaptation aux obligations professionnelles ; service routinier non crédité. Téléportation par consommable externe, première expérience qualitative, pas de compétence spatiale ni gain dans sa classe de protection. Entraînement prévu non réalisé.
+- Cyran : +40 profession (1/1/1/1) pour analyse complémentaire effectivement discutée et confrontation aux observations de cristaux chargés ; les +60 J1 ne sont pas répétés. Commande d'Académie et recherches futures non créditées.
+- Elian : +40 classe (1/2/0/1) pour manipulation contrôlée, liaison et apprentissage pratique du sceptre à son mana ; Lyssandra +30 classe (1/1/0/1) pour prise en main et essais des deux dagues. Gains acquis uniquement en delta ; barres/éventuels niveaux et points impossibles à établir avant connaissance des soldes initiaux. Aucun gain professionnel déduit.
+- Autres : échanges familiaux, relationnels ou commerciaux ordinaires ; aucun travail qualifiant supplémentaire attesté. Activités autonomes hors scène inconnues.
+
+Aucun passage de niveau sur les sept fiches dotées de soldes connus ; 0 point statistique disponible ajouté, aucune compétence, aucun titre ni rang nouveau. Liquidation J2 unique, ne pas recréditer.

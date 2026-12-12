@@ -4,11 +4,11 @@
 
 Création déléguée et prévalidée par le Fondateur, J2.
 
-Humain, homme, 26 ans, né le 12 Bruméal 1817 TC à Astravelle. 183 cm, 78 kg, silhouette athlétique élancée, cheveux châtains courts, yeux noisette, peau claire, barbe courte soignée. Livrée bleu nuit, gilet gris argent, chemise blanche, chaussures noires. Majordome personnel choisi par Kael à ses 18 ans, ancien valet formé au service ducal. Logement de fonction au palais, salaire 180000 P/mois payé par intendance ducale, aucune dépense Kael. Épargne personnelle 2,1M P, pas de dette connue. Père relieur, mère couturière, famille à Astravelle.
+Humain, homme, 26 ans, né le 12 Bruméal 1817 TC à Astravelle. 183 cm, 78 kg, silhouette athlétique élancée, cheveux châtains courts, yeux noisette, peau claire, barbe courte soignée. Livrée bleu nuit, gilet gris argent, chemise blanche, chaussures noires. Majordome personnel choisi par Kael à ses 18 ans, ancien valet formé au service ducal. Logement de fonction au palais, salaire 180000 P/mois payé par intendance ducale, aucune dépense Kael. Épargne personnelle initiale 2,1M P ; après café et livres J2 : 2 098 470 P, pas de dette connue. Père relieur, mère couturière, famille à Astravelle.
 
 ## SYSTÈME — État au J2
 
-Décision du Fondateur : rang personnel E et attribution d'une classe. Création déléguée : humain commun né au rang E ; classe Gardien de proximité [D], niveau 18, EXP 0/1018 ; profession Majordome [C], niveau 24, EXP 240/1618, inchangée. Aucun titre actif établi. Ces niveaux sont son état de création, sans événement d'ascension ni récompense jouée.
+Décision du Fondateur : rang personnel E et attribution d'une classe. Création déléguée : humain commun né au rang E ; classe Gardien de proximité [D], niveau 18, EXP 0/1018 ; profession Majordome [C], niveau 24, EXP 270/1618 après +30 au J2. Aucun titre actif établi. Ces niveaux sont son état de création, sans événement d'ascension ni récompense jouée.
 
 Classe défensive spécialisée dans la protection rapprochée et l’évacuation de personnes, cohérente avec une formation de sécurité complémentaire au service ducal. Il n'est ni garde du corps officiel de Kael ni combattant de première ligne.
 
@@ -39,10 +39,14 @@ Humain commun : Stockage (capacité 2 × (1 + 116/100) = 4,32 m³ ; objets non v
 
 Terminal personnel, clés autorisées, carnet, livrée.
 
-Personnalité : calme, précis, humour discret, loyal sans servilité, sait contredire Kael en privé, aime la lecture et les promenades. Aspire à diriger un jour une intendance indépendante, conserve vie privée et liberté de refuser. Ami et confident de Kael, tutoiement de Kael envers Erwan, vouvoiement d'Erwan en retour. En privé seulement : intimité physique occasionnelle consensuelle entre adultes, sans amour ni exclusivité, secret absolu ; aucune obligation liée à son emploi. Aucun tiers informé. Ne connaît pas automatiquement la classe MY. Séparer vie professionnelle et privée.
+Personnalité : calme, précis, humour discret, loyal sans servilité, sait contredire Kael en privé, aime la lecture et les promenades. Aspire à diriger un jour une intendance indépendante, conserve vie privée et liberté de refuser. Ami et confident de Kael, tutoiement de Kael envers Erwan, vouvoiement d'Erwan en retour. En privé seulement : intimité physique occasionnelle consensuelle entre adultes, sans amour ni exclusivité, secret absolu ; aucune obligation liée à son emploi. Aucun tiers informé. Depuis le pacte J2, seul autorisé à connaître le nom, rang et description générale de la classe MY et le titre secret, sans détail exhaustif. Séparer vie professionnelle et privée.
 
 J2 06h03 message Kael réveillé, petit déjeuner, voiture pour Guilde 9h ; 06h04 réponse : voiture prévue 8h15, demande lieu du petit déjeuner. Aucun paiement. Portrait officiel v1 généré et intégré le 12 décembre 2026 ; 1000 × 1500 px, WebP, original issu de la génération du portrait « Majordome noble dans un palais lumineux.png ».
 
 
 ## Affiliation administrative — J2
 Guilde des Aventuriers : inscription consentie au grade Cuivre (1/9), 1er Givréal 1843 TC, Astravelle, vers 10h40. Souhaite accompagner occasionnellement Kael et acquérir de l'expérience. Aucun contrat accepté ; éventuels frais non établis.
+
+
+## Clôture J2
+Classe D18 0/1018 (+0) ; profession C24 270/1618 (+30) ; pas de nouvelle compétence ou point. Pacte SYSTÈME signé 13h47 : divulgations classe/titre bloquées ; volontaire : mana max −25 % 24h différé en danger, notification Kael ; accident/coercition sans sanction. Seul autorisé par le titre actif Celui qui se cache. Téléportation réussie via cristal consommable, aucun pouvoir acquis ; déséquilibre léger sans blessure. Préparation voyage 7–11 Givréal, éventuelle tenue sur compte ducal soumise à autorisation ; aucune dépense. Inscrit Cuivre, entraînement bihebdomadaire envisagé, aucun exercice réalisé. Souhaite épée courte, bouclier avant-bras autonome et cuir renforcé, aucun bien acheté. Reste libre de suivre Kael si déménagement. Dépenses personnelles café 80 + livres 1450, solde 2 098 470 P. Salaire ducal non encaissé ce jour. Réveil Kael prévu 07h00, calèche 08h15.

@@ -1,12 +1,100 @@
 {
   "schema_version": 1,
-  "comptes": [],
-  "transactions": [],
-  "solde_personnel": 1500000000,
-  "dettes": 0,
-  "patrimoine_materiel": 870424450,
-  "allocation_mensuelle": 5000000,
+  "comptes": [
+    {
+      "id": "kael-personnel",
+      "branche": "principale",
+      "solde_initial": "1500000000",
+      "solde_actuel": "1503997440",
+      "source": "Comptabilité personnelle.md"
+    },
+    {
+      "id": "erwan-personnel",
+      "branche": "principale",
+      "solde_initial": "2100000",
+      "solde_actuel": "2098470",
+      "source": "Erwan Lestrel.md"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx-1",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 1,
+      "date_univers": "30 Cendréor 1843 TC",
+      "montant": "-120",
+      "statut": "effectue",
+      "source": "Transactions.md — Transport public J1"
+    },
+    {
+      "id": "tx-2",
+      "compte_id": "erwan-personnel",
+      "branche": "principale",
+      "ordre": 2,
+      "date_univers": "1 Givréal 1843 TC",
+      "montant": "-80",
+      "statut": "effectue",
+      "source": "Transactions.md — Café payé par Erwan"
+    },
+    {
+      "id": "tx-3",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 3,
+      "date_univers": "1 Givréal 1843 TC",
+      "montant": "2400000",
+      "statut": "effectue",
+      "source": "Transactions.md — Elian Voss, sceptre"
+    },
+    {
+      "id": "tx-4",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 4,
+      "date_univers": "1 Givréal 1843 TC",
+      "montant": "1600000",
+      "statut": "effectue",
+      "source": "Transactions.md — Lyssandra Vaelis, dagues (numéraire)"
+    },
+    {
+      "id": "tx-5",
+      "compte_id": "erwan-personnel",
+      "branche": "principale",
+      "ordre": 5,
+      "date_univers": "1 Givréal 1843 TC",
+      "montant": "-1450",
+      "statut": "effectue",
+      "source": "Transactions.md — Livres personnels"
+    },
+    {
+      "id": "tx-6",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 6,
+      "date_univers": "1 Givréal 1843 TC",
+      "montant": "-2440",
+      "statut": "effectue",
+      "source": "Transactions.md — Déjeuner Kael et Erwan"
+    }
+  ],
+  "solde_personnel": "1503997440",
+  "dettes": "0",
+  "patrimoine_materiel": null,
+  "patrimoine_materiel_initial": "870424450",
+  "allocation_mensuelle": "5000000",
   "allocation_nombre_versements": 60,
-  "allocation_encaissee": 0,
-  "allocation_premiere_echeance": null
+  "allocation_encaissee": "0",
+  "allocation_premiere_echeance": null,
+  "reglements_en_nature": [
+    {
+      "date_univers": "1 Givréal 1843 TC",
+      "client": "Lyssandra Vaelis",
+      "montant_contractuel": "200000",
+      "estimation_matiere": "245000",
+      "objet": "lingot d’aérite défectueux 1,5 kg",
+      "source": "Registre professionnel de Kael.md",
+      "flux_monetaire": false
+    }
+  ]
 }

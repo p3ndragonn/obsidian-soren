@@ -1,5 +1,261 @@
 {
   "schema_version": 1,
-  "personnages": [],
-  "evenements": []
+  "personnages": [
+    {
+      "id": "kael",
+      "branche": "principale",
+      "classe": {
+        "rarete": "MY",
+        "niveau": 21,
+        "exp": 150
+      },
+      "profession": {
+        "rarete": "S",
+        "niveau": 37,
+        "exp": 350
+      }
+    },
+    {
+      "id": "cyran",
+      "branche": "principale",
+      "classe": {
+        "rarete": "B",
+        "niveau": 38,
+        "exp": 880
+      },
+      "profession": {
+        "rarete": "B",
+        "niveau": 49,
+        "exp": 1700
+      }
+    },
+    {
+      "id": "erwan",
+      "branche": "principale",
+      "classe": {
+        "rarete": "D",
+        "niveau": 18,
+        "exp": 0
+      },
+      "profession": {
+        "rarete": "C",
+        "niveau": 24,
+        "exp": 240
+      }
+    },
+    {
+      "id": "tavian",
+      "branche": "principale",
+      "classe": {
+        "rarete": "B",
+        "niveau": 46,
+        "exp": 1250
+      },
+      "profession": {
+        "rarete": "C",
+        "niveau": 32,
+        "exp": 900
+      }
+    },
+    {
+      "id": "serath",
+      "branche": "principale",
+      "classe": {
+        "rarete": "A",
+        "niveau": 67,
+        "exp": 3100
+      },
+      "profession": {
+        "rarete": "A",
+        "niveau": 74,
+        "exp": 5400
+      }
+    },
+    {
+      "id": "isalthe",
+      "branche": "principale",
+      "classe": {
+        "rarete": "B",
+        "niveau": 51,
+        "exp": 2400
+      },
+      "profession": {
+        "rarete": "A",
+        "niveau": 82,
+        "exp": 4300
+      }
+    },
+    {
+      "id": "mael",
+      "branche": "principale",
+      "classe": {
+        "rarete": "A",
+        "niveau": 39,
+        "exp": 850
+      },
+      "profession": {
+        "rarete": "A",
+        "niveau": 49,
+        "exp": 1000
+      }
+    },
+    {
+      "id": "elian-voss",
+      "branche": "principale",
+      "classe": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      },
+      "profession": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      }
+    },
+    {
+      "id": "lyssandra-vaelis",
+      "branche": "principale",
+      "classe": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      },
+      "profession": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      }
+    }
+  ],
+  "evenements": [
+    {
+      "id": "exp-1",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 1,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": 21,
+      "exp_avant": 150,
+      "gain_exp": 2,
+      "niveau_apres": 21,
+      "exp_apres": 152,
+      "source": "Registre de progression.md / Sauvegarde — Jour 1.md"
+    },
+    {
+      "id": "exp-2",
+      "personnage_id": "cyran",
+      "branche": "principale",
+      "ordre": 2,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 49,
+      "exp_avant": 1700,
+      "gain_exp": 60,
+      "niveau_apres": 49,
+      "exp_apres": 1760,
+      "source": "Registre de progression.md / Sauvegarde — Jour 1.md"
+    },
+    {
+      "id": "exp-3",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 3,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 37,
+      "exp_avant": 350,
+      "gain_exp": 360,
+      "niveau_apres": 37,
+      "exp_apres": 710,
+      "source": "Registre de progression.md / Sauvegarde — Jour 1.md"
+    },
+    {
+      "id": "exp-4",
+      "personnage_id": "elian-voss",
+      "branche": "principale",
+      "ordre": 4,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": null,
+      "exp_avant": null,
+      "gain_exp": 40,
+      "niveau_apres": null,
+      "exp_apres": null,
+      "source": "Registre de progression.md / Sauvegarde — Jour 2.md",
+      "exception": "Solde initial inconnu, delta acquis non recréditable ; niveau et points à déterminer lorsque connu."
+    },
+    {
+      "id": "exp-5",
+      "personnage_id": "lyssandra-vaelis",
+      "branche": "principale",
+      "ordre": 5,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": null,
+      "exp_avant": null,
+      "gain_exp": 30,
+      "niveau_apres": null,
+      "exp_apres": null,
+      "source": "Registre de progression.md / Sauvegarde — Jour 2.md",
+      "exception": "Solde initial inconnu, delta acquis non recréditable ; niveau et points à déterminer lorsque connu."
+    },
+    {
+      "id": "exp-6",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 6,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": 21,
+      "exp_avant": 152,
+      "gain_exp": 2,
+      "niveau_apres": 21,
+      "exp_apres": 154,
+      "source": "Registre de progression.md / Sauvegarde — Jour 2.md"
+    },
+    {
+      "id": "exp-7",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 7,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 37,
+      "exp_avant": 710,
+      "gain_exp": 160,
+      "niveau_apres": 37,
+      "exp_apres": 870,
+      "source": "Registre de progression.md / Sauvegarde — Jour 2.md"
+    },
+    {
+      "id": "exp-8",
+      "personnage_id": "erwan",
+      "branche": "principale",
+      "ordre": 8,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 24,
+      "exp_avant": 240,
+      "gain_exp": 30,
+      "niveau_apres": 24,
+      "exp_apres": 270,
+      "source": "Registre de progression.md / Sauvegarde — Jour 2.md"
+    },
+    {
+      "id": "exp-9",
+      "personnage_id": "cyran",
+      "branche": "principale",
+      "ordre": 9,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 49,
+      "exp_avant": 1760,
+      "gain_exp": 40,
+      "niveau_apres": 49,
+      "exp_apres": 1800,
+      "source": "Registre de progression.md / Sauvegarde — Jour 2.md"
+    }
+  ]
 }

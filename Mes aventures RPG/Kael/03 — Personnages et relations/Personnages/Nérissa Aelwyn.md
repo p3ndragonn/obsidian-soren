@@ -1,0 +1,2 @@
+# Nérissa Aelwyn
+Haute elfe, 86 ans, grade Or. Prospect rendez-vous 2 Givréal 10h Guilde ; paire bracelets foudre A, 12 M P, 20 jours, max250g chacun, pic800 MP, continu350/min chacun, pertes <8 %, réserve300 chacun, indépendants/synchronisés/combinés, protection chaleur/électricité, argent/violet ; anciens catalyseurs et échantillon à présenter. Questions envoyées. Aucun contrat/paiement. EXP documentée J2 0/0, niveaux inconnus.

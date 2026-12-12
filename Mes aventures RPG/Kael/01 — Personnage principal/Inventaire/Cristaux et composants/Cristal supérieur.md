@@ -18,3 +18,6 @@ Découpes des planches du 10 décembre 2026 ; les descriptions et références o
 Identification indicative selon l’ordre et la forme.
 
 [Index des illustrations contextuelles et provenance](../../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)
+
+## Clôture J2
+Stock actuel : 29 unités. Quantité initiale ci-dessus conservée à titre historique.

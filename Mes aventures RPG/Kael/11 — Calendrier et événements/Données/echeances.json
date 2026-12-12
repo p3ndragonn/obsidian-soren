@@ -1,4 +1,85 @@
 {
   "schema_version": 1,
-  "evenements": []
+  "evenements": [
+    {
+      "id": "reveil-j3",
+      "branche": "principale",
+      "ordre_creation": 1,
+      "date_univers": "2 Givréal 1843 TC",
+      "heure": "07:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 2.md",
+      "titre": "Réveil Erwan"
+    },
+    {
+      "id": "caleche-j3",
+      "branche": "principale",
+      "ordre_creation": 2,
+      "date_univers": "2 Givréal 1843 TC",
+      "heure": "08:15",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 2.md",
+      "titre": "Calèche"
+    },
+    {
+      "id": "garrick-j3",
+      "branche": "principale",
+      "ordre_creation": 3,
+      "date_univers": "2 Givréal 1843 TC",
+      "heure": "09:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 2.md",
+      "titre": "RDV Garrick Valdren"
+    },
+    {
+      "id": "nerissa-j3",
+      "branche": "principale",
+      "ordre_creation": 4,
+      "date_univers": "2 Givréal 1843 TC",
+      "heure": "10:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 2.md",
+      "titre": "RDV Nérissa Aelwyn"
+    },
+    {
+      "id": "vaeren-j3",
+      "branche": "principale",
+      "ordre_creation": 5,
+      "date_univers": "2 Givréal 1843 TC",
+      "heure": "11:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 2.md",
+      "titre": "RDV Vaeren Duskhar"
+    },
+    {
+      "id": "isalthe-j3",
+      "branche": "principale",
+      "ordre_creation": 6,
+      "date_univers": "2 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 2.md",
+      "titre": "Déjeuner et couturier Isalthe et Erwan"
+    },
+    {
+      "id": "vente-j4",
+      "branche": "principale",
+      "ordre_creation": 7,
+      "date_univers": "3 Givréal 1843 TC",
+      "heure": "10:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 2.md",
+      "titre": "Vente matériaux (exposition 08h)"
+    },
+    {
+      "id": "arche-visite",
+      "branche": "principale",
+      "ordre_creation": 8,
+      "date_univers": "7 Givréal 1843 TC",
+      "heure": null,
+      "statut": "conditionnel",
+      "source": "Sauvegarde — Jour 2.md",
+      "titre": "Invitation ARCHE 7–11 Givréal, confirmation administrative attendue"
+    }
+  ]
 }

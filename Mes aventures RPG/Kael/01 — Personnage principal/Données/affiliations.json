@@ -1,8 +1,21 @@
 {
   "schema_version": 1,
-  "personnage_id": null,
+  "personnage_id": "kael",
   "branche": "principale",
-  "source": null,
-  "date_effet": null,
-  "affiliations": []
+  "source": "Sauvegarde — Jour 2.md",
+  "date_effet": "1 Givréal 1843 TC",
+  "affiliations": [
+    {
+      "organisation": "Guilde des Aventuriers",
+      "grade": "Fer"
+    },
+    {
+      "organisation": "Guilde des Artisans",
+      "grade": "Fer"
+    },
+    {
+      "organisation": "Ordre des Experts",
+      "grade": "Or"
+    }
+  ]
 }

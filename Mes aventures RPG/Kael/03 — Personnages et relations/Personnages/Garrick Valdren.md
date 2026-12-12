@@ -1,0 +1,2 @@
+# Garrick Valdren
+Humain, 42 ans, grade Or. Identité séparée du Garrick historique de Kharvoss, aucun lien établi. Prospect, rendez-vous 2 Givréal 09h Guilde salle d'entraînement ; épée deux mains terre A, 145–160 cm max6 kg, pic1200 MP, 450/min, pertes <12 %, 18 M P indicatifs, 15 jours souhaités, ancienne épée à présenter. Aucun contrat/paiement ni rencontre face à face J2. EXP J2 documentée 0/0, niveaux inconnus.

@@ -1,16 +1,2 @@
----
-type: registre
-campagne: Kael
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
----
-
-# Affiliations et grades administratifs
-
-À définir durant la création du nouveau personnage ; aucune valeur ni acquisition de l'ancien PJ n'est transférée.
+# Affiliations et grades administratifs — J2
+Kael : Guilde des Aventuriers Fer, Guilde des Artisans Fer, Ordre des Experts Or. Erwan Lestrel : inscription consentie Guilde des Aventuriers Cuivre au J2 vers 10h40. Aucun grade assimilé au rang personnel. Aucune mission nouvelle.

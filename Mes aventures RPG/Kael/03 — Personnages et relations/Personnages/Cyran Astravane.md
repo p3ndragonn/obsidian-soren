@@ -37,7 +37,7 @@ Les données textuelles du SYSTÈME et la morphologie validée priment sur les d
 - **Rang personnel :** A.
 - **Rang personnel de naissance :** A.
 - **Classe :** Tisseur des passages [B] — niveau 38, EXP 880/3578.
-- **Profession :** Architecte des réseaux spatiaux [B] — niveau 49, EXP 1700/5668.
+- **Profession :** Architecte des réseaux spatiaux [B] — niveau 49, EXP 1800/5668 après J1 +60 et J2 +40.
 - **Titres SYSTÈME actifs :** aucun établi ; titre social distinct.
 - **Statistiques permanentes initiales proposées** (pas de barème fixe racial ; aucune récompense jouée) :
 
@@ -118,3 +118,7 @@ Liquidités 3800000000 P ; immobilier 2000000000 ; participations 1200000000 ; m
 
 ## Validation financière du Fondateur — 9 décembre 2026
 Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavian et Cyran intégralement validés sans modification. Aucun mouvement financier joué. Les biens précis et leurs localisations restent à détailler. Informations privées réservées au Fondateur ; aucune connaissance automatique pour Kael.
+
+
+## Clôture J2
+Classe B38 880/3578, profession B49 1800/5668, aucun point. 14 cristaux mana chargés S donnés par Kael (dont 1 J1, reclassé depuis cristal spatial), propriété Cyran. Témoin déplacements de table et téléportation Erwan ; sait que Kael fabrique avec son propre mana et connaît sa particularité depuis longtemps ; ignore nom/rang classe, titre et détails du pacte. Recherche intrinsèque/structure et longévité humaine (VIT/ascension sans formule connue) envisagées, pas de résultat futur acquis. Indisponible voyage ARCHE suite commande urgente Académie. Dépenses J1 personnelles non intégralement chiffrées ; J2 aucun débit établi, valeur des dons inconnue.

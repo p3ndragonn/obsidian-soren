@@ -16,3 +16,6 @@ sources: []
 Non défini pour le nouveau personnage. Aucun objet, paiement, solde, dette ou droit de propriété transféré. Aucun mouvement enregistré.
 
 Allocation paternelle validée : 5 M P/mois ×60, 300 millions prévus, aucun versement enregistré, date initiale à fixer.
+
+## Situation J2
+Atelier équipements 200 M P indicatifs, ensemble bâtiment + installations ≈400 M P discutés, aucun contrat ni achat. Vente 3 Givréal : favoris 14,21,22,23,27,30,41,58, départ cumulé 80 820 000 P, avec frais 3 % simulés 83 244 600 P ; ni enchère ni dette. Argentis S en prêt révocable (indemnité éventuelle 12,5 M P uniquement en cas de perte contractuelle). Voyage 7–11 Givréal : transport et coûts inconnus ; deux chambres demandées, confirmation administrative attendue. Tenues voyage Erwan sous réserve intendance, pas de dépense. Trois prospects 18M/12M/20M négociables, aucun engagement signé. Soldes allocation non encaissés comme ci-dessus.

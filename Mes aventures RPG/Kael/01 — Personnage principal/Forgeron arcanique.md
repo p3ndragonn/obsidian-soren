@@ -47,3 +47,6 @@ Six passives gratuites ; six actives tarifées par kg et coefficient de rareté 
 ![Kael vel Astravane — Forge arcanique](../08%20%E2%80%94%20Illustrations/Sc%C3%A8nes/Kael/Kael%20vel%20Astravane%20%E2%80%94%20Forge%20arcanique.png)
 
 Représentation de Kael à l'enclume. Aucune fabrication, utilisation de compétence ou acquisition n'est enregistrée par cette illustration.
+
+## Clôture J2
+Niveau 37, 870/3412 EXP (+160 au J2). Sceptre et dagues livrés, essais et liaison validés. Voir [[Registre de progression]] ; aucun niveau ou compétence nouveau.
