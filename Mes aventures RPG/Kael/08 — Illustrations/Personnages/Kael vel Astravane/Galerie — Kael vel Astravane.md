@@ -75,3 +75,44 @@ Génération originale du 12 décembre 2026 ; WebP 1024 × 1536, version 1. Tenu
 ![Guerrier draconique en tenue d’apparat](Guerrier%20draconique%20en%20tenue%20d%E2%80%99apparat.png)
 
 Fichier original PNG déplacé depuis la racine de la campagne ; ajout du 12 décembre 2026. Identité précise et statut officiel non confirmés ; ne modifie pas le canon.
+
+
+## Commande Valméris — aperçu des nouvelles tenues (J3)
+
+Générations originales du 13 décembre 2026 à partir de la référence morphologique 360° officielle, format WebP 1024 × 1536, version 1. Modèles commandés le 2 Givréal 1843 TC ; illustrations prospectives, ne constituent ni livraison ni paiement. La référence morphologique officielle prévaut sur les variations de rendu.
+
+### Saphir
+
+![Saphir](Kael%20%E2%80%94%20Saphir.webp)
+
+Rang A — veste bleu marine, chemise gris perle ajustée, pantalon anthracite.
+
+### Émeraude
+
+![Emeraude](Kael%20%E2%80%94%20Emeraude.webp)
+
+Rang A — gilet émeraude foncé, chemise ivoire ajustée, pantalon renforcé.
+
+### Obsidienne
+
+![Obsidienne](Kael%20%E2%80%94%20Obsidienne.webp)
+
+Rang A — veste courte noire et bordeaux, pantalon renforcé et bottines.
+
+### Tablier de maître artisan
+
+![Tablier de maître artisan](Kael%20%E2%80%94%20Tablier%20de%20ma%C3%AEtre%20artisan.webp)
+
+Rang S — tablier noir sans broderie, sangles ajustables et poches à outils.
+
+### Short de nuit noir onyx
+
+![Short de nuit noir onyx](Kael%20%E2%80%94%20Short%20de%20nuit%20noir%20onyx.webp)
+
+Rang C — short léger noir onyx en soie arcanique ; haut assorti uniquement pour la représentation.
+
+### Short de nuit bleu nuit
+
+![Short de nuit bleu nuit](Kael%20%E2%80%94%20Short%20de%20nuit%20bleu%20nuit.webp)
+
+Rang C — short léger bleu nuit en soie arcanique ; haut assorti uniquement pour la représentation.
