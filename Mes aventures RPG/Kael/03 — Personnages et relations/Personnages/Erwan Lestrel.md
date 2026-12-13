@@ -50,3 +50,32 @@ Guilde des Aventuriers : inscription consentie au grade Cuivre (1/9), 1er Givré
 
 ## Clôture J2
 Classe D18 0/1018 (+0) ; profession C24 270/1618 (+30) ; pas de nouvelle compétence ou point. Pacte SYSTÈME signé 13h47 : divulgations classe/titre bloquées ; volontaire : mana max −25 % 24h différé en danger, notification Kael ; accident/coercition sans sanction. Seul autorisé par le titre actif Celui qui se cache. Téléportation réussie via cristal consommable, aucun pouvoir acquis ; déséquilibre léger sans blessure. Préparation voyage 7–11 Givréal, éventuelle tenue sur compte ducal soumise à autorisation ; aucune dépense. Inscrit Cuivre, entraînement bihebdomadaire envisagé, aucun exercice réalisé. Souhaite épée courte, bouclier avant-bras autonome et cuir renforcé, aucun bien acheté. Reste libre de suivre Kael si déménagement. Dépenses personnelles café 80 + livres 1450, solde 2 098 470 P. Salaire ducal non encaissé ce jour. Réveil Kael prévu 07h00, calèche 08h15.
+
+
+## Galerie — Aperçus de la commande Valméris (J3)
+
+Illustrations originales générées le 13 décembre 2026 à partir du portrait officiel d’Erwan, conservé sans modification. WebP 1024 × 1536, version 1. Commande du 2 Givréal 1843 TC, total 2 100 000 P sur compte ducal autorisé par Isalthe ; ni règlement ni livraison confirmés ici. Ces aperçus ne modifient pas l’inventaire et n’établissent aucun bonus.
+
+### Tenue vert sapin
+
+![Erwan — Tenue vert sapin](../../08%20%E2%80%94%20Illustrations/Personnages/Erwan%20Lestrel%20%E2%80%94%20Tenue%20vert%20sapin.webp)
+
+Rang C, 420 000 P. Gilet vert sapin, chemise crème, pantalon anthracite, bottines brunes.
+
+### Tenue bleu marine et bordeaux
+
+![Erwan — Tenue bleu marine et bordeaux](../../08%20%E2%80%94%20Illustrations/Personnages/Erwan%20Lestrel%20%E2%80%94%20Tenue%20bleu%20marine%20et%20bordeaux.webp)
+
+Rang C, 480 000 P. Veste bleu marine et chemise bordeaux ; pantalon sombre et chaussures sont présentés à titre illustratif.
+
+### Tenue de détente
+
+![Erwan — Tenue de détente](../../08%20%E2%80%94%20Illustrations/Personnages/Erwan%20Lestrel%20%E2%80%94%20Tenue%20de%20d%C3%A9tente.webp)
+
+Rang C, 310 000 P. Chemise beige et pantalon brun.
+
+### Manteau hiver
+
+![Erwan — Manteau hiver](../../08%20%E2%80%94%20Illustrations/Personnages/Erwan%20Lestrel%20%E2%80%94%20Manteau%20hiver.webp)
+
+Rang B, 890 000 P. Manteau d'hiver anthracite présenté par-dessus la tenue vert sapin.
