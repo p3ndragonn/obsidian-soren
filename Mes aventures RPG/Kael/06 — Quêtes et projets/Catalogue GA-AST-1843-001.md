@@ -23,7 +23,7 @@ Guilde des Aventuriers, antenne d'Astravelle — Service des ventes. Aquaris 3 G
 | 017 | Aérite raffinée | B | 9 kg | 1 800 000 | Affinité vent, pureté 97,1 % | — |
 | 018 | Platine arcanique | S | 2 kg | 18 000 000 | Conductivité universelle élevée | Oui |
 | 019 | Minerai de gravite | A | 6 kg | 11 400 000 | Réaction aux champs gravitationnels | Oui |
-| 020 | Métal de l'éclipse | S | 1,2 kg | 19 500 000 | Faible signature arcanique, analyse partielle | — |
+| 020 | Métal de l'éclipse | S | 1,2 kg | 19 500 000 | Faible signature arcanique, analyse partielle | Oui |
 | 021 | Cristaux de mana | C | 80 × 200 g | 2 600 000 | Neutres, non chargés | Oui |
 | 022 | Cristaux supérieurs | B | 24 × 400 g | 6 200 000 | Bonne homogénéité énergétique | Oui |
 | 023 | Cristaux majeurs | A | 6 × 600 g | 13 200 000 | Forte concentration de mana | Oui |
@@ -66,4 +66,4 @@ Guilde des Aventuriers, antenne d'Astravelle — Service des ventes. Aquaris 3 G
 | 060 | Carapace de scarabée abyssal | S | 8,2 kg | 28 500 000 | Dureté élevée, traitement complexe | — |
 
 ## Favoris de Kael — J3
-014, 018, 019, 021, 022, 023, 027, 030, 041, 058. Ajouts J3 : 018 et 019 uniquement, pour étude de la lame de Garrick. Affinité terrestre du lot 019 non confirmée. Total départ 110 220 000 P ; avec 3 % 113 526 600 P si tous acquis au départ. Aucune enchère ni dépense engagée.
+014, 018, 019, 020, 021, 022, 023, 027, 030, 041, 058. Ajouts J3 : 018 et 019 pour étude de la lame de Garrick ; 020 pour les dagues de Vaeren, affinité ombre à vérifier. Affinité terrestre du lot 019 non confirmée. Total départ 110 220 000 P ; avec 3 % 113 526 600 P si tous acquis au départ. Aucune enchère ni dépense engagée.
