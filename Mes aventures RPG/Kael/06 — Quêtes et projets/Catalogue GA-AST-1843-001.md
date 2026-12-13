@@ -19,7 +19,7 @@ Guilde des Aventuriers, antenne d'Astravelle — Service des ventes. Aquaris 3 G
 | 013 | Argent arcanique | A | 8 kg | 10 800 000 | Pureté 98,6 %, circuits de précision | — |
 | 014 | Astralite brute | S | 2,4 kg | 21 000 000 | Pureté estimée à 87 % | Oui |
 | 015 | Astralite raffinée | S | 1,8 kg | 22 500 000 | Pureté 99,5 % | — |
-| 016 | Minerai fulgurant | A | 18 kg | 14 400 000 | Affinité foudre, pureté 92 % | — |
+| 016 | Minerai fulgurant | A | 18 kg | 14 400 000 | Affinité foudre, pureté 92 % | Oui |
 | 017 | Aérite raffinée | B | 9 kg | 1 800 000 | Affinité vent, pureté 97,1 % | — |
 | 018 | Platine arcanique | S | 2 kg | 18 000 000 | Conductivité universelle élevée | Oui |
 | 019 | Minerai de gravite | A | 6 kg | 11 400 000 | Réaction aux champs gravitationnels | Oui |
@@ -29,7 +29,7 @@ Guilde des Aventuriers, antenne d'Astravelle — Service des ventes. Aquaris 3 G
 | 023 | Cristaux majeurs | A | 6 × 600 g | 13 200 000 | Forte concentration de mana | Oui |
 | 024 | Cristaux thermiques | B | 16 × 500 g | 2 900 000 | Régulation thermique | — |
 | 025 | Cristaux aquatiques | B | 10 × 400 g | 2 800 000 | Affinité eau naturelle | — |
-| 026 | Cristaux fulgurants | A | 5 × 600 g | 10 500 000 | Décharges énergétiques rapides | — |
+| 026 | Cristaux fulgurants | A | 5 × 600 g | 10 500 000 | Décharges énergétiques rapides | Oui |
 | 027 | Cristaux de stabilisation | A | 12 × 500 g | 12 600 000 | Stabilisation des flux arcaniques | Oui |
 | 028 | Cristal spatial | S | 1 × 650 g | 19 000 000 | Affinité spatiale, pureté non certifiée | — |
 | 029 | Cristal de résonance | S | 1 × 800 g | 24 000 000 | Réponse à plusieurs fréquences de mana | — |
@@ -66,4 +66,4 @@ Guilde des Aventuriers, antenne d'Astravelle — Service des ventes. Aquaris 3 G
 | 060 | Carapace de scarabée abyssal | S | 8,2 kg | 28 500 000 | Dureté élevée, traitement complexe | — |
 
 ## Favoris de Kael — J3
-014, 018, 019, 020, 021, 022, 023, 027, 030, 041, 058. Ajouts J3 : 018 et 019 pour étude de la lame de Garrick ; 020 pour les dagues de Vaeren, affinité ombre à vérifier. Affinité terrestre du lot 019 non confirmée. Total départ 110 220 000 P ; avec 3 % 113 526 600 P si tous acquis au départ. Aucune enchère ni dépense engagée.
+014, 016, 018, 019, 020, 021, 022, 023, 026, 027, 030, 041, 058. Ajouts J3 : 018 et 019 pour Garrick ; 020 pour Vaeren ; 016 et 026 pour Nérissa. Affinités terrestre du 019 et ombre du 020 à vérifier. Total départ 154 620 000 P ; avec 3 % 159 258 600 P si tous acquis au départ. Aucune enchère ni dépense engagée.
