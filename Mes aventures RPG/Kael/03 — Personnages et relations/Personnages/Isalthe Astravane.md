@@ -121,3 +121,6 @@ Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavi
 
 ## Clôture J2
 Classe B51 2400/6100, profession A82 4300/14842, gains 0/0. Dîner familial, a vu photos des commandes et démonstrations de cristaux ; ignore classe/titre secrets. Déjeuner J3 avec Kael puis couturier avec Erwan. Indépendance résidentielle de Kael non arrêtée. Aucune dépense personnelle attestée.
+
+## J3
+B51 2400/6100, A82 4300/14842 inchangés. Déjeuner et goûter payés (montants inconnus) ; bijoux grenat C 299k payés, robe et parfum prix inconnus, autorise tenues Erwan ducal 2,1 M (paiement non attesté). Réunion fondation 17h, résultat non joué. Reçoit cristal taillé Kael pour futur bijou, promet discrétion, souhaite présence Kael montage. Soutient indépendance résidentielle et envisage maintien accès appartements sous discussion Serath. Solde exact non établi.

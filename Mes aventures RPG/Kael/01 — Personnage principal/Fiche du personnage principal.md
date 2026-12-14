@@ -122,3 +122,6 @@ Grades distincts des rangs SYSTÈME ; aucun gain de statistiques.
 
 ## Clôture J2 — état vivant
 Rang A, classe MY21 154/1300, profession S37 870/3412 ; gains +2/+160, aucun niveau ni point libre ajouté. Statistiques permanentes et titres inchangés. Liquidités 1 503 997 440 P ; deux commandes B livrées, 4 M P encaissés et 200 000 en nature, aucun compte bancaire professionnel distinct. Kael Fer (aventuriers), Fer (artisans), Or (experts). Erwan seul autorisé à connaître classe et titre secret par pacte SYSTÈME ; entourage familial ignore leur nom. Cristaux de mana chargés S ≈176, vrais spatiaux S 2 ; Argentis S en dépôt guilde, reste Kael. Voir [[Sauvegarde — Jour 2]], [[Registre de progression]], [[Comptabilité personnelle]] et [[Inventaire actuel]]. Voyage ARCHE Kharvoss 7–11 Givréal avec Erwan, confirmation administrative attendue ; atelier non décidé.
+
+## Clôture J3
+MY21 204/1300, S37 1120/3412 ; rang A, statistiques et titres inchangés, réserves courantes non mesurées. Solde 1 531 030 940 P. Trois contrats A signés, 37,6 M restant à percevoir ; ventes trois cristaux 20 M, tenue Valméris commandée, reste 11,298 M. Deux prototypes fer C stockés, ≈173 petits cristaux (cadeau Isalthe provenance inconnue) et ≈50 grands personnels. Erwan seul informé théorie des mana primordiaux et classe secrète. ARCHE 7–11 confirmé. Voir [[Sauvegarde — Jour 3]].

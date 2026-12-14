@@ -19,3 +19,6 @@ Allocation paternelle validée : 5 M P/mois ×60, 300 millions prévus, aucun ve
 
 ## Situation J2
 Atelier équipements 200 M P indicatifs, ensemble bâtiment + installations ≈400 M P discutés, aucun contrat ni achat. Vente 3 Givréal : favoris 14,21,22,23,27,30,41,58, départ cumulé 80 820 000 P, avec frais 3 % simulés 83 244 600 P ; ni enchère ni dette. Argentis S en prêt révocable (indemnité éventuelle 12,5 M P uniquement en cas de perte contractuelle). Voyage 7–11 Givréal : transport et coûts inconnus ; deux chambres demandées, confirmation administrative attendue. Tenues voyage Erwan sous réserve intendance, pas de dépense. Trois prospects 18M/12M/20M négociables, aucun engagement signé. Soldes allocation non encaissés comme ci-dessus.
+
+## Situation fin J3
+Clients : Garrick 14 M (5 Givréal 09h), Nérissa 9,6 M (6 09h), Vaeren 14 M (6 10h), total 37,6 M à encaisser sous livraison. Valméris solde 11 298 000 P, tenues 6 et tablier 12 Givréal ; ventilation des acomptes entre articles non établie. Duché tenues Erwan 2,1 M autorisées, paiement inconnu. Enchères plafond 170 M frais compris, favoris départ 154,62 M, 159,2586 M frais compris théoriques, aucune enchère. ARCHE 7–11 confirmé, aucun coût confirmé ; autres engagements antérieurs inchangés.

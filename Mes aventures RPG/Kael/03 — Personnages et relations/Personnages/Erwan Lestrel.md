@@ -79,3 +79,6 @@ Rang C, 310 000 P. Chemise beige et pantalon brun.
 ![Erwan — Manteau hiver](../../08%20%E2%80%94%20Illustrations/Personnages/Erwan%20Lestrel%20%E2%80%94%20Manteau%20hiver.webp)
 
 Rang B, 890 000 P. Manteau d'hiver anthracite présenté par-dessus la tenue vert sapin.
+
+## Clôture J3
+D18 0/1018, C24 310/1618 (+40), solde 2 088 370 P après parfum 8500 et deux livres 1600. Boutons Nuit étoilée C reçus de Kael. Tenues 2,1M ducal autorisé, paiement non attesté. Épée mithril D et bouclier avant-bras gauche mithril/acier runique C prévus, aucun objet livré. Observe forge prototypes, pas d'entraînement protection ni blessure. Tutoiement privé, vouvoiement public. Connaît théorie mana primordiaux (secret Cyran), grands cristaux Kael et hypothèses ARCHE. Voyage 7–11 confirmé ; réveil 06h15 demain. Pacte secret inchangé.

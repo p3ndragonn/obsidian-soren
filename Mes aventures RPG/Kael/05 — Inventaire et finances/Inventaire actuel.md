@@ -14,3 +14,6 @@ Référence : [[Inventaire initial et registre du Stockage]] ; tous les lots non
 | Prisme de convergence universelle ARCHE | 1 | déjà possédé, valeur/rang inconnus |
 
 AquaLian Mantis intégré au sceptre AquaLian Manticore B livré à Elian 09h42 ; Zéphyr et Borée B livrées à Lyssandra 10h24. Plus en stock Kael. Aérite raffinée 2,155 kg restituée à Lyssandra ; pertes 0,065 kg. Quantités des consommables de forge non établies. Aucun achat enchères. Cyran 14 cristaux chargés S (dont 1 remis J1), Tavian 8, Erwan 0. Stock ≈176 non décompte absolu ; aucune masse, valeur ni frais rétroactifs inventés.
+
+## Delta J3
+Cristaux mana chargés S ≈173 après −3 vendus ; un cristal taillé offert Isalthe, provenance précise inconnue (≈172 si du même stock). Grands cristaux personnels ≈50, ≈8 920 000 MP chacun selon Fondateur, distincts des petits et des deux vrais spatiaux S. Trois échantillons clients (Garrick, Nérissa et Vaeren dont deux empreintes) collectés ; nombre de supports et provenance à vérifier avant débit exact du stock neutre. Fer : un lingot utilisé, min 0,795 kg incorporé, pertes/chutes non mesurées ; 2 prototypes C fer 385/410g, sans enchantement, stockés. Aucun achat de matières aujourd'hui. Argentis, prisme et autres stocks inchangés. Tenues commandées en attente, pas encore dans inventaire. Boutons offerts Erwan, non conservés par Kael.

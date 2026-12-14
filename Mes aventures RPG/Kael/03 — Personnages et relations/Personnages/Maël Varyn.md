@@ -244,3 +244,6 @@ Aedan et Maël restent des amis de très longue date, frères de cœur, avec des
 
 ## 1 Givréal 1843 TC — campagne Kael, J2
 Classe A39 850/3748, profession A49 1000/5668, gains J2 documentés 0/0. Échanges directs avec Kael, tutoiement ; connaît âge 20, hybridation, profession S, portfolio (sept présentations, détails secrets non communiqués), projet atelier hybride manuel 200M installation. Invitation 7–11 Givréal, Kael et Erwan, confirmation administrative et logistique attendue ; Cyran indisponible. Aucune visite réalisée, aucun paiement/commande. Ne connaît ni classe MY, ni titre, ni pacte Erwan.
+
+## 2 Givréal 1843 TC — J3
+A39 850/3748, A49 1000/5668 inchangés. Confirme à 20h06 séjour ARCHE Kael et Erwan 7–11 Givréal résidence visiteurs, programme annoncé demain, accès Portes d'Orion à étudier. 20h24 répond avec humour à photo de bain suggestive de Kael et propose dîner ensemble si agenda permet ; flirt léger, aucun couple ni engagement établi. Ignore grands cristaux, théorie primordiale, classe/titre et intentions privées de Kael.

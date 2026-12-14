@@ -122,3 +122,6 @@ Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavi
 
 ## Clôture J2
 Classe B38 880/3578, profession B49 1800/5668, aucun point. 14 cristaux mana chargés S donnés par Kael (dont 1 J1, reclassé depuis cristal spatial), propriété Cyran. Témoin déplacements de table et téléportation Erwan ; sait que Kael fabrique avec son propre mana et connaît sa particularité depuis longtemps ; ignore nom/rang classe, titre et détails du pacte. Recherche intrinsèque/structure et longévité humaine (VIT/ascension sans formule connue) envisagées, pas de résultat futur acquis. Indisponible voyage ARCHE suite commande urgente Académie. Dépenses J1 personnelles non intégralement chiffrées ; J2 aucun débit établi, valeur des dons inconnue.
+
+## J3
+B38 880/3578, B49 1800/5668 inchangés. Demande à 19h47 comparaison avec mana frais directement injecté, Kael refuse à 20h11, exige confidentialité source ; Cyran accepte d'utiliser cristaux possédés (14). Ignore théorie primordiale communiquée seulement à Erwan. Pas de résultat de recherche joué.

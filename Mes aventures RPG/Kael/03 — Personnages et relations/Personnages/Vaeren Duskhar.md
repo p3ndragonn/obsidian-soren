@@ -1,2 +1,5 @@
 # Vaeren Duskhar
 Tieffelin cornu, 73 ans, grade Platine. Prospect, voulait Argentis, vente refusée, commande possible. RDV 2 Givréal 11h Guilde ; dague ombre S, précision/discrétion et mémoire structurelle, anciennes dagues à présenter, 20 M P négociables. Aucun contrat/paiement. EXP documentée J2 0/0 ; niveaux inconnus.
+
+## J3
+Client signé pour deux dagues A ombre complémentaires, liaison par propriétaire, 7500MP par lame cible, gauche inversée/droite classique, rappel mental par enchantement autorisé Fondateur. 20 M, acompte 6 M, reste 14 M, livraison 6 Givréal 10h. Deux échantillons confiés, anciennes armes conservées. Pas d'EXP démontrée ni acquisition. Voir [[Sauvegarde — Jour 3]].

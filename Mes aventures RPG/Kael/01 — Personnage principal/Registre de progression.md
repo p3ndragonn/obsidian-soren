@@ -31,3 +31,11 @@ Détail :
 - Autres : échanges familiaux, relationnels ou commerciaux ordinaires ; aucun travail qualifiant supplémentaire attesté. Activités autonomes hors scène inconnues.
 
 Aucun passage de niveau sur les sept fiches dotées de soldes connus ; 0 point statistique disponible ajouté, aucune compétence, aucun titre ni rang nouveau. Liquidation J2 unique, ne pas recréditer.
+
+## Jour 3 — 2 Givréal — clôture
+Arbitrage D/Q/N/A (0–3 chacun, 10 EXP/point), convention J2, aucun multiplicateur létal.
+- Kael classe +50 (1/2/1/1 : dissipation contrôlée d'impacts physiques/terre et foudre avec adaptation à deux signatures), MY21 154 → 204/1300. Profession +250 : diagnostic Garrick +60 (1/2/1/2), Nérissa +60 (1/2/1/2), Vaeren +40 (1/1/1/1), forge paire prototype +90 (2/2/2/3). S37 870 →1120/3412. Pas de crédit pour seuls devis, contrats, vente, démonstration d'objets existants, hypothèses non expérimentées.
+- Erwan +40 profession (1/2/0/1 : coordination active trois rendez-vous, contrats/logistique et achats), C24 270→310/1618 ; classe D18 inchangée 0/1018, simple manipulation de prototypes et observation sans entraînement de protection.
+- Garrick +40 classe (1/2/0/1 : exercice supervisé physique et terre), Nérissa +20 classe (0/1/0/1, exercice ciblé 250MP). Vaeren 0/0 (seulement échantillons, aucun exercice de combat). Niveaux/solde initiaux non consolidés : gains delta uniquement. Aucun gain professionnel établi.
+- Cyran, Tavian, Serath, Isalthe, Maël : mêmes soldes J2, aucune progression qualifiante chiffrable dans scène. Autres tiers exercices professionnels ordinaires ou hors scène sans barres ni gain chiffrable. 
+Aucun niveau, nouveau point, compétence, titre ni changement de rang établi. Liquidation unique, ne pas recréditer.

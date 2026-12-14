@@ -1,5 +1,8 @@
 # Agenda des engagements
-- 2 Givréal (J3) : réveil07h, petit déjeuner 07h30 proposé, calèche08h15 ; Guilde 09h Garrick, 10h Nérissa, 11h Vaeren ; déjeuner Isalthe puis couturier avec Erwan.
-- 3 Givréal (J4) : vente matériaux, exposition08–10h, enchères10h ; favoris sans enchère.
-- 7–11 Givréal : invitation Kharvoss ARCHE (Kael + Erwan), confirmation administrative attendue J3, une journée visite ville, transport à fixer.
-- Entraînement Erwan Primis/Terris 1h30 envisagé, pas de créneau définitif ; recherche Cyran sans échéance ; tenue voyage Erwan sous autorisation intendance. Pas de contrat futur signé.
+- 3 Givréal J4 réveil 06h15, petit déjeuner 06h45, calèche 07h15 ; exposition 08–10h, enchères 10h, plafond 170 M frais compris, priorité 016/018/019/020/026. Programme ARCHE attendu.
+- 4 Givréal fabrication Garrick prévue.
+- 5 Givréal 09h livraison épée Garrick à la guilde.
+- 6 Givréal 09h livraison bracelets Nérissa, 10h paire Vaeren, guilde. Tenues Valméris fin après-midi.
+- 7–11 Givréal séjour ARCHE Kharvoss/Novaréa Kael et Erwan confirmé, résidence visiteurs ; transport, chambres exactes, programme et Portes d'Orion encore à confirmer.
+- 12 Givréal tablier Valméris. 
+- Équipement Erwan D/C et entraînement à planifier ; recherche Cyran sans nouvel accès au mana frais ; montage futur bijou Isalthe ; éventuel dîner Maël selon agenda, non fixé ; recherche résidence/atelier après devis. Voir [[Sauvegarde — Jour 3]].
