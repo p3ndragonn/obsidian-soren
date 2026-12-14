@@ -50,3 +50,6 @@ Représentation de Kael à l'enclume. Aucune fabrication, utilisation de compét
 
 ## Clôture J2
 Niveau 37, 870/3412 EXP (+160 au J2). Sceptre et dagues livrés, essais et liaison validés. Voir [[Registre de progression]] ; aucun niveau ou compétence nouveau.
+
+## Progression fin J3
+Niveau 37, 1120/3412 EXP (+250 J3) : diagnostics clients Garrick/Nérissa/Vaeren et paire prototypes fer C. Aucune compétence nouvelle. Compression spatiale et rappel mental autorisés par Fondateur comme applications de conception ; caractéristiques de produits finaux à valider après fabrication. Voir [[Registre de progression]].

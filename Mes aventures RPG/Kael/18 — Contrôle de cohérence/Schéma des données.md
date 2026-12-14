@@ -22,3 +22,9 @@ Les fichiers JSON ont schema_version 1. Les identifiants sont stables et les mon
 - reprise.json : branche, sauvegarde_id, ordre, date_univers, heure, lieu, source_scene (chemin depuis racine du coffre), point_majeur (chemin ou null). Une sauvegarde réelle renvoie à des fichiers enregistrés. Aucun point majeur fictif.
 
 Les documents Markdown restent maîtres des descriptions et sources narratives, pas une deuxième base numérique indépendante. Une donnée non structurée n’est pas automatiquement vérifiable.
+
+## Compléments de clôture J3
+- progression.json : le champ racine personnages reste l'état initial, evenements journal immuable ; etat_actuel est une vue dérivée (y compris deltas non consolidés). Ne jamais réappliquer les gains à etat_actuel.
+- finances.json : reste_contractuel_a_payer et creances_contractuelles_conditionnelles distincts des dettes exigibles et flux effectués ; engagements_sans_flux et flux_non_chiffres explicites. Un solde inconnu est null.
+- stock.json : références initiales historiques et quantité actuelle (chaîne décimale, ou null) ; statut_quantite indique certitude. bornes, valeurs approximatives, empreintes et ajouts séparés. Pas de valeur marchande totale extrapolée.
+- contrats.json : identifiants stables, prix/acompte/reste en chaînes P, références des transactions, date/heure, statut. Aucun montant de tiers à déduire du solde Kael.

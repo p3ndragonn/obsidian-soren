@@ -7,9 +7,10 @@
       "ordre_creation": 1,
       "date_univers": "2 Givréal 1843 TC",
       "heure": "07:00",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 2.md",
-      "titre": "Réveil Erwan"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Réveil Erwan",
+      "ordre_realisation": 1
     },
     {
       "id": "caleche-j3",
@@ -17,9 +18,10 @@
       "ordre_creation": 2,
       "date_univers": "2 Givréal 1843 TC",
       "heure": "08:15",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 2.md",
-      "titre": "Calèche"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Calèche",
+      "ordre_realisation": 2
     },
     {
       "id": "garrick-j3",
@@ -27,9 +29,10 @@
       "ordre_creation": 3,
       "date_univers": "2 Givréal 1843 TC",
       "heure": "09:00",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 2.md",
-      "titre": "RDV Garrick Valdren"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "RDV Garrick Valdren",
+      "ordre_realisation": 3
     },
     {
       "id": "nerissa-j3",
@@ -37,9 +40,10 @@
       "ordre_creation": 4,
       "date_univers": "2 Givréal 1843 TC",
       "heure": "10:00",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 2.md",
-      "titre": "RDV Nérissa Aelwyn"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "RDV Nérissa Aelwyn",
+      "ordre_realisation": 4
     },
     {
       "id": "vaeren-j3",
@@ -47,9 +51,10 @@
       "ordre_creation": 5,
       "date_univers": "2 Givréal 1843 TC",
       "heure": "11:00",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 2.md",
-      "titre": "RDV Vaeren Duskhar"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "RDV Vaeren Duskhar",
+      "ordre_realisation": 5
     },
     {
       "id": "isalthe-j3",
@@ -57,9 +62,10 @@
       "ordre_creation": 6,
       "date_univers": "2 Givréal 1843 TC",
       "heure": null,
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 2.md",
-      "titre": "Déjeuner et couturier Isalthe et Erwan"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Déjeuner et couturier Isalthe et Erwan",
+      "ordre_realisation": 6
     },
     {
       "id": "vente-j4",
@@ -68,7 +74,7 @@
       "date_univers": "3 Givréal 1843 TC",
       "heure": "10:00",
       "statut": "prevu",
-      "source": "Sauvegarde — Jour 2.md",
+      "source": "Sauvegarde — Jour 3.md",
       "titre": "Vente matériaux (exposition 08h)"
     },
     {
@@ -77,9 +83,129 @@
       "ordre_creation": 8,
       "date_univers": "7 Givréal 1843 TC",
       "heure": null,
-      "statut": "conditionnel",
-      "source": "Sauvegarde — Jour 2.md",
-      "titre": "Invitation ARCHE 7–11 Givréal, confirmation administrative attendue"
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Séjour ARCHE confirmé 7–11 Givréal ; programme et transport à préciser"
+    },
+    {
+      "id": "reveil-j4",
+      "branche": "principale",
+      "ordre_creation": 9,
+      "date_univers": "3 Givréal 1843 TC",
+      "heure": "06:15",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Réveil Erwan"
+    },
+    {
+      "id": "petitdej-j4",
+      "branche": "principale",
+      "ordre_creation": 10,
+      "date_univers": "3 Givréal 1843 TC",
+      "heure": "06:45",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Petit déjeuner appartements"
+    },
+    {
+      "id": "caleche-j4",
+      "branche": "principale",
+      "ordre_creation": 11,
+      "date_univers": "3 Givréal 1843 TC",
+      "heure": "07:15",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Calèche vers guilde"
+    },
+    {
+      "id": "exposition-j4",
+      "branche": "principale",
+      "ordre_creation": 12,
+      "date_univers": "3 Givréal 1843 TC",
+      "heure": "08:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Exposition des 60 lots ; expertises 08–10h"
+    },
+    {
+      "id": "programme-arche",
+      "branche": "principale",
+      "ordre_creation": 13,
+      "date_univers": "3 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Programme ARCHE annoncé par Maël"
+    },
+    {
+      "id": "forge-garrick",
+      "branche": "principale",
+      "ordre_creation": 14,
+      "date_univers": "4 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Fabrication épée Garrick prévue"
+    },
+    {
+      "id": "livraison-garrick",
+      "branche": "principale",
+      "ordre_creation": 15,
+      "date_univers": "5 Givréal 1843 TC",
+      "heure": "09:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Livraison Garrick, guilde"
+    },
+    {
+      "id": "livraison-nerissa",
+      "branche": "principale",
+      "ordre_creation": 16,
+      "date_univers": "6 Givréal 1843 TC",
+      "heure": "09:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Livraison Nérissa, guilde"
+    },
+    {
+      "id": "livraison-vaeren",
+      "branche": "principale",
+      "ordre_creation": 17,
+      "date_univers": "6 Givréal 1843 TC",
+      "heure": "10:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Livraison Vaeren, guilde"
+    },
+    {
+      "id": "livraison-tenues-kael",
+      "branche": "principale",
+      "ordre_creation": 18,
+      "date_univers": "6 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Tenues et shorts Valméris, fin après-midi"
+    },
+    {
+      "id": "retour-arche",
+      "branche": "principale",
+      "ordre_creation": 19,
+      "date_univers": "11 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Fin séjour ARCHE (transport à confirmer)"
+    },
+    {
+      "id": "livraison-tablier-kael",
+      "branche": "principale",
+      "ordre_creation": 20,
+      "date_univers": "12 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 3.md",
+      "titre": "Tablier Valméris S"
     }
   ]
 }

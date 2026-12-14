@@ -1,0 +1,23 @@
+---
+type: contrat
+campagne: Kael
+branche_narrative: principale
+statut_documentaire: valide
+visibilite: joueur
+id: KAE-C-J3-002
+date_univers: "2 Givréal 1843 TC"
+sources: ["Sauvegarde — Jour 3.md"]
+---
+
+# Deux bracelets foudre rang A
+
+- **Partenaire :** Nérissa Aelwyn, grade Or.
+- **Statut :** signe acompte encaisse.
+- **Prix convenu :** 12 000 000 P.
+- **Acompte effectif :** 2 400 000 P (tx-8).
+- **Reste contractuel :** 9 600 000 P.
+- **Livraison :** 6 Givréal 1843 TC à 09:00, Guilde des Aventuriers.
+- **Spécifications :** Liaison exclusive adaptative, indépendants/synchronisés/combinés, cible 125 g et 16 000 MP chacun, débit de référence 350/min, pertes <8 %, réserve éventuelle 300 chacun, protection chaleur/électricité, style argent/violet discret.
+- **Matières :** Lots 016/026 à expertiser, non acquis.
+
+Aucune livraison accomplie à la clôture J3. Pour les créations, les objectifs ne sont pas des performances mesurées. Conditions de rupture non définies. Voir [[Sauvegarde — Jour 3]], [[Transactions]] et [[Agenda des engagements]].

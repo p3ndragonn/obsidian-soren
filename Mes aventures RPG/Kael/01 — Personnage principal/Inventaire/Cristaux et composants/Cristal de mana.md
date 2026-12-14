@@ -21,3 +21,6 @@ Identification indicative selon l’ordre et la forme.
 
 ## Clôture J2
 Stock actuel : 99 unités, dont 98 neutres et 1 empreinte Lyssandra. Quantité initiale ci-dessus conservée à titre historique.
+
+## Clôture J3
+99 unités C au dernier rapprochement ; les quatre empreintes Garrick/Nérissa/Vaeren sont conservées, supports non identifiés. Si 4 des 98 neutres C ont été utilisées, 94 neutres et 5 empreintes (incluant Lyssandra). Aucun support C détruit ou sorti du patrimoine attesté ; ne pas inventer de décrément global.

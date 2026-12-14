@@ -126,6 +126,48 @@
         "niveau": null,
         "exp": null
       }
+    },
+    {
+      "id": "garrick-valdren",
+      "branche": "principale",
+      "classe": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      },
+      "profession": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      }
+    },
+    {
+      "id": "nerissa-aelwyn",
+      "branche": "principale",
+      "classe": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      },
+      "profession": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      }
+    },
+    {
+      "id": "vaeren-duskhar",
+      "branche": "principale",
+      "classe": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      },
+      "profession": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      }
     }
   ],
   "evenements": [
@@ -256,6 +298,257 @@
       "niveau_apres": 49,
       "exp_apres": 1800,
       "source": "Registre de progression.md / Sauvegarde — Jour 2.md"
+    },
+    {
+      "id": "exp-10",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 10,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": 21,
+      "exp_avant": 154,
+      "gain_exp": 50,
+      "niveau_apres": 21,
+      "exp_apres": 204,
+      "source": "Registre de progression.md / Sauvegarde — Jour 3.md"
+    },
+    {
+      "id": "exp-11",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 11,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 37,
+      "exp_avant": 870,
+      "gain_exp": 250,
+      "niveau_apres": 37,
+      "exp_apres": 1120,
+      "source": "Registre de progression.md / Sauvegarde — Jour 3.md"
+    },
+    {
+      "id": "exp-12",
+      "personnage_id": "erwan",
+      "branche": "principale",
+      "ordre": 12,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 24,
+      "exp_avant": 270,
+      "gain_exp": 40,
+      "niveau_apres": 24,
+      "exp_apres": 310,
+      "source": "Registre de progression.md / Sauvegarde — Jour 3.md"
+    },
+    {
+      "id": "exp-13",
+      "personnage_id": "garrick-valdren",
+      "branche": "principale",
+      "ordre": 13,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": null,
+      "exp_avant": null,
+      "gain_exp": 40,
+      "niveau_apres": null,
+      "exp_apres": null,
+      "source": "Registre de progression.md / Sauvegarde — Jour 3.md",
+      "exception": "Solde initial inconnu, delta acquis non recréditable ; niveau et points à déterminer lorsque connu."
+    },
+    {
+      "id": "exp-14",
+      "personnage_id": "nerissa-aelwyn",
+      "branche": "principale",
+      "ordre": 14,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": null,
+      "exp_avant": null,
+      "gain_exp": 20,
+      "niveau_apres": null,
+      "exp_apres": null,
+      "source": "Registre de progression.md / Sauvegarde — Jour 3.md",
+      "exception": "Solde initial inconnu, delta acquis non recréditable ; niveau et points à déterminer lorsque connu."
     }
-  ]
+  ],
+  "etat_actuel": {
+    "source": "Sauvegarde — Jour 3.md",
+    "ordre": 3,
+    "personnages": [
+      {
+        "id": "kael",
+        "branche": "principale",
+        "classe": {
+          "rarete": "MY",
+          "niveau": 21,
+          "exp": 204
+        },
+        "profession": {
+          "rarete": "S",
+          "niveau": 37,
+          "exp": 1120
+        }
+      },
+      {
+        "id": "cyran",
+        "branche": "principale",
+        "classe": {
+          "rarete": "B",
+          "niveau": 38,
+          "exp": 880
+        },
+        "profession": {
+          "rarete": "B",
+          "niveau": 49,
+          "exp": 1800
+        }
+      },
+      {
+        "id": "erwan",
+        "branche": "principale",
+        "classe": {
+          "rarete": "D",
+          "niveau": 18,
+          "exp": 0
+        },
+        "profession": {
+          "rarete": "C",
+          "niveau": 24,
+          "exp": 310
+        }
+      },
+      {
+        "id": "tavian",
+        "branche": "principale",
+        "classe": {
+          "rarete": "B",
+          "niveau": 46,
+          "exp": 1250
+        },
+        "profession": {
+          "rarete": "C",
+          "niveau": 32,
+          "exp": 900
+        }
+      },
+      {
+        "id": "serath",
+        "branche": "principale",
+        "classe": {
+          "rarete": "A",
+          "niveau": 67,
+          "exp": 3100
+        },
+        "profession": {
+          "rarete": "A",
+          "niveau": 74,
+          "exp": 5400
+        }
+      },
+      {
+        "id": "isalthe",
+        "branche": "principale",
+        "classe": {
+          "rarete": "B",
+          "niveau": 51,
+          "exp": 2400
+        },
+        "profession": {
+          "rarete": "A",
+          "niveau": 82,
+          "exp": 4300
+        }
+      },
+      {
+        "id": "mael",
+        "branche": "principale",
+        "classe": {
+          "rarete": "A",
+          "niveau": 39,
+          "exp": 850
+        },
+        "profession": {
+          "rarete": "A",
+          "niveau": 49,
+          "exp": 1000
+        }
+      },
+      {
+        "id": "elian-voss",
+        "branche": "principale",
+        "classe": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null,
+          "delta_exp_acquis": 40
+        },
+        "profession": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null
+        }
+      },
+      {
+        "id": "lyssandra-vaelis",
+        "branche": "principale",
+        "classe": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null,
+          "delta_exp_acquis": 30
+        },
+        "profession": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null
+        }
+      },
+      {
+        "id": "garrick-valdren",
+        "branche": "principale",
+        "classe": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null,
+          "delta_exp_acquis": 40
+        },
+        "profession": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null
+        }
+      },
+      {
+        "id": "nerissa-aelwyn",
+        "branche": "principale",
+        "classe": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null,
+          "delta_exp_acquis": 20
+        },
+        "profession": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null
+        }
+      },
+      {
+        "id": "vaeren-duskhar",
+        "branche": "principale",
+        "classe": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null
+        },
+        "profession": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null
+        }
+      }
+    ],
+    "notes": "Vue dérivée des événements ; personnages à la racine restent les états initiaux, pas de double comptage."
+  }
 }

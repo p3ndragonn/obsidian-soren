@@ -3,3 +3,5 @@ Haute elfe, 86 ans, grade Or. Prospect rendez-vous 2 Givréal 10h Guilde ; paire
 
 ## J3
 Client signé, deux bracelets foudre A liaison adaptative individuelle, cible 16 000MP et ≈125g chacun, entretien simple, objectif durée jusqu'à 100 ans. 12 M, acompte 2,4 M, reste 9,6 M, livraison 6 Givréal 09h. Échantillon et exercice foudre 250MP, +20 classe (delta), anciens bracelets conservés. Voir [[Sauvegarde — Jour 3]].
+
+Dossier actuel : [[KAE-C-J3-002 — Deux bracelets foudre rang A]]. Le paragraphe de prospect en tête reste historique J2 ; le statut J3 prime.

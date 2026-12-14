@@ -1,16 +1,2 @@
----
-type: registre
-campagne: Kael
-branche_narrative: principale
-statut_documentaire: a_definir
-visibilite: joueur
-version: 1
-id: null
-date_univers: null
-derniere_validation: null
-sources: []
----
-
-# Équipement porté
-
-Non défini pour le nouveau personnage. Aucun objet, paiement, solde, dette ou droit de propriété transféré. Aucun mouvement enregistré.
+# Équipement porté — clôture J3
+Kael est endormi en short de nuit de son vestiaire antérieur ; aucune tenue Valméris livrée. Vesper a été sortie pour essais supervisés puis remisée ; aucun bonus de combat actif établi à la clôture. Tablier de forge antérieur utilisé durant l'atelier. Réserves courantes exactes non mesurées. Voir [[Sauvegarde — Jour 3]], [[Équipements de Kael]] et [[Statistiques et ressources]].

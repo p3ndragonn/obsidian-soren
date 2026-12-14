@@ -82,3 +82,11 @@ Rang B, 890 000 P. Manteau d'hiver anthracite présenté par-dessus la tenue ver
 
 ## Clôture J3
 D18 0/1018, C24 310/1618 (+40), solde 2 088 370 P après parfum 8500 et deux livres 1600. Boutons Nuit étoilée C reçus de Kael. Tenues 2,1M ducal autorisé, paiement non attesté. Épée mithril D et bouclier avant-bras gauche mithril/acier runique C prévus, aucun objet livré. Observe forge prototypes, pas d'entraînement protection ni blessure. Tutoiement privé, vouvoiement public. Connaît théorie mana primordiaux (secret Cyran), grands cristaux Kael et hypothèses ARCHE. Voyage 7–11 confirmé ; réveil 06h15 demain. Pacte secret inchangé.
+
+### Possessions et engagements J3
+- Bois de Minuit 75 ml, acheté personnellement 8 500 P.
+- Les Chroniques du dernier explorateur (620 P), Les Royaumes oubliés du Nord (980 P), propriété Erwan.
+- Boutons Nuit étoilée C argent/lapis, paire offerte par Kael (24 500 P réglés Kael).
+- Tenues sur compte ducal : [[KAE-C-J3-005 — Quatre tenues Erwan sur compte ducal]], non livrées.
+- Équipement prévu : [[Projet équipement d'Erwan]], non fabriqué.
+Aucun autre transfert ni bonus mesuré.

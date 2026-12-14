@@ -18,3 +18,6 @@ Découpes des planches du 10 décembre 2026 ; les descriptions et références o
 Identification par numéro et ordre canonique.
 
 [Index des illustrations contextuelles et provenance](../../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)
+
+## Clôture J3
+Un lingot de 1 kg sorti. 499 lingots entiers, et au plus 205 g de chutes récupérées non pesées. Deux prototypes C incorporent 795 g au total. Masse de fer disponible entre 499 et 499,205 kg. Aucun débit en liquidités ; coût d'inventaire historique du lingot 80 P.

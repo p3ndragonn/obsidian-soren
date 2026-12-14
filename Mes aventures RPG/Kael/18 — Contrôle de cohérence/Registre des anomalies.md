@@ -12,3 +12,10 @@
 | Situation exacte du monde à la future date de départ | À déterminer lors de la validation des fondations ; ne pas extrapoler les états historiques |
 
 Aucune acquisition, rencontre, statistique ou évolution nouvelle n’est validée par cet audit. Les anomalies de données non structurées demeurent à signaler si elles apparaissent lors d'une interaction.
+
+## Fin J3 — écarts résiduels
+- Solde initial/rareté/niveau des voies de Garrick, Nérissa, Vaeren non consolidés : gains delta préservés (40/20/0 classe). Aucun niveau ni point attribué fictivement.
+- 4 supports d'empreintes J3 non identifiés ; provenance cristal taillé Isalthe non attestée ; quantités précises des chutes fer et consommables non relevées. Le registre initial confirme le lingot 1 kg, donc 499 lingots entiers restants.
+- Charges des grands cristaux approximatives ; ni masse ni rareté fixées. Patrimoine actuel non calculable intégralement.
+- Repas/goûter Isalthe, coûts robe/parfum, règlement ducal Erwan non chiffrés. Solde Isalthe inconnu ; coûts voyage non confirmés.
+- Ressources instantanées à l'endormissement non mesurées ; aucun bonus ou niveau supposé. Les inconnues ne bloquent pas la reprise J4.

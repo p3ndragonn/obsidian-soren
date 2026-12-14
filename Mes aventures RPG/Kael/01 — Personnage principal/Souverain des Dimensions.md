@@ -71,3 +71,6 @@ Aucun noyau, volume, accès, résident, infrastructure, dépense, consommation d
 
 ## Clôture J2
 Niveau 21, 154/1300 EXP (+2 translations). Erwan connaît le nom, rang et description générale, pas le détail exhaustif ; pacte signé, titre réactivé avec exception. Aucun nouveau domaine ou compétence.
+
+## Progression fin J3
+Niveau 21, 204/1300 EXP (+50 J3). Exercices d'atténuation/dissipation spatiale supervisés contre terre et foudre. Aucun nouveau pouvoir, changement de rang ou déblocage acquis. Voir [[Registre de progression]].

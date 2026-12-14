@@ -3,3 +3,5 @@ Humain, 42 ans, grade Or. Identité séparée du Garrick historique de Kharvoss,
 
 ## J3
 Client signé, épée terre A 17,5 M, acompte 3,5 M, reste 14 M, livraison 5 Givréal 09h guilde. Construction évolutive lame/poignée invisible, priorité résistance/conduction ; réserve auto-rechargée facultative, 7–15 ans objectif. Épée B ancienne conservée. Échantillon terre et essais supervisés, +40 EXP classe (delta ; solde initial non consolidé). Voir [[Sauvegarde — Jour 3]].
+
+Dossier actuel : [[KAE-C-J3-001 — Épée terre à deux mains rang A]]. Le paragraphe de prospect en tête reste historique J2 ; le statut J3 prime.

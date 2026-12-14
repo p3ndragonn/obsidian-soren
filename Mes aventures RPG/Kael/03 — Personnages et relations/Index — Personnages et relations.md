@@ -11,3 +11,8 @@ statut_documentaire: index
 
 
 Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.
+
+## Relations et clients actuels
+- [[Erwan Lestrel]] · [[Isalthe Astravane]] · [[Cyran Astravane]] · [[Maël Varyn]]
+- [[Garrick Valdren]] · [[Nérissa Aelwyn]] · [[Vaeren Duskhar]]
+- [[Sauvegarde — Jour 3]]

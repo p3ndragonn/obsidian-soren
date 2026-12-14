@@ -5,15 +5,22 @@
       "id": "kael-personnel",
       "branche": "principale",
       "solde_initial": "1500000000",
-      "solde_actuel": "1503997440",
+      "solde_actuel": "1531030940",
       "source": "Comptabilité personnelle.md"
     },
     {
       "id": "erwan-personnel",
       "branche": "principale",
       "solde_initial": "2100000",
-      "solde_actuel": "2098470",
+      "solde_actuel": "2088370",
       "source": "Erwan Lestrel.md"
+    },
+    {
+      "id": "isalthe-personnel",
+      "branche": "principale",
+      "solde_initial": "18000000000",
+      "solde_actuel": null,
+      "source": "Isalthe Astravane.md ; repas et goûter J3 réglés mais non chiffrés."
     }
   ],
   "transactions": [
@@ -76,9 +83,109 @@
       "montant": "-2440",
       "statut": "effectue",
       "source": "Transactions.md — Déjeuner Kael et Erwan"
+    },
+    {
+      "id": "tx-7",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 7,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "3500000",
+      "statut": "effectue",
+      "source": "Transactions.md — Acompte Garrick Valdren, contrat KAE-C-J3-001"
+    },
+    {
+      "id": "tx-8",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 8,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "2400000",
+      "statut": "effectue",
+      "source": "Transactions.md — Acompte Nérissa Aelwyn, contrat KAE-C-J3-002"
+    },
+    {
+      "id": "tx-9",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 9,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "6000000",
+      "statut": "effectue",
+      "source": "Transactions.md — Acompte Vaeren Duskhar, contrat KAE-C-J3-003"
+    },
+    {
+      "id": "tx-10",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 10,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "-4842000",
+      "statut": "effectue",
+      "source": "Transactions.md — Acompte Maison Valméris, contrat KAE-C-J3-004"
+    },
+    {
+      "id": "tx-11",
+      "compte_id": "erwan-personnel",
+      "branche": "principale",
+      "ordre": 11,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "-8500",
+      "statut": "effectue",
+      "source": "Transactions.md — Parfum Bois de Minuit"
+    },
+    {
+      "id": "tx-12",
+      "compte_id": "isalthe-personnel",
+      "branche": "principale",
+      "ordre": 12,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "-299000",
+      "statut": "effectue",
+      "source": "Transactions.md — Trois ornements grenat"
+    },
+    {
+      "id": "tx-13",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 13,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "-24500",
+      "statut": "effectue",
+      "source": "Transactions.md — Boutons Nuit étoilée offerts Erwan"
+    },
+    {
+      "id": "tx-14",
+      "compte_id": "erwan-personnel",
+      "branche": "principale",
+      "ordre": 14,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "-620",
+      "statut": "effectue",
+      "source": "Transactions.md — Les Chroniques du dernier explorateur"
+    },
+    {
+      "id": "tx-15",
+      "compte_id": "erwan-personnel",
+      "branche": "principale",
+      "ordre": 15,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "-980",
+      "statut": "effectue",
+      "source": "Transactions.md — Les Royaumes oubliés du Nord"
+    },
+    {
+      "id": "tx-16",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 16,
+      "date_univers": "2 Givréal 1843 TC",
+      "montant": "20000000",
+      "statut": "effectue",
+      "source": "Transactions.md — Vente de trois cristaux de mana chargé S"
     }
   ],
-  "solde_personnel": "1503997440",
+  "solde_personnel": "1531030940",
   "dettes": "0",
   "patrimoine_materiel": null,
   "patrimoine_materiel_initial": "870424450",
@@ -95,6 +202,63 @@
       "objet": "lingot d’aérite défectueux 1,5 kg",
       "source": "Registre professionnel de Kael.md",
       "flux_monetaire": false
+    }
+  ],
+  "reste_contractuel_a_payer": "11298000",
+  "creances_contractuelles_conditionnelles": "37600000",
+  "flux_non_chiffres": [
+    {
+      "compte_id": "isalthe-personnel",
+      "date_univers": "2 Givréal 1843 TC",
+      "description": "Repas Terrasse des Glycines, pourboire et goûter",
+      "statut": "effectue",
+      "montant": null,
+      "source": "Sauvegarde — Jour 3.md"
+    }
+  ],
+  "engagements_sans_flux": [
+    {
+      "contrat_id": "KAE-C-J3-001",
+      "client": "Garrick Valdren",
+      "reste": "14000000",
+      "date_univers": "5 Givréal 1843 TC",
+      "heure": "09:00",
+      "sens": "recette",
+      "statut": "prevu"
+    },
+    {
+      "contrat_id": "KAE-C-J3-002",
+      "client": "Nérissa Aelwyn",
+      "reste": "9600000",
+      "date_univers": "6 Givréal 1843 TC",
+      "heure": "09:00",
+      "sens": "recette",
+      "statut": "prevu"
+    },
+    {
+      "contrat_id": "KAE-C-J3-003",
+      "client": "Vaeren Duskhar",
+      "reste": "14000000",
+      "date_univers": "6 Givréal 1843 TC",
+      "heure": "10:00",
+      "sens": "recette",
+      "statut": "prevu"
+    },
+    {
+      "contrat_id": "KAE-C-J3-004",
+      "fournisseur": "Maison Valméris",
+      "reste": "11298000",
+      "sens": "depense",
+      "statut": "prevu",
+      "note": "Tenues 6, tablier 12 Givréal ; ventilation inconnue."
+    },
+    {
+      "contrat_id": "KAE-C-J3-005",
+      "compte": "duche",
+      "montant_total": "2100000",
+      "paiement": null,
+      "statut": "autorise_non_confirme",
+      "note": "Ne pas imputer à Kael ou Erwan."
     }
   ]
 }

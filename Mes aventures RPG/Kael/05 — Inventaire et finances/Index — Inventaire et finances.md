@@ -14,3 +14,9 @@ statut_documentaire: index
 - [[Mes aventures RPG/Kael/05 — Inventaire et finances/Équipement porté|Équipement porté]]
 
 Les fiches du monde sont des références ; elles ne constituent pas des acquisitions ni des rencontres du nouveau personnage.
+
+## Clôture actuelle
+- [Stock complet et mouvements](Données/stock.json) (103 références initiales + ajouts)
+- [Finances structurées](Données/finances.json)
+- [[Registre professionnel de Kael]]
+- [[Prototypes de dagues de Vaeren]]

@@ -124,3 +124,5 @@ Classe B51 2400/6100, profession A82 4300/14842, gains 0/0. Dîner familial, a v
 
 ## J3
 B51 2400/6100, A82 4300/14842 inchangés. Déjeuner et goûter payés (montants inconnus) ; bijoux grenat C 299k payés, robe et parfum prix inconnus, autorise tenues Erwan ducal 2,1 M (paiement non attesté). Réunion fondation 17h, résultat non joué. Reçoit cristal taillé Kael pour futur bijou, promet discrétion, souhaite présence Kael montage. Soutient indépendance résidentielle et envisage maintien accès appartements sous discussion Serath. Solde exact non établi.
+
+Biens nouveaux : trois ornements grenat (bracelet 78 000, collier 125 000, ornements de cornes 96 000 P) payés, livraison/ajustement en attente. Cristal taillé offert physiquement, charge et origine exacte non établies. Robe pourpre et parfum sur mesure : devis/paiement non confirmés.

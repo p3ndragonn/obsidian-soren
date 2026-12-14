@@ -3,12 +3,12 @@
   "campagne": "Kael",
   "univers": 827,
   "branche": "principale",
-  "sauvegarde_id": "kael-j2",
-  "ordre": 2,
-  "date_univers": "1 Givréal 1843 TC",
-  "heure": "22:20",
+  "sauvegarde_id": "kael-j3",
+  "ordre": 3,
+  "date_univers": "2 Givréal 1843 TC",
+  "heure": "20:45",
   "lieu": "Palais des Deux Lunes, Astravelle, Eldoria",
-  "source_scene": "00 — Accueil et reprise/Sauvegarde — Jour 2.md",
+  "source_scene": "00 — Accueil et reprise/Sauvegarde — Jour 3.md",
   "point_majeur": null,
   "phase": "jeu"
 }

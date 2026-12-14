@@ -247,3 +247,5 @@ Classe A39 850/3748, profession A49 1000/5668, gains J2 documentés 0/0. Échang
 
 ## 2 Givréal 1843 TC — J3
 A39 850/3748, A49 1000/5668 inchangés. Confirme à 20h06 séjour ARCHE Kael et Erwan 7–11 Givréal résidence visiteurs, programme annoncé demain, accès Portes d'Orion à étudier. 20h24 répond avec humour à photo de bain suggestive de Kael et propose dîner ensemble si agenda permet ; flirt léger, aucun couple ni engagement établi. Ignore grands cristaux, théorie primordiale, classe/titre et intentions privées de Kael.
+
+Dossier courant du séjour : [[Projet résidence atelier et voyage ARCHE]]. Aucune connaissance automatique du projet confidentiel du joueur.
