@@ -19,3 +19,11 @@ Aucune acquisition, rencontre, statistique ou évolution nouvelle n’est valid�
 - Charges des grands cristaux approximatives ; ni masse ni rareté fixées. Patrimoine actuel non calculable intégralement.
 - Repas/goûter Isalthe, coûts robe/parfum, règlement ducal Erwan non chiffrés. Solde Isalthe inconnu ; coûts voyage non confirmés.
 - Ressources instantanées à l'endormissement non mesurées ; aucun bonus ou niveau supposé. Les inconnues ne bloquent pas la reprise J4.
+
+## Fin J4 — écarts résiduels
+- Le rapport de vente atteste neuf acquisitions et quatre abandons ; lot 022 favori sans issue documentée, aucun achat ajouté.
+- Cristaux C : 1 neutre utilisé, Garrick support brisé mais rang/provenance inconnus ; stock intact 97–98, neutres 93–97. Supports Nérissa et Vaeren inconnus, cadeau Isalthe provenance inconnue. Quantités approximatives petits/grands inchangées.
+- 0–0,280 kg chutes fer cumulées, pertes/récupérations non séparées. Charbon/fondant/huile et support Garrick non pesés. Masse/valeur/volume exacts du patrimoine non consolidables. Coût net Terrick estimé, pas marge comptable réalisée.
+- Géode non extraite, capacités internes uniquement ; 36000 MP cristal 050 et endurance cœur Terrick au-delà du banc sont estimations non prouvées. Rang final épée fer non attesté. Aucun transfert à Erwan avant remise. 
+- Darian niveau/solde EXP inconnus, +40 en delta uniquement ; ressources courantes non mesurées ; aucun gain hors scène arbitraire.
+- Règlement ducal, première allocation, transport/chambres ARCHE et autorisation Portes d'Orion non confirmés ; 37,6 M clients en créances conditionnelles. Règle de prix et horaires antérieurs préservés.

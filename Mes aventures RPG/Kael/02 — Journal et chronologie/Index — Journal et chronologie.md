@@ -14,3 +14,5 @@ Les fiches du monde sont des références ; elles ne constituent pas des acquisi
 - [[Sauvegarde — Jour 1]]
 - [[Sauvegarde — Jour 2]]
 - [[Sauvegarde — Jour 3]] · [[Bilan — Jour 3]]
+
+- [[Bilan — Jour 4]] · [[Sauvegarde — Jour 4]]

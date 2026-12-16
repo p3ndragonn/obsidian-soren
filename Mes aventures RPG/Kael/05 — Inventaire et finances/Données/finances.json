@@ -5,7 +5,7 @@
       "id": "kael-personnel",
       "branche": "principale",
       "solde_initial": "1500000000",
-      "solde_actuel": "1531030940",
+      "solde_actuel": "1341202590",
       "source": "Comptabilité personnelle.md"
     },
     {
@@ -183,9 +183,59 @@
       "montant": "20000000",
       "statut": "effectue",
       "source": "Transactions.md — Vente de trois cristaux de mana chargé S"
+    },
+    {
+      "id": "tx-17",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 17,
+      "date_univers": "3 Givréal 1843 TC",
+      "montant": "-500",
+      "statut": "effectue",
+      "source": "Transactions.md — Café du matin"
+    },
+    {
+      "id": "tx-18",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 18,
+      "date_univers": "3 Givréal 1843 TC",
+      "montant": "-190138000",
+      "statut": "effectue",
+      "source": "Transactions.md — Vente aux enchères, neuf lots, frais 3 % inclus"
+    },
+    {
+      "id": "tx-19",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 19,
+      "date_univers": "3 Givréal 1843 TC",
+      "montant": "500000",
+      "statut": "effectue",
+      "source": "Transactions.md — Compression du métal fourni par Darian Vhal'Kor (KAE-C-J4-001)"
+    },
+    {
+      "id": "tx-20",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 20,
+      "date_univers": "3 Givréal 1843 TC",
+      "montant": "-24850",
+      "statut": "effectue",
+      "source": "Transactions.md — Déjeuner La Braise Pourpre, trois convives"
+    },
+    {
+      "id": "tx-21",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 21,
+      "date_univers": "3 Givréal 1843 TC",
+      "montant": "-165000",
+      "statut": "effectue",
+      "source": "Transactions.md — Deux locations de forge guilde J4/J5 : 45 000 + 120 000"
     }
   ],
-  "solde_personnel": "1531030940",
+  "solde_personnel": "1341202590",
   "dettes": "0",
   "patrimoine_materiel": null,
   "patrimoine_materiel_initial": "870424450",
@@ -259,6 +309,113 @@
       "paiement": null,
       "statut": "autorise_non_confirme",
       "note": "Ne pas imputer à Kael ou Erwan."
+    }
+  ],
+  "ventes_encheres": [
+    {
+      "catalogue": "GA-AST-1843-001",
+      "date_univers": "3 Givréal 1843 TC",
+      "transaction_id": "tx-18",
+      "lots": [
+        {
+          "lot": "014",
+          "nom": "Astralite brute",
+          "rarete": "S",
+          "masse_kg": "2.4",
+          "adjudication_P": "25000000",
+          "frais_P": "750000",
+          "prix_total_P": "25750000",
+          "statut": "acquis_paye_stocke"
+        },
+        {
+          "lot": "016",
+          "nom": "Minerai fulgurant",
+          "rarete": "A",
+          "masse_kg": "18",
+          "adjudication_P": "16000000",
+          "frais_P": "480000",
+          "prix_total_P": "16480000",
+          "statut": "acquis_paye_stocke"
+        },
+        {
+          "lot": "019",
+          "nom": "Minerai de gravité",
+          "rarete": "A",
+          "masse_kg": "6",
+          "adjudication_P": "14000000",
+          "frais_P": "420000",
+          "prix_total_P": "14420000",
+          "statut": "acquis_paye_stocke"
+        },
+        {
+          "lot": "020",
+          "nom": "Métal de l'éclipse",
+          "rarete": "S",
+          "masse_kg": "1.2",
+          "adjudication_P": "31500000",
+          "frais_P": "945000",
+          "prix_total_P": "32445000",
+          "statut": "acquis_paye_stocke"
+        },
+        {
+          "lot": "026",
+          "nom": "Cristaux fulgurants",
+          "rarete": "A",
+          "masse_kg": "3",
+          "adjudication_P": "13600000",
+          "frais_P": "408000",
+          "prix_total_P": "14008000",
+          "statut": "acquis_paye_stocke"
+        },
+        {
+          "lot": "027",
+          "nom": "Cristaux de stabilisation",
+          "rarete": "A",
+          "masse_kg": "6",
+          "adjudication_P": "14000000",
+          "frais_P": "420000",
+          "prix_total_P": "14420000",
+          "statut": "acquis_paye_stocke"
+        },
+        {
+          "lot": "030",
+          "nom": "Géode de mana",
+          "rarete": "A",
+          "masse_kg": "8.5",
+          "adjudication_P": "10500000",
+          "frais_P": "315000",
+          "prix_total_P": "10815000",
+          "statut": "acquis_paye_stocke"
+        },
+        {
+          "lot": "041",
+          "nom": "Alliage arcanique ancien",
+          "rarete": "S",
+          "masse_kg": "3.2",
+          "adjudication_P": "30000000",
+          "frais_P": "900000",
+          "prix_total_P": "30900000",
+          "statut": "acquis_paye_stocke"
+        },
+        {
+          "lot": "050",
+          "nom": "Cristal ancien opaque",
+          "rarete": "S",
+          "masse_kg": "0.45",
+          "adjudication_P": "30000000",
+          "frais_P": "900000",
+          "prix_total_P": "30900000",
+          "statut": "acquis_paye_stocke"
+        }
+      ],
+      "total_adjudication_P": "184600000",
+      "frais_P": "5538000",
+      "total_P": "190138000",
+      "plafond_initial_P": "170000000",
+      "depassement_P": "20138000",
+      "plafond_041_P": "40000000",
+      "plafond_050": "leve_par_joueur",
+      "note": "Dépassement consécutif aux décisions du joueur. Aucun double débit par lot."
     }
   ]
 }

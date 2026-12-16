@@ -191,3 +191,25 @@ Cristaux mana chargés S ≈173 après −3 vendus ; un cristal taillé offert I
 
 ## Précision de rapprochement J3
 Le fer de foundation est bien en lingots unitaires de 1 kg : 499 lingots intacts, 795 g incorporés, 205 g au plus de chutes/pertes. Masse de chutes récupérées non mesurée. Voir [[Inventaire actuel]] et [stock.json](../05%20%E2%80%94%20Inventaire%20et%20finances/Donn%C3%A9es/stock.json), qui contient les 103 références, leurs deltas et les acquisitions nouvelles.
+
+## Delta J4
+| Référence | Ouverture J4 | Entrée | Sortie / transfert en produit | Clôture matière disponible |
+|---|---:|---:|---:|---:|
+| Fer F | 499–499,205 kg | — | 1 kg prélevé, 0,925 kg incorporé | 498 lingots entiers + 0–0,280 kg chutes cumulées |
+| Adamantite A | 50 kg | — | 2 kg prélevés, 0,18 kg récupérés | 48,18 kg |
+| Astralite S fondation | 5 kg | — | — | 5 kg |
+| Astralite brute S | 0 | 2,4 kg | — | 2,4 kg (séparée) |
+| Minerai fulgurant A | 20 kg | 18 kg | — | 38 kg |
+| Minerai de gravité brut A | 0 | 6 kg | 3,90 kg | 2,10 kg |
+| Métal gravité récupéré | 0 | 0,13 kg (retour) | — | 0,13 kg |
+| Métal de l'éclipse S | 0 | 1,20 kg | — | 1,20 kg |
+| Cristaux fulgurants A | 0 | 5 × 600 g | — | 5 |
+| Cristaux de stabilisation A | 8 | 12 | — | 20 |
+| Géode A, contenu SS | 0 | 1 × 8,5 kg | — | 1 intacte |
+| Alliage arcanique ancien S | 0 | 3,20 kg | — | 3,20 kg |
+| Cristal ancien ombre/spatial S | 0 | 1 × 450 g | — | 1, non rechargé |
+| Cristal de mana C | 99 au dernier rapprochement | — | 1 C neutre + support Garrick si C interne | 97–98 intacts, 93–97 neutres |
+| Cuir C | 30 kg | — | 0,025 kg | 29,975 kg |
+| Terrick A | 0 | 1 fabriquée | — | 1 en stock, non livrée |
+| Épée d'entraînement | 0 | 1 fabriquée | — | 1 en stock, non livrée |
+Matières acquises 48,75 kg, 190 138 000 P frais compris. 6,10 kg prélevés pour Terrick, 5,42 incorporés, 0,31 récupérés, 0,37 perdus ; empreinte client intégrée, masse support inconnue. Épée fer 1,025 kg prélevés, 0,950 incorporés, 0,075 chutes/pertes non séparées. Voir [[Inventaire actuel]], [stock.json](../05%20%E2%80%94%20Inventaire%20et%20finances/Donn%C3%A9es/stock.json). Fondation et historiques inchangés.

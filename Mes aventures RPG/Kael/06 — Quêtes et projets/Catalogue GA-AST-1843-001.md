@@ -67,3 +67,18 @@ Guilde des Aventuriers, antenne d'Astravelle — Service des ventes. Aquaris 3 G
 
 ## Favoris de Kael — J3
 014, 016, 018, 019, 020, 021, 022, 023, 026, 027, 030, 041, 058. Ajouts J3 : 018 et 019 pour Garrick ; 020 pour Vaeren ; 016 et 026 pour Nérissa. Affinités terrestre du 019 et ombre du 020 à vérifier. Total départ 154 620 000 P ; avec 3 % 159 258 600 P si tous acquis au départ. Aucune enchère ni dépense engagée.
+
+## Résultat J4
+| Lot | Matière | Masse (kg) | Adjudication P | Frais P | Réglé P |
+|---|---|---:|---:|---:|---:|
+| 014 | Astralite brute S | 2.4 | 25 000 000 | 750 000 | 25 750 000 |
+| 016 | Minerai fulgurant A | 18 | 16 000 000 | 480 000 | 16 480 000 |
+| 019 | Minerai de gravité A | 6 | 14 000 000 | 420 000 | 14 420 000 |
+| 020 | Métal de l'éclipse S | 1.2 | 31 500 000 | 945 000 | 32 445 000 |
+| 026 | Cristaux fulgurants A | 3 | 13 600 000 | 408 000 | 14 008 000 |
+| 027 | Cristaux de stabilisation A | 6 | 14 000 000 | 420 000 | 14 420 000 |
+| 030 | Géode de mana A | 8.5 | 10 500 000 | 315 000 | 10 815 000 |
+| 041 | Alliage arcanique ancien S | 3.2 | 30 000 000 | 900 000 | 30 900 000 |
+| 050 | Cristal ancien opaque S | 0.45 | 30 000 000 | 900 000 | 30 900 000 |
+| Total | 9 lots | 48,75 | 184 600 000 | 5 538 000 | 190 138 000 |
+018/021/023/058 non acquis (023 adjudication à autre acheteur 14,1 M ; 058 800k) ; 022 issue non documentée, aucune acquisition. 041 plafond relevé 40 M, 050 plafond levé par décision joueur, ajouté en cours de vente. Paiement global 13h21, vérification/Stockage 13h32, plaquette 037. Dépassement 20 138 000 P sur plafond initial 170 M. Voir [[Expertises des acquisitions J4]].

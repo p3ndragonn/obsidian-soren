@@ -1,0 +1,2 @@
+# Bilan — Jour 4
+Voir [[Sauvegarde — Jour 4]] pour le récit et rapprochement complet. Neuf lots acquis et payés 190 138 000 P ; Darian prestation 500 000 P encaissée ; fabrication Terrick A et épée fer d'entraînement, deux objets conservés ; programme ARCHE reçu. Kael 1 341 202 590 P, MY21 284/1300 S37 1480/3412. Erwan 2 088 370 P, D18 0/1018 C24 380/1618. Reprise 4 Givréal 06h15. Aucune livraison Garrick, Nérissa, Vaeren ni nouveau niveau.

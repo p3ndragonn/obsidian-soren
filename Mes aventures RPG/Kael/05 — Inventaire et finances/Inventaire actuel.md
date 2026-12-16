@@ -1,24 +1,24 @@
-# Inventaire actuel — clôture J3
-Propriétaire Kael sauf mention contraire. Le registre de fondation [[Inventaire initial et registre du Stockage]] contient 103 références ; leur état ligne par ligne est disponible dans [stock.json](Données/stock.json), avec quantités exactes, approximatives ou inconnues. Les lots sans mouvement attesté sont reportés sans inventer de consommation.
- 
-| Article | Stock actuel | État |
-|---|---:|---|
-| Fer F | 499 lingots entiers de 1 kg + chutes éventuelles | 499–499,205 kg disponibles, incertitude sur chutes |
-| Mithril B | 99,30 kg | −0,70 J1 |
-| Acier runique B | 99,85 kg | −0,15 J1 |
-| Argent arcanique A | 29,90 kg | −0,10 J1 |
-| Cristal supérieur B | 29 | −1 J1 |
-| Cristal de mana C | 99 unités au dernier rapprochement | 98 neutres et 1 empreinte Lyssandra avant J3 ; 4 empreintes J3, support non confirmé |
-| Cristal spatial S | 2 | Distincts des cristaux chargés |
-| Cristaux mana chargé S petits | ≈173 | Trois vendus ; ≈172 si cadeau taillé vient du même stock |
-| Grands cristaux mana spatial personnel | ≈50 | ≈8 920 000 MP chacun, rareté non fixée |
-| Aérite défectueuse | 1,5 kg | 91,2 %, reçue J2 |
-| Argentis S | 1 | Propriété Kael, en dépôt Guilde |
-| Prisme ARCHE de convergence | 1 | Rareté et valeur inconnues |
-| Prototypes dagues fer C | 2 | 385 g gauche / 410 g droite, conservés, non enchantés |
-| Charbon, fondant, agent de trempe | Inconnu | Consommation éventuelle non chiffrée depuis J1 |
+# Inventaire actuel — clôture J4
+Propriétaire Kael sauf mention contraire. Le registre de fondation [[Inventaire initial et registre du Stockage]] contient 103 références. [stock.json](Données/stock.json) contient chacune de ces références, 17 ajouts hors référence initiale, l'historique des neuf acquisitions J4, les sous-lots et mouvements de fabrication. Références sans mouvement attesté inchangées.
+| Référence | Ouverture J4 | Entrée | Sortie / transfert en produit | Clôture matière disponible |
+|---|---:|---:|---:|---:|
+| Fer F | 499–499,205 kg | — | 1 kg prélevé, 0,925 kg incorporé | 498 lingots entiers + 0–0,280 kg chutes cumulées |
+| Adamantite A | 50 kg | — | 2 kg prélevés, 0,18 kg récupérés | 48,18 kg |
+| Astralite S fondation | 5 kg | — | — | 5 kg |
+| Astralite brute S | 0 | 2,4 kg | — | 2,4 kg (séparée) |
+| Minerai fulgurant A | 20 kg | 18 kg | — | 38 kg |
+| Minerai de gravité brut A | 0 | 6 kg | 3,90 kg | 2,10 kg |
+| Métal gravité récupéré | 0 | 0,13 kg (retour) | — | 0,13 kg |
+| Métal de l'éclipse S | 0 | 1,20 kg | — | 1,20 kg |
+| Cristaux fulgurants A | 0 | 5 × 600 g | — | 5 |
+| Cristaux de stabilisation A | 8 | 12 | — | 20 |
+| Géode A, contenu SS | 0 | 1 × 8,5 kg | — | 1 intacte |
+| Alliage arcanique ancien S | 0 | 3,20 kg | — | 3,20 kg |
+| Cristal ancien ombre/spatial S | 0 | 1 × 450 g | — | 1, non rechargé |
+| Cristal de mana C | 99 au dernier rapprochement | — | 1 C neutre + support Garrick si C interne | 97–98 intacts, 93–97 neutres |
+| Cuir C | 30 kg | — | 0,025 kg | 29,975 kg |
+| Terrick A | 0 | 1 fabriquée | — | 1 en stock, non livrée |
+| Épée d'entraînement | 0 | 1 fabriquée | — | 1 en stock, non livrée |
 
-Quatre empreintes J3 : Garrick terre x1, Nérissa foudre x1, Vaeren ombre x2. Si toutes issues du stock C déjà recensé, 94 neutres et 5 empreintes au total (dont Lyssandra) ; ne pas appliquer cette ventilation sans confirmer les supports. Aucun cristal client cédé/détruit attesté.
-Cyran 14, Tavian 8, cristallerie 3 (4470 MP), Isalthe 1 taillé, soit 26 cessions non détruites de manière attestée ; état actuel des cristaux chez tiers inconnu. Erwan 0, cristal consommé J2. Les deux prototypes ne sont pas les armes contractuelles.
-AquaLian Mantis intégré au sceptre Manticore B livré Elian J2 ; Zéphyr et Borée B livrées Lyssandra J2 ; cadeau boutons Nuit étoilée C livré Erwan J3. Tenues Valméris commandées, pas en possession. Aucun lot d'enchères, aucun matériau acheté J3. Les commandes Erwan sont prises en compte sur compte ducal et non dans le stock Kael.
-Valorisation, poids et volume exacts actuels non consolidables avec données manquantes ; valeurs historiques préservées. Voir [[Sauvegarde — Jour 3]].
+Autres états : mithril B 99,30 kg ; acier runique B 99,85 kg ; argent arcanique A 29,90 kg ; cristal supérieur B 29 ; cristal majeur A 10 ; cristal spatial naturel S 2 ; petits cristaux personnels chargés ≈173 (≈172 si cadeau taillé Isalthe de même stock), grands ≈50 (~8 920 000 MP chacun), aérite défectueuse 1,5 kg ; Argentis S en dépôt guilde, prisme ARCHE 1 ; prototypes fer C 2 (385 g/410 g), non enchantés, conservés. Terrick et épée fer rang non attesté conservées par Kael. Trois empreintes J3 encore présentes Nérissa x1 et Vaeren x2 (supports inconnus) ; empreinte Lyssandra C conservée, Garrick intégré à Terrick, support brisé. Les 93–97 neutres sont une borne, pas un décompte exact.
+Circulation mana personnel : Cyran 14, Tavian 8, cristallerie 3 (4470 MP), Isalthe 1 taillé, soit 26 cessions non détruites de manière attestée ; état chez tiers inconnu. Erwan 0 (consommé J2). AquaLian Mantis intégré au sceptre Manticore B livré Elian J2, Zéphyr/Borée B livrées Lyssandra J2 ; boutons Nuit étoilée C offerts Erwan J3, hors stock. Métal Darian 20 g fourni, compressé 0,5 g apparent, rendu, hors stock. Tenues Valméris non livrées, compte ducal non imputé. Cristaux internes SS de la géode et constituants alliage non séparés ; ne pas les ajouter au stock libre. Charbon, fondant et agent de trempe non chiffrés. Valeur/masse/volume total exact non calculable, prix acquittés connus et valorisations conditionnelles distincts. Voir [[Sauvegarde — Jour 4]], [[Expertises des acquisitions J4]], [[Terrick]], [[Épée d'entraînement d'Erwan]].

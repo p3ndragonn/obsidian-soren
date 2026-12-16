@@ -73,9 +73,10 @@
       "ordre_creation": 7,
       "date_univers": "3 Givréal 1843 TC",
       "heure": "10:00",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 3.md",
-      "titre": "Vente matériaux (exposition 08h)"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Vente matériaux (exposition 08h)",
+      "ordre_realisation": 11
     },
     {
       "id": "arche-visite",
@@ -85,7 +86,7 @@
       "heure": null,
       "statut": "prevu",
       "source": "Sauvegarde — Jour 3.md",
-      "titre": "Séjour ARCHE confirmé 7–11 Givréal ; programme et transport à préciser"
+      "titre": "Séjour ARCHE 7–11 confirmé ; programme reçu, transport et Portes d'Orion à confirmer"
     },
     {
       "id": "reveil-j4",
@@ -93,9 +94,10 @@
       "ordre_creation": 9,
       "date_univers": "3 Givréal 1843 TC",
       "heure": "06:15",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 3.md",
-      "titre": "Réveil Erwan"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Réveil Erwan",
+      "ordre_realisation": 7
     },
     {
       "id": "petitdej-j4",
@@ -103,9 +105,10 @@
       "ordre_creation": 10,
       "date_univers": "3 Givréal 1843 TC",
       "heure": "06:45",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 3.md",
-      "titre": "Petit déjeuner appartements"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Petit déjeuner appartements",
+      "ordre_realisation": 8
     },
     {
       "id": "caleche-j4",
@@ -113,9 +116,10 @@
       "ordre_creation": 11,
       "date_univers": "3 Givréal 1843 TC",
       "heure": "07:15",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 3.md",
-      "titre": "Calèche vers guilde"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Calèche vers guilde",
+      "ordre_realisation": 9
     },
     {
       "id": "exposition-j4",
@@ -123,29 +127,32 @@
       "ordre_creation": 12,
       "date_univers": "3 Givréal 1843 TC",
       "heure": "08:00",
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 3.md",
-      "titre": "Exposition des 60 lots ; expertises 08–10h"
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Exposition des 60 lots ; expertises 08–10h",
+      "ordre_realisation": 10
     },
     {
       "id": "programme-arche",
       "branche": "principale",
       "ordre_creation": 13,
       "date_univers": "3 Givréal 1843 TC",
-      "heure": null,
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 3.md",
-      "titre": "Programme ARCHE annoncé par Maël"
+      "heure": "17:36",
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Programme ARCHE annoncé par Maël",
+      "ordre_realisation": 13
     },
     {
       "id": "forge-garrick",
       "branche": "principale",
       "ordre_creation": 14,
-      "date_univers": "4 Givréal 1843 TC",
-      "heure": null,
-      "statut": "prevu",
-      "source": "Sauvegarde — Jour 3.md",
-      "titre": "Fabrication épée Garrick prévue"
+      "date_univers": "3 Givréal 1843 TC",
+      "heure": "15:30",
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Terrick fabriquée en avance au J4 (initialement 4 Givréal)",
+      "ordre_realisation": 14
     },
     {
       "id": "livraison-garrick",
@@ -206,6 +213,97 @@
       "statut": "prevu",
       "source": "Sauvegarde — Jour 3.md",
       "titre": "Tablier Valméris S"
+    },
+    {
+      "id": "forge-j4",
+      "branche": "principale",
+      "ordre_creation": 21,
+      "date_univers": "3 Givréal 1843 TC",
+      "heure": "15:30",
+      "statut": "realise",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Location forge J4 jusqu'à 20h, réglée, libérée 19h42",
+      "ordre_realisation": 12
+    },
+    {
+      "id": "reveil-j5",
+      "branche": "principale",
+      "ordre_creation": 22,
+      "date_univers": "4 Givréal 1843 TC",
+      "heure": "06:15",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Réveil Erwan, petit déjeuner et départ pour la forge"
+    },
+    {
+      "id": "forge-j5",
+      "branche": "principale",
+      "ordre_creation": 23,
+      "date_univers": "4 Givréal 1843 TC",
+      "heure": "08:00",
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Atelier individuel jusqu'à 20h, 120 000 P déjà réglés"
+    },
+    {
+      "id": "arche-accueil",
+      "branche": "principale",
+      "ordre_creation": 24,
+      "date_univers": "7 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Arrivée, accueil professionnel puis dîner"
+    },
+    {
+      "id": "arche-production",
+      "branche": "principale",
+      "ordre_creation": 25,
+      "date_univers": "8 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Technologies de production et démonstration atelier"
+    },
+    {
+      "id": "arche-laboratoires",
+      "branche": "principale",
+      "ordre_creation": 26,
+      "date_univers": "9 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Laboratoires accessibles et chercheurs autorisés"
+    },
+    {
+      "id": "arche-atelier",
+      "branche": "principale",
+      "ordre_creation": 27,
+      "date_univers": "10 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Configuration et devis d'atelier"
+    },
+    {
+      "id": "arche-propositions",
+      "branche": "principale",
+      "ordre_creation": 28,
+      "date_univers": "11 Givréal 1843 TC",
+      "heure": null,
+      "statut": "prevu",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Propositions finales et départ"
+    },
+    {
+      "id": "darian-visite",
+      "branche": "principale",
+      "ordre_creation": 29,
+      "date_univers": null,
+      "heure": null,
+      "statut": "conditionnel",
+      "source": "Sauvegarde — Jour 4.md",
+      "titre": "Visite du Voile Obscur après retour ARCHE, sans date fixée"
     }
   ]
 }

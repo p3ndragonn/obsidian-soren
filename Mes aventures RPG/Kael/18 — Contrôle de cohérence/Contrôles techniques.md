@@ -14,3 +14,6 @@ Le contrôle technique ne valide pas rétroactivement des propositions ni une co
 
 ## Clôture J3 — contrôle ciblé
 Reprise J3 / statut MY21 204, S37 1120 / progression dérivée cohérente, Erwan 0 et 310 / 14 événements EXP historiques ; aucune double attribution. Comptes Kael et Erwan rapprochés, zéro écart ; dettes/échéances futures distinctes. Les 103 références initiales ont été rapprochées, valeur historique 662 024 450 P, et ajouts/flux d'objets séparés. Catalogue : 60 lots, 13 favoris 154 620 000 P, 159 258 600 P frais inclus ; 5 prioritaires 73 800 000 P départ, 76 014 000 P frais inclus. Aucun achat. Les incertitudes sont conservées dans [[Registre des anomalies]]. Contrôle ciblé, pas un audit exhaustif des illustrations ou du bestiaire.
+
+## Clôture J4 — contrôle ciblé
+Reprise J4, statut MY21 284 et S37 1480, Erwan D18 0 et C24 380, 18 événements EXP, delta Darian +40. 21 transactions cumulées, comptes cohérents. 103 références initiales et 17 ajouts, neuf lots 48,75 kg payés 190 138 000. Terrick bilan 6,10 = 5,42+0,31+0,37 kg ; épée fer 1,025 = 0,950+0,075 kg. Aucun double comptage lot 027, géode, constituants alliage, facture Darian, acomptes ni forge J5. Écarts non résolus signalés dans [[Registre des anomalies]].

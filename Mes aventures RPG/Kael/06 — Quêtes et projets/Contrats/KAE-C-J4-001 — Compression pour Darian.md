@@ -1,0 +1,2 @@
+# KAE-C-J4-001 — Compression pour Darian
+3 Givréal 1843 TC, La Braise Pourpre. Partenaire [[Darian Vhal'Kor]], prestation exécutée : 20 g métal raffiné éclipse S fournis par Darian, poids apparent 0,5 g après compression, matière conservée, stabilité constatée, aucun enchantement nouveau. 500 000 P encaissés 14h40 (tx-19), restitution 14h41, reste 0. Aucun stock Kael mobilisé, coûts énergétiques non mesurés. Aucune exclusivité, prochaine collaboration conditionnelle.

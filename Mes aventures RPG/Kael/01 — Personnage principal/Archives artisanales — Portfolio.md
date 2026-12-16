@@ -9,3 +9,6 @@ Validation du joueur J2 : quatre réalisations historiques, paramètres détaill
 
 ## Transmission jouée
 1 Givréal 1843 TC, 16h34 : Kael envoie à Maël Varyn sept dossiers avec photographies in-world et caractéristiques, sans procédés, schémas internes ni proportions : AquaLian Manticore B, Les Vents jumeaux B, Aegis A, Nexus A, Argentis S, Astrion S, Éternium SS. Maël connaît l'âge de Kael (20 ans), cinq ans de pratique, hybridité humain-draconoïde, profession S. Tutoiement accepté. Aucun secret de classe ou titre révélé.
+
+## J4 — réalisation jouée
+[[Terrick]] A terminée (1 exemplaire non livré, sur commande Garrick), et [[Épée d'entraînement d'Erwan]] (rang non attesté) ; fiche et données techniques privées, non transmises à Maël. Prestation de compression Darian livrée, +500k encaissés, aucune matière Kael.

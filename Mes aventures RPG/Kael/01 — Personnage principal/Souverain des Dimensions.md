@@ -74,3 +74,6 @@ Niveau 21, 154/1300 EXP (+2 translations). Erwan connaît le nom, rang et descri
 
 ## Progression fin J3
 Niveau 21, 204/1300 EXP (+50 J3). Exercices d'atténuation/dissipation spatiale supervisés contre terre et foudre. Aucun nouveau pouvoir, changement de rang ou déblocage acquis. Voir [[Registre de progression]].
+
+## Progression fin J4
+MY21 284/1300 (+80). Ouverture contrôlée de l'enveloppe spatiale du cristal ancien ombre et compression d'une pièce métal de Darian ; applications de capacités existantes, aucun nouveau pouvoir ou rang, aucune création de domaine. Coût énergétique exact non établi.

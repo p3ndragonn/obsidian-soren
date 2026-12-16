@@ -15,3 +15,8 @@ Aucun double enregistrement des règlements : voir [[Transactions]]. Coût du sc
 | Vaeren | 20 000 000 | 6 000 000 | 14 000 000 | 6 Givréal 10h |
 | Total | 49 500 000 | 11 900 000 | 37 600 000 | — |
 Vente de trois cristaux chargés S : 20 M encaissés sur compte personnel, prix de revient inconnu. Prototype fer : lingot 1 kg au coût de référence initial 80 P, 0,795 kg incorporés (63,60 P référence), chutes/pertes et consommables non chiffrés ; aucun débit bancaire nouveau ni facturation client. Coût final et marge des trois contrats non établis. Voir [[Transactions]], [[Inventaire actuel]], [[Index — Quêtes et projets]].
+
+## J4
+- Prestation Darian 500 000 P intégralement encaissée, métal fourni client sans débit stock, aucun coût de matière Kael ; coûts énergétiques et temps non chiffrés. Contrat soldé.
+- Terrick A fabriquée, 17,5 M convenus, 3,5 M encaissés J3, 14 M restent conditionnels : prélèvement 14 418 000 P, retours 792 000 P (342 000 estimés), coût net estimé 13 626 000 P, marge brute conditionnelle 3 874 000 P (22,14 %), 3 829 000 P si location J4 imputation intégrale. Pas résultat réalisé, consommables et temps non valorisés.
+- Épée d'entraînement 955 P coût matière brut, aucune vente. Achats matériaux 190 138 000 P incorporés au stock au coût d'acquisition, pas charge entièrement consommée. Deux réservations 165 000 P payées (45k J4 et 120k J5), pas double débit demain. Autres contrats 23,6 M à percevoir, aucun prélèvement foudre/ombre. Voir [[Transactions]].

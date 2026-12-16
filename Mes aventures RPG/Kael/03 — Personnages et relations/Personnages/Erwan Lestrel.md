@@ -90,3 +90,6 @@ D18 0/1018, C24 310/1618 (+40), solde 2 088 370 P après parfum 8500 et deux liv
 - Tenues sur compte ducal : [[KAE-C-J3-005 — Quatre tenues Erwan sur compte ducal]], non livrées.
 - Équipement prévu : [[Projet équipement d'Erwan]], non fabriqué.
 Aucun autre transfert ni bonus mesuré.
+
+## Clôture J4
+D18 0/1018, C24 380/1618 (+70 profession), épargne 2 088 370 P inchangée. Suit enchères, réception et contrôle banc Terrick (aucun combat). Épée d'entraînement fer/neutralité fabriquée par Kael et conservée par lui, aucun transfert ; repos 8–12h après 19h08, essais au plus tôt J5. Projet mithril D et bouclier C non fabriqués. Assiste au déjeuner Darian, pas de dépense privée. Connaît programme ARCHE et intention générale du dîner, détails non dévoilés. 21h35 couvre Kael endormi, quitte chambre ; réveil prévu J5 06h15, préparation tee-shirt/pantalon bleu foncé/tablier actuel et tenue de rechange. Pacte et modalités de relation inchangés. Aucun niveau/point nouveau.

@@ -20,3 +20,8 @@ Les fiches du monde sont des références ; elles ne constituent pas des acquisi
 - [[Catalogue GA-AST-1843-001]]
 - [[Projet résidence atelier et voyage ARCHE]]
 - [[Projet équipement d'Erwan]]
+
+## Situation J4
+- [[KAE-C-J4-001 — Compression pour Darian]] — livrée et réglée.
+- [[Terrick]] — fabriquée, livraison le 5.
+- [[Expertises des acquisitions J4]].

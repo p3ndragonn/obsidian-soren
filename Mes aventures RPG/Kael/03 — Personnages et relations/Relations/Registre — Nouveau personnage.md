@@ -5,3 +5,6 @@
 - Maël Varyn : contact professionnel amical et flirt naissant ; proposition de dîner non fixée, aucune exclusivité ni couple.
 - Garrick, Nérissa, Vaeren : clients signés J3 ; Elian, Lyssandra clients livrés J2.
 - Maison Valméris et Cristallerie de l'Éther : relations commerciales ; confidentialité « K. » auprès du cristallier. Voir [[Sauvegarde — Jour 3]].
+
+## J4
+Darian Vhal'Kor : concurrent aux enchères, déjeuner et prestation réussie ; relation professionnelle cordiale, carte reçue, visite possible après ARCHE. Erwan : tutoiement en privé, assistance et observation forge, prend soin de Kael endormi, aucune modification du pacte. Maël : programme reçu, aucun nouvel engagement sentimental.

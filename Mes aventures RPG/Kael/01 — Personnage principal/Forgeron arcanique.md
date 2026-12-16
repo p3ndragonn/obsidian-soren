@@ -53,3 +53,6 @@ Niveau 37, 870/3412 EXP (+160 au J2). Sceptre et dagues livrés, essais et liais
 
 ## Progression fin J3
 Niveau 37, 1120/3412 EXP (+250 J3) : diagnostics clients Garrick/Nérissa/Vaeren et paire prototypes fer C. Aucune compétence nouvelle. Compression spatiale et rappel mental autorisés par Fondateur comme applications de conception ; caractéristiques de produits finaux à valider après fabrication. Voir [[Registre de progression]].
+
+## Progression fin J4
+S37 1480/3412 (+360). Expertise avancée des lots (+80), forge du cœur/lame (+80), du manche (+80), transition magique et contrôle de Terrick (+80), épée fer (+40). Aucune nouvelle compétence, rang ou niveau. Cf. [[Terrick]], [[Épée d'entraînement d'Erwan]], [[Expertises des acquisitions J4]].

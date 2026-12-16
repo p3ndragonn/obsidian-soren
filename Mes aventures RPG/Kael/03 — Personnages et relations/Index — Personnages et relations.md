@@ -16,3 +16,5 @@ Les fiches du monde sont des références ; elles ne constituent pas des acquisi
 - [[Erwan Lestrel]] · [[Isalthe Astravane]] · [[Cyran Astravane]] · [[Maël Varyn]]
 - [[Garrick Valdren]] · [[Nérissa Aelwyn]] · [[Vaeren Duskhar]]
 - [[Sauvegarde — Jour 3]]
+
+- [[Darian Vhal'Kor]] — enchanteur des ombres A, contact professionnel J4.

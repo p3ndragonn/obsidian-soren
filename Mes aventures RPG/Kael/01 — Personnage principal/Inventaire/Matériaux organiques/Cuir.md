@@ -6,3 +6,6 @@ Catégorie : Matériaux organiques. Propriétaire : Kael vel Astravane. Quantit�
 kg de cuir de créature magique.
 
 Provenance individuelle à préciser. Aucun paiement imputé. Illustration officielle non attribuée.
+
+## Clôture J4
+29,975 kg, sortie 25 g noir C poignée épée Erwan.

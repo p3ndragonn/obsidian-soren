@@ -1,2 +1,2 @@
-# Équipement porté — clôture J3
-Kael est endormi en short de nuit de son vestiaire antérieur ; aucune tenue Valméris livrée. Vesper a été sortie pour essais supervisés puis remisée ; aucun bonus de combat actif établi à la clôture. Tablier de forge antérieur utilisé durant l'atelier. Réserves courantes exactes non mesurées. Voir [[Sauvegarde — Jour 3]], [[Équipements de Kael]] et [[Statistiques et ressources]].
+# Équipement porté — clôture J4
+Kael endormi, pantalon de détente, torse nu. Aucun bonus équipement de combat chiffré. Tablier antérieur et vêtements J5 préparés : tee-shirt et pantalon bleu foncé ; tenue de rechange. Valméris non livré. Vesper, Terrick et épée d'entraînement remisées ; Terrick et épée fer propriété Kael, non livrées. Réserves courantes non mesurées.

@@ -12,3 +12,8 @@ Erwan seul : classe MY Souverain des Dimensions et titre Celui qui se cache, exp
 - Cristallier : connaît identité véritable, fabrication et saturation appareil ; publication sous K. uniquement, aucune capacité maximale certifiée.
 - Maël : connaît projet atelier, visite et portfolio ; ignore théorie, grands cristaux, intention d'accès aux artefacts, classe et titre.
 - Clients : informations communiquées pendant diagnostic, pas de secret procédé spatial transmis. Voir [[Sauvegarde — Jour 3]].
+
+## J4
+- Darian : sait âge, profession S, affinité spatiale, cristal 050 et principe de confinement, compression et contraintes d'enchantements, modèle dague et projet hybridation circuits ; ne connaît pas classe MY, titre, théorie primordiale, grands cristaux, quatre hypothèses ARCHE, stocks secrets géode/alliage ni programme privé.
+- Erwan : participe aux expertises, observe forge et manipulations, connaît la démonstration ARCHE envisagée mais pas ses détails ; pacte inchangé.
+- Maël : programme envoyé, ignore toujours secrets et stratégie du dîner. Clients : aucune connaissance supplémentaire de leurs commandes avant livraison.

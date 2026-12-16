@@ -21,3 +21,6 @@ sources: ["Sauvegarde — Jour 3.md"]
 - **Matières :** Lots 016/026 à expertiser, non acquis.
 
 Aucune livraison accomplie à la clôture J3. Pour les créations, les objectifs ne sont pas des performances mesurées. Conditions de rupture non définies. Voir [[Sauvegarde — Jour 3]], [[Transactions]] et [[Agenda des engagements]].
+
+## J4
+Lots 016 (18 kg) et 026 (5 cristaux de foudre) acquis, dont n°3 et 5 recommandés ; 38 kg minerai au total, aucune matière prélevée, pas de fabrication ni livraison. Reste 9,6 M, date inchangée.

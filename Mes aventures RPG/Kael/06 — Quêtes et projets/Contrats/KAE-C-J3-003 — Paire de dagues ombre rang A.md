@@ -21,3 +21,6 @@ sources: ["Sauvegarde — Jour 3.md"]
 - **Matières :** Lot 020 à expertiser, non acquis.
 
 Aucune livraison accomplie à la clôture J3. Pour les créations, les objectifs ne sont pas des performances mesurées. Conditions de rupture non définies. Voir [[Sauvegarde — Jour 3]], [[Transactions]] et [[Agenda des engagements]].
+
+## J4
+Lot 020 acquis 1,2 kg métal éclipse S, non prélevé. Kael envisage dagues monomatière éclipse, circuit hybride ; une dague prototype montrée à Darian et remisée. Cristal 050 distinct, aucun usage engagé. Reste 14 M, livraison inchangée.

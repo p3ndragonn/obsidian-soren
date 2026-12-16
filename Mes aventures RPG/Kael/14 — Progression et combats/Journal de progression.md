@@ -4,3 +4,6 @@ La source maîtresse des gains arbitrés est [[Registre de progression]]. J1 et 
 
 ## J3
 Kael +50 classe / +250 profession, Erwan +0/+40, Garrick +40 classe, Nérissa +20 classe (deltas). Reste inchangé ou inconnu. Voir [[Registre de progression]].
+
+## J4
+Kael +80 classe/+360 profession, Erwan +0/+70, Darian +0/+40 (delta profession A). Aucun niveau confirmé. Cf. [[Registre de progression]].

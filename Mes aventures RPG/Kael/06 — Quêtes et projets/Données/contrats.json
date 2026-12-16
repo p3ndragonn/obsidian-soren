@@ -1,28 +1,32 @@
 {
   "schema_version": 1,
   "branche": "principale",
-  "ordre": 3,
-  "source": "Sauvegarde — Jour 3.md",
+  "ordre": 4,
+  "source": "Sauvegarde — Jour 4.md",
   "contrats": [
     {
       "id": "KAE-C-J3-001",
       "partenaire": "Garrick Valdren",
       "grade": "Or",
-      "objet": "Épée terre à deux mains rang A",
+      "objet": "Terrick — Épée terre à deux mains rang A",
       "prix": "17500000",
       "acompte": "3500000",
       "reste": "14000000",
       "tx": "tx-7",
       "livraison_date": "5 Givréal 1843 TC",
       "heure": "09:00",
-      "statut": "signe_acompte_encaisse",
+      "statut": "fabrique_non_livre",
       "lieu": "Guilde des Aventuriers",
       "spec": "145–160 cm, ≤6 kg, pic 1200 MP, débit de référence 450/min, pertes <12 %, priorité résistance et conduction, lame et poignée évolutives séparément assemblage invisible, objectif 7–15 ans, réserve rechargeable éventuelle.",
-      "materiaux": "Lots 018/019 à expertiser, non acquis.",
+      "materiaux": "Adamantite A 1,82 kg incorporé ; gravité A 3,42 kg ; cristal C 0,18 kg ; empreinte terre intégrée. Pas de platine.",
       "nature": "vente",
       "document": "Contrats/KAE-C-J3-001 — Épée terre à deux mains rang A.md",
       "date_signature": "2 Givréal 1843 TC",
-      "livre": false
+      "livre": false,
+      "objet_stock_id": "terrick",
+      "cout_matiere_net_estime_P": "13626000",
+      "date_fabrication": "3 Givréal 1843 TC",
+      "validation": "Essais au banc conformes ; validation client et règlement futurs."
     },
     {
       "id": "KAE-C-J3-002",
@@ -38,7 +42,7 @@
       "statut": "signe_acompte_encaisse",
       "lieu": "Guilde des Aventuriers",
       "spec": "Liaison exclusive adaptative, indépendants/synchronisés/combinés, cible 125 g et 16 000 MP chacun, débit de référence 350/min, pertes <8 %, réserve éventuelle 300 chacun, protection chaleur/électricité, style argent/violet discret.",
-      "materiaux": "Lots 016/026 à expertiser, non acquis.",
+      "materiaux": "Lots 016 (18 kg) et 026 (5 cristaux de 600g) acquis, aucune matière prélevée pour ce contrat ; cristaux 3 et 5 envisagés.",
       "nature": "vente",
       "document": "Contrats/KAE-C-J3-002 — Deux bracelets foudre rang A.md",
       "date_signature": "2 Givréal 1843 TC",
@@ -58,7 +62,7 @@
       "statut": "signe_acompte_encaisse",
       "lieu": "Guilde des Aventuriers",
       "spec": "Lames 25 cm double tranchant <500 g chacune, cible 7500 MP par lame, liaison via propriétaire, gauche inversée/droite classique, rappel mental (Fondateur), mémoire structurelle, sobriété, prototypes C séparés non livrés.",
-      "materiaux": "Lot 020 à expertiser, non acquis.",
+      "materiaux": "Lot 020 acquis 1,2 kg ; deux prototypes C conservés, aucune matière prélevée. Lot 050 séparé, usage non engagé.",
       "nature": "vente",
       "document": "Contrats/KAE-C-J3-003 — Paire de dagues ombre rang A.md",
       "date_signature": "2 Givréal 1843 TC",
@@ -99,6 +103,24 @@
       "document": "Contrats/KAE-C-J3-005 — Quatre tenues Erwan sur compte ducal.md",
       "date_signature": null,
       "livre": false
+    },
+    {
+      "id": "KAE-C-J4-001",
+      "partenaire": "Darian Vhal'Kor",
+      "objet": "Compression spatiale de 20 g de métal de l'éclipse S",
+      "prix": "500000",
+      "acompte": "500000",
+      "reste": "0",
+      "tx": "tx-19",
+      "livraison_date": "3 Givréal 1843 TC",
+      "heure": "14:41",
+      "statut": "livre_regle",
+      "lieu": "La Braise Pourpre",
+      "spec": "20 g de matière fournie par Darian, poids apparent 0,5 g, stable, rareté S inchangée, pas de nouvel enchantement.",
+      "nature": "prestation",
+      "document": "Contrats/KAE-C-J4-001 — Compression pour Darian.md",
+      "date_signature": "3 Givréal 1843 TC",
+      "livre": true
     }
   ]
 }

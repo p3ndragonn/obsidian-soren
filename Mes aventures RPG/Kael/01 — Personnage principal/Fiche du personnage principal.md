@@ -125,3 +125,6 @@ Rang A, classe MY21 154/1300, profession S37 870/3412 ; gains +2/+160, aucun niv
 
 ## Clôture J3
 MY21 204/1300, S37 1120/3412 ; rang A, statistiques et titres inchangés, réserves courantes non mesurées. Solde 1 531 030 940 P. Trois contrats A signés, 37,6 M restant à percevoir ; ventes trois cristaux 20 M, tenue Valméris commandée, reste 11,298 M. Deux prototypes fer C stockés, ≈173 petits cristaux (cadeau Isalthe provenance inconnue) et ≈50 grands personnels. Erwan seul informé théorie des mana primordiaux et classe secrète. ARCHE 7–11 confirmé. Voir [[Sauvegarde — Jour 3]].
+
+## Clôture J4
+MY21 284/1300, S37 1480/3412, rang personnel A, stats/titres inchangés ; solde 1 341 202 590 P. Terrick A prête et testée au banc, non livrée ; 9 lots acquis, épée d'entraînement Erwan en repos avant essais ; Darian Vhal'Kor nouveau contact professionnel. Programme ARCHE 7–11 reçu, intentions privées conservées. Voir [[Sauvegarde — Jour 4]].

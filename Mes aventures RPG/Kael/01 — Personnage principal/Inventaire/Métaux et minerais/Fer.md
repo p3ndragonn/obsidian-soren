@@ -21,3 +21,6 @@ Identification par numéro et ordre canonique.
 
 ## Clôture J3
 Un lingot de 1 kg sorti. 499 lingots entiers, et au plus 205 g de chutes récupérées non pesées. Deux prototypes C incorporent 795 g au total. Masse de fer disponible entre 499 et 499,205 kg. Aucun débit en liquidités ; coût d'inventaire historique du lingot 80 P.
+
+## Clôture J4
+498 lingots entiers de 1 kg ; deux lingots cumulés utilisés J3–4, 795 g + 925 g incorporés ; chutes possibles 0–280 g. Pas de débit bancaire.

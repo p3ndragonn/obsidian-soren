@@ -45,3 +45,14 @@ Patrimoine net actuel non déterminable exhaustivement : coût matière connu 86
 | Trois cristaux | +20 000 000 | 1 531 030 940 |
 Total crédits 31 900 000, débits 4 866 500, net +27 033 500, rapprochement 0. Créances commerciales restantes 37 600 000, solde couturier 11 298 000. Recettes artisanales séparées analytiquement : acomptes 11,9 M, vente cristaux 20 M. Aucun compte bancaire professionnel nouveau. 
 Erwan personnel 2 088 370 P (8500 parfum, 1600 livres). Isalthe 299 000 P bijoux payés + repas/goûter non quantifiés, autres commandes prix inconnus. Tenues Erwan 2,1 M autorisées compte ducal, règlement non établi. Aucun autre flux chiffré. Voir [[Sauvegarde — Jour 3]].
+
+## Clôture J4 — 3 Givréal
+| Mouvement | Pièces | Solde |
+|---|---:|---:|
+| Report J3 | — | 1 531 030 940 |
+| tx-17 Café | −500 | 1 531 030 440 |
+| tx-18 Enchères (9 lots et frais) | −190 138 000 | 1 340 892 440 |
+| tx-19 Compression Darian | +500 000 | 1 341 392 440 |
+| tx-20 Déjeuner trois convives | −24 850 | 1 341 367 590 |
+| tx-21 Locations forge J4/J5 | −165 000 | 1 341 202 590 |
+Total crédits 500 000, débits 190 328 350, net −189 828 350, écart 0. Erwan 2 088 370 P inchangé. Aucun règlement supplémentaire de Garrick, Nérissa, Vaeren ; créances conditionnelles 37,6 M, reste Valméris 11 298 000. Location 4 Givréal 120 000 P intégralement déjà réglée, aucun débit lors de l'ouverture J5. Argentis, allocation et frais tiers comme J3.

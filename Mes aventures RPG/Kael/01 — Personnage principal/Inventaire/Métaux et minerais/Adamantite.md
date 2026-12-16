@@ -18,3 +18,6 @@ Découpes des planches du 10 décembre 2026 ; les descriptions et références o
 Identification par numéro et ordre canonique.
 
 [Index des illustrations contextuelles et provenance](../../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)
+
+## Clôture J4
+48,18 kg (48 lingots +0,18 de retours). 2 kg prélevés, 1,82 kg incorporés dans Terrick, 0,18 récupérés.

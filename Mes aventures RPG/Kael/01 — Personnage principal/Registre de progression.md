@@ -39,3 +39,11 @@ Arbitrage D/Q/N/A (0–3 chacun, 10 EXP/point), convention J2, aucun multiplicat
 - Garrick +40 classe (1/2/0/1 : exercice supervisé physique et terre), Nérissa +20 classe (0/1/0/1, exercice ciblé 250MP). Vaeren 0/0 (seulement échantillons, aucun exercice de combat). Niveaux/solde initiaux non consolidés : gains delta uniquement. Aucun gain professionnel établi.
 - Cyran, Tavian, Serath, Isalthe, Maël : mêmes soldes J2, aucune progression qualifiante chiffrable dans scène. Autres tiers exercices professionnels ordinaires ou hors scène sans barres ni gain chiffrable. 
 Aucun niveau, nouveau point, compétence, titre ni changement de rang établi. Liquidation unique, ne pas recréditer.
+
+## Jour 4 — Aquaris 3 Givréal — clôture
+Arbitrage MJ D/Q/N/A (0–3 chacun, 10 EXP/point), convention historique J2–J3, pas barème universel ni multiplicateur létal.
+- Kael classe +80 : manipulation enveloppe cristal 050 +40 (1/1/1/1), compression Darian +40 (1/2/0/1). MY21 204→284/1300. Profession +360 : expertise technique des matériaux, hors enchères +80 (2/2/2/2) ; cœur/lame Terrick +80 (2/3/1/2), manche +80 (2/2/2/2), jonction/validation +80 (2/2/2/2) ; prototype épée fer +40 (1/2/0/1). S37 1120→1480/3412. Compression non doublée en profession, achats, recettes, repas, projets non crédités.
+- Erwan classe D18 0/1018 : pas d'entraînement de protection ou combat. Profession +70 : coordination réception enchères +40 (1/2/0/1), assistance banc de tests/contrôle +30 (1/1/0/1). C24 310→380/1618.
+- Darian Vhal'Kor profession A +40 (1/1/1/1) pour échanges techniques et observation de compression de sa pièce ; classe +0 documenté. Niveau et solde inconnus, delta uniquement.
+- Maël : communication programme, aucun accomplissement technique qualifiant attesté, A39 850/3748 A49 1000/5668 inchangés. Autres tiers (commissaire, experts, enchérisseurs, serveurs, accueil guilde, personnel palais) aucun gain quantifiable au-delà du service ordinaire ni solde connu ; Garrick, Nérissa, Vaeren, famille : hors scène aucun gain inventé.
+Aucun niveau confirmé ni nouveau point, titre, compétence ou rang. Liquidation unique, événements exp-15 à exp-18.

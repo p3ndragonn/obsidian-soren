@@ -22,3 +22,6 @@ Atelier équipements 200 M P indicatifs, ensemble bâtiment + installations ≈4
 
 ## Situation fin J3
 Clients : Garrick 14 M (5 Givréal 09h), Nérissa 9,6 M (6 09h), Vaeren 14 M (6 10h), total 37,6 M à encaisser sous livraison. Valméris solde 11 298 000 P, tenues 6 et tablier 12 Givréal ; ventilation des acomptes entre articles non établie. Duché tenues Erwan 2,1 M autorisées, paiement inconnu. Enchères plafond 170 M frais compris, favoris départ 154,62 M, 159,2586 M frais compris théoriques, aucune enchère. ARCHE 7–11 confirmé, aucun coût confirmé ; autres engagements antérieurs inchangés.
+
+## Situation fin J4
+Enchères soldées 190 138 000 P, 9 lots, aucune dette. Terrick terminée, Garrick 14 M toujours dus à la livraison 5 Givréal 09h ; Nérissa 9,6 M et Vaeren 14 M à leur livraison le 6. Darian 500 000 P intégralement encaissés ; forge J4 et J5 payée 165 000 P. Reste Valméris 11 298 000 P ; compte ducal Erwan 2,1 M non attesté payé ; ARCHE aucune dépense confirmée, transport et devis en attente. Total créances conditionnelles 37,6 M.

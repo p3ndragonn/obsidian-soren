@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "branche": "principale",
-  "source": "Sauvegarde — Jour 3.md",
-  "ordre": 3,
+  "source": "Sauvegarde — Jour 4.md",
+  "ordre": 4,
   "reference_initiale": "Inventaire initial et registre du Stockage.md",
   "nombre_references_initiales": 103,
   "stockage": [
@@ -525,10 +525,10 @@
       "unite": "kg",
       "quantite_actuelle": null,
       "statut_quantite": "borne",
-      "lingots_entiers": "499",
-      "masse_fer_disponible_min_kg": "499",
-      "masse_fer_disponible_max_kg": "499.205",
-      "detail": "Stock initial : 500 lingots de 1 kg ; 1 lingot utilisé, 0,795 kg incorporés ; 0–0,205 kg de chutes récupérables, masse réelle et pertes non mesurées."
+      "lingots_entiers": "498",
+      "masse_fer_disponible_min_kg": "498",
+      "masse_fer_disponible_max_kg": "498.28",
+      "detail": "J3 et J4 : 2 lingots de 1 kg utilisés, 0,795 kg dans prototypes C, 0,925 kg dans épée d'entraînement ; 0–0,280 kg de chutes récupérables cumulées, non pesées."
     },
     {
       "path": "Inventaire/Métaux et minerais/Cuivre",
@@ -606,8 +606,11 @@
       "prix_unitaire_initial_P": "2500000",
       "valeur_initiale_P": "125000000",
       "unite": "kg",
-      "quantite_actuelle": "50",
-      "statut_quantite": "report_initial_sans_mouvement_atteste"
+      "quantite_actuelle": "48.18",
+      "statut_quantite": "rapproche",
+      "detail": "50 kg −2 kg prélevés +0,18 kg récupérés ; 1,82 kg incorporés à Terrick.",
+      "lingots_entiers": "48",
+      "masse_recuperee_kg": "0.18"
     },
     {
       "path": "Inventaire/Métaux et minerais/Acier runique",
@@ -699,8 +702,21 @@
       "prix_unitaire_initial_P": "1200000",
       "valeur_initiale_P": "24000000",
       "unite": "kg",
-      "quantite_actuelle": "20",
-      "statut_quantite": "report_initial_sans_mouvement_atteste"
+      "quantite_actuelle": "38",
+      "statut_quantite": "rapproche",
+      "detail": "20 kg initial +18 kg lot 016, non raffinés ni consommés.",
+      "lots": [
+        {
+          "lot": "initial",
+          "masse_kg": "20"
+        },
+        {
+          "lot": "016",
+          "masse_kg": "18",
+          "cout_acquisition_P": "16480000",
+          "purete_pct": 92
+        }
+      ]
     },
     {
       "path": "Inventaire/Métaux et minerais/Minerai brut arcanique",
@@ -725,11 +741,15 @@
       "prix_unitaire_initial_P": "45000",
       "valeur_initiale_P": "4500000",
       "unite": "unité",
-      "quantite_actuelle": "99",
-      "statut_quantite": "total_C_dernier_rapproche",
-      "detail": "98 neutres et 1 empreinte Lyssandra avant J3 ; 4 empreintes J3, supports non identifiés. Si supports C internes, 94 neutres et 5 empreintes au total. Aucun cristal client détruit ou cédé attesté.",
+      "quantite_actuelle": null,
+      "statut_quantite": "borne_provenance_empreinte",
+      "detail": "99 C au rapprochement J3 ; 1 C neutre (200 g) broyé pour Terrick, 98 C si empreinte Garrick externe/non-C, 97 si son support était un C du stock. Les trois autres supports J3 restent non identifiés. Neutres 93–97 selon provenance des 4 supports J3, un Lyssandra C toujours conservé. Pas de décrément supplémentaire sans preuve.",
       "quantite_neutre_actuelle": null,
-      "quantite_neutre_derniere_confirmee": "98"
+      "quantite_neutre_derniere_confirmee": "98",
+      "quantite_C_min": "97",
+      "quantite_C_max": "98",
+      "quantite_neutre_min": "93",
+      "quantite_neutre_max": "97"
     },
     {
       "path": "Inventaire/Cristaux et composants/Cristal supérieur",
@@ -795,8 +815,20 @@
       "prix_unitaire_initial_P": "1500000",
       "valeur_initiale_P": "12000000",
       "unite": "unité",
-      "quantite_actuelle": "8",
-      "statut_quantite": "report_initial_sans_mouvement_atteste"
+      "quantite_actuelle": "20",
+      "statut_quantite": "rapproche",
+      "detail": "8 initial +12 lot 027, chacun 0,5 kg ; no 6 discontinu, séparé pour contrôle. Aucun consommé.",
+      "lots": [
+        {
+          "lot": "initial",
+          "quantite": 8
+        },
+        {
+          "lot": "027",
+          "quantite": 12,
+          "cout_acquisition_P": "14420000"
+        }
+      ]
     },
     {
       "path": "Inventaire/Cristaux et composants/Poudre conductrice",
@@ -873,8 +905,9 @@
       "prix_unitaire_initial_P": "35000",
       "valeur_initiale_P": "1050000",
       "unite": "unité",
-      "quantite_actuelle": "30",
-      "statut_quantite": "report_initial_sans_mouvement_atteste"
+      "quantite_actuelle": "29.975",
+      "statut_quantite": "rapproche",
+      "detail": "−25 g cuir noir C sur poignée épée d'entraînement J4."
     },
     {
       "path": "Inventaire/Matériaux organiques/Cuir supérieur",
@@ -1436,6 +1469,259 @@
       "proprietaire": "Kael",
       "lieu": "Stockage",
       "detail": "Fer monobloc, lame 25 cm, prise classique, non enchantée."
+    },
+    {
+      "id": "astralite-brute-lot014",
+      "nom": "Astralite brute",
+      "rarete": "S",
+      "unite": "kg",
+      "quantite_actuelle": "2.4",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "014",
+      "cout_acquisition_P": "25750000",
+      "detail": "Pureté catalogue estimée à 87 %, distincte des 5 kg d'astralite de fondation ; aucun raffinage."
+    },
+    {
+      "id": "gravite-lot019",
+      "nom": "Minerai de gravité brut",
+      "rarete": "A",
+      "unite": "kg",
+      "quantite_actuelle": "2.1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "019",
+      "cout_acquisition_P": "14420000",
+      "quantite_initialement_acquise_kg": "6",
+      "purete_pct": 93.5,
+      "metal_initial_theorique_kg": "5.61",
+      "rendement_raf_estime_kg": [
+        "5.42",
+        "5.55"
+      ],
+      "detail": "3,90 kg prélevés, 3,42 incorporés, 0,13 kg de métal récupéré à part, 0,35 kg pertes. Le prix d'achat correspond au lot entier, non à la masse résiduelle."
+    },
+    {
+      "id": "gravite-recuperee",
+      "nom": "Métal de gravité raffiné récupéré",
+      "rarete": "A",
+      "unite": "kg",
+      "quantite_actuelle": "0.13",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "019",
+      "estimation_cout_recupere_P": "342000",
+      "detail": "Retour de fabrication Terrick ; prix de référence estimé, pas nouvelle acquisition, ni recette."
+    },
+    {
+      "id": "eclipse-lot020",
+      "nom": "Métal de l'éclipse",
+      "rarete": "S",
+      "unite": "kg",
+      "quantite_actuelle": "1.2",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "020",
+      "cout_acquisition_P": "32445000",
+      "detail": "Non prélevé. 20 g traités pour Darian appartiennent à Darian, hors stock."
+    },
+    {
+      "id": "fulgurants-lot026",
+      "nom": "Cristaux fulgurants",
+      "rarete": "A",
+      "unite": "unité",
+      "quantite_actuelle": "5",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "026",
+      "cout_acquisition_P": "14008000",
+      "masse_unitaire_kg": "0.6",
+      "capacite_totale_MP": 35900,
+      "individus": [
+        {
+          "numero": 1,
+          "purete_pct": 97.8,
+          "capacite_MP": 6800,
+          "debit_MP_s": 2400
+        },
+        {
+          "numero": 2,
+          "purete_pct": 98.6,
+          "capacite_MP": 7200,
+          "debit_MP_s": 2700
+        },
+        {
+          "numero": 3,
+          "purete_pct": 99.2,
+          "capacite_MP": 7800,
+          "debit_MP_s": 3100
+        },
+        {
+          "numero": 4,
+          "purete_pct": 96.4,
+          "capacite_MP": 6400,
+          "debit_MP_s": 1900,
+          "defaut": "microfissure"
+        },
+        {
+          "numero": 5,
+          "purete_pct": 99.1,
+          "capacite_MP": 7700,
+          "debit_MP_s": 3050
+        }
+      ],
+      "detail": "n°3 et 5 envisagés pour Nérissa, pas consommés."
+    },
+    {
+      "id": "geode-lot030",
+      "nom": "Géode de mana intacte",
+      "rarete": "A",
+      "unite": "unité",
+      "quantite_actuelle": "1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "030",
+      "cout_acquisition_P": "10815000",
+      "masse_kg": "8.5",
+      "contenu_non_extrait": {
+        "rarete": "SS",
+        "quantite": 12,
+        "masse_totale_kg": "5.2",
+        "purete_pct_min": 99.82,
+        "purete_pct_max": 99.99,
+        "affinite": "neutre",
+        "rechargeable": true,
+        "capacites_MP": [
+          84000,
+          76000,
+          112000,
+          58000,
+          98000,
+          126000,
+          68000,
+          105000,
+          80000,
+          145000,
+          92000,
+          66000
+        ],
+        "capacite_totale_MP": 1110000,
+        "defaut_detecte": false,
+        "estimation_conditionnelle_P": [
+          "280000000",
+          "360000000"
+        ]
+      },
+      "detail": "Inventorier comme une géode seulement : 12 cristaux SS encore inclus, non disponibles séparément ; résultat confidentiel d'identification."
+    },
+    {
+      "id": "alliage-lot041",
+      "nom": "Alliage arcanique ancien",
+      "rarete": "S",
+      "unite": "kg",
+      "quantite_actuelle": "3.2",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "041",
+      "cout_acquisition_P": "30900000",
+      "purete_pct": 99.72,
+      "age_ans_estime": [
+        11800,
+        12400
+      ],
+      "composition": [
+        {
+          "nom": "Platine arcanique S",
+          "pct": 32,
+          "masse_kg": "1.024"
+        },
+        {
+          "nom": "Astralite S",
+          "pct": 24,
+          "masse_kg": "0.768"
+        },
+        {
+          "nom": "Adamantite S (résultat identification)",
+          "pct": 18,
+          "masse_kg": "0.576"
+        },
+        {
+          "nom": "Mithril B",
+          "pct": 12,
+          "masse_kg": "0.384"
+        },
+        {
+          "nom": "Argent arcanique A",
+          "pct": 8,
+          "masse_kg": "0.256"
+        },
+        {
+          "nom": "Structure cristalline mana SS",
+          "pct": 5,
+          "masse_kg": "0.160"
+        },
+        {
+          "nom": "Autres",
+          "pct": 1,
+          "masse_kg": "0.032"
+        }
+      ],
+      "estimation_P": [
+        "42000000",
+        "58000000"
+      ],
+      "detail": "Conduction universelle, stabilité dimensionnelle, autorégulation, mémoire structurelle limitée, résistance à surcharge. Fusion conventionnelle détruirait microarchitecture. Aucune séparation/stabilisation ni fusion essayée."
+    },
+    {
+      "id": "cristal-lot050",
+      "nom": "Cristal ancien opaque — ombre/spatial",
+      "rarete": "S",
+      "unite": "unité",
+      "quantite_actuelle": "1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "050",
+      "cout_acquisition_P": "30900000",
+      "masse_kg": "0.45",
+      "purete_pct": 99.97,
+      "integrite_pct": 100,
+      "age_ans_estime": 12600,
+      "affinite_primaire": "ombre",
+      "affinite_secondaire": "spatial",
+      "charge_MP": 0,
+      "capacite_MP_identifiee": 32500,
+      "capacite_MP_estimee_optimisable": 36000,
+      "estimation_P": [
+        "38000000",
+        "46000000"
+      ],
+      "detail": "Mana d'ombre perceptible lorsque Kael écarte l'enveloppe spatiale. Aucune recharge ni transformation, aucun usage engagé. Estimation 36 000 MP non validée."
+    },
+    {
+      "id": "terrick",
+      "nom": "Terrick, épée terre deux mains",
+      "rarete": "A",
+      "unite": "unité",
+      "quantite_actuelle": "1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "masse_kg": "5.42",
+      "contrat": "KAE-C-J3-001",
+      "integrite_pct": 100,
+      "statut": "fabrique_non_livre",
+      "detail": "154 cm, matériau 1,82 kg adamantite +3,42 kg gravité +0,18 kg cristal. Empreinte de Garrick intégrée ; livraison prévue J6 (5 Givréal 09h). Tests au banc conformes ; pas encore validée par client."
+    },
+    {
+      "id": "epee-entrainement-erwan",
+      "nom": "Épée d'entraînement destinée à Erwan",
+      "rarete": null,
+      "unite": "unité",
+      "quantite_actuelle": "1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "masse_kg": "0.95",
+      "statut": "repos_post_trempe_non_livree",
+      "detail": "0,925 kg fer +0,025 kg cuir ; rang final non attesté. 80 cm, lame 62, poignée 14, garde/pommeau 4. Circulation neutre. Pas de frappes avant demain et 8–12 h de repos après 19h08. Propriété Kael."
     }
   ],
   "empreintes_client": [
@@ -1448,11 +1734,13 @@
     },
     {
       "client": "Garrick Valdren",
-      "quantite": 1,
+      "quantite": 0,
       "source": "J3",
       "support": null,
-      "statut": "conserve",
-      "affinite": "terre"
+      "statut": "support_brise_empreinte_integree",
+      "affinite": "terre",
+      "destination": "Terrick",
+      "detail": "Support d'empreinte brisé et mana intégré au cœur J4 ; rareté/masse et provenance inconnues ; aucun décompte C non prouvé."
     },
     {
       "client": "Nérissa Aelwyn",
@@ -1516,14 +1804,286 @@
       "objet": "Boutons Nuit étoilée C",
       "proprietaire": "Erwan",
       "date": "2 Givréal 1843 TC"
+    },
+    {
+      "objet": "Métal de l'éclipse S comprimé (20 g matière, 0,5 g apparent)",
+      "proprietaire": "Darian Vhal'Kor",
+      "date": "3 Givréal 1843 TC",
+      "statut": "rendu",
+      "detail": "Fourniture client, jamais propriété de Kael."
     }
   ],
   "commandes_non_livrees": [
     "KAE-C-J3-004",
     "KAE-C-J3-005"
   ],
-  "enchere_aucun_lot_acquis": true,
   "valeur_actuelle_P": null,
   "volume_actuel_m3": null,
-  "masse_actuelle_kg": null
+  "masse_actuelle_kg": null,
+  "expertises_lots": {
+    "027": {
+      "detail": "Sous-inventaire inclus dans les 20 cristaux de stabilisation, pas d'ajout de quantité.",
+      "individus": [
+        {
+          "numero": 1,
+          "purete_pct": 98.2,
+          "debit_stable_MP_s": 1800,
+          "stabilite_pct": 96.2,
+          "exceptionnel": false
+        },
+        {
+          "numero": 2,
+          "purete_pct": 97.6,
+          "debit_stable_MP_s": 1650,
+          "stabilite_pct": 94.8,
+          "exceptionnel": false
+        },
+        {
+          "numero": 3,
+          "purete_pct": 99.3,
+          "debit_stable_MP_s": 2400,
+          "stabilite_pct": 98.7,
+          "exceptionnel": true
+        },
+        {
+          "numero": 4,
+          "purete_pct": 98.5,
+          "debit_stable_MP_s": 1950,
+          "stabilite_pct": 96.8,
+          "exceptionnel": false
+        },
+        {
+          "numero": 5,
+          "purete_pct": 99.6,
+          "debit_stable_MP_s": 2600,
+          "stabilite_pct": 99.2,
+          "exceptionnel": true
+        },
+        {
+          "numero": 6,
+          "purete_pct": 96.1,
+          "debit_stable_MP_s": 1200,
+          "stabilite_pct": 89.4,
+          "defaut": "discontinuité structurelle",
+          "exceptionnel": false
+        },
+        {
+          "numero": 7,
+          "purete_pct": 98.9,
+          "debit_stable_MP_s": 2100,
+          "stabilite_pct": 97.5,
+          "exceptionnel": false
+        },
+        {
+          "numero": 8,
+          "purete_pct": 99.4,
+          "debit_stable_MP_s": 2450,
+          "stabilite_pct": 98.9,
+          "exceptionnel": true
+        },
+        {
+          "numero": 9,
+          "purete_pct": 97.9,
+          "debit_stable_MP_s": 1750,
+          "stabilite_pct": 95.6,
+          "exceptionnel": false
+        },
+        {
+          "numero": 10,
+          "purete_pct": 99.7,
+          "debit_stable_MP_s": 2700,
+          "stabilite_pct": 99.4,
+          "exceptionnel": true
+        },
+        {
+          "numero": 11,
+          "purete_pct": 98.7,
+          "debit_stable_MP_s": 2050,
+          "stabilite_pct": 97.1,
+          "exceptionnel": false
+        },
+        {
+          "numero": 12,
+          "purete_pct": 99.5,
+          "debit_stable_MP_s": 2550,
+          "stabilite_pct": 99.1,
+          "exceptionnel": true
+        }
+      ]
+    }
+  },
+  "acquisitions_encheres": {
+    "catalogue": "GA-AST-1843-001",
+    "lots": [
+      {
+        "lot": "014",
+        "nom": "Astralite brute",
+        "rarete": "S",
+        "masse_kg": "2.4",
+        "adjudication_P": "25000000",
+        "frais_P": "750000",
+        "prix_total_P": "25750000",
+        "statut": "acquis_paye_stocke"
+      },
+      {
+        "lot": "016",
+        "nom": "Minerai fulgurant",
+        "rarete": "A",
+        "masse_kg": "18",
+        "adjudication_P": "16000000",
+        "frais_P": "480000",
+        "prix_total_P": "16480000",
+        "statut": "acquis_paye_stocke"
+      },
+      {
+        "lot": "019",
+        "nom": "Minerai de gravité",
+        "rarete": "A",
+        "masse_kg": "6",
+        "adjudication_P": "14000000",
+        "frais_P": "420000",
+        "prix_total_P": "14420000",
+        "statut": "acquis_paye_stocke"
+      },
+      {
+        "lot": "020",
+        "nom": "Métal de l'éclipse",
+        "rarete": "S",
+        "masse_kg": "1.2",
+        "adjudication_P": "31500000",
+        "frais_P": "945000",
+        "prix_total_P": "32445000",
+        "statut": "acquis_paye_stocke"
+      },
+      {
+        "lot": "026",
+        "nom": "Cristaux fulgurants",
+        "rarete": "A",
+        "masse_kg": "3",
+        "adjudication_P": "13600000",
+        "frais_P": "408000",
+        "prix_total_P": "14008000",
+        "statut": "acquis_paye_stocke"
+      },
+      {
+        "lot": "027",
+        "nom": "Cristaux de stabilisation",
+        "rarete": "A",
+        "masse_kg": "6",
+        "adjudication_P": "14000000",
+        "frais_P": "420000",
+        "prix_total_P": "14420000",
+        "statut": "acquis_paye_stocke"
+      },
+      {
+        "lot": "030",
+        "nom": "Géode de mana",
+        "rarete": "A",
+        "masse_kg": "8.5",
+        "adjudication_P": "10500000",
+        "frais_P": "315000",
+        "prix_total_P": "10815000",
+        "statut": "acquis_paye_stocke"
+      },
+      {
+        "lot": "041",
+        "nom": "Alliage arcanique ancien",
+        "rarete": "S",
+        "masse_kg": "3.2",
+        "adjudication_P": "30000000",
+        "frais_P": "900000",
+        "prix_total_P": "30900000",
+        "statut": "acquis_paye_stocke"
+      },
+      {
+        "lot": "050",
+        "nom": "Cristal ancien opaque",
+        "rarete": "S",
+        "masse_kg": "0.45",
+        "adjudication_P": "30000000",
+        "frais_P": "900000",
+        "prix_total_P": "30900000",
+        "statut": "acquis_paye_stocke"
+      }
+    ],
+    "abandons_attestes": [
+      "018",
+      "021",
+      "023",
+      "058"
+    ],
+    "lot_favori_022": "issue non documentée, aucune acquisition attestée",
+    "masse_totale_kg": "48.75",
+    "prix_total_P": "190138000",
+    "tx": "tx-18"
+  },
+  "mouvements_j4": [
+    {
+      "id": "stock-j4-01",
+      "objet": "neuf lots",
+      "entree_kg": "48.75",
+      "cout_P": "190138000",
+      "transaction": "tx-18"
+    },
+    {
+      "id": "stock-j4-02",
+      "objet": "Terrick",
+      "prelevements": [
+        {
+          "nom": "Adamantite",
+          "kg": "2",
+          "incorpore_kg": "1.82",
+          "recupere_kg": "0.18",
+          "perdu_kg": "0"
+        },
+        {
+          "nom": "Minerai de gravité",
+          "kg": "3.90",
+          "incorpore_kg": "3.42",
+          "recupere_kg": "0.13",
+          "perdu_kg": "0.35"
+        },
+        {
+          "nom": "Cristal de mana C",
+          "kg": "0.20",
+          "incorpore_kg": "0.18",
+          "recupere_kg": "0",
+          "perdu_kg": "0.02"
+        }
+      ],
+      "total_preleve_kg": "6.10",
+      "total_incorpore_kg": "5.42",
+      "total_recupere_kg": "0.31",
+      "total_perdu_kg": "0.37",
+      "empreinte_garrick": "support consommé, masse inconnue exclue du rapprochement pesé"
+    },
+    {
+      "id": "stock-j4-03",
+      "objet": "Épée Erwan",
+      "prelevements": [
+        {
+          "nom": "Fer",
+          "kg": "1",
+          "incorpore_kg": "0.925",
+          "recupere_ou_perdu_kg": "0.075"
+        },
+        {
+          "nom": "Cuir",
+          "kg": "0.025",
+          "incorpore_kg": "0.025"
+        }
+      ],
+      "total_preleve_kg": "1.025",
+      "total_incorpore_kg": "0.950",
+      "recupere_ou_perdu_kg": "0.075"
+    },
+    {
+      "id": "stock-j4-04",
+      "objet": "Compression Darian",
+      "materiau_client": "20 g",
+      "masse_apparente_finale_g": "0.5",
+      "materiau_kael_consommee_kg": "0",
+      "statut": "rendu"
+    }
+  ]
 }

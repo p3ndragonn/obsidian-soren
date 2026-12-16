@@ -29,3 +29,14 @@ Patrimoine net actuel non déterminable exhaustivement : coût matière connu 86
 | tx-15 | erwan-personnel | Les Royaumes oubliés du Nord | -980 | Effectué |
 | tx-16 | kael-personnel | Vente de trois cristaux de mana chargé S | 20 000 000 | Effectué |
 Kael solde 1 531 030 940 P, Erwan 2 088 370 P ; écart nul sur les deux comptes. Isalthe : solde non calculable, repas/goûter payés mais non chiffrés. Les engagements et livraisons futures ne sont pas des flux effectués. Voir [[Comptabilité personnelle]], [[Engagements financiers]].
+
+## J4 — Aquaris 3 Givréal 1843 TC
+| Mouvement | Pièces | Solde |
+|---|---:|---:|
+| Report J3 | — | 1 531 030 940 |
+| tx-17 Café | −500 | 1 531 030 440 |
+| tx-18 Enchères (9 lots et frais) | −190 138 000 | 1 340 892 440 |
+| tx-19 Compression Darian | +500 000 | 1 341 392 440 |
+| tx-20 Déjeuner trois convives | −24 850 | 1 341 367 590 |
+| tx-21 Locations forge J4/J5 | −165 000 | 1 341 202 590 |
+Total crédits 500 000, débits 190 328 350, net −189 828 350, écart 0. Erwan 2 088 370 P inchangé. Aucun règlement supplémentaire de Garrick, Nérissa, Vaeren ; créances conditionnelles 37,6 M, reste Valméris 11 298 000. Location 4 Givréal 120 000 P intégralement déjà réglée, aucun débit lors de l'ouverture J5. Argentis, allocation et frais tiers comme J3.

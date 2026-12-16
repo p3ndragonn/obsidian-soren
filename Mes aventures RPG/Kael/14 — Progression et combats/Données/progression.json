@@ -168,6 +168,20 @@
         "niveau": null,
         "exp": null
       }
+    },
+    {
+      "id": "darian-vhalkor",
+      "branche": "principale",
+      "classe": {
+        "rarete": null,
+        "niveau": null,
+        "exp": null
+      },
+      "profession": {
+        "rarete": "A",
+        "niveau": null,
+        "exp": null
+      }
     }
   ],
   "evenements": [
@@ -370,11 +384,72 @@
       "exp_apres": null,
       "source": "Registre de progression.md / Sauvegarde — Jour 3.md",
       "exception": "Solde initial inconnu, delta acquis non recréditable ; niveau et points à déterminer lorsque connu."
+    },
+    {
+      "id": "exp-15",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 15,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": 21,
+      "exp_avant": 204,
+      "gain_exp": 80,
+      "niveau_apres": 21,
+      "exp_apres": 284,
+      "source": "Registre de progression.md / Sauvegarde — Jour 4.md",
+      "justification": "Cristal ombre/spatial 1/1/1/1 ; compression Darian 1/2/0/1."
+    },
+    {
+      "id": "exp-16",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 16,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 37,
+      "exp_avant": 1120,
+      "gain_exp": 360,
+      "niveau_apres": 37,
+      "exp_apres": 1480,
+      "source": "Registre de progression.md / Sauvegarde — Jour 4.md",
+      "justification": "Expertise des lots 2/2/2/2 ; cœur et lame 2/3/1/2 ; manche 2/2/2/2 ; jonction et validation 2/2/2/2 ; épée fer 1/2/0/1."
+    },
+    {
+      "id": "exp-17",
+      "personnage_id": "erwan",
+      "branche": "principale",
+      "ordre": 17,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 24,
+      "exp_avant": 310,
+      "gain_exp": 70,
+      "niveau_apres": 24,
+      "exp_apres": 380,
+      "source": "Registre de progression.md / Sauvegarde — Jour 4.md",
+      "justification": "Coordination enchères et réception 1/2/0/1 ; banc de tests et contrôle 1/1/0/1."
+    },
+    {
+      "id": "exp-18",
+      "personnage_id": "darian-vhalkor",
+      "branche": "principale",
+      "ordre": 18,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": null,
+      "exp_avant": null,
+      "gain_exp": 40,
+      "niveau_apres": null,
+      "exp_apres": null,
+      "source": "Registre de progression.md / Sauvegarde — Jour 4.md",
+      "justification": "Étude technique de l'interface et observation de compression de sa pièce, 1/1/1/1.",
+      "exception": "Solde initial inconnu, delta acquis non recréditable ; niveau et points à déterminer lorsque connu."
     }
   ],
   "etat_actuel": {
-    "source": "Sauvegarde — Jour 3.md",
-    "ordre": 3,
+    "source": "Sauvegarde — Jour 4.md",
+    "ordre": 4,
     "personnages": [
       {
         "id": "kael",
@@ -382,12 +457,12 @@
         "classe": {
           "rarete": "MY",
           "niveau": 21,
-          "exp": 204
+          "exp": 284
         },
         "profession": {
           "rarete": "S",
           "niveau": 37,
-          "exp": 1120
+          "exp": 1480
         }
       },
       {
@@ -415,7 +490,7 @@
         "profession": {
           "rarete": "C",
           "niveau": 24,
-          "exp": 310
+          "exp": 380
         }
       },
       {
@@ -546,6 +621,21 @@
           "rarete": null,
           "niveau": null,
           "exp": null
+        }
+      },
+      {
+        "id": "darian-vhalkor",
+        "branche": "principale",
+        "classe": {
+          "rarete": null,
+          "niveau": null,
+          "exp": null
+        },
+        "profession": {
+          "rarete": "A",
+          "niveau": null,
+          "exp": null,
+          "delta_exp_acquis": 40
         }
       }
     ],

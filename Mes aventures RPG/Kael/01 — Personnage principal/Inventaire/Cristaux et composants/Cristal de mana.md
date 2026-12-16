@@ -24,3 +24,6 @@ Stock actuel : 99 unités, dont 98 neutres et 1 empreinte Lyssandra. Quantité i
 
 ## Clôture J3
 99 unités C au dernier rapprochement ; les quatre empreintes Garrick/Nérissa/Vaeren sont conservées, supports non identifiés. Si 4 des 98 neutres C ont été utilisées, 94 neutres et 5 empreintes (incluant Lyssandra). Aucun support C détruit ou sorti du patrimoine attesté ; ne pas inventer de décrément global.
+
+## Clôture J4
+97–98 supports C intacts (99 avant J4 moins 1 C neutre pour poussière, et moins 1 seulement si empreinte Garrick issue du stock C). 93–97 neutres selon provenance des supports ; 1 Lyssandra conservé, Garrick détruit et intégré à Terrick, Nérissa 1 et Vaeren 2 conservés.

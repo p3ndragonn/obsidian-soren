@@ -20,3 +20,5 @@ Les fiches du monde sont des références ; elles ne constituent pas des acquisi
 - [Finances structurées](Données/finances.json)
 - [[Registre professionnel de Kael]]
 - [[Prototypes de dagues de Vaeren]]
+
+- [[Terrick]] · [[Épée d'entraînement d'Erwan]] · [[Expertises des acquisitions J4]]
