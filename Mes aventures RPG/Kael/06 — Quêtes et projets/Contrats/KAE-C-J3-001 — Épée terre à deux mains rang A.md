@@ -23,4 +23,4 @@ sources: ["Sauvegarde — Jour 3.md"]
 Aucune livraison accomplie à la clôture J3. Pour les créations, les objectifs ne sont pas des performances mesurées. Conditions de rupture non définies. Voir [[Sauvegarde — Jour 3]], [[Transactions]] et [[Agenda des engagements]].
 
 ## J4 — avancement
-Terrick A terminée et testée au banc, [[Terrick]], non livrée. 154 cm, 5,42 kg, pic 4800 MP, 2400 MP/min, pertes 2,6 %, latence 0,0078s, intégrité 100 %. Pas de réserve autonome. Empreinte de Garrick intégrée. Coût net matière estimé 13,626 M. Reste 14 M, livraison inchangée 5 Givréal 09h. Aucun règlement supplémentaire.
+Terrick A terminée et testée au banc, [[Terrick]], non livrée. 154 cm, 5,42 kg, pic 4800 MP, 2400 MP/min, pertes 2,6 %, latence 0,0078s, intégrité 100 %. Pas de réserve autonome. Empreinte de Garrick intégrée. Coût net matière estimé 13,671 M. Reste 14 M, livraison inchangée 5 Givréal 09h. Aucun règlement supplémentaire.

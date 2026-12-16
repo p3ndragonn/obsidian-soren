@@ -17,3 +17,6 @@ Reprise J3 / statut MY21 204, S37 1120 / progression dérivée cohérente, Erwan
 
 ## Clôture J4 — contrôle ciblé
 Reprise J4, statut MY21 284 et S37 1480, Erwan D18 0 et C24 380, 18 événements EXP, delta Darian +40. 21 transactions cumulées, comptes cohérents. 103 références initiales et 17 ajouts, neuf lots 48,75 kg payés 190 138 000. Terrick bilan 6,10 = 5,42+0,31+0,37 kg ; épée fer 1,025 = 0,950+0,075 kg. Aucun double comptage lot 027, géode, constituants alliage, facture Darian, acomptes ni forge J5. Écarts non résolus signalés dans [[Registre des anomalies]].
+
+## Régularisation post-J4
+103 références initiales, 18 ajouts, 498 kg fer, 97 cristaux C intacts, 11 cristaux façonnés restants, ≈173 petits personnels. Coût matière Terrick augmenté de 45 000 P (support C distinct), net 13 671 000 P, marge brute conditionnelle 3 829 000 P. Aucun impact sur finances liquides ou EXP. Lot 022 non acquis.

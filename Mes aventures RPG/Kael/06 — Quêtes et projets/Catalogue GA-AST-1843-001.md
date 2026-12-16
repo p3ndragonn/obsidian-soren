@@ -81,4 +81,4 @@ Guilde des Aventuriers, antenne d'Astravelle — Service des ventes. Aquaris 3 G
 | 041 | Alliage arcanique ancien S | 3.2 | 30 000 000 | 900 000 | 30 900 000 |
 | 050 | Cristal ancien opaque S | 0.45 | 30 000 000 | 900 000 | 30 900 000 |
 | Total | 9 lots | 48,75 | 184 600 000 | 5 538 000 | 190 138 000 |
-018/021/023/058 non acquis (023 adjudication à autre acheteur 14,1 M ; 058 800k) ; 022 issue non documentée, aucune acquisition. 041 plafond relevé 40 M, 050 plafond levé par décision joueur, ajouté en cours de vente. Paiement global 13h21, vérification/Stockage 13h32, plaquette 037. Dépassement 20 138 000 P sur plafond initial 170 M. Voir [[Expertises des acquisitions J4]].
+018/021/023/058 non acquis (023 adjudication à autre acheteur 14,1 M ; 058 800k) ; 022 non acquis, adjugé à un laboratoire pour 7 400 000 P selon précision narrative post-J4. 041 plafond relevé 40 M, 050 plafond levé par décision joueur, ajouté en cours de vente. Paiement global 13h21, vérification/Stockage 13h32, plaquette 037. Dépassement 20 138 000 P sur plafond initial 170 M. Voir [[Expertises des acquisitions J4]].

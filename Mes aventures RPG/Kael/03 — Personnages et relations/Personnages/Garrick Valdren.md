@@ -8,3 +8,5 @@ Dossier actuel : [[KAE-C-J3-001 — Épée terre à deux mains rang A]]. Le para
 
 ## J4
 Terrick A fabriquée, testée au banc et stockée par Kael, non livrée. Empreinte terre intégrée à la lame, support brisé. Aucun nouveau gain EXP ni paiement, Garrick n'a pas essayé Terrick. Livraison 5 Givréal 09h, reste 14 M. [[Terrick]].
+
+Précision Fondateur : le support de l'empreinte terre était un cristal de mana neutre C fourni par Kael, détruit lors de la forge J4.

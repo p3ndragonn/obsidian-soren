@@ -18,5 +18,5 @@ Vente de trois cristaux chargés S : 20 M encaissés sur compte personnel, prix 
 
 ## J4
 - Prestation Darian 500 000 P intégralement encaissée, métal fourni client sans débit stock, aucun coût de matière Kael ; coûts énergétiques et temps non chiffrés. Contrat soldé.
-- Terrick A fabriquée, 17,5 M convenus, 3,5 M encaissés J3, 14 M restent conditionnels : prélèvement 14 418 000 P, retours 792 000 P (342 000 estimés), coût net estimé 13 626 000 P, marge brute conditionnelle 3 874 000 P (22,14 %), 3 829 000 P si location J4 imputation intégrale. Pas résultat réalisé, consommables et temps non valorisés.
+- Terrick A fabriquée, 17,5 M convenus, 3,5 M encaissés J3, 14 M restent conditionnels : prélèvement 14 463 000 P, retours 792 000 P (342 000 estimés), coût net estimé 13 671 000 P, marge brute conditionnelle 3 829 000 P (21,88 %), 3 784 000 P si location J4 imputation intégrale. Pas résultat réalisé, consommables et temps non valorisés.
 - Épée d'entraînement 955 P coût matière brut, aucune vente. Achats matériaux 190 138 000 P incorporés au stock au coût d'acquisition, pas charge entièrement consommée. Deux réservations 165 000 P payées (45k J4 et 120k J5), pas double débit demain. Autres contrats 23,6 M à percevoir, aucun prélèvement foudre/ombre. Voir [[Transactions]].

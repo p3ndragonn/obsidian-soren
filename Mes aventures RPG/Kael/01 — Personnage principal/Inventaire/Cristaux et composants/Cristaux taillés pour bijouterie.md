@@ -1,0 +1,2 @@
+# Cristaux taillés pour bijouterie
+Lot personnel préexistant de Kael : 12 cristaux façonnés par lui comme des pierres précieuses. 1 offert à Isalthe Astravane au J3 ; 11 conservés en Stockage. Ni rareté, ni charge, ni masse ni valeur confirmées. Distincts des petits cristaux de mana personnels chargés (≈173), des grands cristaux personnels et de la géode SS acquise J4. Précision du Fondateur après J4, aucun nouveau flux monétaire ou EXP. Voir [[Inventaire actuel]] et [[Sauvegarde — Jour 3]].

@@ -187,15 +187,15 @@ Référence : [[Inventaire initial et registre du Stockage]] ; tous les lots non
 AquaLian Mantis intégré au sceptre AquaLian Manticore B livré à Elian 09h42 ; Zéphyr et Borée B livrées à Lyssandra 10h24. Plus en stock Kael. Aérite raffinée 2,155 kg restituée à Lyssandra ; pertes 0,065 kg. Quantités des consommables de forge non établies. Aucun achat enchères. Cyran 14 cristaux chargés S (dont 1 remis J1), Tavian 8, Erwan 0. Stock ≈176 non décompte absolu ; aucune masse, valeur ni frais rétroactifs inventés.
 
 ## Delta J3
-Cristaux mana chargés S ≈173 après −3 vendus ; un cristal taillé offert Isalthe, provenance précise inconnue (≈172 si du même stock). Grands cristaux personnels ≈50, ≈8 920 000 MP chacun selon Fondateur, distincts des petits et des deux vrais spatiaux S. Trois échantillons clients (Garrick, Nérissa et Vaeren dont deux empreintes) collectés ; nombre de supports et provenance à vérifier avant débit exact du stock neutre. Fer : un lingot utilisé, min 0,795 kg incorporé, pertes/chutes non mesurées ; 2 prototypes C fer 385/410g, sans enchantement, stockés. Aucun achat de matières aujourd'hui. Argentis, prisme et autres stocks inchangés. Tenues commandées en attente, pas encore dans inventaire. Boutons offerts Erwan, non conservés par Kael.
+Cristaux mana chargés S ≈173 après −3 vendus ; un cristal taillé offert Isalthe, provenant du lot distinct de 12 (11 restants, précision Fondateur). Grands cristaux personnels ≈50, ≈8 920 000 MP chacun selon Fondateur, distincts des petits et des deux vrais spatiaux S. Trois échantillons clients (Garrick, Nérissa et Vaeren dont deux empreintes) collectés ; nombre de supports et provenance à vérifier avant débit exact du stock neutre. Fer : un lingot utilisé, min 0,795 kg incorporé, pertes/chutes non mesurées ; 2 prototypes C fer 385/410g, sans enchantement, stockés. Aucun achat de matières aujourd'hui. Argentis, prisme et autres stocks inchangés. Tenues commandées en attente, pas encore dans inventaire. Boutons offerts Erwan, non conservés par Kael.
 
 ## Précision de rapprochement J3
-Le fer de foundation est bien en lingots unitaires de 1 kg : 499 lingots intacts, 795 g incorporés, 205 g au plus de chutes/pertes. Masse de chutes récupérées non mesurée. Voir [[Inventaire actuel]] et [stock.json](../05%20%E2%80%94%20Inventaire%20et%20finances/Donn%C3%A9es/stock.json), qui contient les 103 références, leurs deltas et les acquisitions nouvelles.
+Le fer de foundation est bien en lingots unitaires de 1 kg : 499 lingots intacts, 795 g incorporés, 205 g de chutes écartées sur précision Fondateur. Voir [[Inventaire actuel]] et [stock.json](../05%20%E2%80%94%20Inventaire%20et%20finances/Donn%C3%A9es/stock.json), qui contient les 103 références, leurs deltas et les acquisitions nouvelles.
 
 ## Delta J4
 | Référence | Ouverture J4 | Entrée | Sortie / transfert en produit | Clôture matière disponible |
 |---|---:|---:|---:|---:|
-| Fer F | 499–499,205 kg | — | 1 kg prélevé, 0,925 kg incorporé | 498 lingots entiers + 0–0,280 kg chutes cumulées |
+| Fer F | 499 kg | — | 1 kg prélevé, 0,925 kg incorporé | 498 lingots entiers (498 kg) |
 | Adamantite A | 50 kg | — | 2 kg prélevés, 0,18 kg récupérés | 48,18 kg |
 | Astralite S fondation | 5 kg | — | — | 5 kg |
 | Astralite brute S | 0 | 2,4 kg | — | 2,4 kg (séparée) |
@@ -208,8 +208,11 @@ Le fer de foundation est bien en lingots unitaires de 1 kg : 499 lingots intacts
 | Géode A, contenu SS | 0 | 1 × 8,5 kg | — | 1 intacte |
 | Alliage arcanique ancien S | 0 | 3,20 kg | — | 3,20 kg |
 | Cristal ancien ombre/spatial S | 0 | 1 × 450 g | — | 1, non rechargé |
-| Cristal de mana C | 99 au dernier rapprochement | — | 1 C neutre + support Garrick si C interne | 97–98 intacts, 93–97 neutres |
+| Cristal de mana C | 99 au dernier rapprochement | — | 2 C neutres distincts (poussière et empreinte Garrick) | 97 intacts, 93–96 neutres |
 | Cuir C | 30 kg | — | 0,025 kg | 29,975 kg |
 | Terrick A | 0 | 1 fabriquée | — | 1 en stock, non livrée |
 | Épée d'entraînement | 0 | 1 fabriquée | — | 1 en stock, non livrée |
-Matières acquises 48,75 kg, 190 138 000 P frais compris. 6,10 kg prélevés pour Terrick, 5,42 incorporés, 0,31 récupérés, 0,37 perdus ; empreinte client intégrée, masse support inconnue. Épée fer 1,025 kg prélevés, 0,950 incorporés, 0,075 chutes/pertes non séparées. Voir [[Inventaire actuel]], [stock.json](../05%20%E2%80%94%20Inventaire%20et%20finances/Donn%C3%A9es/stock.json). Fondation et historiques inchangés.
+Matières acquises 48,75 kg, 190 138 000 P frais compris. 6,10 kg prélevés pour Terrick, 5,42 incorporés, 0,31 récupérés, 0,37 perdus ; empreinte client intégrée, support C distinct de 200 g nominaux hors pesées. Épée fer 1,025 kg prélevés, 0,950 incorporés, 0,075 kg de chutes écartées. Voir [[Inventaire actuel]], [stock.json](../05%20%E2%80%94%20Inventaire%20et%20finances/Donn%C3%A9es/stock.json). Fondation et historiques inchangés.
+
+## Régularisation canonique après J4
+Sur précision du Fondateur : chutes de fer J3 (205 g) et J4 (75 g) écartées, aucune récupération ; 498 lingots intacts en stock fin J4. Empreinte Garrick sur cristal de mana neutre C du stock de Kael, consommé distinctement du C broyé, 97 supports C intacts fin J4 (93–96 neutres selon Nérissa/Vaeren). Le cadeau Isalthe est l'un des 12 cristaux personnels taillés comme pierres précieuses ; 11 restent, distincts des ≈173 petits chargés. Rarete, charge, masse et valeur du lot taillé non établies. Aucun nouveau flux ni EXP. Le lot 022 fut non acquis (adjudication laboratoire 7,4 M P selon précision narrative post-J4).

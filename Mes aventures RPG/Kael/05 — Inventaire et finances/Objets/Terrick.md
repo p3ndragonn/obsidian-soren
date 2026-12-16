@@ -11,5 +11,5 @@ Contrôle Erwan 18h25 sur banc instrumenté, sans dépense de son mana ni combat
 | Cristal C (1 × 200g) | 0,20 | 0,18 | 0 | 0,02 |
 | Total | 6,10 | 5,42 | 0,31 | 0,37 |
 
-Le support d'empreinte client est également brisé ; masse/rang/provenance inconnus, hors pesées ci-dessus. Coût prélevé 14 418 000 P (5 M adamantite + 9 373 000 gravité au coût lot TTC + 45 000 cristal C), récupération valorisée 450 000 + 342 000 estimés, coût matière net estimé 13 626 000 P, marge brute conditionnelle 3 874 000 P (22,14 %), 3 829 000 si location J4 entière imputée. Pas de marge réalisée ni débit bancaire à la sortie du stock ; huile, énergie, support client, temps et coûts indirects non chiffrés.
+Le support d'empreinte Garrick était un cristal neutre C appartenant à Kael (200 g nominaux ; résidus non pesés). Il a été brisé, hors pesées ci-dessus, distinct du cristal broyé. Coût prélevé 14 463 000 P (5 M adamantite + 9 373 000 gravité au coût lot TTC + 90 000 pour deux cristaux C), récupération valorisée 450 000 + 342 000 estimés, coût matière net estimé 13 671 000 P, marge brute conditionnelle 3 829 000 P (21,88 %), 3 784 000 si location J4 entière imputée. Pas de marge réalisée ni débit bancaire à la sortie du stock ; huile, énergie, temps et coûts indirects non chiffrés.
 Propriétaire actuel Kael, Stockage. Voir [[KAE-C-J3-001 — Épée terre à deux mains rang A]].

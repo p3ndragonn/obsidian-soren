@@ -523,12 +523,10 @@
       "prix_unitaire_initial_P": "80",
       "valeur_initiale_P": "40000",
       "unite": "kg",
-      "quantite_actuelle": null,
-      "statut_quantite": "borne",
+      "quantite_actuelle": "498",
+      "statut_quantite": "rapproche",
       "lingots_entiers": "498",
-      "masse_fer_disponible_min_kg": "498",
-      "masse_fer_disponible_max_kg": "498.28",
-      "detail": "J3 et J4 : 2 lingots de 1 kg utilisés, 0,795 kg dans prototypes C, 0,925 kg dans épée d'entraînement ; 0–0,280 kg de chutes récupérables cumulées, non pesées."
+      "detail": "498 lingots de 1 kg intacts ; 2 lingots consommés J3–J4. 795 g et 925 g incorporés ; 205 g et 75 g de chutes écartés sur décision du Fondateur, aucun retour disponible."
     },
     {
       "path": "Inventaire/Métaux et minerais/Cuivre",
@@ -741,15 +739,13 @@
       "prix_unitaire_initial_P": "45000",
       "valeur_initiale_P": "4500000",
       "unite": "unité",
-      "quantite_actuelle": null,
-      "statut_quantite": "borne_provenance_empreinte",
-      "detail": "99 C au rapprochement J3 ; 1 C neutre (200 g) broyé pour Terrick, 98 C si empreinte Garrick externe/non-C, 97 si son support était un C du stock. Les trois autres supports J3 restent non identifiés. Neutres 93–97 selon provenance des 4 supports J3, un Lyssandra C toujours conservé. Pas de décrément supplémentaire sans preuve.",
+      "quantite_actuelle": "97",
+      "statut_quantite": "rapproche_total_ventilation_partielle",
+      "detail": "99 C avant J3 ; support Garrick C neutre issu du stock de Kael, brisé J4 ; 1 C neutre distinct broyé pour Terrick. 97 C intacts, dont Lyssandra confirmé ; Nérissa x1 et Vaeren x2 supports non identifiés, 93 à 96 neutres selon leur provenance.",
       "quantite_neutre_actuelle": null,
       "quantite_neutre_derniere_confirmee": "98",
-      "quantite_C_min": "97",
-      "quantite_C_max": "98",
       "quantite_neutre_min": "93",
-      "quantite_neutre_max": "97"
+      "quantite_neutre_max": "96"
     },
     {
       "path": "Inventaire/Cristaux et composants/Cristal supérieur",
@@ -1402,9 +1398,8 @@
       "unite": "unité",
       "quantite_actuelle": null,
       "quantite_approximative": "173",
-      "quantite_alternative": "172",
       "proprietaire": "Kael",
-      "detail": "−3 vendus J3 ; cadeau taillé Isalthe possiblement issu du même lot ; stock initial approximatif, alternative si même lot."
+      "detail": "−3 vendus J3 ; ≈173 restants. Cadeau Isalthe issu du lot distinct de 12 cristaux taillés, aucun débit de ce stock."
     },
     {
       "id": "mana-charge-grand",
@@ -1722,6 +1717,18 @@
       "masse_kg": "0.95",
       "statut": "repos_post_trempe_non_livree",
       "detail": "0,925 kg fer +0,025 kg cuir ; rang final non attesté. 80 cm, lame 62, poignée 14, garde/pommeau 4. Circulation neutre. Pas de frappes avant demain et 8–12 h de repos après 19h08. Propriété Kael."
+    },
+    {
+      "id": "cristaux-tailles-bijouterie",
+      "nom": "Cristaux façonnés comme des pierres précieuses",
+      "rarete": null,
+      "unite": "unité",
+      "quantite_initiale": "12",
+      "quantite_actuelle": "11",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "detail": "Lot personnel préexistant de douze cristaux taillés par Kael ; un offert à Isalthe J3. Rarete, masse, charge et valeur non établies. Distinct du stock approximatif de petits cristaux chargés et de la géode SS acquise J4.",
+      "source": "Précision du Fondateur après J4"
     }
   ],
   "empreintes_client": [
@@ -1736,11 +1743,12 @@
       "client": "Garrick Valdren",
       "quantite": 0,
       "source": "J3",
-      "support": null,
+      "support": "Cristal de mana neutre C",
       "statut": "support_brise_empreinte_integree",
       "affinite": "terre",
       "destination": "Terrick",
-      "detail": "Support d'empreinte brisé et mana intégré au cœur J4 ; rareté/masse et provenance inconnues ; aucun décompte C non prouvé."
+      "detail": "Support C de Kael, chargé terre J3, brisé et empreinte intégrée J4. Masse nominale 200 g ; résidu non pesé, distinct du C réduit en poussière.",
+      "masse_nominale_kg": "0.2"
     },
     {
       "client": "Nérissa Aelwyn",
@@ -1780,7 +1788,9 @@
       "detenteur": "Isalthe",
       "unites_cedees": 1,
       "charge_MP": null,
-      "etat_actuel": null
+      "etat_actuel": null,
+      "provenance": "cristaux-tailles-bijouterie",
+      "rarete": null
     },
     {
       "detenteur": "Erwan",
@@ -1811,6 +1821,13 @@
       "date": "3 Givréal 1843 TC",
       "statut": "rendu",
       "detail": "Fourniture client, jamais propriété de Kael."
+    },
+    {
+      "objet": "Cristal taillé comme pierre précieuse",
+      "proprietaire": "Isalthe Astravane",
+      "date": "2 Givréal 1843 TC",
+      "statut": "offert",
+      "provenance": "cristaux-tailles-bijouterie"
     }
   ],
   "commandes_non_livrees": [
@@ -2010,9 +2027,10 @@
       "018",
       "021",
       "023",
-      "058"
+      "058",
+      "022"
     ],
-    "lot_favori_022": "issue non documentée, aucune acquisition attestée",
+    "lot_favori_022": "Non acquis par Kael ; adjudication à un laboratoire 7 400 000 P selon précision narrative post-J4 ; aucun débit Kael.",
     "masse_totale_kg": "48.75",
     "prix_total_P": "190138000",
     "tx": "tx-18"
@@ -2055,7 +2073,14 @@
       "total_incorpore_kg": "5.42",
       "total_recupere_kg": "0.31",
       "total_perdu_kg": "0.37",
-      "empreinte_garrick": "support consommé, masse inconnue exclue du rapprochement pesé"
+      "empreinte_garrick": "Support C neutre (200 g nominaux, 45 000 P de coût historique) issu du stock, brisé, mana intégré ; non inclus dans les pesées physiques 6,10 kg, aucun résidu attesté.",
+      "support_client_consomme": {
+        "nom": "Cristal de mana C neutre",
+        "quantite": 1,
+        "masse_nominale_kg": "0.2",
+        "cout_P": "45000",
+        "residu_kg": null
+      }
     },
     {
       "id": "stock-j4-03",
@@ -2065,7 +2090,7 @@
           "nom": "Fer",
           "kg": "1",
           "incorpore_kg": "0.925",
-          "recupere_ou_perdu_kg": "0.075"
+          "chutes_ecartees_kg": "0.075"
         },
         {
           "nom": "Cuir",
@@ -2075,7 +2100,7 @@
       ],
       "total_preleve_kg": "1.025",
       "total_incorpore_kg": "0.950",
-      "recupere_ou_perdu_kg": "0.075"
+      "chutes_ecartees_kg": "0.075"
     },
     {
       "id": "stock-j4-04",
@@ -2084,6 +2109,17 @@
       "masse_apparente_finale_g": "0.5",
       "materiau_kael_consommee_kg": "0",
       "statut": "rendu"
+    }
+  ],
+  "regularisations_post_j4": [
+    {
+      "source": "Précisions Fondateur après clôture J4",
+      "fer_chutes_ecartees_J3_kg": "0.205",
+      "fer_chutes_ecartees_J4_kg": "0.075",
+      "cristal_garrick": "C neutre du stock",
+      "lot_tailles_initial": "12",
+      "lot_tailles_restant": "11",
+      "lot_022": "non acquis, adjudication laboratoire 7400000 P"
     }
   ]
 }
