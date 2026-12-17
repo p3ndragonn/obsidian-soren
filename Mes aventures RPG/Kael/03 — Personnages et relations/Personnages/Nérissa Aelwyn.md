@@ -8,3 +8,6 @@ Dossier actuel : [[KAE-C-J3-002 — Deux bracelets foudre rang A]]. Le paragraph
 
 ## J4
 Lots de foudre 016/026 acquis par Kael, bracelet non fabriqué, aucun nouveau paiement ni gain d'EXP attesté. Échéance 6 Givréal 09h, 9,6 M restant.
+
+## J5
+Ses deux bracelets sont S/S, en Stockage Kael et non livrés. Proposition 22 M communiquée 14h13, réponse 17h52 : intérêt sous condition de démonstration ; aucun avenant, prix signé 12 M, reste 9,6 M. 6 Givréal 09h. Aucune EXP qualifiante chiffrable nouvelle. Elle ne connaît pas les procédés privés. Voir [[Bracelets de foudre de Nérissa]].

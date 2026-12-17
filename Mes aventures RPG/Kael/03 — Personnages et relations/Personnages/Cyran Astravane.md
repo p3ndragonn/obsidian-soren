@@ -125,3 +125,6 @@ Classe B38 880/3578, profession B49 1800/5668, aucun point. 14 cristaux mana cha
 
 ## J3
 B38 880/3578, B49 1800/5668 inchangés. Demande à 19h47 comparaison avec mana frais directement injecté, Kael refuse à 20h11, exige confidentialité source ; Cyran accepte d'utiliser cristaux possédés (14). Ignore théorie primordiale communiquée seulement à Erwan. Pas de résultat de recherche joué.
+
+## J5
+Dîner familial : Kael montre géode intacte contenant 12 SS, Cyran cède créneau forge familiale J6 11h. Autorisation d'observer extraction seulement, aucun transfert des cristaux ni accès ultérieur aux expériences personnelles de Kael. Conserve les 14 cristaux chargés S déjà cédés, rapporte recherches préliminaires sans conclusion ; pas de nouvelle expérience décrite chiffrable, B38 880/3578 B49 1800/5668 inchangés. Aucun accès au mana frais, ignore classe/titre et théorie primordiale.

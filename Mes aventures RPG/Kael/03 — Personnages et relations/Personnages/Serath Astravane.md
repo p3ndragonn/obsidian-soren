@@ -121,3 +121,6 @@ Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavi
 
 ## Clôture J2
 Classe A67 3100/10132, profession A74 5400/12218, gains 0/0. Dîner familial, discussion atelier, indépendance et voyage ; témoin des expériences avec cristaux, ignore classe/titre secrets. Allocation Kael : premier versement non établi, pas de débit J2 enregistré. Aucun autre mouvement personnel documenté.
+
+## J5
+Dîner familial, informé des résultats et propositions de prix, conseille distinguer défaut/mauvais usage/combat. Kael évoque résidence au-dessus atelier, promet de revenir voir sa famille ; aucun immobilier, financement ni départ engagé. Géode 12 SS montrée, aucun transfert. A67 3100/10132 A74 5400/12218 inchangés ; aucune connaissance des secrets supplémentaires.

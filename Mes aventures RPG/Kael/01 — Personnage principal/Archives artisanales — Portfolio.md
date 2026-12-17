@@ -12,3 +12,6 @@ Validation du joueur J2 : quatre réalisations historiques, paramètres détaill
 
 ## J4 — réalisation jouée
 [[Terrick]] A terminée (1 exemplaire non livré, sur commande Garrick), et [[Épée d'entraînement d'Erwan]] (rang non attesté) ; fiche et données techniques privées, non transmises à Maël. Prestation de compression Darian livrée, +500k encaissés, aucune matière Kael.
+
+## Réalisations jouées J5
+[[Bracelets de foudre de Nérissa]] S/S, 32 000 MP chacun ; [[Dagues d'ombre de Vaeren]] S/S, 24 000 MP chacune. Identification améliorée, aucun essai client ni livraison. Ne pas confondre avec portfolio historique ni considérer leur publication par Kael comme jouée.

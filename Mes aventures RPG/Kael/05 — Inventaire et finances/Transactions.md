@@ -40,3 +40,11 @@ Kael solde 1 531 030 940 P, Erwan 2 088 370 P ; écart nul sur les deux comptes.
 | tx-20 Déjeuner trois convives | −24 850 | 1 341 367 590 |
 | tx-21 Locations forge J4/J5 | −165 000 | 1 341 202 590 |
 Total crédits 500 000, débits 190 328 350, net −189 828 350, écart 0. Erwan 2 088 370 P inchangé. Aucun règlement supplémentaire de Garrick, Nérissa, Vaeren ; créances conditionnelles 37,6 M, reste Valméris 11 298 000. Location 4 Givréal 120 000 P intégralement déjà réglée, aucun débit lors de l'ouverture J5. Argentis, allocation et frais tiers comme J3.
+
+## Clôture J5 — Ignis 4 Givréal
+| Mouvement | Pièces | Solde |
+|---|---:|---:|
+| Report J4 | — | 1 341 202 590 |
+| tx-22 Entraînement Erwan (salle 9 000 + maître 36 000) | −45 000 | 1 341 157 590 |
+Total crédits 0, débits 45 000, net −45 000 P, rapprochement chiffré sans écart. Location J5 de 120 000 déjà réglée J4 (tx-21) ; aucun double paiement. Erwan dernier solde attesté 2 088 370 P, non débité des cours payés par Kael. Repas acheté par Erwan et calèche sans montant/compte payeur attesté, ne pas inventer de flux. Épée offerte à Erwan (coût matière J4 955 P), pas de débit J5. 
+Créances conditionnelles contractuelles inchangées : Garrick 14 M, Nérissa 9,6 M, Vaeren 14 M =37,6 M. Si les deux propositions sont acceptées : +30 M, créances conditionnelles 67,6 M (pas de recette). Reste Valméris 11,298 M. Reste composite foudre estimation 120–180 M non mise en vente, hors liquidités. Pas d'autre versement, acquisition d'immobilier ni engagement ARCHE.

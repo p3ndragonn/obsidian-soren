@@ -1,0 +1,2 @@
+# Bilan — Jour 5
+Voir [[Sauvegarde — Jour 5]]. Deux bracelets foudre S (32k MP chacun), deux dagues ombre S (24k MP chacune), non livrés, prix proposés 22 M/40 M non acquis. Kael 1 341 157 590 P (−45k), MY21 464/1300 S37 2010/3412. Erwan D18 90/1018 C24 420/1618 (3h entraînement), dernier solde attesté 2 088 370 P ; épée fer transférée. Reprise le 5 Givréal, Garrick 09h, géode forge familiale 11h. Aucun niveau ni recette nouvelle.

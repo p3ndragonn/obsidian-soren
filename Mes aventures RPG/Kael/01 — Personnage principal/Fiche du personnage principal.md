@@ -130,3 +130,6 @@ MY21 204/1300, S37 1120/3412 ; rang A, statistiques et titres inchangés, réser
 MY21 284/1300, S37 1480/3412, rang personnel A, stats/titres inchangés ; solde 1 341 202 590 P. Terrick A prête et testée au banc, non livrée ; 9 lots acquis, épée d'entraînement Erwan en repos avant essais ; Darian Vhal'Kor nouveau contact professionnel. Programme ARCHE 7–11 reçu, intentions privées conservées. Voir [[Sauvegarde — Jour 4]].
 
 Régularisation : cadeau Isalthe issu du lot distinct de 12 cristaux taillés, 11 restants ; ≈173 petits chargés. 498 kg fer, 97 cristaux C intacts.
+
+## Clôture J5
+Kael A MY21 464/1300 (+180), S37 2010/3412 (+530), rang/stats/titres inchangés, réserves courantes non mesurées. Liquidités 1 341 157 590 P, deux paires rang S achevées non livrées ; prix proposés 22 M/40 M, aucun avenant. 37,6 M conditionnels signés. Géode intacte, rendez-vous forge familiale 5 Givréal 11h, Cyran observateur seulement. Souhaite résidence au-dessus de l'atelier, aucune acquisition. Voir [[Sauvegarde — Jour 5]].

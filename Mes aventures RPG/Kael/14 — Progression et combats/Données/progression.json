@@ -445,11 +445,71 @@
       "source": "Registre de progression.md / Sauvegarde — Jour 4.md",
       "justification": "Étude technique de l'interface et observation de compression de sa pièce, 1/1/1/1.",
       "exception": "Solde initial inconnu, delta acquis non recréditable ; niveau et points à déterminer lorsque connu."
+    },
+    {
+      "id": "exp-19",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 19,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": 21,
+      "exp_avant": 284,
+      "gain_exp": 180,
+      "niveau_apres": 21,
+      "exp_apres": 464,
+      "source": "Registre de progression.md / Sauvegarde — Jour 5.md",
+      "justification": "Intégration et réserve spatiale bracelets 2/3/3/2 ; matrices spatiales dagues 2/2/2/2."
+    },
+    {
+      "id": "exp-20",
+      "personnage_id": "kael",
+      "branche": "principale",
+      "ordre": 20,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 37,
+      "exp_avant": 1480,
+      "gain_exp": 530,
+      "niveau_apres": 37,
+      "exp_apres": 2010,
+      "source": "Registre de progression.md / Sauvegarde — Jour 5.md",
+      "justification": "Alliage/pliage 2/3/2/2 ; gravure 2/3/2/2 ; finition 2/3/1/2 ; monobloc 2/3/1/2 ; circuits 2/3/2/2 ; poudre/mémoire/trempes 3/3/2/2."
+    },
+    {
+      "id": "exp-21",
+      "personnage_id": "erwan",
+      "branche": "principale",
+      "ordre": 21,
+      "domaine": "classe",
+      "type": "exp",
+      "niveau_avant": 18,
+      "exp_avant": 0,
+      "gain_exp": 90,
+      "niveau_apres": 18,
+      "exp_apres": 90,
+      "source": "Registre de progression.md / Sauvegarde — Jour 5.md",
+      "justification": "3 h entraînement supervisé et Égide de proximité 2/2/2/3."
+    },
+    {
+      "id": "exp-22",
+      "personnage_id": "erwan",
+      "branche": "principale",
+      "ordre": 22,
+      "domaine": "profession",
+      "type": "exp",
+      "niveau_avant": 24,
+      "exp_avant": 380,
+      "gain_exp": 40,
+      "niveau_apres": 24,
+      "exp_apres": 420,
+      "source": "Registre de progression.md / Sauvegarde — Jour 5.md",
+      "justification": "Coordination forge, repas, messages et agenda 1/2/0/1."
     }
   ],
   "etat_actuel": {
-    "source": "Sauvegarde — Jour 4.md",
-    "ordre": 4,
+    "source": "Sauvegarde — Jour 5.md",
+    "ordre": 5,
     "personnages": [
       {
         "id": "kael",
@@ -457,12 +517,12 @@
         "classe": {
           "rarete": "MY",
           "niveau": 21,
-          "exp": 284
+          "exp": 464
         },
         "profession": {
           "rarete": "S",
           "niveau": 37,
-          "exp": 1480
+          "exp": 2010
         }
       },
       {
@@ -485,12 +545,12 @@
         "classe": {
           "rarete": "D",
           "niveau": 18,
-          "exp": 0
+          "exp": 90
         },
         "profession": {
           "rarete": "C",
           "niveau": 24,
-          "exp": 380
+          "exp": 420
         }
       },
       {

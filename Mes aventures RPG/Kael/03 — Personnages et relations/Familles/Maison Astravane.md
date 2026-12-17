@@ -95,3 +95,6 @@ Découpes des planches du 10 décembre 2026 ; les descriptions et références o
 ![Maison Astravane – blason](../../08%20%E2%80%94%20Illustrations/Logos/Extraits%20Kael/maison-astravane-blason.webp)
 
 [Index des illustrations contextuelles et provenance](../../08%20%E2%80%94%20Illustrations/Index%20%E2%80%94%20Illustrations%20contextuelles%20de%20Kael.md)
+
+## J5
+Dîner familial, résultats des commandes discutés. Forge familiale cédée à Kael par Cyran pour 5 Givréal 11h, observation seule. Kael envisage résidence au-dessus de son atelier et promet visites régulières ; aucune modification du patrimoine, logement ou droits du duc.

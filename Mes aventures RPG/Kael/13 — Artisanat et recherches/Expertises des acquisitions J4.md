@@ -33,3 +33,6 @@ Données détaillées privées de Kael et joueur ; exception : lot 050 expliqué
 ## Géode lot 030
 Capacités identifiées internes (MP) : 84000, 76000, 112000, 58000, 98000, 126000, 68000, 105000, 80000, 145000, 92000, 66000. Total 1110000. Aucun retrait ni test de recharge.
 Voir [[Catalogue GA-AST-1843-001]], [[Inventaire actuel]], [[Sauvegarde — Jour 4]].
+
+## Utilisation J5 (historique J4 ci-dessus)
+Lot026 n°3/5 intégrés composite, n°1/2/4 libres. Lot027 n°5/10 composite bracelets, n°12/8 dagues ; 16 stabilisateurs libres au total. Lot020 entièrement travaillé, chutes 331 g distinctes. Lot050 449 g restant après poudre 1 g, capacité à réidentifier. Lot030 intacte, extraction prévue J6. Voir [[Fabrications et rapprochement matière J5]].

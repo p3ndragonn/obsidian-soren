@@ -3,3 +3,6 @@ Confidentiel Kael et Erwan. J3 : Kael explique son observation et sa théorie de
 
 ## J4
 Manipulation du cristal ombre/spatial lot 050 : enveloppe spatiale écartée, mana ombre perceptible ; montré à Darian, aucune théorie primordiale communiquée. Réserve identifiée 0/32 500 MP ; cible 36 000 non démontrée. Géode SS non extraite, alliage ancien à stabiliser (aucun essai). Voir [[Expertises des acquisitions J4]]. Démonstrations envisagées au dîner d'accueil ARCHE, non réalisées.
+
+## J5
+Cristal lot050 : prélèvement 1 g de poussière sur 450 g ; reste 449 g intact, charge nulle, capacité à réidentifier. Pas d'expérience primordiale nouvelle. Géode lot030 12 SS intacte, extraction prévue J6 11h pour expériences personnelles ; Cyran observe extraction seulement, pas accès ensuite. Ses 14 cristaux déjà remis sont conservés sans conclusion présentée. Secret primordial maintenu.

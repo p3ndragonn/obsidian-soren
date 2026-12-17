@@ -56,3 +56,6 @@ Niveau 37, 1120/3412 EXP (+250 J3) : diagnostics clients Garrick/Nérissa/Vaeren
 
 ## Progression fin J4
 S37 1480/3412 (+360). Expertise avancée des lots (+80), forge du cœur/lame (+80), du manche (+80), transition magique et contrôle de Terrick (+80), épée fer (+40). Aucune nouvelle compétence, rang ou niveau. Cf. [[Terrick]], [[Épée d'entraînement d'Erwan]], [[Expertises des acquisitions J4]].
+
+## Progression fin J5
+S37 2010/3412 (+530). Deux paires d'équipements S achevées, aucune compétence, rang ou niveau nouveau. [[Bracelets de foudre de Nérissa]], [[Dagues d'ombre de Vaeren]], [[Registre de progression]].

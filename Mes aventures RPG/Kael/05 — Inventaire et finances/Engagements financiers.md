@@ -25,3 +25,6 @@ Clients : Garrick 14 M (5 Givréal 09h), Nérissa 9,6 M (6 09h), Vaeren 14 M (6 
 
 ## Situation fin J4
 Enchères soldées 190 138 000 P, 9 lots, aucune dette. Terrick terminée, Garrick 14 M toujours dus à la livraison 5 Givréal 09h ; Nérissa 9,6 M et Vaeren 14 M à leur livraison le 6. Darian 500 000 P intégralement encaissés ; forge J4 et J5 payée 165 000 P. Reste Valméris 11 298 000 P ; compte ducal Erwan 2,1 M non attesté payé ; ARCHE aucune dépense confirmée, transport et devis en attente. Total créances conditionnelles 37,6 M.
+
+## J5
+Créances signées non réglées 37,6 M. Propositions Nérissa 22 M total (19,6 M reste) et Vaeren 40 M (34 M reste) non acceptées définitivement ; si les deux acceptaient, total à percevoir 67,6 M. Aucun avenant, aucune recette. Valméris 11,298 M restant ; ARCHE non chiffré ; aucun engagement immobilier. Vente composite S envisagée, non conclue.

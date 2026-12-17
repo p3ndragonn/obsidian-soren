@@ -8,3 +8,6 @@ Dossier actuel : [[KAE-C-J3-003 — Paire de dagues ombre rang A]]. Le paragraph
 
 ## J4
 Métal éclipse S lot 020 acheté par Kael, projet circuits hybrides, prototypes C conservés. Aucune dague finale fabriquée/livrée, aucun gain ou paiement supplémentaire. Livraison 6 Givréal 10h, 14 M restant.
+
+## J5
+Deux dagues S achevées par Kael, réserve 24k MP chacune, non livrées. 18h46 proposition de prix 40 M paire envoyée, sans réponse au coucher. Prix signé 20 M, reste 14 M. 6 Givréal 10h. Échantillons utilisés, supports conservés. Aucun gain chiffrable nouveau. Voir [[Dagues d'ombre de Vaeren]].

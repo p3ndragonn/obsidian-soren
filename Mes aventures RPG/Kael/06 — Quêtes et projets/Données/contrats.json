@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "branche": "principale",
-  "ordre": 4,
-  "source": "Sauvegarde — Jour 4.md",
+  "ordre": 5,
+  "source": "Sauvegarde — Jour 5.md",
   "contrats": [
     {
       "id": "KAE-C-J3-001",
@@ -39,14 +39,27 @@
       "tx": "tx-8",
       "livraison_date": "6 Givréal 1843 TC",
       "heure": "09:00",
-      "statut": "signe_acompte_encaisse",
+      "statut": "fabrique_non_livre",
       "lieu": "Guilde des Aventuriers",
       "spec": "Liaison exclusive adaptative, indépendants/synchronisés/combinés, cible 125 g et 16 000 MP chacun, débit de référence 350/min, pertes <8 %, réserve éventuelle 300 chacun, protection chaleur/électricité, style argent/violet discret.",
-      "materiaux": "Lots 016 (18 kg) et 026 (5 cristaux de 600g) acquis, aucune matière prélevée pour ce contrat ; cristaux 3 et 5 envisagés.",
+      "materiaux": "Alliage adamantite/mithril/argent arcanique, minerai fulgurant lot016, cristaux 026 n°3/5 et 027 n°5/10, empreinte Nérissa ; masse matière de la fraction à vérifier.",
       "nature": "vente",
       "document": "Contrats/KAE-C-J3-002 — Deux bracelets foudre rang A.md",
       "date_signature": "2 Givréal 1843 TC",
-      "livre": false
+      "livre": false,
+      "rang_produit": "S",
+      "date_fabrication": "4 Givréal 1843 TC",
+      "objets_stock_ids": [
+        "bracelet-nerissa-1",
+        "bracelet-nerissa-2"
+      ],
+      "validation": "Identification S, 32 000 MP chacun, activation et tests client à venir.",
+      "renegociation": {
+        "prix_propose": "22000000",
+        "reste_si_accepte": "19600000",
+        "statut": "interet_conditionnel_demo",
+        "avenant_signe": false
+      }
     },
     {
       "id": "KAE-C-J3-003",
@@ -59,14 +72,27 @@
       "tx": "tx-9",
       "livraison_date": "6 Givréal 1843 TC",
       "heure": "10:00",
-      "statut": "signe_acompte_encaisse",
+      "statut": "fabrique_non_livre",
       "lieu": "Guilde des Aventuriers",
       "spec": "Lames 25 cm double tranchant <500 g chacune, cible 7500 MP par lame, liaison via propriétaire, gauche inversée/droite classique, rappel mental (Fondateur), mémoire structurelle, sobriété, prototypes C séparés non livrés.",
-      "materiaux": "Lot 020 acquis 1,2 kg ; deux prototypes C conservés, aucune matière prélevée. Lot 050 séparé, usage non engagé.",
+      "materiaux": "Éclipse lot020, lot027 n°12/8, 1 g poudre lot050, empreintes Vaeren ; chutes séparées. Prototypes C conservés.",
       "nature": "vente",
       "document": "Contrats/KAE-C-J3-003 — Paire de dagues ombre rang A.md",
       "date_signature": "2 Givréal 1843 TC",
-      "livre": false
+      "livre": false,
+      "rang_produit": "S",
+      "date_fabrication": "4 Givréal 1843 TC",
+      "objets_stock_ids": [
+        "dague-vaeren-gauche",
+        "dague-vaeren-droite"
+      ],
+      "validation": "Identification S, 24 000 MP chacune, test client à venir.",
+      "renegociation": {
+        "prix_propose": "40000000",
+        "reste_si_accepte": "34000000",
+        "statut": "sans_reponse",
+        "avenant_signe": false
+      }
     },
     {
       "id": "KAE-C-J3-004",

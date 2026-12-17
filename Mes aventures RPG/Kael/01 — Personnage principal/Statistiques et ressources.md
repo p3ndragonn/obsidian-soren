@@ -1,4 +1,4 @@
-# Statistiques et ressources — clôture J4
+# Statistiques et ressources — clôture J5
 | | Permanente | Effective avec titres |
 |---|---:|---:|
 | FOR | 550 | 577 |

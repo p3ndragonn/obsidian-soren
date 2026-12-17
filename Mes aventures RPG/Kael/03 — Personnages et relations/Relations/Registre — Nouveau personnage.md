@@ -8,3 +8,6 @@
 
 ## J4
 Darian Vhal'Kor : concurrent aux enchères, déjeuner et prestation réussie ; relation professionnelle cordiale, carte reçue, visite possible après ARCHE. Erwan : tutoiement en privé, assistance et observation forge, prend soin de Kael endormi, aucune modification du pacte. Maël : programme reçu, aucun nouvel engagement sentimental.
+
+## J5
+Erwan : travail, entraînement financé et épée fer transférée ; pacte inchangé, autonomie préservée. Famille : dîner, inquiétude fatigue, projet résidence au-dessus atelier et promesse de visites. Cyran : autorisation observation extraction J6 seulement, pas accès ultérieur. Nérissa : négociation conditionnelle ; Vaeren : proposition sans retour. Aucun nouveau lien sentimental formalisé.

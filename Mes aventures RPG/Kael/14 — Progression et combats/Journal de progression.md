@@ -7,3 +7,6 @@ Kael +50 classe / +250 profession, Erwan +0/+40, Garrick +40 classe, Nérissa +2
 
 ## J4
 Kael +80 classe/+360 profession, Erwan +0/+70, Darian +0/+40 (delta profession A). Aucun niveau confirmé. Cf. [[Registre de progression]].
+
+## J5
+Kael +180 classe/+530 profession, Erwan +90 classe/+40 profession. Autres intervenants : aucun gain chiffrable au-delà des travaux déjà enregistrés. Aucun niveau. Cf. [[Registre de progression]].

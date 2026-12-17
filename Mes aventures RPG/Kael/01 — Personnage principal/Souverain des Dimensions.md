@@ -77,3 +77,6 @@ Niveau 21, 204/1300 EXP (+50 J3). Exercices d'atténuation/dissipation spatiale 
 
 ## Progression fin J4
 MY21 284/1300 (+80). Ouverture contrôlée de l'enveloppe spatiale du cristal ancien ombre et compression d'une pièce métal de Darian ; applications de capacités existantes, aucun nouveau pouvoir ou rang, aucune création de domaine. Coût énergétique exact non établi.
+
+## Progression fin J5
+MY21 464/1300 (+180), applications spatiales aux matrices des deux paires rang S. Pas de nouveau pouvoir ni domaine ; pas de compression spatiale du métal éclipse. Coûts additionnels non entièrement chiffrés. [[Registre de progression]].

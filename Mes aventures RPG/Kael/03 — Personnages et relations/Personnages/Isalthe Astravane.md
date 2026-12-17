@@ -129,3 +129,6 @@ Biens nouveaux : trois ornements grenat (bracelet 78 000, collier 125 000, ornem
 
 ## Précision canonique
 Cristal offert J3 : l'un des 12 cristaux personnels façonnés par Kael en pierres précieuses. Origine confirmée ; charge, rareté et valeur non attestées. Propriété Isalthe, aucun paiement ni autre transfert.
+
+## J5
+Dîner familial, préoccupée par la fatigue de Kael et les modalités d'entretien ; apprend résultats commandes et projet habitat au-dessus atelier. Kael promet de revenir. Cristal taillé offert J3 inchangé ; voit géode 12 SS mais aucun transfert. B51 2400/6100 A82 4300/14842 inchangés, pas de nouvelle dépense chiffrée.

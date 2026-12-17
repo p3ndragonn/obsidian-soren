@@ -30,3 +30,10 @@ Aucune acquisition, rencontre, statistique ou évolution nouvelle n’est valid�
 
 ## Régularisation post-J4
 Anomalies fer, origine cadeau Isalthe et support Garrick levées ; lot 022 non acquis, adjudication tiers consignée selon précision narrative. Aucun mouvement bancaire ou EXP ajouté.
+
+## J5
+- Masse réelle bracelets et reste composite S à contrôler : 250 g est masse apparente des deux ; 5920 g et 1 515 520 MP du reste restent conditionnels.
+- Empreinte Nérissa : une inscrite J3, supports pluriels mentionnés J5, nombre, rang/provenance et résidus inconnus ; dernier stock C certain 97 J4. Supports Vaeren conservés, charge inconnue. 
+- Exclusivité bracelets stipulée au contrat, une description de scène dit non imposée ; conserver clause signée, vérifier résultat client, pas d'avenant supposé. Pics identifiés en MP (débits continus MP/min). Capacité lot050 après poudre à réidentifier.
+- Règlements bracelets 22 M et dagues 40 M seulement proposés ; anciens soldes jusqu'à accord. Repas Erwan/calèche non chiffrés ; location 120k payée J4. Pas de déficit fictif. Coûts spatiaux et finitions non entièrement chiffrés, ressources courantes inconnues. Réveil J6 non fixé. Visuels spécifiques non créés lors de cette clôture.
+- D/Q/N/A appliqué aux actions jouées, pas de points libres. Aucun niveau ni gain autonome hors scène chiffré sans preuve. Épée entraînement transfert selon bilan J5, historique J4 conservé.

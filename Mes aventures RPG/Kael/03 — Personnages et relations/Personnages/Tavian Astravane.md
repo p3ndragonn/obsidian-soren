@@ -120,3 +120,6 @@ Patrimoines, revenus et dépenses de l'institution ducale, Serath, Isalthe, Tavi
 
 ## Clôture J2
 Classe B46 1250/5050 ; profession C32 900/2642, gains 0/0. Huit cristaux de mana chargés S reçus de Kael, valeur inconnue, aucun paiement ; observe déplacements table et Erwan, ne connaît pas la classe ni le titre secret. Discrétion familiale sans pacte. Pas de progression, achat ou entraînement attesté.
+
+## J5
+Dîner familial : apprend résultats des commandes et rappel possible même en mains adverses ; conseille distinction mauvais usage/défaut, peut aider Erwan à prendre des cours auprès maître ducal, aucun rendez-vous fixé. Sait géode 12 SS montrée, aucune cession. B46 1250/5050 C32 900/2642 inchangés, pas de progression chiffrable ni nouvel accès secret.

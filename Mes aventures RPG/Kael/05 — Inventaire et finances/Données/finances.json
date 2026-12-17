@@ -5,7 +5,7 @@
       "id": "kael-personnel",
       "branche": "principale",
       "solde_initial": "1500000000",
-      "solde_actuel": "1341202590",
+      "solde_actuel": "1341157590",
       "source": "Comptabilité personnelle.md"
     },
     {
@@ -233,9 +233,19 @@
       "montant": "-165000",
       "statut": "effectue",
       "source": "Transactions.md — Deux locations de forge guilde J4/J5 : 45 000 + 120 000"
+    },
+    {
+      "id": "tx-22",
+      "compte_id": "kael-personnel",
+      "branche": "principale",
+      "ordre": 22,
+      "date_univers": "4 Givréal 1843 TC",
+      "montant": "-45000",
+      "statut": "effectue",
+      "source": "Transactions.md — entraînement Erwan (9000 salle, 36000 maître d'armes), réglé 19h10"
     }
   ],
-  "solde_personnel": "1341202590",
+  "solde_personnel": "1341157590",
   "dettes": "0",
   "patrimoine_materiel": null,
   "patrimoine_materiel_initial": "870424450",
@@ -264,6 +274,14 @@
       "statut": "effectue",
       "montant": null,
       "source": "Sauvegarde — Jour 3.md"
+    },
+    {
+      "compte_id": null,
+      "date_univers": "4 Givréal 1843 TC",
+      "description": "Repas forge acheté par Erwan et calèche, montant et compte payeur non établis.",
+      "statut": "a_verifier",
+      "montant": null,
+      "source": "Sauvegarde — Jour 5.md"
     }
   ],
   "engagements_sans_flux": [
@@ -416,6 +434,20 @@
       "plafond_041_P": "40000000",
       "plafond_050": "leve_par_joueur",
       "note": "Dépassement consécutif aux décisions du joueur. Aucun double débit par lot."
+    }
+  ],
+  "propositions_renegociation_j5": [
+    {
+      "contrat_id": "KAE-C-J3-002",
+      "prix_propose": "22000000",
+      "reste_si_accepte": "19600000",
+      "statut": "interet_conditionnel_demo"
+    },
+    {
+      "contrat_id": "KAE-C-J3-003",
+      "prix_propose": "40000000",
+      "reste_si_accepte": "34000000",
+      "statut": "sans_reponse"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "branche": "principale",
-  "source": "Sauvegarde — Jour 4.md",
-  "ordre": 4,
+  "source": "Sauvegarde — Jour 5.md",
+  "ordre": 5,
   "reference_initiale": "Inventaire initial et registre du Stockage.md",
   "nombre_references_initiales": 103,
   "stockage": [
@@ -590,9 +590,9 @@
       "prix_unitaire_initial_P": "350000",
       "valeur_initiale_P": "35000000",
       "unite": "kg",
-      "quantite_actuelle": "99.30",
+      "quantite_actuelle": "98.70",
       "statut_quantite": "rapproche",
-      "detail": "−0,70 kg J1"
+      "detail": "Report J4 99,30 kg ; 1 kg sorti, 0,6 kg utilisé, 0,4 kg restitué."
     },
     {
       "path": "Inventaire/Métaux et minerais/Adamantite",
@@ -604,11 +604,11 @@
       "prix_unitaire_initial_P": "2500000",
       "valeur_initiale_P": "125000000",
       "unite": "kg",
-      "quantite_actuelle": "48.18",
+      "quantite_actuelle": "47.68",
       "statut_quantite": "rapproche",
-      "detail": "50 kg −2 kg prélevés +0,18 kg récupérés ; 1,82 kg incorporés à Terrick.",
-      "lingots_entiers": "48",
-      "masse_recuperee_kg": "0.18"
+      "detail": "Report J4 48,18 kg ; 1 kg sorti, 0,5 kg utilisé, 0,5 kg restitué (non refondu).",
+      "lingots_entiers": "47",
+      "masse_recuperee_kg": "0.68"
     },
     {
       "path": "Inventaire/Métaux et minerais/Acier runique",
@@ -634,9 +634,9 @@
       "prix_unitaire_initial_P": "1800000",
       "valeur_initiale_P": "54000000",
       "unite": "kg",
-      "quantite_actuelle": "29.90",
+      "quantite_actuelle": "29.00",
       "statut_quantite": "rapproche",
-      "detail": "−0,10 kg J1"
+      "detail": "Report J4 29,90 kg ; 1 kg sorti, 0,9 kg utilisé, 0,1 kg restitué."
     },
     {
       "path": "Inventaire/Métaux et minerais/Obsidienne de mana",
@@ -700,9 +700,9 @@
       "prix_unitaire_initial_P": "1200000",
       "valeur_initiale_P": "24000000",
       "unite": "kg",
-      "quantite_actuelle": "38",
+      "quantite_actuelle": "36",
       "statut_quantite": "rapproche",
-      "detail": "20 kg initial +18 kg lot 016, non raffinés ni consommés.",
+      "detail": "38 kg J4 −2 kg lot enchères 016 pour millefeuille bracelets J5.",
       "lots": [
         {
           "lot": "initial",
@@ -710,7 +710,7 @@
         },
         {
           "lot": "016",
-          "masse_kg": "18",
+          "masse_kg": "16",
           "cout_acquisition_P": "16480000",
           "purete_pct": 92
         }
@@ -739,13 +739,12 @@
       "prix_unitaire_initial_P": "45000",
       "valeur_initiale_P": "4500000",
       "unite": "unité",
-      "quantite_actuelle": "97",
-      "statut_quantite": "rapproche_total_ventilation_partielle",
-      "detail": "99 C avant J3 ; support Garrick C neutre issu du stock de Kael, brisé J4 ; 1 C neutre distinct broyé pour Terrick. 97 C intacts, dont Lyssandra confirmé ; Nérissa x1 et Vaeren x2 supports non identifiés, 93 à 96 neutres selon leur provenance.",
+      "quantite_actuelle": null,
+      "statut_quantite": "a_verifier_support_nerissa",
+      "detail": "97 C intacts au J4 (93–96 neutres). Au J5 empreinte Nérissa broyée ; une empreinte inscrite mais supports évoqués au pluriel, provenance/rang et nombre effectif à vérifier. Avec un seul support, 96–97 C intacts selon provenance ; pas de décompte définitif. Vaeren x2 supports conservés, charge restante inconnue.",
       "quantite_neutre_actuelle": null,
       "quantite_neutre_derniere_confirmee": "98",
-      "quantite_neutre_min": "93",
-      "quantite_neutre_max": "96"
+      "quantite_derniere_confirmee": "97"
     },
     {
       "path": "Inventaire/Cristaux et composants/Cristal supérieur",
@@ -811,9 +810,9 @@
       "prix_unitaire_initial_P": "1500000",
       "valeur_initiale_P": "12000000",
       "unite": "unité",
-      "quantite_actuelle": "20",
+      "quantite_actuelle": "16",
       "statut_quantite": "rapproche",
-      "detail": "8 initial +12 lot 027, chacun 0,5 kg ; no 6 discontinu, séparé pour contrôle. Aucun consommé.",
+      "detail": "8 initiaux +8 libres lot 027. N°5,10 intégrés composite bracelets, n°12 et 8 dagues. N°6 toujours séparé pour contrôle.",
       "lots": [
         {
           "lot": "initial",
@@ -821,7 +820,7 @@
         },
         {
           "lot": "027",
-          "quantite": 12,
+          "quantite": 8,
           "cout_acquisition_P": "14420000"
         }
       ]
@@ -1513,59 +1512,64 @@
       "nom": "Métal de l'éclipse",
       "rarete": "S",
       "unite": "kg",
-      "quantite_actuelle": "1.2",
+      "quantite_actuelle": "0",
       "proprietaire": "Kael",
       "lieu": "Stockage",
       "lot": "020",
       "cout_acquisition_P": "32445000",
-      "detail": "Non prélevé. 20 g traités pour Darian appartiennent à Darian, hors stock."
+      "detail": "Lot entier 1,2 kg prélevé, forgé J5. Chutes de métal 0,331 kg distinctes ; perte 0,019 kg ; 0,850 kg éclipse dans les deux dagues (0,851 avec poudre ancienne). Historique d'achat conservé."
     },
     {
       "id": "fulgurants-lot026",
       "nom": "Cristaux fulgurants",
       "rarete": "A",
       "unite": "unité",
-      "quantite_actuelle": "5",
+      "quantite_actuelle": "3",
       "proprietaire": "Kael",
       "lieu": "Stockage",
       "lot": "026",
       "cout_acquisition_P": "14008000",
       "masse_unitaire_kg": "0.6",
-      "capacite_totale_MP": 35900,
+      "capacite_totale_MP": 20400,
       "individus": [
         {
           "numero": 1,
           "purete_pct": 97.8,
           "capacite_MP": 6800,
-          "debit_MP_s": 2400
+          "debit_MP_s": 2400,
+          "statut": "libre"
         },
         {
           "numero": 2,
           "purete_pct": 98.6,
           "capacite_MP": 7200,
-          "debit_MP_s": 2700
+          "debit_MP_s": 2700,
+          "statut": "libre"
         },
         {
           "numero": 3,
           "purete_pct": 99.2,
           "capacite_MP": 7800,
-          "debit_MP_s": 3100
+          "debit_MP_s": 3100,
+          "statut": "integre_composite_nerissa"
         },
         {
           "numero": 4,
           "purete_pct": 96.4,
           "capacite_MP": 6400,
           "debit_MP_s": 1900,
-          "defaut": "microfissure"
+          "defaut": "microfissure",
+          "statut": "libre"
         },
         {
           "numero": 5,
           "purete_pct": 99.1,
           "capacite_MP": 7700,
-          "debit_MP_s": 3050
+          "debit_MP_s": 3050,
+          "statut": "integre_composite_nerissa"
         }
       ],
-      "detail": "n°3 et 5 envisagés pour Nérissa, pas consommés."
+      "detail": "n°3 et 5 intégrés dans le composite bracelets/fonds de plaque, ne sont plus libres. N°1,2,4 restent (n°4 microfissure)."
     },
     {
       "id": "geode-lot030",
@@ -1607,7 +1611,7 @@
           "360000000"
         ]
       },
-      "detail": "Inventorier comme une géode seulement : 12 cristaux SS encore inclus, non disponibles séparément ; résultat confidentiel d'identification."
+      "detail": "Géode intacte, montrée famille J5 ; extraction prévue J6 à 11h forge familiale, sans transfert ni accès ultérieur Cyran."
     },
     {
       "id": "alliage-lot041",
@@ -1677,20 +1681,20 @@
       "lieu": "Stockage",
       "lot": "050",
       "cout_acquisition_P": "30900000",
-      "masse_kg": "0.45",
+      "masse_kg": "0.449",
       "purete_pct": 99.97,
       "integrite_pct": 100,
       "age_ans_estime": 12600,
       "affinite_primaire": "ombre",
       "affinite_secondaire": "spatial",
       "charge_MP": 0,
-      "capacite_MP_identifiee": 32500,
-      "capacite_MP_estimee_optimisable": 36000,
+      "capacite_MP_identifiee": null,
       "estimation_P": [
         "38000000",
         "46000000"
       ],
-      "detail": "Mana d'ombre perceptible lorsque Kael écarte l'enveloppe spatiale. Aucune recharge ni transformation, aucun usage engagé. Estimation 36 000 MP non validée."
+      "detail": "1 g gratté J5 (0,5 g par lame) ; cristal restant 449 g, structure intacte, charge 0 ; capacité après prélèvement à mesurer. Estimation antérieure 38–46 M non réévaluée.",
+      "capacite_MP_dernierement_identifiee_avant_prelevement": 32500
     },
     {
       "id": "terrick",
@@ -1711,12 +1715,12 @@
       "nom": "Épée d'entraînement destinée à Erwan",
       "rarete": null,
       "unite": "unité",
-      "quantite_actuelle": "1",
-      "proprietaire": "Kael",
-      "lieu": "Stockage",
+      "quantite_actuelle": "0",
+      "proprietaire": "Erwan Lestrel",
+      "lieu": "possession Erwan",
       "masse_kg": "0.95",
-      "statut": "repos_post_trempe_non_livree",
-      "detail": "0,925 kg fer +0,025 kg cuir ; rang final non attesté. 80 cm, lame 62, poignée 14, garde/pommeau 4. Circulation neutre. Pas de frappes avant demain et 8–12 h de repos après 19h08. Propriété Kael."
+      "statut": "transferee_hors_stock",
+      "detail": "Épée 950 g, fer/cuir neutre, rang non attesté ; utilisée trois heures J5, offerte selon clôture jouée. Aucun débit supplémentaire."
     },
     {
       "id": "cristaux-tailles-bijouterie",
@@ -1729,6 +1733,127 @@
       "lieu": "Stockage",
       "detail": "Lot personnel préexistant de douze cristaux taillés par Kael ; un offert à Isalthe J3. Rarete, masse, charge et valeur non établies. Distinct du stock approximatif de petits cristaux chargés et de la géode SS acquise J4.",
       "source": "Précision du Fondateur après J4"
+    },
+    {
+      "id": "composite-foudre-j5",
+      "nom": "Reste composite fulgurant S",
+      "rarete": "S",
+      "unite": "kg",
+      "quantite_actuelle": null,
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "quantite_annoncee_kg": "5.920",
+      "statut": "masse_matiere_a_verifier",
+      "integrite_pct": 100,
+      "homogeneite_pct": 99.98,
+      "charge_MP": 0,
+      "capacite_MP_conditionnelle": 1515520,
+      "estimation_P": [
+        "120000000",
+        "180000000"
+      ],
+      "detail": "5,920 kg annoncé, déduit de 250 g de masse de bracelets supposée réelle alors que pesée apparente ; intention de vente à artisan, pas de vente."
+    },
+    {
+      "id": "chutes-trimetal-j5",
+      "nom": "Chutes alliage trimétal bracelets",
+      "rarete": null,
+      "unite": "kg",
+      "quantite_actuelle": "0.006",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "detail": "Récupération laminage, distincte du reste composite."
+    },
+    {
+      "id": "chutes-composite-j5",
+      "nom": "Chutes composite métal/fulgurant",
+      "rarete": null,
+      "unite": "kg",
+      "quantite_actuelle": "0.008",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "detail": "Récupérées avant intégration des cristaux ; propriétés non identifiées."
+    },
+    {
+      "id": "chutes-eclipse-j5",
+      "nom": "Chutes métal éclipse S",
+      "rarete": "S",
+      "unite": "kg",
+      "quantite_actuelle": "0.331",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "lot": "020",
+      "detail": "225+4+102 g récupérés, rang matière de départ, pas de nouvelle expertise ni valorisation."
+    },
+    {
+      "id": "bracelet-nerissa-1",
+      "nom": "Bracelet foudre Nérissa 1",
+      "rarete": "S",
+      "unite": "unité",
+      "quantite_actuelle": "1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "masse_apparente_kg": "0.1248",
+      "masse_matiere_kg": null,
+      "capacite_MP": 32000,
+      "charge_MP": 0,
+      "integrite_pct": 100,
+      "contrat": "KAE-C-J3-002",
+      "statut": "fabrique_non_livre",
+      "detail": "Foudre/spatial, lien adaptatif, non activé/testé par cliente."
+    },
+    {
+      "id": "bracelet-nerissa-2",
+      "nom": "Bracelet foudre Nérissa 2",
+      "rarete": "S",
+      "unite": "unité",
+      "quantite_actuelle": "1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "masse_apparente_kg": "0.1252",
+      "masse_matiere_kg": null,
+      "capacite_MP": 32000,
+      "charge_MP": 0,
+      "integrite_pct": 100,
+      "contrat": "KAE-C-J3-002",
+      "statut": "fabrique_non_livre",
+      "detail": "Foudre/spatial, lien adaptatif, non activé/testé par cliente."
+    },
+    {
+      "id": "dague-vaeren-gauche",
+      "nom": "Dague ombre Vaeren gauche",
+      "rarete": "S",
+      "unite": "unité",
+      "quantite_actuelle": "1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "masse_apparente_kg": "0.4215",
+      "masse_matiere_kg": "0.9215",
+      "capacite_MP": 24000,
+      "charge_MP": 0,
+      "integrite_pct": 100,
+      "contrat": "KAE-C-J3-003",
+      "statut": "fabrique_non_livre",
+      "stabilisateur_lot_027": 12,
+      "detail": "Ombre/spatial, rappel mental par Vaeren, non testé par client."
+    },
+    {
+      "id": "dague-vaeren-droite",
+      "nom": "Dague ombre Vaeren droite",
+      "rarete": "S",
+      "unite": "unité",
+      "quantite_actuelle": "1",
+      "proprietaire": "Kael",
+      "lieu": "Stockage",
+      "masse_apparente_kg": "0.4295",
+      "masse_matiere_kg": "0.9295",
+      "capacite_MP": 24000,
+      "charge_MP": 0,
+      "integrite_pct": 100,
+      "contrat": "KAE-C-J3-003",
+      "statut": "fabrique_non_livre",
+      "stabilisateur_lot_027": 8,
+      "detail": "Ombre/spatial, rappel mental par Vaeren, non testé par client."
     }
   ],
   "empreintes_client": [
@@ -1752,19 +1877,23 @@
     },
     {
       "client": "Nérissa Aelwyn",
-      "quantite": 1,
+      "quantite": 0,
       "source": "J3",
       "support": null,
-      "statut": "conserve",
-      "affinite": "foudre"
+      "statut": "empreinte_enregistree_integree_support_broye",
+      "affinite": "foudre",
+      "destination": "bracelets-nerissa",
+      "detail": "Une empreinte inscrite J3 ; nombre exact de supports broyés/rang/provenance inconnus ; vérifier incidence sur C."
     },
     {
       "client": "Vaeren Duskhar",
       "quantite": 2,
       "source": "J3",
       "support": null,
-      "statut": "conserve",
-      "affinite": "ombre"
+      "statut": "mana_infuse_supports_conserves",
+      "affinite": "ombre",
+      "destination": "dagues-vaeren",
+      "charge_restante_MP": null
     }
   ],
   "circulation_mana_personnel": [
@@ -1828,6 +1957,14 @@
       "date": "2 Givréal 1843 TC",
       "statut": "offert",
       "provenance": "cristaux-tailles-bijouterie"
+    },
+    {
+      "objet": "Épée d'entraînement fer/cuir",
+      "proprietaire": "Erwan Lestrel",
+      "date": "4 Givréal 1843 TC",
+      "statut": "offerte",
+      "provenance": "epee-entrainement-erwan",
+      "masse_kg": "0.95"
     }
   ],
   "commandes_non_livrees": [
@@ -1846,35 +1983,40 @@
           "purete_pct": 98.2,
           "debit_stable_MP_s": 1800,
           "stabilite_pct": 96.2,
-          "exceptionnel": false
+          "exceptionnel": false,
+          "statut": "libre"
         },
         {
           "numero": 2,
           "purete_pct": 97.6,
           "debit_stable_MP_s": 1650,
           "stabilite_pct": 94.8,
-          "exceptionnel": false
+          "exceptionnel": false,
+          "statut": "libre"
         },
         {
           "numero": 3,
           "purete_pct": 99.3,
           "debit_stable_MP_s": 2400,
           "stabilite_pct": 98.7,
-          "exceptionnel": true
+          "exceptionnel": true,
+          "statut": "libre"
         },
         {
           "numero": 4,
           "purete_pct": 98.5,
           "debit_stable_MP_s": 1950,
           "stabilite_pct": 96.8,
-          "exceptionnel": false
+          "exceptionnel": false,
+          "statut": "libre"
         },
         {
           "numero": 5,
           "purete_pct": 99.6,
           "debit_stable_MP_s": 2600,
           "stabilite_pct": 99.2,
-          "exceptionnel": true
+          "exceptionnel": true,
+          "statut": "integre_composite_nerissa"
         },
         {
           "numero": 6,
@@ -1882,49 +2024,56 @@
           "debit_stable_MP_s": 1200,
           "stabilite_pct": 89.4,
           "defaut": "discontinuité structurelle",
-          "exceptionnel": false
+          "exceptionnel": false,
+          "statut": "libre"
         },
         {
           "numero": 7,
           "purete_pct": 98.9,
           "debit_stable_MP_s": 2100,
           "stabilite_pct": 97.5,
-          "exceptionnel": false
+          "exceptionnel": false,
+          "statut": "libre"
         },
         {
           "numero": 8,
           "purete_pct": 99.4,
           "debit_stable_MP_s": 2450,
           "stabilite_pct": 98.9,
-          "exceptionnel": true
+          "exceptionnel": true,
+          "statut": "integre_dagues_vaeren"
         },
         {
           "numero": 9,
           "purete_pct": 97.9,
           "debit_stable_MP_s": 1750,
           "stabilite_pct": 95.6,
-          "exceptionnel": false
+          "exceptionnel": false,
+          "statut": "libre"
         },
         {
           "numero": 10,
           "purete_pct": 99.7,
           "debit_stable_MP_s": 2700,
           "stabilite_pct": 99.4,
-          "exceptionnel": true
+          "exceptionnel": true,
+          "statut": "integre_composite_nerissa"
         },
         {
           "numero": 11,
           "purete_pct": 98.7,
           "debit_stable_MP_s": 2050,
           "stabilite_pct": 97.1,
-          "exceptionnel": false
+          "exceptionnel": false,
+          "statut": "libre"
         },
         {
           "numero": 12,
           "purete_pct": 99.5,
           "debit_stable_MP_s": 2550,
           "stabilite_pct": 99.1,
-          "exceptionnel": true
+          "exceptionnel": true,
+          "statut": "integre_dagues_vaeren"
         }
       ]
     }
@@ -2120,6 +2269,54 @@
       "lot_tailles_initial": "12",
       "lot_tailles_restant": "11",
       "lot_022": "non acquis, adjudication laboratoire 7400000 P"
+    }
+  ],
+  "mouvements_j5": [
+    {
+      "id": "stock-j5-01",
+      "objet": "Bracelets",
+      "prelevements_kg": {
+        "adamantite": "1",
+        "mithril": "1",
+        "argent_arcanique": "1",
+        "minerai_fulgurant": "2",
+        "fulgurants": "1.2",
+        "stabilisation": "1"
+      },
+      "retours_bruts_kg": {
+        "adamantite": "0.5",
+        "mithril": "0.4",
+        "argent_arcanique": "0.1"
+      },
+      "chutes_kg": {
+        "trimetal": "0.006",
+        "composite": "0.008"
+      },
+      "pertes_kg": "0.016",
+      "masse_composite_avant_decoupe_kg": "6.17",
+      "bracelets_masse_apparente_kg": "0.25",
+      "composite_restant_estimation_kg": "5.92",
+      "masse_support_empreinte_kg": null
+    },
+    {
+      "id": "stock-j5-02",
+      "objet": "Dagues",
+      "prelevements_kg": {
+        "eclipse": "1.2",
+        "stabilisateurs": "1",
+        "poudre_ancienne": "0.001"
+      },
+      "chutes_eclipse_kg": "0.331",
+      "pertes_kg": "0.019",
+      "masse_matiere_dagues_kg": "1.851",
+      "masse_apparente_dagues_kg": "0.851"
+    },
+    {
+      "id": "stock-j5-03",
+      "objet": "Épée entraînement Erwan",
+      "statut": "transfert_offert",
+      "masse_kg": "0.95",
+      "debit_monetaire": false
     }
   ]
 }
